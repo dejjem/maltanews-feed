@@ -9,8 +9,8 @@
   <link>https://maltanews.pages.dev/</link>
   <description>Daily Malta news digest, automated. Curated from local Maltese news sources.</description>
   <language>en-mt</language>
-  <lastBuildDate>Sat, 28 Nov 2026 13:30:59 +0100</lastBuildDate>
-  <pubDate>Sat, 28 Nov 2026 13:00:00 +0100</pubDate>
+  <lastBuildDate>Sat, 28 Nov 2026 16:31:22 +0100</lastBuildDate>
+  <pubDate>Sat, 28 Nov 2026 15:19:00 +0100</pubDate>
   <generator>Hermes Malta News pipeline v3 + RSS</generator>
   <managingEditor>dejjem@gmail.com (Mark Micallef)</managingEditor>
   <atom:link href="https://maltanews.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
@@ -19,6 +19,66 @@
     <title>Malta News Today</title>
     <link>https://maltanews.pages.dev/</link>
   </image>
+  <item>
+    <title>Hudson launches internal review after Sports Direct Qormi altercation</title>
+    <link>https://timesofmalta.com/article/hudson-launches-internal-review-sports-direct-qormi-altercation.1137835</link>
+    <description>Hudson Group said on Saturday it was carrying out an internal review after an altercation at its Sports Direct store in Qormi left a number of employees with minor injuries on Friday. A police report was filed after a group of individuals were involved in an altercation at around 2pm, with video footage widely shared on social media. The General Workers' Union has separately condemned the assault on staff and called for those responsible to be held accountable.</description>
+    <content:encoded><![CDATA[<p>Hudson Group said on Saturday it was carrying out an internal review after an altercation at its Sports Direct store in Qormi left a number of employees with minor injuries on Friday. A police report was filed after a group of individuals were involved in an altercation at around 2pm, with video footage widely shared on social media. The General Workers&#x27; Union has separately condemned the assault on staff and called for those responsible to be held accountable.</p><p><img src="/img/6e0c754ccff8f3b5cfbe8dbf373403894eb47d03-1795875624-7554e4c2-1200x630.jpeg" alt="Sports Direct store in Qormi" /></p><p><em>Sources: Times of Malta, Malta Today</em></p>]]></content:encoded>
+    <pubDate>Sat, 28 Nov 2026 15:19:00 +0100</pubDate>
+    <guid isPermaLink="false">e831abe176ae4909cd8e48a4bcb9d208</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-28</source>
+    <media:content url="/img/6e0c754ccff8f3b5cfbe8dbf373403894eb47d03-1795875624-7554e4c2-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/6e0c754ccff8f3b5cfbe8dbf373403894eb47d03-1795875624-7554e4c2-1200x630.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Maltese film producer criticises Malta's film co-production system</title>
+    <link>https://lovinmalta.com/news/maltese-film-producer-criticises-film-co-production-system-for-disadvantaging-independent-films/</link>
+    <description>Producer and director Pierre Ellul said Malta's film co-production system favours large international productions at the expense of smaller independent European and Maltese films. Questioning who set up the framework and whether it followed consultation with industry stakeholders, he argued the current approach undermines lower-budget films as well as the work of Arts Council Malta and the Public Broadcasting Service, and cited UK and US incentive trends as comparisons.</description>
+    <content:encoded><![CDATA[<p>Producer and director Pierre Ellul said Malta&#x27;s film co-production system favours large international productions at the expense of smaller independent European and Maltese films. Questioning who set up the framework and whether it followed consultation with industry stakeholders, he argued the current approach undermines lower-budget films as well as the work of Arts Council Malta and the Public Broadcasting Service, and cited UK and US incentive trends as comparisons.</p><p><img src="/img/FB-COVER-CHAR-8-3-1024x536.jpg" alt="Maltese film producer Pierre Ellul" /></p><p><em>Sources: Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Sat, 28 Nov 2026 14:22:00 +0100</pubDate>
+    <guid isPermaLink="false">dc8086b6de3a9eeb16a2a714b8adf30f</guid>
+    <category>Economy</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-28</source>
+    <media:content url="/img/FB-COVER-CHAR-8-3-1024x536.jpg" medium="image" />
+    <enclosure url="/img/FB-COVER-CHAR-8-3-1024x536.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Health centres and clinics open on Sunday for long weekend</title>
+    <link>https://newsbook.com.mt/spizeriji-miftuha-l-hadd-29-ta-novembru/</link>
+    <description>Health centres and clinics across Malta will remain open on Sunday 29 November, with normal operating hours, as the country marks the long weekend. The Health Authority has advised residents to plan ahead for pharmacy and GP services over the public holiday period.</description>
+    <content:encoded><![CDATA[<p>Health centres and clinics across Malta will remain open on Sunday 29 November, with normal operating hours, as the country marks the long weekend. The Health Authority has advised residents to plan ahead for pharmacy and GP services over the public holiday period.</p><p><img src="/img/Awguri-17-scaled.jpg" alt="Hospital and health services in Malta" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
+    <pubDate>Sat, 28 Nov 2026 14:00:00 +0100</pubDate>
+    <guid isPermaLink="false">be3067dc0eb5811dc29165fdf56b08f2</guid>
+    <category>Health &amp; Education</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-28</source>
+    <media:content url="/img/Awguri-17-scaled.jpg" medium="image" />
+    <enclosure url="/img/Awguri-17-scaled.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Refurbished hall inaugurated at Mikiel Anton Vassalli College in Ħamrun</title>
+    <link>https://www.independent.com.mt/articles/2026-11-28/local-news/Refurbished-hall-inaugurated-at-Mikiel-Anton-Vassalli-College-in-Hamrun-6736295070</link>
+    <description>Education Minister Byron Camilleri inaugurated the newly refurbished hall at Mikiel Anton Vassalli College in Ħamrun, following modernisation works under the EDU Infrastructure programme. The venue now serves students of the college and the Malta Visual and Performing Arts School, with acoustic panels, upgraded lighting, air conditioning, new tiling and roof works, and a dedicated sound and lighting control room.</description>
+    <content:encoded><![CDATA[<p>Education Minister Byron Camilleri inaugurated the newly refurbished hall at Mikiel Anton Vassalli College in Ħamrun, following modernisation works under the EDU Infrastructure programme. The venue now serves students of the college and the Malta Visual and Performing Arts School, with acoustic panels, upgraded lighting, air conditioning, new tiling and roof works, and a dedicated sound and lighting control room.</p><p><img src="/img/8ed801e0c21e.jpg" alt="Refurbished hall at Mikiel Anton Vassalli College in Hamrun" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Sat, 28 Nov 2026 13:51:00 +0100</pubDate>
+    <guid isPermaLink="false">82dbf8ccdf28d585117fbec45fa137d7</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-28</source>
+    <media:content url="/img/8ed801e0c21e.jpg" medium="image" />
+    <enclosure url="/img/8ed801e0c21e.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Labour president downplays row with Abela over budget measures on non-EU workers</title>
+    <link>https://timesofmalta.com/article/labour-president-alex-sciberras-robert-abela-foreign-workers.1137826</link>
+    <description>Alex Sciberras said he and prime minister Robert Abela disagree over the government's targeting of third-country nationals but insisted there was "no fighting or yelling" between them. Speaking on Campus FM on Saturday, the Labour Party president said budget measures on foreign workers had unintentionally stirred anti-foreigner sentiment and criticised the language used in public debate, urging that workers be treated with dignity. He acknowledged his position would not necessarily make him popular.</description>
+    <content:encoded><![CDATA[<p>Alex Sciberras said he and prime minister Robert Abela disagree over the government&#x27;s targeting of third-country nationals but insisted there was &quot;no fighting or yelling&quot; between them. Speaking on Campus FM on Saturday, the Labour Party president said budget measures on foreign workers had unintentionally stirred anti-foreigner sentiment and criticised the language used in public debate, urging that workers be treated with dignity. He acknowledged his position would not necessarily make him popular.</p><p><img src="/img/alex_sciberras_pl_2.jpg" alt="Labour Party President Alex Sciberras" /></p><p><em>Sources: Times of Malta, Malta Today, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Sat, 28 Nov 2026 13:35:00 +0100</pubDate>
+    <guid isPermaLink="false">e8d8015f3e4d4c449ad1d4273b24e124</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-28</source>
+    <media:content url="/img/alex_sciberras_pl_2.jpg" medium="image" />
+    <enclosure url="/img/alex_sciberras_pl_2.jpg" length="0" type="image/jpeg" />
+  </item>
   <item>
     <title>Transport Malta suspends licence of cab operator running over 100 vehicles</title>
     <link>https://newsbook.com.mt/transport-malta-tissospendi-l-licenzja-ta-operatur-baktar-minn-100-taxi/</link>
@@ -188,12 +248,48 @@
     <enclosure url="/img/b6cfaca1b10b76c56ffc19367518240d63243e1e-1795862490-217093b8-1200x630.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
+    <title>International arrest warrant issued for former Steward Healthcare chief executive</title>
+    <link>https://newsbook.com.mt/mandat-internazzjonali-ghall-arrest-tal-eks-kap-ezekuttiv-ta-steward-healthcare/</link>
+    <description>An international arrest warrant was issued for Ralph de la Torre, the former chief executive of Steward Healthcare, in connection with criminal proceedings arising from the hospitals concession inquiry. The warrant emerged from a Friday court judgment after the court rejected a request by de la Torre to stay the proceedings. The court also noted that Malta had been in correspondence with the US embassy over the possibility of Malta voluntarily handing him over, and that the criminal charges, filed in May 2024, have still not been formally served on him.</description>
+    <content:encoded><![CDATA[<p>An international arrest warrant was issued for Ralph de la Torre, the former chief executive of Steward Healthcare, in connection with criminal proceedings arising from the hospitals concession inquiry. The warrant emerged from a Friday court judgment after the court rejected a request by de la Torre to stay the proceedings. The court also noted that Malta had been in correspondence with the US embassy over the possibility of Malta voluntarily handing him over, and that the criminal charges, filed in May 2024, have still not been formally served on him.</p><p><img src="/img/Ralph-de-la-Torre.jpeg" alt="Ralph de la Torre, former Steward Healthcare chief executive" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
+    <pubDate>Sat, 28 Nov 2026 11:13:00 +0100</pubDate>
+    <guid isPermaLink="false">1b2ead52ea9a48f587ee3b22dd83e6da</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-28</source>
+    <media:content url="/img/Ralph-de-la-Torre.jpeg" medium="image" />
+    <enclosure url="/img/Ralph-de-la-Torre.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>48% back Labour in first post-election Marmara survey</title>
+    <link>https://newsbook.com.mt/48-jivvutaw-pl-fl-ewwel-sondagg-ta-marmara-wara-l-elezzjoni/</link>
+    <description>Professor Vincent Marmara published his first post-election survey, carried out by Sagalytics between 19 and 25 November on 1,000 respondents with a 95 per cent confidence level and a plus or minus 3.1 per cent margin of error. Asked which party they would vote for if a general election were held tomorrow, 48.0 per cent said the Labour Party and 38.8 per cent the National Party. The poll used the multiple imputation technique for those who did not answer.</description>
+    <content:encoded><![CDATA[<p>Professor Vincent Marmara published his first post-election survey, carried out by Sagalytics between 19 and 25 November on 1,000 respondents with a 95 per cent confidence level and a plus or minus 3.1 per cent margin of error. Asked which party they would vote for if a general election were held tomorrow, 48.0 per cent said the Labour Party and 38.8 per cent the National Party. The poll used the multiple imputation technique for those who did not answer.</p><p><img src="/img/Counting-Hall-Naxxar-Elezzjoni-2026-4.jpeg" alt="Counting hall in Naxxar after the 2026 general election" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
+    <pubDate>Sat, 28 Nov 2026 10:51:00 +0100</pubDate>
+    <guid isPermaLink="false">fefe79139b3405dfed98d22daa2f677f</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-28</source>
+    <media:content url="/img/Counting-Hall-Naxxar-Elezzjoni-2026-4.jpeg" medium="image" />
+    <enclosure url="/img/Counting-Hall-Naxxar-Elezzjoni-2026-4.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
     <title>Stop works order after viral video of excavator operator working from a crane</title>
     <link>https://timesofmalta.com/article/watch-authorities-probe-dangling-excavator-operator-video-goes-viral.1137816</link>
     <description>The Building and Construction Authority and the Occupational Health and Safety Authority halted work at a Santa Venera construction site after a video showed an operator using a hydraulic breaker on a building while the mini-excavator was suspended in mid-air from a crane. The operator was not wearing a hard hat and the machine was not visibly harnessed. The project, under permit PA 08473/24, involves demolishing an existing property for 57 apartments and 16 garages.</description>
     <content:encoded><![CDATA[<p>The Building and Construction Authority and the Occupational Health and Safety Authority halted work at a Santa Venera construction site after a video showed an operator using a hydraulic breaker on a building while the mini-excavator was suspended in mid-air from a crane. The operator was not wearing a hard hat and the machine was not visibly harnessed. The project, under permit PA 08473/24, involves demolishing an existing property for 57 apartments and 16 garages.</p><p><img src="/img/d15dc0334db470bc78db760b418bc115048fbf5c-1795856685-9375e052-1200x630.png" alt="Excavator suspended from a crane during demolition work" /></p><p><em>Sources: Times of Malta, Newsbook</em></p>]]></content:encoded>
     <pubDate>Sat, 28 Nov 2026 10:04:00 +0100</pubDate>
     <guid isPermaLink="false">457075110b79ce6f6adf5bbec7c71811</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-28</source>
+    <media:content url="/img/d15dc0334db470bc78db760b418bc115048fbf5c-1795856685-9375e052-1200x630.png" medium="image" />
+    <enclosure url="/img/d15dc0334db470bc78db760b418bc115048fbf5c-1795856685-9375e052-1200x630.png" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Stop-works order after viral video of excavator operator working from a crane</title>
+    <link>https://timesofmalta.com/article/watch-authorities-probe-dangling-excavator-operator-video-goes-viral.1137816</link>
+    <description>The Building and Construction Authority and the Occupational Health and Safety Authority halted work at a Santa Venera construction site after a video showed an operator using a hydraulic breaker on a building while the mini-excavator was suspended in mid-air from a crane. Both authorities said they had inspected the site with the project supervisor and contractor and were analysing documentation and footage before work can resume safely. The project, under permit PA 08473/24, involves demolishing an existing property for 57 apartments and 16 garages.</description>
+    <content:encoded><![CDATA[<p>The Building and Construction Authority and the Occupational Health and Safety Authority halted work at a Santa Venera construction site after a video showed an operator using a hydraulic breaker on a building while the mini-excavator was suspended in mid-air from a crane. Both authorities said they had inspected the site with the project supervisor and contractor and were analysing documentation and footage before work can resume safely. The project, under permit PA 08473/24, involves demolishing an existing property for 57 apartments and 16 garages.</p><p><img src="/img/d15dc0334db470bc78db760b418bc115048fbf5c-1795856685-9375e052-1200x630.png" alt="Excavator suspended from a crane during demolition work" /></p><p><em>Sources: Times of Malta, Malta Today, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Sat, 28 Nov 2026 10:04:00 +0100</pubDate>
+    <guid isPermaLink="false">469979d3fad265c3544524456460e52b</guid>
     <category>Infrastructure &amp; Transport</category>
     <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-28</source>
     <media:content url="/img/d15dc0334db470bc78db760b418bc115048fbf5c-1795856685-9375e052-1200x630.png" medium="image" />
@@ -239,7 +335,7 @@
     <title>Libyan institute withdraws court appeal over planned Ta' Ġiorni mosque</title>
     <link>https://timesofmalta.com/article/libyan-institute-withdraw-court-appeal-ta-giorni-mosque.1137789</link>
     <description>The Libyan Higher Vocational Institute in Ta' Ġiorni has instructed its lawyers to withdraw the court appeal against the refusal of its 2024 planning application for a two-storey mosque with a minaret for students, staff and administrators. The Planning Authority rejected the application and the planning appeals tribunal upheld the refusal in late September, after which the institute filed a court appeal on 19 October.</description>
-    <content:encoded><![CDATA[<p>The Libyan Higher Vocational Institute in Ta&#x27; Ġiorni has instructed its lawyers to withdraw the court appeal against the refusal of its 2024 planning application for a two-storey mosque with a minaret for students, staff and administrators. The Planning Authority rejected the application and the planning appeals tribunal upheld the refusal in late September, after which the institute filed a court appeal on 19 October.</p><p><img src="/img/8c5e4780ecc6acdc6a8a3de2e9e49c05286f648f-1795797146-e2440147-1200x630.jpg" alt="Libyan Higher Vocational Institute premises in Ta&#x27; Giorni" /></p><p><em>Sources: Times of Malta, Malta Today</em></p>]]></content:encoded>
+    <content:encoded><![CDATA[<p>The Libyan Higher Vocational Institute in Ta&#x27; Ġiorni has instructed its lawyers to withdraw the court appeal against the refusal of its 2024 planning application for a two-storey mosque with a minaret for students, staff and administrators. The Planning Authority rejected the application and the planning appeals tribunal upheld the refusal in late September, after which the institute filed a court appeal on 19 October.</p><p><img src="/img/8c5e4780ecc6acdc6a8a3de2e9e49c05286f648f-1795797146-e2440147-1200x630.jpg" alt="Libyan Higher Vocational Institute premises in Ta&#x27; Giorni" /></p><p><em>Sources: Times of Malta, Newsbook, Malta Today</em></p>]]></content:encoded>
     <pubDate>Sat, 28 Nov 2026 06:30:00 +0100</pubDate>
     <guid isPermaLink="false">e937164409a987fa106b34407959726f</guid>
     <category>Courts &amp; Crime</category>
