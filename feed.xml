@@ -9,8 +9,8 @@
   <link>https://maltanews.pages.dev/</link>
   <description>Daily Malta news digest, automated. Curated from local Maltese news sources.</description>
   <language>en-mt</language>
-  <lastBuildDate>Sat, 28 Nov 2026 16:31:22 +0100</lastBuildDate>
-  <pubDate>Sat, 28 Nov 2026 15:19:00 +0100</pubDate>
+  <lastBuildDate>Sun, 29 Nov 2026 06:31:20 +0100</lastBuildDate>
+  <pubDate>Sun, 29 Nov 2026 12:00:00 +0100</pubDate>
   <generator>Hermes Malta News pipeline v3 + RSS</generator>
   <managingEditor>dejjem@gmail.com (Mark Micallef)</managingEditor>
   <atom:link href="https://maltanews.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
@@ -20,328 +20,76 @@
     <link>https://maltanews.pages.dev/</link>
   </image>
   <item>
-    <title>Hudson launches internal review after Sports Direct Qormi altercation</title>
-    <link>https://timesofmalta.com/article/hudson-launches-internal-review-sports-direct-qormi-altercation.1137835</link>
-    <description>Hudson Group said on Saturday it was carrying out an internal review after an altercation at its Sports Direct store in Qormi left a number of employees with minor injuries on Friday. A police report was filed after a group of individuals were involved in an altercation at around 2pm, with video footage widely shared on social media. The General Workers' Union has separately condemned the assault on staff and called for those responsible to be held accountable.</description>
-    <content:encoded><![CDATA[<p>Hudson Group said on Saturday it was carrying out an internal review after an altercation at its Sports Direct store in Qormi left a number of employees with minor injuries on Friday. A police report was filed after a group of individuals were involved in an altercation at around 2pm, with video footage widely shared on social media. The General Workers&#x27; Union has separately condemned the assault on staff and called for those responsible to be held accountable.</p><p><img src="/img/6e0c754ccff8f3b5cfbe8dbf373403894eb47d03-1795875624-7554e4c2-1200x630.jpeg" alt="Sports Direct store in Qormi" /></p><p><em>Sources: Times of Malta, Malta Today</em></p>]]></content:encoded>
-    <pubDate>Sat, 28 Nov 2026 15:19:00 +0100</pubDate>
-    <guid isPermaLink="false">e831abe176ae4909cd8e48a4bcb9d208</guid>
+    <title>Missing two-year-old boy found safe after Żejtun search</title>
+    <link>https://timesofmalta.com/article/twoyearold-boy-reported-missing.1137855</link>
+    <description>Two-year-old Elias Kasem was reported missing in Żejtun on Saturday evening, triggering a large search involving around 60 police officers and Civil Protection Department members, with hospital emergency staff also on site. Home Affairs Minister Glenn Bedingfield said the boy was found safe and sound after roughly five hours, and thanked the officers and volunteers involved. Police had appealed for information on 2122 4001 or 119.</description>
+    <content:encoded><![CDATA[<p>Two-year-old Elias Kasem was reported missing in Żejtun on Saturday evening, triggering a large search involving around 60 police officers and Civil Protection Department members, with hospital emergency staff also on site. Home Affairs Minister Glenn Bedingfield said the boy was found safe and sound after roughly five hours, and thanked the officers and volunteers involved. Police had appealed for information on 2122 4001 or 119.</p><p><img src="/img/7b6c8f6badfa974f561d30ac82ca02958913699b-1795894834-7f3ea8bd-1200x630.jpg" alt="Search underway for missing two-year-old boy in Z ejtun" /></p><p><em>Sources: Times of Malta, Lovin Malta, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Sun, 29 Nov 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">63b709ea130e164a81c1a3ac3e928421</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-29</source>
+    <media:content url="/img/7b6c8f6badfa974f561d30ac82ca02958913699b-1795894834-7f3ea8bd-1200x630.jpg" medium="image" />
+    <enclosure url="/img/7b6c8f6badfa974f561d30ac82ca02958913699b-1795894834-7f3ea8bd-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>New fireworks law to come into force next year</title>
+    <link>https://timesofmalta.com/article/new-fireworks-law-come-force-next-year.1137844</link>
+    <description>Home Affairs Minister Glenn Bedingfield announced at the National Pyrotechnics Conference that a new fireworks law will take effect in 2027, updating regulations, raising safety standards and clarifying the responsibilities of fireworks factory operators. A committee chaired by former minister Stefan Zrinzo Azzopardi, set up over the summer, gathered industry professionals, band clubs and the Opposition. The reform follows the inquiry into the June 1 explosion at the Lourdes fireworks factory in Salini.</description>
+    <content:encoded><![CDATA[<p>Home Affairs Minister Glenn Bedingfield announced at the National Pyrotechnics Conference that a new fireworks law will take effect in 2027, updating regulations, raising safety standards and clarifying the responsibilities of fireworks factory operators. A committee chaired by former minister Stefan Zrinzo Azzopardi, set up over the summer, gathered industry professionals, band clubs and the Opposition. The reform follows the inquiry into the June 1 explosion at the Lourdes fireworks factory in Salini.</p><p><img src="/img/5a120cda761d5e56c9cc2e0c7f3b16e0197818e1-1795883363-8abb1356-1200x630.jpg" alt="Fireworks factory regulation" /></p><p><em>Sources: Times of Malta, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Sun, 29 Nov 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">b9d61b40a8c962fd703fa148c7327b55</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-29</source>
+    <media:content url="/img/5a120cda761d5e56c9cc2e0c7f3b16e0197818e1-1795883363-8abb1356-1200x630.jpg" medium="image" />
+    <enclosure url="/img/5a120cda761d5e56c9cc2e0c7f3b16e0197818e1-1795883363-8abb1356-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Proposed law would give volunteers legal protection for the first time</title>
+    <link>https://timesofmalta.com/article/volunteers-receive-legal-protection-first-time-proposed-law.1137842</link>
+    <description>A proposed reform of the voluntary sector law would cut bureaucracy and introduce, for the first time, specific legal recognition and protection for volunteers. Voluntary Sector Minister Julia Farrugia presented the proposals at a consultation conference attended by more than 100 organisations.</description>
+    <content:encoded><![CDATA[<p>A proposed reform of the voluntary sector law would cut bureaucracy and introduce, for the first time, specific legal recognition and protection for volunteers. Voluntary Sector Minister Julia Farrugia presented the proposals at a consultation conference attended by more than 100 organisations.</p><p><img src="/img/6508ea7cc9e18c9b887377511b4d904d599b2e71-1795882299-c3d84be9-1200x630.jpg" alt="Volunteers legal protection" /></p><p><em>Sources: Times of Malta, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Sun, 29 Nov 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">5d0f398e086266a12f0952526c1e0e4e</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-29</source>
+    <media:content url="/img/6508ea7cc9e18c9b887377511b4d904d599b2e71-1795882299-c3d84be9-1200x630.jpg" medium="image" />
+    <enclosure url="/img/6508ea7cc9e18c9b887377511b4d904d599b2e71-1795882299-c3d84be9-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Over 2,000 receiving Parkinson's treatment; specialist nurse post announced</title>
+    <link>https://timesofmalta.com/article/specialist-nurse-support-people-living-parkinson-malta.1137839</link>
+    <description>More than 2,000 people in Malta are registered as receiving treatment for Parkinson's disease. Health Minister Ian Borg announced a call for applications for a Practice Nurse in Neurology to act as a single point of contact for patients and their families, alongside increased staffing and new technology.</description>
+    <content:encoded><![CDATA[<p>More than 2,000 people in Malta are registered as receiving treatment for Parkinson&#x27;s disease. Health Minister Ian Borg announced a call for applications for a Practice Nurse in Neurology to act as a single point of contact for patients and their families, alongside increased staffing and new technology.</p><p><img src="/img/79c6f973e0a0d319699dae0e836529351b543d27-1795880972-19a1c8fd-1200x630.jpeg" alt="Parkinson&#x27;s disease conference in Malta" /></p><p><em>Sources: Times of Malta, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Sun, 29 Nov 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">f89734a454d6c721e86e5cc92e1ec25a</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-29</source>
+    <media:content url="/img/79c6f973e0a0d319699dae0e836529351b543d27-1795880972-19a1c8fd-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/79c6f973e0a0d319699dae0e836529351b543d27-1795880972-19a1c8fd-1200x630.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Marlon Grech named Malta's Worker of the Year</title>
+    <link>https://timesofmalta.com/article/londonbased-tech-entrepreneur-named-worker-year.1137850</link>
+    <description>London-based technology entrepreneur and AI specialist Marlon Grech, founder of Thynk and former chief technology officer at RightShip, was named Malta's Worker of the Year for 2026. He was among 12 winners honoured at the President's Palace in Valletta, which also gave veteran sports journalist Fr Hilary Tagliaferro a Lifetime Achievement Award.</description>
+    <content:encoded><![CDATA[<p>London-based technology entrepreneur and AI specialist Marlon Grech, founder of Thynk and former chief technology officer at RightShip, was named Malta&#x27;s Worker of the Year for 2026. He was among 12 winners honoured at the President&#x27;s Palace in Valletta, which also gave veteran sports journalist Fr Hilary Tagliaferro a Lifetime Achievement Award.</p><p><img src="/img/a0aba15cf4cf7eee4ebd9cd065e45d69ca729477-1795886639-e41c8084-1200x630.jpg" alt="National Worker of the Year awards ceremony" /></p><p><em>Sources: Times of Malta, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Sun, 29 Nov 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">a36f2f337b359dc6c8fa2130ee04a972</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-29</source>
+    <media:content url="/img/a0aba15cf4cf7eee4ebd9cd065e45d69ca729477-1795886639-e41c8084-1200x630.jpg" medium="image" />
+    <enclosure url="/img/a0aba15cf4cf7eee4ebd9cd065e45d69ca729477-1795886639-e41c8084-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Marsa man charged with lodging false report of attack</title>
+    <link>https://newsbook.com.mt/ragel-jammetti-li-ghamel-rapport-falz-fejn-allega-li-kien-gie-mahtuf-u-misruq/</link>
+    <description>A 47-year-old from Marsa was charged with lodging a false police report alleging he had been strangled and robbed, a court heard. He was also accused of committing a lesser offence knowing the allegations were false, and of breaching bail conditions, and was ordered to sign daily at the Ħamrun police station and deposit a €5,000 personal guarantee.</description>
+    <content:encoded><![CDATA[<p>A 47-year-old from Marsa was charged with lodging a false police report alleging he had been strangled and robbed, a court heard. He was also accused of committing a lesser offence knowing the allegations were false, and of breaching bail conditions, and was ordered to sign daily at the Ħamrun police station and deposit a €5,000 personal guarantee.</p><p><img src="/img/Depot-Pulizija-2-scaled.jpg" alt="Police station" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
+    <pubDate>Sun, 29 Nov 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">46ab7a697fc16a33a1ea21e84f4020ba</guid>
     <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-28</source>
-    <media:content url="/img/6e0c754ccff8f3b5cfbe8dbf373403894eb47d03-1795875624-7554e4c2-1200x630.jpeg" medium="image" />
-    <enclosure url="/img/6e0c754ccff8f3b5cfbe8dbf373403894eb47d03-1795875624-7554e4c2-1200x630.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Maltese film producer criticises Malta's film co-production system</title>
-    <link>https://lovinmalta.com/news/maltese-film-producer-criticises-film-co-production-system-for-disadvantaging-independent-films/</link>
-    <description>Producer and director Pierre Ellul said Malta's film co-production system favours large international productions at the expense of smaller independent European and Maltese films. Questioning who set up the framework and whether it followed consultation with industry stakeholders, he argued the current approach undermines lower-budget films as well as the work of Arts Council Malta and the Public Broadcasting Service, and cited UK and US incentive trends as comparisons.</description>
-    <content:encoded><![CDATA[<p>Producer and director Pierre Ellul said Malta&#x27;s film co-production system favours large international productions at the expense of smaller independent European and Maltese films. Questioning who set up the framework and whether it followed consultation with industry stakeholders, he argued the current approach undermines lower-budget films as well as the work of Arts Council Malta and the Public Broadcasting Service, and cited UK and US incentive trends as comparisons.</p><p><img src="/img/FB-COVER-CHAR-8-3-1024x536.jpg" alt="Maltese film producer Pierre Ellul" /></p><p><em>Sources: Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Sat, 28 Nov 2026 14:22:00 +0100</pubDate>
-    <guid isPermaLink="false">dc8086b6de3a9eeb16a2a714b8adf30f</guid>
-    <category>Economy</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-28</source>
-    <media:content url="/img/FB-COVER-CHAR-8-3-1024x536.jpg" medium="image" />
-    <enclosure url="/img/FB-COVER-CHAR-8-3-1024x536.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Health centres and clinics open on Sunday for long weekend</title>
-    <link>https://newsbook.com.mt/spizeriji-miftuha-l-hadd-29-ta-novembru/</link>
-    <description>Health centres and clinics across Malta will remain open on Sunday 29 November, with normal operating hours, as the country marks the long weekend. The Health Authority has advised residents to plan ahead for pharmacy and GP services over the public holiday period.</description>
-    <content:encoded><![CDATA[<p>Health centres and clinics across Malta will remain open on Sunday 29 November, with normal operating hours, as the country marks the long weekend. The Health Authority has advised residents to plan ahead for pharmacy and GP services over the public holiday period.</p><p><img src="/img/Awguri-17-scaled.jpg" alt="Hospital and health services in Malta" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
-    <pubDate>Sat, 28 Nov 2026 14:00:00 +0100</pubDate>
-    <guid isPermaLink="false">be3067dc0eb5811dc29165fdf56b08f2</guid>
-    <category>Health &amp; Education</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-28</source>
-    <media:content url="/img/Awguri-17-scaled.jpg" medium="image" />
-    <enclosure url="/img/Awguri-17-scaled.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Refurbished hall inaugurated at Mikiel Anton Vassalli College in Ħamrun</title>
-    <link>https://www.independent.com.mt/articles/2026-11-28/local-news/Refurbished-hall-inaugurated-at-Mikiel-Anton-Vassalli-College-in-Hamrun-6736295070</link>
-    <description>Education Minister Byron Camilleri inaugurated the newly refurbished hall at Mikiel Anton Vassalli College in Ħamrun, following modernisation works under the EDU Infrastructure programme. The venue now serves students of the college and the Malta Visual and Performing Arts School, with acoustic panels, upgraded lighting, air conditioning, new tiling and roof works, and a dedicated sound and lighting control room.</description>
-    <content:encoded><![CDATA[<p>Education Minister Byron Camilleri inaugurated the newly refurbished hall at Mikiel Anton Vassalli College in Ħamrun, following modernisation works under the EDU Infrastructure programme. The venue now serves students of the college and the Malta Visual and Performing Arts School, with acoustic panels, upgraded lighting, air conditioning, new tiling and roof works, and a dedicated sound and lighting control room.</p><p><img src="/img/8ed801e0c21e.jpg" alt="Refurbished hall at Mikiel Anton Vassalli College in Hamrun" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
-    <pubDate>Sat, 28 Nov 2026 13:51:00 +0100</pubDate>
-    <guid isPermaLink="false">82dbf8ccdf28d585117fbec45fa137d7</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-28</source>
-    <media:content url="/img/8ed801e0c21e.jpg" medium="image" />
-    <enclosure url="/img/8ed801e0c21e.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Labour president downplays row with Abela over budget measures on non-EU workers</title>
-    <link>https://timesofmalta.com/article/labour-president-alex-sciberras-robert-abela-foreign-workers.1137826</link>
-    <description>Alex Sciberras said he and prime minister Robert Abela disagree over the government's targeting of third-country nationals but insisted there was "no fighting or yelling" between them. Speaking on Campus FM on Saturday, the Labour Party president said budget measures on foreign workers had unintentionally stirred anti-foreigner sentiment and criticised the language used in public debate, urging that workers be treated with dignity. He acknowledged his position would not necessarily make him popular.</description>
-    <content:encoded><![CDATA[<p>Alex Sciberras said he and prime minister Robert Abela disagree over the government&#x27;s targeting of third-country nationals but insisted there was &quot;no fighting or yelling&quot; between them. Speaking on Campus FM on Saturday, the Labour Party president said budget measures on foreign workers had unintentionally stirred anti-foreigner sentiment and criticised the language used in public debate, urging that workers be treated with dignity. He acknowledged his position would not necessarily make him popular.</p><p><img src="/img/alex_sciberras_pl_2.jpg" alt="Labour Party President Alex Sciberras" /></p><p><em>Sources: Times of Malta, Malta Today, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Sat, 28 Nov 2026 13:35:00 +0100</pubDate>
-    <guid isPermaLink="false">e8d8015f3e4d4c449ad1d4273b24e124</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-28</source>
-    <media:content url="/img/alex_sciberras_pl_2.jpg" medium="image" />
-    <enclosure url="/img/alex_sciberras_pl_2.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Transport Malta suspends licence of cab operator running over 100 vehicles</title>
-    <link>https://newsbook.com.mt/transport-malta-tissospendi-l-licenzja-ta-operatur-baktar-minn-100-taxi/</link>
-    <description>Transport Malta suspended the operating licence of My Planet Cab Ride Limited with immediate effect after inspections found several of the company's vehicles did not meet public service vehicle regulations and were not being used exclusively for the company's services. The operator runs more than 100 vehicles across platforms such as Bolt and Uber, and its vehicles may no longer offer cab services under that licence. The company may appeal to the Administrative Review Tribunal.</description>
-    <content:encoded><![CDATA[<p>Transport Malta suspended the operating licence of My Planet Cab Ride Limited with immediate effect after inspections found several of the company&#x27;s vehicles did not meet public service vehicle regulations and were not being used exclusively for the company&#x27;s services. The operator runs more than 100 vehicles across platforms such as Bolt and Uber, and its vehicles may no longer offer cab services under that licence. The company may appeal to the Administrative Review Tribunal.</p><p><img src="/img/taxi-stand-portomaso-san-giljan-scaled.jpg" alt="Taxis at a Malta taxi stand" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
-    <pubDate>Sat, 28 Nov 2026 13:00:00 +0100</pubDate>
-    <guid isPermaLink="false">75d80411dc2ca5fc3d0820f27f2d9f81</guid>
-    <category>Infrastructure &amp; Transport</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-28</source>
-    <media:content url="/img/taxi-stand-portomaso-san-giljan-scaled.jpg" medium="image" />
-    <enclosure url="/img/taxi-stand-portomaso-san-giljan-scaled.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Labour Party President: budget measures on non-EU workers stirred anti-foreigner sentiment</title>
-    <link>https://www.maltatoday.com.mt/news/national/146011/pl_president_believes_budget_measures_unintentionally_stirred_antiforeigner_sentiment</link>
-    <description>Alex Sciberras said the government's budget measures targeting non-EU workers have unintentionally spread anti-foreigner sentiment, while acknowledging that infrastructure and overpopulation concerns must be addressed. Speaking on Campus103.7, he also criticised former prime minister Joseph Muscat's description of "foreigners serving the Maltese" and urged caution in the language used, saying many in the party were uncomfortable with the revelations of the Yorgen Fenech trial.</description>
-    <content:encoded><![CDATA[<p>Alex Sciberras said the government&#x27;s budget measures targeting non-EU workers have unintentionally spread anti-foreigner sentiment, while acknowledging that infrastructure and overpopulation concerns must be addressed. Speaking on Campus103.7, he also criticised former prime minister Joseph Muscat&#x27;s description of &quot;foreigners serving the Maltese&quot; and urged caution in the language used, saying many in the party were uncomfortable with the revelations of the Yorgen Fenech trial.</p><p><img src="/img/alex_sciberras_pl_2.jpg" alt="Labour Party President Alex Sciberras" /></p><p><em>Sources: Malta Today</em></p>]]></content:encoded>
-    <pubDate>Sat, 28 Nov 2026 12:54:00 +0100</pubDate>
-    <guid isPermaLink="false">8a47a6099a66a7bd29762566c19743b9</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-28</source>
-    <media:content url="/img/alex_sciberras_pl_2.jpg" medium="image" />
-    <enclosure url="/img/alex_sciberras_pl_2.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>GWU condemns assault on staff at Sports Direct Qormi outlet</title>
-    <link>https://www.maltatoday.com.mt/news/national/146010/gwu_condemns_assault_on_workers_carrying_out_their_duties</link>
-    <description>The General Workers' Union condemned the assault on employees on duty at the Sports Direct outlet in Qormi, calling for those responsible to be held accountable. Police said one person suffered light injuries and that both parties filed separate reports. The GWU said workers should be able to perform their duties without violence, intimidation or abuse, and called for stronger protection for staff in roles more exposed to confrontation.</description>
-    <content:encoded><![CDATA[<p>The General Workers&#x27; Union condemned the assault on employees on duty at the Sports Direct outlet in Qormi, calling for those responsible to be held accountable. Police said one person suffered light injuries and that both parties filed separate reports. The GWU said workers should be able to perform their duties without violence, intimidation or abuse, and called for stronger protection for staff in roles more exposed to confrontation.</p><p><img src="/img/91_copy_of_article_covers_-_new_(1).png" alt="General Workers Union statement" /></p><p><em>Sources: Malta Today</em></p>]]></content:encoded>
-    <pubDate>Sat, 28 Nov 2026 12:26:00 +0100</pubDate>
-    <guid isPermaLink="false">94d95894026ca3710ef09d5beb0fe908</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-28</source>
-    <media:content url="/img/91_copy_of_article_covers_-_new_(1).png" medium="image" />
-    <enclosure url="/img/91_copy_of_article_covers_-_new_(1).png" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>15 prisoners deported from Malta over the past two months, minister says</title>
-    <link>https://lovinmalta.com/news/15-prisoners-deported-from-malta-over-the-past-two-months-after-serving-prison-sentences/</link>
-    <description>Home Affairs and Security Minister Glenn Bedingfield said 15 prisoners had been deported from Malta during October and November after serving their sentences. The individuals, who came from Europe, Asia, Africa and North America, were returned to their respective countries; four had reached the end of their sentences while the other 11 had already served their time. Bedingfield said the process would continue, adding that the country's security is an absolute priority.</description>
-    <content:encoded><![CDATA[<p>Home Affairs and Security Minister Glenn Bedingfield said 15 prisoners had been deported from Malta during October and November after serving their sentences. The individuals, who came from Europe, Asia, Africa and North America, were returned to their respective countries; four had reached the end of their sentences while the other 11 had already served their time. Bedingfield said the process would continue, adding that the country&#x27;s security is an absolute priority.</p><p><img src="/img/FB-COVER-CHAR-5-2-1024x536.jpg" alt="Prisoners deported from Malta" /></p><p><em>Sources: Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Sat, 28 Nov 2026 12:24:00 +0100</pubDate>
-    <guid isPermaLink="false">9b1a5e9467461b9bed99a8d78030eccc</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-28</source>
-    <media:content url="/img/FB-COVER-CHAR-5-2-1024x536.jpg" medium="image" />
-    <enclosure url="/img/FB-COVER-CHAR-5-2-1024x536.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>International arrest warrant issued for former Steward Healthcare CEO Ralph de la Torre</title>
-    <link>https://timesofmalta.com/article/international-arrest-warrant-former-steward-ceo-ralph-de-la-torre.1137798</link>
-    <description>Maltese authorities have issued an international arrest warrant for Ralph de la Torre, the former Steward Health Care chief who has not appeared in Malta to face charges arising from the magisterial inquiry into the hospitals concession. The Constitutional Court dismissed his attempt to suspend or stop the criminal proceedings before they had begun. Court hearings were told that correspondence was ongoing with the US embassy and that de la Torre's lawyer had held talks with the Attorney General's office about him coming to Malta voluntarily; he was charged in May 2024 and has been a no-show at four sittings since.</description>
-    <content:encoded><![CDATA[<p>Maltese authorities have issued an international arrest warrant for Ralph de la Torre, the former Steward Health Care chief who has not appeared in Malta to face charges arising from the magisterial inquiry into the hospitals concession. The Constitutional Court dismissed his attempt to suspend or stop the criminal proceedings before they had begun. Court hearings were told that correspondence was ongoing with the US embassy and that de la Torre&#x27;s lawyer had held talks with the Attorney General&#x27;s office about him coming to Malta voluntarily; he was charged in May 2024 and has been a no-show at four sittings since.</p><p><img src="/img/8618e8cde4fb5c1259cc3a525cb46e95a4801f70-1795807212-3f9edb2e-1200x630.png" alt="Ralph de la Torre, former Steward Healthcare CEO" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Sat, 28 Nov 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">ce1566815f441d99dcb11d35938424d0</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-28</source>
-    <media:content url="/img/8618e8cde4fb5c1259cc3a525cb46e95a4801f70-1795807212-3f9edb2e-1200x630.png" medium="image" />
-    <enclosure url="/img/8618e8cde4fb5c1259cc3a525cb46e95a4801f70-1795807212-3f9edb2e-1200x630.png" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Government reiterates pledge to introduce five days of family violence leave</title>
-    <link>https://timesofmalta.com/article/government-reiterates-introduce-five-days-domestic-violence-leave.1137793</link>
-    <description>Equality and Civil Rights Minister Rosianne Cutajar said the government "remains committed" to introducing five days of family violence leave for victims of domestic violence, one of the Labour Party's electoral pledges, but gave no timeframe. Speaking at a conference on violence against women and the world of work, she said victims should not have to choose between their safety and their job, and that employment provides stability and economic independence during the process of rebuilding a life.</description>
-    <content:encoded><![CDATA[<p>Equality and Civil Rights Minister Rosianne Cutajar said the government &quot;remains committed&quot; to introducing five days of family violence leave for victims of domestic violence, one of the Labour Party&#x27;s electoral pledges, but gave no timeframe. Speaking at a conference on violence against women and the world of work, she said victims should not have to choose between their safety and their job, and that employment provides stability and economic independence during the process of rebuilding a life.</p><p><img src="/img/9d64d059b73c6e41f6d69b9cdf78187f8a639454-1795802105-f9dcdd9f-1200x630.jpeg" alt="Equality and Civil Rights Minister Rosianne Cutajar" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Sat, 28 Nov 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">851ee7b346a44b7eca649716f08dc83c</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-28</source>
-    <media:content url="/img/9d64d059b73c6e41f6d69b9cdf78187f8a639454-1795802105-f9dcdd9f-1200x630.jpeg" medium="image" />
-    <enclosure url="/img/9d64d059b73c6e41f6d69b9cdf78187f8a639454-1795802105-f9dcdd9f-1200x630.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Birkirkara council insists civic centre has no room for police station</title>
-    <link>https://newsbook.com.mt/il-kunsill-lokali-ta-birkirkara-isejjah-laqgha-urgenti-brabta-mal-ghassa-tal-pulizija/</link>
-    <description>The Birkirkara local council has called an urgent meeting over the police station issue, following minister Glenn Bedingfield's claim that the council was lobbying for a new station in the civic centre. The council says the civic centre is fully utilised and cannot host a police station, and a statement was issued by mayor Desirei Grech and executive secretary Christine Jo Mansue. Malta Today reported the same position on the matter.</description>
-    <content:encoded><![CDATA[<p>The Birkirkara local council has called an urgent meeting over the police station issue, following minister Glenn Bedingfield&#x27;s claim that the council was lobbying for a new station in the civic centre. The council says the civic centre is fully utilised and cannot host a police station, and a statement was issued by mayor Desirei Grech and executive secretary Christine Jo Mansue. Malta Today reported the same position on the matter.</p><p><img src="/img/Ghassa-tal-Pulizija-Birkirkara-Police-Station.jpg" alt="Birkirkara police station" /></p><p><em>Sources: Newsbook, Malta Today</em></p>]]></content:encoded>
-    <pubDate>Sat, 28 Nov 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">d4bf7c9431e4c3d16bbc6fd37f6b4f76</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-28</source>
-    <media:content url="/img/Ghassa-tal-Pulizija-Birkirkara-Police-Station.jpg" medium="image" />
-    <enclosure url="/img/Ghassa-tal-Pulizija-Birkirkara-Police-Station.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Ten new social housing apartments to be built in Paola</title>
-    <link>https://timesofmalta.com/article/ten-new-social-housing-apartments-built-paola.1137794</link>
-    <description>Two social housing projects in Paola will deliver ten new apartments through a combined investment of around €903,000, developed by Housing Projects Solutions Ltd. The Triq ix-Xewk project covers five one-bedroom apartments with excavation due to finish next week and completion expected by mid-July 2027; the Triq Imbroll project, already at third-floor level, is expected to finish by the end of January 2027. Housing Minister Owen Bonnici visited the works.</description>
-    <content:encoded><![CDATA[<p>Two social housing projects in Paola will deliver ten new apartments through a combined investment of around €903,000, developed by Housing Projects Solutions Ltd. The Triq ix-Xewk project covers five one-bedroom apartments with excavation due to finish next week and completion expected by mid-July 2027; the Triq Imbroll project, already at third-floor level, is expected to finish by the end of January 2027. Housing Minister Owen Bonnici visited the works.</p><p><img src="/img/bb0c8d4a833e8423fda078087388e8c014db6ece-1795803243-e9e47adf-1200x630.jpeg" alt="Construction site of new social housing apartments in Paola" /></p><p><em>Sources: Times of Malta, Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Sat, 28 Nov 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">5b511bb1016943ee664be901ae418397</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-28</source>
-    <media:content url="/img/bb0c8d4a833e8423fda078087388e8c014db6ece-1795803243-e9e47adf-1200x630.jpeg" medium="image" />
-    <enclosure url="/img/bb0c8d4a833e8423fda078087388e8c014db6ece-1795803243-e9e47adf-1200x630.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Malta could become Mediterranean hub for tourism safety</title>
-    <link>https://timesofmalta.com/article/malta-mediterranean-hub-tourism-safety.1137792</link>
-    <description>Malta could become a hub for cooperation on best practices in visitor safety following initiatives discussed at the 11th Mediterranean Tourism Forum, organised by the Mediterranean Tourism Foundation with around 1,500 participants and four action labs. One proposal being explored is MEDREADY, alongside the AI Hotel Blueprint. Tourism Minister Jo Etienne Abela said Malta is positioning itself as a leader in the region on tourism safety.</description>
-    <content:encoded><![CDATA[<p>Malta could become a hub for cooperation on best practices in visitor safety following initiatives discussed at the 11th Mediterranean Tourism Forum, organised by the Mediterranean Tourism Foundation with around 1,500 participants and four action labs. One proposal being explored is MEDREADY, alongside the AI Hotel Blueprint. Tourism Minister Jo Etienne Abela said Malta is positioning itself as a leader in the region on tourism safety.</p><p><img src="/img/49571157249f1cdd3376d46235adcd11dd078a7c-1795801067-3bb6fba4-1200x630.jpg" alt="Mediterranean Tourism Forum" /></p><p><em>Sources: Times of Malta, Malta Today</em></p>]]></content:encoded>
-    <pubDate>Sat, 28 Nov 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">b12d47d2e81f3db69318ea4fb0722e98</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-28</source>
-    <media:content url="/img/49571157249f1cdd3376d46235adcd11dd078a7c-1795801067-3bb6fba4-1200x630.jpg" medium="image" />
-    <enclosure url="/img/49571157249f1cdd3376d46235adcd11dd078a7c-1795801067-3bb6fba4-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Food safety warning over undeclared mustard in organic soba noodles</title>
-    <link>https://timesofmalta.com/article/food-safety-warning-undeclared-mustard-organic-soba-noodles.1137799</link>
-    <description>The Food Safety Authority has warned consumers allergic to mustard to avoid a batch of organic soba noodles because it contains undeclared traces of mustard. The product is the Australian brand Hakubaku, best before date 1/06/2028, lot number 12.6B. The authority said the product must not be consumed by persons who are allergic or intolerant to mustard.</description>
-    <content:encoded><![CDATA[<p>The Food Safety Authority has warned consumers allergic to mustard to avoid a batch of organic soba noodles because it contains undeclared traces of mustard. The product is the Australian brand Hakubaku, best before date 1/06/2028, lot number 12.6B. The authority said the product must not be consumed by persons who are allergic or intolerant to mustard.</p><p><img src="/img/001709efcc005fdccaeeaff5906555d98e32e13a-1795808500-63596bfc-1200x630.jpg" alt="Organic soba noodles package" /></p><p><em>Sources: Times of Malta, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Sat, 28 Nov 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">4151d3b6cce8831d04599ae39e7d73de</guid>
-    <category>General</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-28</source>
-    <media:content url="/img/001709efcc005fdccaeeaff5906555d98e32e13a-1795808500-63596bfc-1200x630.jpg" medium="image" />
-    <enclosure url="/img/001709efcc005fdccaeeaff5906555d98e32e13a-1795808500-63596bfc-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Bail denied for man accused of trafficking crack cocaine</title>
-    <link>https://www.maltatoday.com.mt/news/court_and_police/146004/bail_denied_for_man_accused_of_trafficking_crack_cocaine</link>
-    <description>A 28-year-old man from Żejtun was remanded in custody on Friday after pleading not guilty to seven charges tied to cocaine trafficking, conspiracy to traffic drugs and possession of weapons. The case was among the court business reported on the day, alongside separate proceedings in which a mother and son were remanded over an alleged organised crime network.</description>
-    <content:encoded><![CDATA[<p>A 28-year-old man from Żejtun was remanded in custody on Friday after pleading not guilty to seven charges tied to cocaine trafficking, conspiracy to traffic drugs and possession of weapons. The case was among the court business reported on the day, alongside separate proceedings in which a mother and son were remanded over an alleged organised crime network.</p><p><img src="/img/2_8_court.jpg" alt="Malta court" /></p><p><em>Sources: Malta Today</em></p>]]></content:encoded>
-    <pubDate>Sat, 28 Nov 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">49e2bf35ce79075d693c18145c2110bc</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-28</source>
-    <media:content url="/img/2_8_court.jpg" medium="image" />
-    <enclosure url="/img/2_8_court.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Police investigating altercation at Sports Direct outlet in Qormi</title>
-    <link>https://timesofmalta.com/article/customer-allegedly-attacks-manager-sports-direct-qormi.1137787</link>
-    <description>Video footage of an altercation between a customer and staff at the Sports Direct outlet in Qormi during Black Friday circulated on social media, showing a punch being thrown. Hudson Group, which operates the store, said it was aware of an incident involving a group of individuals and that police were called and are speaking to those concerned. Police confirmed they were called to the scene at around 2pm and a police report has been filed.</description>
-    <content:encoded><![CDATA[<p>Video footage of an altercation between a customer and staff at the Sports Direct outlet in Qormi during Black Friday circulated on social media, showing a punch being thrown. Hudson Group, which operates the store, said it was aware of an incident involving a group of individuals and that police were called and are speaking to those concerned. Police confirmed they were called to the scene at around 2pm and a police report has been filed.</p><p><img src="/img/f9f1645553c9c7166473fbdbf2d4d91a32f68590-1795796543-53d45446-1200x630.jpeg" alt="Black Friday clash at Sports Direct in Qormi" /></p><p><em>Sources: Times of Malta, Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Sat, 28 Nov 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">ba29b807509ff90e4e20a27d9993a694</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-28</source>
-    <media:content url="/img/f9f1645553c9c7166473fbdbf2d4d91a32f68590-1795796543-53d45446-1200x630.jpeg" medium="image" />
-    <enclosure url="/img/f9f1645553c9c7166473fbdbf2d4d91a32f68590-1795796543-53d45446-1200x630.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Capsized Malta-flagged diesel ship to be towed to Spanish port of Cartagena</title>
-    <link>https://timesofmalta.com/article/capsized-maltaflagged-diesel-ship-towed-spanish-port-cartagena.1137796</link>
-    <description>The Malta-flagged diesel carrier Med Emre, carrying 7,000 tonnes of fuel, will be towed to the Spanish port of Cartagena, the transport ministry said. The vessel overturned early on Thursday off Ibiza, killing its chief engineer, according to its owner YMN Tankers. The fuel has been contained and the ship stabilised in open waters, and environmental groups have flagged risks to the area's flora, fauna and fisheries.</description>
-    <content:encoded><![CDATA[<p>The Malta-flagged diesel carrier Med Emre, carrying 7,000 tonnes of fuel, will be towed to the Spanish port of Cartagena, the transport ministry said. The vessel overturned early on Thursday off Ibiza, killing its chief engineer, according to its owner YMN Tankers. The fuel has been contained and the ship stabilised in open waters, and environmental groups have flagged risks to the area&#x27;s flora, fauna and fisheries.</p><p><img src="/img/cff91e65e02d63f6de8d429e5bcb2a703bac4d32-1795804531-fc27af23-1200x630.jpg" alt="Malta-flagged vessel capsized off Ibiza" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Sat, 28 Nov 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">6ae1cdb0f98fc22560a66cca7ca6bef3</guid>
-    <category>Infrastructure &amp; Transport</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-28</source>
-    <media:content url="/img/cff91e65e02d63f6de8d429e5bcb2a703bac4d32-1795804531-fc27af23-1200x630.jpg" medium="image" />
-    <enclosure url="/img/cff91e65e02d63f6de8d429e5bcb2a703bac4d32-1795804531-fc27af23-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>President visits Multigas as the Kirkop company marks a century</title>
-    <link>https://timesofmalta.com/article/president-visits-multigas-company-marks-centenary.1137818</link>
-    <description>President Myriam Spiteri Debono visited Multigas at its Kirkop plant as the company marks 100 years of industrial gas manufacturing in Malta, tracing its origins to L. Farrugia Sons in Ħamrun in 1926. She was welcomed by chairman Louis Farrugia and CEO Noel Micallef, and a bronze sculpture by Christopher Chetcuti was commissioned for the centenary. The firm supplies medicinal oxygen to hospitals, clinics and home patients.</description>
-    <content:encoded><![CDATA[<p>President Myriam Spiteri Debono visited Multigas at its Kirkop plant as the company marks 100 years of industrial gas manufacturing in Malta, tracing its origins to L. Farrugia Sons in Ħamrun in 1926. She was welcomed by chairman Louis Farrugia and CEO Noel Micallef, and a bronze sculpture by Christopher Chetcuti was commissioned for the centenary. The firm supplies medicinal oxygen to hospitals, clinics and home patients.</p><p><img src="/img/b6cfaca1b10b76c56ffc19367518240d63243e1e-1795862490-217093b8-1200x630.jpg" alt="President Myriam Spiteri Debono at the Multigas plant in Kirkop" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Sat, 28 Nov 2026 11:37:00 +0100</pubDate>
-    <guid isPermaLink="false">69bf57d9d9912613bc9e580a38f78079</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-28</source>
-    <media:content url="/img/b6cfaca1b10b76c56ffc19367518240d63243e1e-1795862490-217093b8-1200x630.jpg" medium="image" />
-    <enclosure url="/img/b6cfaca1b10b76c56ffc19367518240d63243e1e-1795862490-217093b8-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>International arrest warrant issued for former Steward Healthcare chief executive</title>
-    <link>https://newsbook.com.mt/mandat-internazzjonali-ghall-arrest-tal-eks-kap-ezekuttiv-ta-steward-healthcare/</link>
-    <description>An international arrest warrant was issued for Ralph de la Torre, the former chief executive of Steward Healthcare, in connection with criminal proceedings arising from the hospitals concession inquiry. The warrant emerged from a Friday court judgment after the court rejected a request by de la Torre to stay the proceedings. The court also noted that Malta had been in correspondence with the US embassy over the possibility of Malta voluntarily handing him over, and that the criminal charges, filed in May 2024, have still not been formally served on him.</description>
-    <content:encoded><![CDATA[<p>An international arrest warrant was issued for Ralph de la Torre, the former chief executive of Steward Healthcare, in connection with criminal proceedings arising from the hospitals concession inquiry. The warrant emerged from a Friday court judgment after the court rejected a request by de la Torre to stay the proceedings. The court also noted that Malta had been in correspondence with the US embassy over the possibility of Malta voluntarily handing him over, and that the criminal charges, filed in May 2024, have still not been formally served on him.</p><p><img src="/img/Ralph-de-la-Torre.jpeg" alt="Ralph de la Torre, former Steward Healthcare chief executive" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
-    <pubDate>Sat, 28 Nov 2026 11:13:00 +0100</pubDate>
-    <guid isPermaLink="false">1b2ead52ea9a48f587ee3b22dd83e6da</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-28</source>
-    <media:content url="/img/Ralph-de-la-Torre.jpeg" medium="image" />
-    <enclosure url="/img/Ralph-de-la-Torre.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>48% back Labour in first post-election Marmara survey</title>
-    <link>https://newsbook.com.mt/48-jivvutaw-pl-fl-ewwel-sondagg-ta-marmara-wara-l-elezzjoni/</link>
-    <description>Professor Vincent Marmara published his first post-election survey, carried out by Sagalytics between 19 and 25 November on 1,000 respondents with a 95 per cent confidence level and a plus or minus 3.1 per cent margin of error. Asked which party they would vote for if a general election were held tomorrow, 48.0 per cent said the Labour Party and 38.8 per cent the National Party. The poll used the multiple imputation technique for those who did not answer.</description>
-    <content:encoded><![CDATA[<p>Professor Vincent Marmara published his first post-election survey, carried out by Sagalytics between 19 and 25 November on 1,000 respondents with a 95 per cent confidence level and a plus or minus 3.1 per cent margin of error. Asked which party they would vote for if a general election were held tomorrow, 48.0 per cent said the Labour Party and 38.8 per cent the National Party. The poll used the multiple imputation technique for those who did not answer.</p><p><img src="/img/Counting-Hall-Naxxar-Elezzjoni-2026-4.jpeg" alt="Counting hall in Naxxar after the 2026 general election" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
-    <pubDate>Sat, 28 Nov 2026 10:51:00 +0100</pubDate>
-    <guid isPermaLink="false">fefe79139b3405dfed98d22daa2f677f</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-28</source>
-    <media:content url="/img/Counting-Hall-Naxxar-Elezzjoni-2026-4.jpeg" medium="image" />
-    <enclosure url="/img/Counting-Hall-Naxxar-Elezzjoni-2026-4.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Stop works order after viral video of excavator operator working from a crane</title>
-    <link>https://timesofmalta.com/article/watch-authorities-probe-dangling-excavator-operator-video-goes-viral.1137816</link>
-    <description>The Building and Construction Authority and the Occupational Health and Safety Authority halted work at a Santa Venera construction site after a video showed an operator using a hydraulic breaker on a building while the mini-excavator was suspended in mid-air from a crane. The operator was not wearing a hard hat and the machine was not visibly harnessed. The project, under permit PA 08473/24, involves demolishing an existing property for 57 apartments and 16 garages.</description>
-    <content:encoded><![CDATA[<p>The Building and Construction Authority and the Occupational Health and Safety Authority halted work at a Santa Venera construction site after a video showed an operator using a hydraulic breaker on a building while the mini-excavator was suspended in mid-air from a crane. The operator was not wearing a hard hat and the machine was not visibly harnessed. The project, under permit PA 08473/24, involves demolishing an existing property for 57 apartments and 16 garages.</p><p><img src="/img/d15dc0334db470bc78db760b418bc115048fbf5c-1795856685-9375e052-1200x630.png" alt="Excavator suspended from a crane during demolition work" /></p><p><em>Sources: Times of Malta, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Sat, 28 Nov 2026 10:04:00 +0100</pubDate>
-    <guid isPermaLink="false">457075110b79ce6f6adf5bbec7c71811</guid>
-    <category>Infrastructure &amp; Transport</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-28</source>
-    <media:content url="/img/d15dc0334db470bc78db760b418bc115048fbf5c-1795856685-9375e052-1200x630.png" medium="image" />
-    <enclosure url="/img/d15dc0334db470bc78db760b418bc115048fbf5c-1795856685-9375e052-1200x630.png" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Stop-works order after viral video of excavator operator working from a crane</title>
-    <link>https://timesofmalta.com/article/watch-authorities-probe-dangling-excavator-operator-video-goes-viral.1137816</link>
-    <description>The Building and Construction Authority and the Occupational Health and Safety Authority halted work at a Santa Venera construction site after a video showed an operator using a hydraulic breaker on a building while the mini-excavator was suspended in mid-air from a crane. Both authorities said they had inspected the site with the project supervisor and contractor and were analysing documentation and footage before work can resume safely. The project, under permit PA 08473/24, involves demolishing an existing property for 57 apartments and 16 garages.</description>
-    <content:encoded><![CDATA[<p>The Building and Construction Authority and the Occupational Health and Safety Authority halted work at a Santa Venera construction site after a video showed an operator using a hydraulic breaker on a building while the mini-excavator was suspended in mid-air from a crane. Both authorities said they had inspected the site with the project supervisor and contractor and were analysing documentation and footage before work can resume safely. The project, under permit PA 08473/24, involves demolishing an existing property for 57 apartments and 16 garages.</p><p><img src="/img/d15dc0334db470bc78db760b418bc115048fbf5c-1795856685-9375e052-1200x630.png" alt="Excavator suspended from a crane during demolition work" /></p><p><em>Sources: Times of Malta, Malta Today, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Sat, 28 Nov 2026 10:04:00 +0100</pubDate>
-    <guid isPermaLink="false">469979d3fad265c3544524456460e52b</guid>
-    <category>Infrastructure &amp; Transport</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-28</source>
-    <media:content url="/img/d15dc0334db470bc78db760b418bc115048fbf5c-1795856685-9375e052-1200x630.png" medium="image" />
-    <enclosure url="/img/d15dc0334db470bc78db760b418bc115048fbf5c-1795856685-9375e052-1200x630.png" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>KM Malta Airlines in talks with Chinese carriers over codeshare</title>
-    <link>https://timesofmalta.com/article/km-malta-eyes-china-new-airline-partnerships.1137815</link>
-    <description>KM Malta Airlines is discussing a codeshare agreement with several Chinese airlines to reach the Asian market, executive chairman David Curmi said at the 11th Mediterranean Tourism Forum. Curmi acknowledged that Chinese tourist numbers in Malta are "not big" but said the airline is talking to Chinese carriers serving European airports the national carrier already flies to, adding that Malta should look east as well as west to increase Asian connections.</description>
-    <content:encoded><![CDATA[<p>KM Malta Airlines is discussing a codeshare agreement with several Chinese airlines to reach the Asian market, executive chairman David Curmi said at the 11th Mediterranean Tourism Forum. Curmi acknowledged that Chinese tourist numbers in Malta are &quot;not big&quot; but said the airline is talking to Chinese carriers serving European airports the national carrier already flies to, adding that Malta should look east as well as west to increase Asian connections.</p><p><img src="/img/aec3b84e7366225320f1cb5e2d376dabe30a25f1-1795855185-460b79fd-1200x630.png" alt="KM Malta Airlines at the Mediterranean Tourism Forum" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Sat, 28 Nov 2026 09:36:00 +0100</pubDate>
-    <guid isPermaLink="false">a0ab0d12e31ced2cf83b1c8b38dd9745</guid>
-    <category>Infrastructure &amp; Transport</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-28</source>
-    <media:content url="/img/aec3b84e7366225320f1cb5e2d376dabe30a25f1-1795855185-460b79fd-1200x630.png" medium="image" />
-    <enclosure url="/img/aec3b84e7366225320f1cb5e2d376dabe30a25f1-1795855185-460b79fd-1200x630.png" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>65-year-old man dies after being crushed between a van and a concrete mixer truck in Ħal Farruġ</title>
-    <link>https://timesofmalta.com/article/man-crushed-death-hal-farrug-factory-tragedy.1137814</link>
-    <description>A 65-year-old Italian national died on Saturday morning after being pinned between a concrete mixer truck and a van at an industrial site in Ħal Farruġ. Police were alerted at around 7.15am and the man was pronounced dead at the scene despite efforts by medical personnel. The van was driven by a 57-year-old man from Żebbuġ. Magistrate Philip Galea Farrugia opened an inquiry, with police and the Occupational Health and Safety Authority also investigating.</description>
-    <content:encoded><![CDATA[<p>A 65-year-old Italian national died on Saturday morning after being pinned between a concrete mixer truck and a van at an industrial site in Ħal Farruġ. Police were alerted at around 7.15am and the man was pronounced dead at the scene despite efforts by medical personnel. The van was driven by a 57-year-old man from Żebbuġ. Magistrate Philip Galea Farrugia opened an inquiry, with police and the Occupational Health and Safety Authority also investigating.</p><p><img src="/img/a33356ee8881a465284af94caf3435ec4080118e-1795863921-dd4ea987-1200x630.jpeg" alt="Fatal workplace accident at an industrial site in Hal Farrug" /></p><p><em>Sources: Times of Malta, Malta Today, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Sat, 28 Nov 2026 09:14:00 +0100</pubDate>
-    <guid isPermaLink="false">c834c876bc4cdb54c927b265972a6224</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-28</source>
-    <media:content url="/img/a33356ee8881a465284af94caf3435ec4080118e-1795863921-dd4ea987-1200x630.jpeg" medium="image" />
-    <enclosure url="/img/a33356ee8881a465284af94caf3435ec4080118e-1795863921-dd4ea987-1200x630.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>European Court of Justice refuses to rule on Malta's disputed Bill 55 gaming law</title>
-    <link>https://timesofmalta.com/article/ecj-bill-55-ruling-thrown-malta-gaming-sector.1137788</link>
-    <description>The Court of Justice of the European Union rejected a request from an Austrian court to rule on whether Malta's gaming law, known as Bill 55, breaches EU law. Malta had objected that the referral was a "fictitious dispute" between two Austrian parties. Bill 55, introduced in 2023, allows Maltese gaming companies to refuse to enforce sentences handed down against them in foreign jurisdictions. The dispute reached the ECJ after Spielerschutz Sigma, a company suing Austrian gamblers, was told its legal advisers could not rely on the law.</description>
-    <content:encoded><![CDATA[<p>The Court of Justice of the European Union rejected a request from an Austrian court to rule on whether Malta&#x27;s gaming law, known as Bill 55, breaches EU law. Malta had objected that the referral was a &quot;fictitious dispute&quot; between two Austrian parties. Bill 55, introduced in 2023, allows Maltese gaming companies to refuse to enforce sentences handed down against them in foreign jurisdictions. The dispute reached the ECJ after Spielerschutz Sigma, a company suing Austrian gamblers, was told its legal advisers could not rely on the law.</p><p><img src="/img/61b32420116750b18ad385bad09d0969a2b4ab37-1795796994-28a16d2f-1200x630.jpg" alt="European Court of Justice building in Luxembourg" /></p><p><em>Sources: Times of Malta, Malta Today</em></p>]]></content:encoded>
-    <pubDate>Sat, 28 Nov 2026 06:45:00 +0100</pubDate>
-    <guid isPermaLink="false">9ff368e872e8538e2529e3e939489865</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-28</source>
-    <media:content url="/img/61b32420116750b18ad385bad09d0969a2b4ab37-1795796994-28a16d2f-1200x630.jpg" medium="image" />
-    <enclosure url="/img/61b32420116750b18ad385bad09d0969a2b4ab37-1795796994-28a16d2f-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Libyan institute withdraws court appeal over planned Ta' Ġiorni mosque</title>
-    <link>https://timesofmalta.com/article/libyan-institute-withdraw-court-appeal-ta-giorni-mosque.1137789</link>
-    <description>The Libyan Higher Vocational Institute in Ta' Ġiorni has instructed its lawyers to withdraw the court appeal against the refusal of its 2024 planning application for a two-storey mosque with a minaret for students, staff and administrators. The Planning Authority rejected the application and the planning appeals tribunal upheld the refusal in late September, after which the institute filed a court appeal on 19 October.</description>
-    <content:encoded><![CDATA[<p>The Libyan Higher Vocational Institute in Ta&#x27; Ġiorni has instructed its lawyers to withdraw the court appeal against the refusal of its 2024 planning application for a two-storey mosque with a minaret for students, staff and administrators. The Planning Authority rejected the application and the planning appeals tribunal upheld the refusal in late September, after which the institute filed a court appeal on 19 October.</p><p><img src="/img/8c5e4780ecc6acdc6a8a3de2e9e49c05286f648f-1795797146-e2440147-1200x630.jpg" alt="Libyan Higher Vocational Institute premises in Ta&#x27; Giorni" /></p><p><em>Sources: Times of Malta, Newsbook, Malta Today</em></p>]]></content:encoded>
-    <pubDate>Sat, 28 Nov 2026 06:30:00 +0100</pubDate>
-    <guid isPermaLink="false">e937164409a987fa106b34407959726f</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-28</source>
-    <media:content url="/img/8c5e4780ecc6acdc6a8a3de2e9e49c05286f648f-1795797146-e2440147-1200x630.jpg" medium="image" />
-    <enclosure url="/img/8c5e4780ecc6acdc6a8a3de2e9e49c05286f648f-1795797146-e2440147-1200x630.jpg" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-29</source>
+    <media:content url="/img/Depot-Pulizija-2-scaled.jpg" medium="image" />
+    <enclosure url="/img/Depot-Pulizija-2-scaled.jpg" length="0" type="image/jpeg" />
   </item>
 </channel>
 </rss>
