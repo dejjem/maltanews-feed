@@ -9,8 +9,8 @@
   <link>https://maltanews.pages.dev/</link>
   <description>Daily Malta news digest, automated. Curated from local Maltese news sources.</description>
   <language>en-mt</language>
-  <lastBuildDate>Sun, 29 Nov 2026 06:31:20 +0100</lastBuildDate>
-  <pubDate>Sun, 29 Nov 2026 12:00:00 +0100</pubDate>
+  <lastBuildDate>Sun, 29 Nov 2026 13:33:49 +0100</lastBuildDate>
+  <pubDate>Sun, 29 Nov 2026 12:23:00 +0100</pubDate>
   <generator>Hermes Malta News pipeline v3 + RSS</generator>
   <managingEditor>dejjem@gmail.com (Mark Micallef)</managingEditor>
   <atom:link href="https://maltanews.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
@@ -19,6 +19,18 @@
     <title>Malta News Today</title>
     <link>https://maltanews.pages.dev/</link>
   </image>
+  <item>
+    <title>Package of rule-of-law reforms to go before parliament in coming days</title>
+    <link>https://timesofmalta.com/article/new-laws-protect-journalists-tabled-days-abela.1137866</link>
+    <description>Prime Minister Robert Abela said the government will present a package of rule-of-law legislative reforms to parliament within days, including measures to strengthen protection for journalists. Speaking at a Labour youth wing discussion, he said the reforms would address sensitive areas of public administration and democratic life and would come in "days, not weeks". He defended Malta's existing framework, citing the abolition of criminal libel and censorship, the cap on civil libel damages and transposition of the EU anti-SLAPP directive, and said work was under way to cut the time cases take to be heard.</description>
+    <content:encoded><![CDATA[<p>Prime Minister Robert Abela said the government will present a package of rule-of-law legislative reforms to parliament within days, including measures to strengthen protection for journalists. Speaking at a Labour youth wing discussion, he said the reforms would address sensitive areas of public administration and democratic life and would come in &quot;days, not weeks&quot;. He defended Malta&#x27;s existing framework, citing the abolition of criminal libel and censorship, the cap on civil libel damages and transposition of the EU anti-SLAPP directive, and said work was under way to cut the time cases take to be heard.</p><p><img src="/img/84d93cba586192672be363234968fb37783e0851-1795951719-944b311e-1200x630.png" alt="Prime Minister Robert Abela addressing a Labour youth activity" /></p><p><em>Sources: Times of Malta, Newsbook Malta, Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Sun, 29 Nov 2026 12:23:00 +0100</pubDate>
+    <guid isPermaLink="false">e4192e738308fbb8b688fb52a23d17b0</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-29</source>
+    <media:content url="/img/84d93cba586192672be363234968fb37783e0851-1795951719-944b311e-1200x630.png" medium="image" />
+    <enclosure url="/img/84d93cba586192672be363234968fb37783e0851-1795951719-944b311e-1200x630.png" length="0" type="image/jpeg" />
+  </item>
   <item>
     <title>Missing two-year-old boy found safe after Żejtun search</title>
     <link>https://timesofmalta.com/article/twoyearold-boy-reported-missing.1137855</link>
@@ -90,6 +102,90 @@
     <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-29</source>
     <media:content url="/img/Depot-Pulizija-2-scaled.jpg" medium="image" />
     <enclosure url="/img/Depot-Pulizija-2-scaled.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Borg asks whether any recommendations in Caruana's population report were adopted</title>
+    <link>https://timesofmalta.com/article/borg-questions-recommendations-caruana-report-implemented.1137864</link>
+    <description>Nationalist Party leader Alex Borg, speaking by phone from China, questioned whether the government implemented any recommendation in Clyde Caruana's population growth report, which cost close to €90,000 and has been shelved. Caruana is due to livestream a three-hour explainer on Monday. Borg also called the budget eco-tax hike a knee-jerk reaction and repeated the PN's proposal for seasonal eco-contribution rates.</description>
+    <content:encoded><![CDATA[<p>Nationalist Party leader Alex Borg, speaking by phone from China, questioned whether the government implemented any recommendation in Clyde Caruana&#x27;s population growth report, which cost close to €90,000 and has been shelved. Caruana is due to livestream a three-hour explainer on Monday. Borg also called the budget eco-tax hike a knee-jerk reaction and repeated the PN&#x27;s proposal for seasonal eco-contribution rates.</p><p><img src="/img/bc3b6f802d4448562d2227e6c278489e19d71948-1795949573-ca236c89-1200x630.jpeg" alt="Nationalist Party leader Alex Borg speaking from China" /></p><p><em>Sources: Times of Malta, Malta Independent, Newsbook Malta</em></p>]]></content:encoded>
+    <pubDate>Sun, 29 Nov 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">61caf32202a80429adfff81e1bd21ec6</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-29</source>
+    <media:content url="/img/bc3b6f802d4448562d2227e6c278489e19d71948-1795949573-ca236c89-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/bc3b6f802d4448562d2227e6c278489e19d71948-1795949573-ca236c89-1200x630.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Rescuer was led to missing toddler by dogs' barking</title>
+    <link>https://timesofmalta.com/article/rescuer-led-missing-toddler-dogs-barking.1137865</link>
+    <description>The two-year-old boy who went missing for several hours in Żejtun on Saturday was found in a corner of a field after a Red Cross volunteer followed the sound of dogs barking, the Times of Malta reported. The operation involved 233 officers and more than 55 rescue vehicles from the CPD, police, AFM, Red Cross, St John Ambulance and K9Malta. The boy, awake but traumatised after hours in the cold, was found just before midnight and handed to the CPD and a medical team at Mater Dei Hospital.</description>
+    <content:encoded><![CDATA[<p>The two-year-old boy who went missing for several hours in Żejtun on Saturday was found in a corner of a field after a Red Cross volunteer followed the sound of dogs barking, the Times of Malta reported. The operation involved 233 officers and more than 55 rescue vehicles from the CPD, police, AFM, Red Cross, St John Ambulance and K9Malta. The boy, awake but traumatised after hours in the cold, was found just before midnight and handed to the CPD and a medical team at Mater Dei Hospital.</p><p><img src="/img/bf2f481dec02960e45039e8ba2b876c6d56ef368-1795950709-57f60534-1200x630.jpg" alt="Rescuers searching for the missing two-year-old in Żejtun" /></p><p><em>Sources: Times of Malta, Lovin Malta, Newsbook Malta</em></p>]]></content:encoded>
+    <pubDate>Sun, 29 Nov 2026 10:41:00 +0100</pubDate>
+    <guid isPermaLink="false">3973df1b5405b7ce39a85d23240c3674</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-29</source>
+    <media:content url="/img/bf2f481dec02960e45039e8ba2b876c6d56ef368-1795950709-57f60534-1200x630.jpg" medium="image" />
+    <enclosure url="/img/bf2f481dec02960e45039e8ba2b876c6d56ef368-1795950709-57f60534-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Momentum opposes approval of 122-unit Nigret development</title>
+    <link>https://www.independent.com.mt/articles/2026-11-29/local-news/Nigret-development-eroding-countryside-and-serves-as-unfulfilled-election-pledge-Momentum-6736295081</link>
+    <description>Partit Momentum said the Planning Authority's approval of a 122-unit residential development in the Nigret area of Żurrieq represents another significant loss of agricultural land and open countryside. Alastair Farrugia said the decision follows years of objections from residents and environmental organisations and that the government cannot keep blaming predecessors without introducing legislative change. Żurrieq residents have launched a €10,000 appeal to fund five planning appeals against developments in the area.</description>
+    <content:encoded><![CDATA[<p>Partit Momentum said the Planning Authority&#x27;s approval of a 122-unit residential development in the Nigret area of Żurrieq represents another significant loss of agricultural land and open countryside. Alastair Farrugia said the decision follows years of objections from residents and environmental organisations and that the government cannot keep blaming predecessors without introducing legislative change. Żurrieq residents have launched a €10,000 appeal to fund five planning appeals against developments in the area.</p><p><img src="/img/651381e3d5e2.jpg" alt="Agricultural land in the Nigret area of Żurrieq" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Sun, 29 Nov 2026 10:15:00 +0100</pubDate>
+    <guid isPermaLink="false">5f6a47512205b862b324ab6f06c0864d</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-29</source>
+    <media:content url="/img/651381e3d5e2.jpg" medium="image" />
+    <enclosure url="/img/651381e3d5e2.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>No injuries in Saqqajja traffic incident that caused heavy congestion</title>
+    <link>https://newsbook.com.mt/hadd-ma-twegga-fincident-fi-triq-is-saqqajja-li-kkawza-traffiku-qawwi/</link>
+    <description>A traffic incident at about 8pm on Saturday in Triq is-Saqqajja caused heavy congestion, with queues of cars building up for long stretches. The incident happened when a car lost control and crashed into a wall near the Tattingers discotheque. Nobody was injured and no health consequences were reported for those involved.</description>
+    <content:encoded><![CDATA[<p>A traffic incident at about 8pm on Saturday in Triq is-Saqqajja caused heavy congestion, with queues of cars building up for long stretches. The incident happened when a car lost control and crashed into a wall near the Tattingers discotheque. Nobody was injured and no health consequences were reported for those involved.</p><p><img src="/img/saqqajja_3.jpg" alt="Traffic congestion on Triq is-Saqqajja" /></p><p><em>Sources: Newsbook Malta</em></p>]]></content:encoded>
+    <pubDate>Sun, 29 Nov 2026 08:28:00 +0100</pubDate>
+    <guid isPermaLink="false">73e27831343bf55f5f90f3525a4d5ee7</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-29</source>
+    <media:content url="/img/saqqajja_3.jpg" medium="image" />
+    <enclosure url="/img/saqqajja_3.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Maltese man held without charge in Libya released after 28 months</title>
+    <link>https://timesofmalta.com/article/maltese-man-held-charge-libya-released-28-months.1137861</link>
+    <description>Pawlu Attard, detained in Libyan prisons without charge since July 2024, was released and returned to Malta on Sunday morning. Home Affairs Minister Glenn Bedingfield said government-level discussions had been under way for months and that authorities had kept constant contact with Attard's family. The release was announced by Neville Gafà, who said he negotiated with Libyan authorities in Tripoli and visited Attard in prison; officials from the Office of the Prime Minister were also involved.</description>
+    <content:encoded><![CDATA[<p>Pawlu Attard, detained in Libyan prisons without charge since July 2024, was released and returned to Malta on Sunday morning. Home Affairs Minister Glenn Bedingfield said government-level discussions had been under way for months and that authorities had kept constant contact with Attard&#x27;s family. The release was announced by Neville Gafà, who said he negotiated with Libyan authorities in Tripoli and visited Attard in prison; officials from the Office of the Prime Minister were also involved.</p><p><img src="/img/7f188a620490aa6e61ec4f679e54681585ce2d71-1795935115-9565a06d-1200x630.jpg" alt="Pawlu Attard returning to Malta after 28 months in Libyan custody" /></p><p><em>Sources: Times of Malta, Newsbook Malta, Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Sun, 29 Nov 2026 07:38:00 +0100</pubDate>
+    <guid isPermaLink="false">c96b5b025fd09c536d22f63e733f537c</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-29</source>
+    <media:content url="/img/7f188a620490aa6e61ec4f679e54681585ce2d71-1795935115-9565a06d-1200x630.jpg" medium="image" />
+    <enclosure url="/img/7f188a620490aa6e61ec4f679e54681585ce2d71-1795935115-9565a06d-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>'Explosion' in sightings of dangerous jellyfish off Malta</title>
+    <link>https://timesofmalta.com/article/explosion-sightings-dangerous-jellyfish-off-malta.1137845</link>
+    <description>Sightings of the invasive nomadic jellyfish (Rhopilema nomadica) in Maltese waters rose sharply over the past month, with at least 10 recorded in November alone, marine biologist Prof. Alan Deidun said. The species, first spotted locally in 2010, has been sighted from Xwejni to Sliema, with some individuals exceeding a 35cm bell diameter. Researchers are establishing whether it is breeding locally or being carried in by currents.</description>
+    <content:encoded><![CDATA[<p>Sightings of the invasive nomadic jellyfish (Rhopilema nomadica) in Maltese waters rose sharply over the past month, with at least 10 recorded in November alone, marine biologist Prof. Alan Deidun said. The species, first spotted locally in 2010, has been sighted from Xwejni to Sliema, with some individuals exceeding a 35cm bell diameter. Researchers are establishing whether it is breeding locally or being carried in by currents.</p><p><img src="/img/9c39e3e4fd52c44c9822a3256d14eac5377ad175-1795886124-086bee2c-1200x630.jpg" alt="Nomadic jellyfish spotted off Malta" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Sun, 29 Nov 2026 06:46:00 +0100</pubDate>
+    <guid isPermaLink="false">73cc6d95facb77ebe90e65732b81f33f</guid>
+    <category>Environment</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-29</source>
+    <media:content url="/img/9c39e3e4fd52c44c9822a3256d14eac5377ad175-1795886124-086bee2c-1200x630.jpg" medium="image" />
+    <enclosure url="/img/9c39e3e4fd52c44c9822a3256d14eac5377ad175-1795886124-086bee2c-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Criminal probe into minister's phantom job 'stalled', sources say</title>
+    <link>https://timesofmalta.com/article/criminal-probe-conclusions-minister-phantom-job-stalled.1137846</link>
+    <description>The criminal investigation into Minister Rosianne Cutajar's consultant job at the Institute for Tourism Studies has been concluded but effectively stalled since last year, sources said. The inquiry followed a 2023 auditor general report describing the employment as contrived, fraudulent and irregular. Neither the police nor the attorney general has decided whether to prosecute. Cutajar said she fully cooperated and is not privy to details of the ongoing investigations.</description>
+    <content:encoded><![CDATA[<p>The criminal investigation into Minister Rosianne Cutajar&#x27;s consultant job at the Institute for Tourism Studies has been concluded but effectively stalled since last year, sources said. The inquiry followed a 2023 auditor general report describing the employment as contrived, fraudulent and irregular. Neither the police nor the attorney general has decided whether to prosecute. Cutajar said she fully cooperated and is not privy to details of the ongoing investigations.</p><p><img src="/img/203aff56e1e7673e2e9fd5a7d493870d7becef6a-1795883959-95d3a75e-1200x630.jpg" alt="Minister Rosianne Cutajar" /></p><p><em>Sources: Times of Malta, Newsbook Malta</em></p>]]></content:encoded>
+    <pubDate>Sun, 29 Nov 2026 06:40:00 +0100</pubDate>
+    <guid isPermaLink="false">445278dde31c99af4f0287759e1b3c40</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-29</source>
+    <media:content url="/img/203aff56e1e7673e2e9fd5a7d493870d7becef6a-1795883959-95d3a75e-1200x630.jpg" medium="image" />
+    <enclosure url="/img/203aff56e1e7673e2e9fd5a7d493870d7becef6a-1795883959-95d3a75e-1200x630.jpg" length="0" type="image/jpeg" />
   </item>
 </channel>
 </rss>
