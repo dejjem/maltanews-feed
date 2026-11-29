@@ -9,8 +9,8 @@
   <link>https://maltanews.pages.dev/</link>
   <description>Daily Malta news digest, automated. Curated from local Maltese news sources.</description>
   <language>en-mt</language>
-  <lastBuildDate>Sun, 29 Nov 2026 13:33:49 +0100</lastBuildDate>
-  <pubDate>Sun, 29 Nov 2026 12:23:00 +0100</pubDate>
+  <lastBuildDate>Sun, 29 Nov 2026 16:31:30 +0100</lastBuildDate>
+  <pubDate>Sun, 29 Nov 2026 15:59:00 +0100</pubDate>
   <generator>Hermes Malta News pipeline v3 + RSS</generator>
   <managingEditor>dejjem@gmail.com (Mark Micallef)</managingEditor>
   <atom:link href="https://maltanews.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
@@ -19,6 +19,66 @@
     <title>Malta News Today</title>
     <link>https://maltanews.pages.dev/</link>
   </image>
+  <item>
+    <title>Maltese-flagged tanker capsized off Ibiza to be towed to Spain</title>
+    <link>https://timesofmalta.com/article/capsized-tanker-expected-spanish-port-wednesday.1137871</link>
+    <description>The Maltese-flagged tanker Med Emre, which overturned off Ibiza carrying 7,000 tonnes of diesel, is expected to reach the Spanish port of Cartagena on Wednesday while under tow, the government said. The capsizing, which killed the chief engineer, has raised concern for Mediterranean waters; the fuel has so far been contained and the vessel has been stabilised.</description>
+    <content:encoded><![CDATA[<p>The Maltese-flagged tanker Med Emre, which overturned off Ibiza carrying 7,000 tonnes of diesel, is expected to reach the Spanish port of Cartagena on Wednesday while under tow, the government said. The capsizing, which killed the chief engineer, has raised concern for Mediterranean waters; the fuel has so far been contained and the vessel has been stabilised.</p><p><img src="/img/cff91e65e02d63f6de8d429e5bcb2a703bac4d32-1795964491-90a42dd3-1200x630.jpg" alt="The Maltese-flagged tanker Med Emre" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Sun, 29 Nov 2026 15:59:00 +0100</pubDate>
+    <guid isPermaLink="false">adf1c1be4afbe75bbeb38e7ac1b4427a</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-29</source>
+    <media:content url="/img/cff91e65e02d63f6de8d429e5bcb2a703bac4d32-1795964491-90a42dd3-1200x630.jpg" medium="image" />
+    <enclosure url="/img/cff91e65e02d63f6de8d429e5bcb2a703bac4d32-1795964491-90a42dd3-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Doctors' union claims intimidation as its vice-president resigns</title>
+    <link>https://timesofmalta.com/article/doctors-union-claims-intimidation-vicepresident-resigns.1137870</link>
+    <description>Lara Gerada resigned as vice-president of the Medical Association of Malta and from its council, with the union claiming she suffered vindictive measures amid its industrial dispute with the government over Point-of-Care Testing equipment in health centres. The MAM said renewal of her family-friendly working concessions was refused on alleged service exigencies, calling it retaliation. The union, which registered the dispute in August, said its position on POC testing is one of principle and all directives remain in force.</description>
+    <content:encoded><![CDATA[<p>Lara Gerada resigned as vice-president of the Medical Association of Malta and from its council, with the union claiming she suffered vindictive measures amid its industrial dispute with the government over Point-of-Care Testing equipment in health centres. The MAM said renewal of her family-friendly working concessions was refused on alleged service exigencies, calling it retaliation. The union, which registered the dispute in August, said its position on POC testing is one of principle and all directives remain in force.</p><p><img src="/img/64f4e7f3bfa7674d7acf7729fb7fdc2d8b9eaa70-1795963991-50278e20-1200x630.jpg" alt="Medical Association of Malta" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Sun, 29 Nov 2026 15:27:00 +0100</pubDate>
+    <guid isPermaLink="false">de1359c011b9abd0fb84e4b2dcd73663</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-29</source>
+    <media:content url="/img/64f4e7f3bfa7674d7acf7729fb7fdc2d8b9eaa70-1795963991-50278e20-1200x630.jpg" medium="image" />
+    <enclosure url="/img/64f4e7f3bfa7674d7acf7729fb7fdc2d8b9eaa70-1795963991-50278e20-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Police appeal for information on missing 16-year-old girl</title>
+    <link>https://timesofmalta.com/article/teenager-reported-missing.1137869</link>
+    <description>The Malta Police Force issued a missing person report for 16-year-old Asma Suleman Kule, who was last seen in Birżebbuġa, police said on Sunday afternoon. Anyone with information about her whereabouts is asked to contact the police on 21 224001 or the 119 hotline, or to go to the nearest police station, with reports also accepted confidentially.</description>
+    <content:encoded><![CDATA[<p>The Malta Police Force issued a missing person report for 16-year-old Asma Suleman Kule, who was last seen in Birżebbuġa, police said on Sunday afternoon. Anyone with information about her whereabouts is asked to contact the police on 21 224001 or the 119 hotline, or to go to the nearest police station, with reports also accepted confidentially.</p><p><img src="/img/0d971d49795a5f082e690f4b8bf6c85936640e5b-1795960952-8242a176-1200x630.png" alt="Asma Suleman Kule" /></p><p><em>Sources: Times of Malta, Lovin Malta, Newsbook Malta</em></p>]]></content:encoded>
+    <pubDate>Sun, 29 Nov 2026 14:50:00 +0100</pubDate>
+    <guid isPermaLink="false">fe93d6463552de088706a9b5dca2817e</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-29</source>
+    <media:content url="/img/0d971d49795a5f082e690f4b8bf6c85936640e5b-1795960952-8242a176-1200x630.png" medium="image" />
+    <enclosure url="/img/0d971d49795a5f082e690f4b8bf6c85936640e5b-1795960952-8242a176-1200x630.png" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Elderly man injured after falling from tree in Bormla</title>
+    <link>https://newsbook.com.mt/anzjan-ferut-wara-li-waqa-farblu-mimdud-mal-bacir-ta-bormla/</link>
+    <description>A 76-year-old man suffered light fractures to his wrist after falling from a tree in Triq ix-Xatt, Bormla, on Sunday afternoon, police said. He was treated at the Bormla clinic and later filed a report. The tree had allegedly been a hazard in a public area for more than three weeks.</description>
+    <content:encoded><![CDATA[<p>A 76-year-old man suffered light fractures to his wrist after falling from a tree in Triq ix-Xatt, Bormla, on Sunday afternoon, police said. He was treated at the Bormla clinic and later filed a report. The tree had allegedly been a hazard in a public area for more than three weeks.</p><p><img src="/img/Anzjan-ferut-Bormla.jpg" alt="An elderly man injured after falling from a tree in Bormla" /></p><p><em>Sources: Newsbook Malta</em></p>]]></content:encoded>
+    <pubDate>Sun, 29 Nov 2026 14:41:00 +0100</pubDate>
+    <guid isPermaLink="false">ec569008e4f8a70310ea941628986926</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-29</source>
+    <media:content url="/img/Anzjan-ferut-Bormla.jpg" medium="image" />
+    <enclosure url="/img/Anzjan-ferut-Bormla.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Abela says AI will reshape Malta's workforce, but workers will not be left behind</title>
+    <link>https://www.maltatoday.com.mt/news/national/146041/ai_will_reshape_maltas_workforce_but_workers_will_not_be_left_behind_abela_pledges</link>
+    <description>Prime Minister Robert Abela said artificial intelligence is "the most pertinent question of our time" and that some jobs as they are known today will not exist anymore, citing the gaming sector. Speaking to Labour Youths he rejected holding back technological progress, pledging instead to invest in education, retraining and reskilling of workers whose jobs are threatened. Students also questioned him on infrastructure, including progress on the promised metro system.</description>
+    <content:encoded><![CDATA[<p>Prime Minister Robert Abela said artificial intelligence is &quot;the most pertinent question of our time&quot; and that some jobs as they are known today will not exist anymore, citing the gaming sector. Speaking to Labour Youths he rejected holding back technological progress, pledging instead to invest in education, retraining and reskilling of workers whose jobs are threatened. Students also questioned him on infrastructure, including progress on the promised metro system.</p><p><img src="/img/whatsapp_image_2026-11-29_at_12.02.43_pm.jpeg" alt="Prime Minister Robert Abela at a Labour Youths discussion" /></p><p><em>Sources: MaltaToday</em></p>]]></content:encoded>
+    <pubDate>Sun, 29 Nov 2026 12:45:00 +0100</pubDate>
+    <guid isPermaLink="false">da9929370bb8ba1645153423d0316fcc</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-29</source>
+    <media:content url="/img/whatsapp_image_2026-11-29_at_12.02.43_pm.jpeg" medium="image" />
+    <enclosure url="/img/whatsapp_image_2026-11-29_at_12.02.43_pm.jpeg" length="0" type="image/jpeg" />
+  </item>
   <item>
     <title>Package of rule-of-law reforms to go before parliament in coming days</title>
     <link>https://timesofmalta.com/article/new-laws-protect-journalists-tabled-days-abela.1137866</link>
@@ -107,7 +167,7 @@
     <title>Borg asks whether any recommendations in Caruana's population report were adopted</title>
     <link>https://timesofmalta.com/article/borg-questions-recommendations-caruana-report-implemented.1137864</link>
     <description>Nationalist Party leader Alex Borg, speaking by phone from China, questioned whether the government implemented any recommendation in Clyde Caruana's population growth report, which cost close to €90,000 and has been shelved. Caruana is due to livestream a three-hour explainer on Monday. Borg also called the budget eco-tax hike a knee-jerk reaction and repeated the PN's proposal for seasonal eco-contribution rates.</description>
-    <content:encoded><![CDATA[<p>Nationalist Party leader Alex Borg, speaking by phone from China, questioned whether the government implemented any recommendation in Clyde Caruana&#x27;s population growth report, which cost close to €90,000 and has been shelved. Caruana is due to livestream a three-hour explainer on Monday. Borg also called the budget eco-tax hike a knee-jerk reaction and repeated the PN&#x27;s proposal for seasonal eco-contribution rates.</p><p><img src="/img/bc3b6f802d4448562d2227e6c278489e19d71948-1795949573-ca236c89-1200x630.jpeg" alt="Nationalist Party leader Alex Borg speaking from China" /></p><p><em>Sources: Times of Malta, Malta Independent, Newsbook Malta</em></p>]]></content:encoded>
+    <content:encoded><![CDATA[<p>Nationalist Party leader Alex Borg, speaking by phone from China, questioned whether the government implemented any recommendation in Clyde Caruana&#x27;s population growth report, which cost close to €90,000 and has been shelved. Caruana is due to livestream a three-hour explainer on Monday. Borg also called the budget eco-tax hike a knee-jerk reaction and repeated the PN&#x27;s proposal for seasonal eco-contribution rates.</p><p><img src="/img/bc3b6f802d4448562d2227e6c278489e19d71948-1795949573-ca236c89-1200x630.jpeg" alt="Nationalist Party leader Alex Borg speaking from China" /></p><p><em>Sources: Times of Malta, Newsbook Malta, MaltaToday</em></p>]]></content:encoded>
     <pubDate>Sun, 29 Nov 2026 12:00:00 +0100</pubDate>
     <guid isPermaLink="false">61caf32202a80429adfff81e1bd21ec6</guid>
     <category>Politics</category>
@@ -131,7 +191,7 @@
     <title>Momentum opposes approval of 122-unit Nigret development</title>
     <link>https://www.independent.com.mt/articles/2026-11-29/local-news/Nigret-development-eroding-countryside-and-serves-as-unfulfilled-election-pledge-Momentum-6736295081</link>
     <description>Partit Momentum said the Planning Authority's approval of a 122-unit residential development in the Nigret area of Żurrieq represents another significant loss of agricultural land and open countryside. Alastair Farrugia said the decision follows years of objections from residents and environmental organisations and that the government cannot keep blaming predecessors without introducing legislative change. Żurrieq residents have launched a €10,000 appeal to fund five planning appeals against developments in the area.</description>
-    <content:encoded><![CDATA[<p>Partit Momentum said the Planning Authority&#x27;s approval of a 122-unit residential development in the Nigret area of Żurrieq represents another significant loss of agricultural land and open countryside. Alastair Farrugia said the decision follows years of objections from residents and environmental organisations and that the government cannot keep blaming predecessors without introducing legislative change. Żurrieq residents have launched a €10,000 appeal to fund five planning appeals against developments in the area.</p><p><img src="/img/651381e3d5e2.jpg" alt="Agricultural land in the Nigret area of Żurrieq" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
+    <content:encoded><![CDATA[<p>Partit Momentum said the Planning Authority&#x27;s approval of a 122-unit residential development in the Nigret area of Żurrieq represents another significant loss of agricultural land and open countryside. Alastair Farrugia said the decision follows years of objections from residents and environmental organisations and that the government cannot keep blaming predecessors without introducing legislative change. Żurrieq residents have launched a €10,000 appeal to fund five planning appeals against developments in the area.</p><p><img src="/img/651381e3d5e2.jpg" alt="Agricultural land in the Nigret area of Żurrieq" /></p><p><em>Sources: Malta Independent, MaltaToday</em></p>]]></content:encoded>
     <pubDate>Sun, 29 Nov 2026 10:15:00 +0100</pubDate>
     <guid isPermaLink="false">5f6a47512205b862b324ab6f06c0864d</guid>
     <category>Politics</category>
@@ -150,6 +210,18 @@
     <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-29</source>
     <media:content url="/img/saqqajja_3.jpg" medium="image" />
     <enclosure url="/img/saqqajja_3.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Eco-tax hike is 'unpleasant part of budget', tourism minister says</title>
+    <link>https://www.independent.com.mt/articles/2026-11-29/local-news/Eco-tax-hike-is-unpleasant-part-of-budget-there-is-no-other-way-to-put-it-tourism-minister-says-6736295048</link>
+    <description>Tourism Minister Jo Etienne Abela conceded that the eco-tax increase to €8 or €10 per night is "the unpleasant part of the budget" and did not rule out that the revenue helps fund the €1,000 super bonus. He declined to say whether he knew the figure before budget day or whether he personally supports the measure, saying budgets draw from a central pool and cannot be judged measure by measure. Official figures cited show arrivals up 17% to nearly 3.6 million while spending per visitor fell from €912 to €890.</description>
+    <content:encoded><![CDATA[<p>Tourism Minister Jo Etienne Abela conceded that the eco-tax increase to €8 or €10 per night is &quot;the unpleasant part of the budget&quot; and did not rule out that the revenue helps fund the €1,000 super bonus. He declined to say whether he knew the figure before budget day or whether he personally supports the measure, saying budgets draw from a central pool and cannot be judged measure by measure. Official figures cited show arrivals up 17% to nearly 3.6 million while spending per visitor fell from €912 to €890.</p><p><img src="/img/3b540fc2cfb3.jpg" alt="Tourism Minister Jo Etienne Abela" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Sun, 29 Nov 2026 08:00:00 +0100</pubDate>
+    <guid isPermaLink="false">47f14e854270f9595678975ad6c891ba</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-29</source>
+    <media:content url="/img/3b540fc2cfb3.jpg" medium="image" />
+    <enclosure url="/img/3b540fc2cfb3.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
     <title>Maltese man held without charge in Libya released after 28 months</title>
@@ -186,6 +258,18 @@
     <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-29</source>
     <media:content url="/img/203aff56e1e7673e2e9fd5a7d493870d7becef6a-1795883959-95d3a75e-1200x630.jpg" medium="image" />
     <enclosure url="/img/203aff56e1e7673e2e9fd5a7d493870d7becef6a-1795883959-95d3a75e-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>List of prison officials' names found held by life-sentence prisoner</title>
+    <link>https://www.maltatoday.com.mt/news/national/146015/prison_guard_names_on_list_held_by_dangerous_prisoner_</link>
+    <description>A list containing the names, addresses and personal details of several prison officials was found in the possession of an inmate serving life, MaltaToday reported. Sources said the list was held by George Degiorgio, one of the hitmen convicted over the murder of Daphne Caruana Galizia. Prison sources said the officials concerned were informed and precautionary measures taken, and the security minister alleged misinformation. The find came weeks after mobile phones were discovered in prison cells.</description>
+    <content:encoded><![CDATA[<p>A list containing the names, addresses and personal details of several prison officials was found in the possession of an inmate serving life, MaltaToday reported. Sources said the list was held by George Degiorgio, one of the hitmen convicted over the murder of Daphne Caruana Galizia. Prison sources said the officials concerned were informed and precautionary measures taken, and the security minister alleged misinformation. The find came weeks after mobile phones were discovered in prison cells.</p><p><img src="/img/63_copy_of_article_covers_-_new_(4).png" alt="Prison security" /></p><p><em>Sources: MaltaToday</em></p>]]></content:encoded>
+    <pubDate>Sun, 29 Nov 2026 06:15:00 +0100</pubDate>
+    <guid isPermaLink="false">86a89c3763595ae199e1e1c2c7fe6c45</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-29</source>
+    <media:content url="/img/63_copy_of_article_covers_-_new_(4).png" medium="image" />
+    <enclosure url="/img/63_copy_of_article_covers_-_new_(4).png" length="0" type="image/jpeg" />
   </item>
 </channel>
 </rss>
