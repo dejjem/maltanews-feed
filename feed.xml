@@ -9,8 +9,8 @@
   <link>https://maltanews.pages.dev/</link>
   <description>Daily Malta news digest, automated. Curated from local Maltese news sources.</description>
   <language>en-mt</language>
-  <lastBuildDate>Sun, 29 Nov 2026 16:31:30 +0100</lastBuildDate>
-  <pubDate>Sun, 29 Nov 2026 15:59:00 +0100</pubDate>
+  <lastBuildDate>Mon, 30 Nov 2026 06:31:59 +0100</lastBuildDate>
+  <pubDate>Mon, 30 Nov 2026 12:00:00 +0100</pubDate>
   <generator>Hermes Malta News pipeline v3 + RSS</generator>
   <managingEditor>dejjem@gmail.com (Mark Micallef)</managingEditor>
   <atom:link href="https://maltanews.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
@@ -20,256 +20,64 @@
     <link>https://maltanews.pages.dev/</link>
   </image>
   <item>
-    <title>Maltese-flagged tanker capsized off Ibiza to be towed to Spain</title>
-    <link>https://timesofmalta.com/article/capsized-tanker-expected-spanish-port-wednesday.1137871</link>
-    <description>The Maltese-flagged tanker Med Emre, which overturned off Ibiza carrying 7,000 tonnes of diesel, is expected to reach the Spanish port of Cartagena on Wednesday while under tow, the government said. The capsizing, which killed the chief engineer, has raised concern for Mediterranean waters; the fuel has so far been contained and the vessel has been stabilised.</description>
-    <content:encoded><![CDATA[<p>The Maltese-flagged tanker Med Emre, which overturned off Ibiza carrying 7,000 tonnes of diesel, is expected to reach the Spanish port of Cartagena on Wednesday while under tow, the government said. The capsizing, which killed the chief engineer, has raised concern for Mediterranean waters; the fuel has so far been contained and the vessel has been stabilised.</p><p><img src="/img/cff91e65e02d63f6de8d429e5bcb2a703bac4d32-1795964491-90a42dd3-1200x630.jpg" alt="The Maltese-flagged tanker Med Emre" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Sun, 29 Nov 2026 15:59:00 +0100</pubDate>
-    <guid isPermaLink="false">adf1c1be4afbe75bbeb38e7ac1b4427a</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-29</source>
-    <media:content url="/img/cff91e65e02d63f6de8d429e5bcb2a703bac4d32-1795964491-90a42dd3-1200x630.jpg" medium="image" />
-    <enclosure url="/img/cff91e65e02d63f6de8d429e5bcb2a703bac4d32-1795964491-90a42dd3-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Doctors' union claims intimidation as its vice-president resigns</title>
-    <link>https://timesofmalta.com/article/doctors-union-claims-intimidation-vicepresident-resigns.1137870</link>
-    <description>Lara Gerada resigned as vice-president of the Medical Association of Malta and from its council, with the union claiming she suffered vindictive measures amid its industrial dispute with the government over Point-of-Care Testing equipment in health centres. The MAM said renewal of her family-friendly working concessions was refused on alleged service exigencies, calling it retaliation. The union, which registered the dispute in August, said its position on POC testing is one of principle and all directives remain in force.</description>
-    <content:encoded><![CDATA[<p>Lara Gerada resigned as vice-president of the Medical Association of Malta and from its council, with the union claiming she suffered vindictive measures amid its industrial dispute with the government over Point-of-Care Testing equipment in health centres. The MAM said renewal of her family-friendly working concessions was refused on alleged service exigencies, calling it retaliation. The union, which registered the dispute in August, said its position on POC testing is one of principle and all directives remain in force.</p><p><img src="/img/64f4e7f3bfa7674d7acf7729fb7fdc2d8b9eaa70-1795963991-50278e20-1200x630.jpg" alt="Medical Association of Malta" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Sun, 29 Nov 2026 15:27:00 +0100</pubDate>
-    <guid isPermaLink="false">de1359c011b9abd0fb84e4b2dcd73663</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-29</source>
-    <media:content url="/img/64f4e7f3bfa7674d7acf7729fb7fdc2d8b9eaa70-1795963991-50278e20-1200x630.jpg" medium="image" />
-    <enclosure url="/img/64f4e7f3bfa7674d7acf7729fb7fdc2d8b9eaa70-1795963991-50278e20-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Police appeal for information on missing 16-year-old girl</title>
-    <link>https://timesofmalta.com/article/teenager-reported-missing.1137869</link>
-    <description>The Malta Police Force issued a missing person report for 16-year-old Asma Suleman Kule, who was last seen in Birżebbuġa, police said on Sunday afternoon. Anyone with information about her whereabouts is asked to contact the police on 21 224001 or the 119 hotline, or to go to the nearest police station, with reports also accepted confidentially.</description>
-    <content:encoded><![CDATA[<p>The Malta Police Force issued a missing person report for 16-year-old Asma Suleman Kule, who was last seen in Birżebbuġa, police said on Sunday afternoon. Anyone with information about her whereabouts is asked to contact the police on 21 224001 or the 119 hotline, or to go to the nearest police station, with reports also accepted confidentially.</p><p><img src="/img/0d971d49795a5f082e690f4b8bf6c85936640e5b-1795960952-8242a176-1200x630.png" alt="Asma Suleman Kule" /></p><p><em>Sources: Times of Malta, Lovin Malta, Newsbook Malta</em></p>]]></content:encoded>
-    <pubDate>Sun, 29 Nov 2026 14:50:00 +0100</pubDate>
-    <guid isPermaLink="false">fe93d6463552de088706a9b5dca2817e</guid>
+    <title>Man dies after being pulled from rough seas off Qui Si Sana</title>
+    <link>https://www.maltatoday.com.mt/news/court_and_police/146044/unidentified_man_found_dead_in_sea</link>
+    <description>A man found unconscious floating in the water off Qui Si Sana, Sliema, was pulled ashore by an Armed Forces rescuer on Sunday afternoon and certified dead at the AFM maritime base in Haywharf. Police were alerted at around 3.15pm by people walking along the Sliema promenade, and a magisterial inquiry was opened by Magistrate Philip Galea Farrugia while investigations continue. The victim has not yet been identified.</description>
+    <content:encoded><![CDATA[<p>A man found unconscious floating in the water off Qui Si Sana, Sliema, was pulled ashore by an Armed Forces rescuer on Sunday afternoon and certified dead at the AFM maritime base in Haywharf. Police were alerted at around 3.15pm by people walking along the Sliema promenade, and a magisterial inquiry was opened by Magistrate Philip Galea Farrugia while investigations continue. The victim has not yet been identified.</p><p><img src="/img/8c5ecfae10748ad294319109135f2399c17b5ed0-1795965455-41aa5130-1200x630.png" alt="Man recovered from the sea off Qui Si Sana in Sliema" /></p><p><em>Sources: Malta Today, Lovin Malta, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Mon, 30 Nov 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">07bb17efc12eb0a4d69080d963c514df</guid>
     <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-29</source>
-    <media:content url="/img/0d971d49795a5f082e690f4b8bf6c85936640e5b-1795960952-8242a176-1200x630.png" medium="image" />
-    <enclosure url="/img/0d971d49795a5f082e690f4b8bf6c85936640e5b-1795960952-8242a176-1200x630.png" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-30</source>
+    <media:content url="/img/8c5ecfae10748ad294319109135f2399c17b5ed0-1795965455-41aa5130-1200x630.png" medium="image" />
+    <enclosure url="/img/8c5ecfae10748ad294319109135f2399c17b5ed0-1795965455-41aa5130-1200x630.png" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>Elderly man injured after falling from tree in Bormla</title>
-    <link>https://newsbook.com.mt/anzjan-ferut-wara-li-waqa-farblu-mimdud-mal-bacir-ta-bormla/</link>
-    <description>A 76-year-old man suffered light fractures to his wrist after falling from a tree in Triq ix-Xatt, Bormla, on Sunday afternoon, police said. He was treated at the Bormla clinic and later filed a report. The tree had allegedly been a hazard in a public area for more than three weeks.</description>
-    <content:encoded><![CDATA[<p>A 76-year-old man suffered light fractures to his wrist after falling from a tree in Triq ix-Xatt, Bormla, on Sunday afternoon, police said. He was treated at the Bormla clinic and later filed a report. The tree had allegedly been a hazard in a public area for more than three weeks.</p><p><img src="/img/Anzjan-ferut-Bormla.jpg" alt="An elderly man injured after falling from a tree in Bormla" /></p><p><em>Sources: Newsbook Malta</em></p>]]></content:encoded>
-    <pubDate>Sun, 29 Nov 2026 14:41:00 +0100</pubDate>
-    <guid isPermaLink="false">ec569008e4f8a70310ea941628986926</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-29</source>
-    <media:content url="/img/Anzjan-ferut-Bormla.jpg" medium="image" />
-    <enclosure url="/img/Anzjan-ferut-Bormla.jpg" length="0" type="image/jpeg" />
+    <title>95,000 raised for Dar Tgħanniqa tOmm</title>
+    <link>https://newsbook.com.mt/migbura-iktar-minn-e95000-brisq-dar-tghanniqa-tomm/</link>
+    <description>The Life Network Foundation Malta collected 95,073 during a fundraising marathon for Dar Tgħanniqa tOmm and the charitys work supporting women in difficult circumstances. The foundation offers free help to mothers facing unplanned pregnancies, financial hardship and unsuitable housing, and operates the Malta home which has been open in Mxarlo since December 2018.</description>
+    <content:encoded><![CDATA[<p>The Life Network Foundation Malta collected 95,073 during a fundraising marathon for Dar Tgħanniqa tOmm and the charitys work supporting women in difficult circumstances. The foundation offers free help to mothers facing unplanned pregnancies, financial hardship and unsuitable housing, and operates the Malta home which has been open in Mxarlo since December 2018.</p><p><img src="/img/Life-Network-Foundation-Malta-scaled.jpeg" alt="Fundraising marathon for Dar Tg&#x27;haniqa t&#x27;Omm" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
+    <pubDate>Mon, 30 Nov 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">fb13d40339eccc5891fb5a3adced0546</guid>
+    <category>Economy</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-30</source>
+    <media:content url="/img/Life-Network-Foundation-Malta-scaled.jpeg" medium="image" />
+    <enclosure url="/img/Life-Network-Foundation-Malta-scaled.jpeg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>Abela says AI will reshape Malta's workforce, but workers will not be left behind</title>
-    <link>https://www.maltatoday.com.mt/news/national/146041/ai_will_reshape_maltas_workforce_but_workers_will_not_be_left_behind_abela_pledges</link>
-    <description>Prime Minister Robert Abela said artificial intelligence is "the most pertinent question of our time" and that some jobs as they are known today will not exist anymore, citing the gaming sector. Speaking to Labour Youths he rejected holding back technological progress, pledging instead to invest in education, retraining and reskilling of workers whose jobs are threatened. Students also questioned him on infrastructure, including progress on the promised metro system.</description>
-    <content:encoded><![CDATA[<p>Prime Minister Robert Abela said artificial intelligence is &quot;the most pertinent question of our time&quot; and that some jobs as they are known today will not exist anymore, citing the gaming sector. Speaking to Labour Youths he rejected holding back technological progress, pledging instead to invest in education, retraining and reskilling of workers whose jobs are threatened. Students also questioned him on infrastructure, including progress on the promised metro system.</p><p><img src="/img/whatsapp_image_2026-11-29_at_12.02.43_pm.jpeg" alt="Prime Minister Robert Abela at a Labour Youths discussion" /></p><p><em>Sources: MaltaToday</em></p>]]></content:encoded>
-    <pubDate>Sun, 29 Nov 2026 12:45:00 +0100</pubDate>
-    <guid isPermaLink="false">da9929370bb8ba1645153423d0316fcc</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-29</source>
-    <media:content url="/img/whatsapp_image_2026-11-29_at_12.02.43_pm.jpeg" medium="image" />
-    <enclosure url="/img/whatsapp_image_2026-11-29_at_12.02.43_pm.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Package of rule-of-law reforms to go before parliament in coming days</title>
-    <link>https://timesofmalta.com/article/new-laws-protect-journalists-tabled-days-abela.1137866</link>
-    <description>Prime Minister Robert Abela said the government will present a package of rule-of-law legislative reforms to parliament within days, including measures to strengthen protection for journalists. Speaking at a Labour youth wing discussion, he said the reforms would address sensitive areas of public administration and democratic life and would come in "days, not weeks". He defended Malta's existing framework, citing the abolition of criminal libel and censorship, the cap on civil libel damages and transposition of the EU anti-SLAPP directive, and said work was under way to cut the time cases take to be heard.</description>
-    <content:encoded><![CDATA[<p>Prime Minister Robert Abela said the government will present a package of rule-of-law legislative reforms to parliament within days, including measures to strengthen protection for journalists. Speaking at a Labour youth wing discussion, he said the reforms would address sensitive areas of public administration and democratic life and would come in &quot;days, not weeks&quot;. He defended Malta&#x27;s existing framework, citing the abolition of criminal libel and censorship, the cap on civil libel damages and transposition of the EU anti-SLAPP directive, and said work was under way to cut the time cases take to be heard.</p><p><img src="/img/84d93cba586192672be363234968fb37783e0851-1795951719-944b311e-1200x630.png" alt="Prime Minister Robert Abela addressing a Labour youth activity" /></p><p><em>Sources: Times of Malta, Newsbook Malta, Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Sun, 29 Nov 2026 12:23:00 +0100</pubDate>
-    <guid isPermaLink="false">e4192e738308fbb8b688fb52a23d17b0</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-29</source>
-    <media:content url="/img/84d93cba586192672be363234968fb37783e0851-1795951719-944b311e-1200x630.png" medium="image" />
-    <enclosure url="/img/84d93cba586192672be363234968fb37783e0851-1795951719-944b311e-1200x630.png" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Missing two-year-old boy found safe after Żejtun search</title>
-    <link>https://timesofmalta.com/article/twoyearold-boy-reported-missing.1137855</link>
-    <description>Two-year-old Elias Kasem was reported missing in Żejtun on Saturday evening, triggering a large search involving around 60 police officers and Civil Protection Department members, with hospital emergency staff also on site. Home Affairs Minister Glenn Bedingfield said the boy was found safe and sound after roughly five hours, and thanked the officers and volunteers involved. Police had appealed for information on 2122 4001 or 119.</description>
-    <content:encoded><![CDATA[<p>Two-year-old Elias Kasem was reported missing in Żejtun on Saturday evening, triggering a large search involving around 60 police officers and Civil Protection Department members, with hospital emergency staff also on site. Home Affairs Minister Glenn Bedingfield said the boy was found safe and sound after roughly five hours, and thanked the officers and volunteers involved. Police had appealed for information on 2122 4001 or 119.</p><p><img src="/img/7b6c8f6badfa974f561d30ac82ca02958913699b-1795894834-7f3ea8bd-1200x630.jpg" alt="Search underway for missing two-year-old boy in Z ejtun" /></p><p><em>Sources: Times of Malta, Lovin Malta, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Sun, 29 Nov 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">63b709ea130e164a81c1a3ac3e928421</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-29</source>
-    <media:content url="/img/7b6c8f6badfa974f561d30ac82ca02958913699b-1795894834-7f3ea8bd-1200x630.jpg" medium="image" />
-    <enclosure url="/img/7b6c8f6badfa974f561d30ac82ca02958913699b-1795894834-7f3ea8bd-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>New fireworks law to come into force next year</title>
-    <link>https://timesofmalta.com/article/new-fireworks-law-come-force-next-year.1137844</link>
-    <description>Home Affairs Minister Glenn Bedingfield announced at the National Pyrotechnics Conference that a new fireworks law will take effect in 2027, updating regulations, raising safety standards and clarifying the responsibilities of fireworks factory operators. A committee chaired by former minister Stefan Zrinzo Azzopardi, set up over the summer, gathered industry professionals, band clubs and the Opposition. The reform follows the inquiry into the June 1 explosion at the Lourdes fireworks factory in Salini.</description>
-    <content:encoded><![CDATA[<p>Home Affairs Minister Glenn Bedingfield announced at the National Pyrotechnics Conference that a new fireworks law will take effect in 2027, updating regulations, raising safety standards and clarifying the responsibilities of fireworks factory operators. A committee chaired by former minister Stefan Zrinzo Azzopardi, set up over the summer, gathered industry professionals, band clubs and the Opposition. The reform follows the inquiry into the June 1 explosion at the Lourdes fireworks factory in Salini.</p><p><img src="/img/5a120cda761d5e56c9cc2e0c7f3b16e0197818e1-1795883363-8abb1356-1200x630.jpg" alt="Fireworks factory regulation" /></p><p><em>Sources: Times of Malta, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Sun, 29 Nov 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">b9d61b40a8c962fd703fa148c7327b55</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-29</source>
-    <media:content url="/img/5a120cda761d5e56c9cc2e0c7f3b16e0197818e1-1795883363-8abb1356-1200x630.jpg" medium="image" />
-    <enclosure url="/img/5a120cda761d5e56c9cc2e0c7f3b16e0197818e1-1795883363-8abb1356-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Proposed law would give volunteers legal protection for the first time</title>
-    <link>https://timesofmalta.com/article/volunteers-receive-legal-protection-first-time-proposed-law.1137842</link>
-    <description>A proposed reform of the voluntary sector law would cut bureaucracy and introduce, for the first time, specific legal recognition and protection for volunteers. Voluntary Sector Minister Julia Farrugia presented the proposals at a consultation conference attended by more than 100 organisations.</description>
-    <content:encoded><![CDATA[<p>A proposed reform of the voluntary sector law would cut bureaucracy and introduce, for the first time, specific legal recognition and protection for volunteers. Voluntary Sector Minister Julia Farrugia presented the proposals at a consultation conference attended by more than 100 organisations.</p><p><img src="/img/6508ea7cc9e18c9b887377511b4d904d599b2e71-1795882299-c3d84be9-1200x630.jpg" alt="Volunteers legal protection" /></p><p><em>Sources: Times of Malta, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Sun, 29 Nov 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">5d0f398e086266a12f0952526c1e0e4e</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-29</source>
-    <media:content url="/img/6508ea7cc9e18c9b887377511b4d904d599b2e71-1795882299-c3d84be9-1200x630.jpg" medium="image" />
-    <enclosure url="/img/6508ea7cc9e18c9b887377511b4d904d599b2e71-1795882299-c3d84be9-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Over 2,000 receiving Parkinson's treatment; specialist nurse post announced</title>
-    <link>https://timesofmalta.com/article/specialist-nurse-support-people-living-parkinson-malta.1137839</link>
-    <description>More than 2,000 people in Malta are registered as receiving treatment for Parkinson's disease. Health Minister Ian Borg announced a call for applications for a Practice Nurse in Neurology to act as a single point of contact for patients and their families, alongside increased staffing and new technology.</description>
-    <content:encoded><![CDATA[<p>More than 2,000 people in Malta are registered as receiving treatment for Parkinson&#x27;s disease. Health Minister Ian Borg announced a call for applications for a Practice Nurse in Neurology to act as a single point of contact for patients and their families, alongside increased staffing and new technology.</p><p><img src="/img/79c6f973e0a0d319699dae0e836529351b543d27-1795880972-19a1c8fd-1200x630.jpeg" alt="Parkinson&#x27;s disease conference in Malta" /></p><p><em>Sources: Times of Malta, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Sun, 29 Nov 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">f89734a454d6c721e86e5cc92e1ec25a</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-29</source>
-    <media:content url="/img/79c6f973e0a0d319699dae0e836529351b543d27-1795880972-19a1c8fd-1200x630.jpeg" medium="image" />
-    <enclosure url="/img/79c6f973e0a0d319699dae0e836529351b543d27-1795880972-19a1c8fd-1200x630.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Marlon Grech named Malta's Worker of the Year</title>
-    <link>https://timesofmalta.com/article/londonbased-tech-entrepreneur-named-worker-year.1137850</link>
-    <description>London-based technology entrepreneur and AI specialist Marlon Grech, founder of Thynk and former chief technology officer at RightShip, was named Malta's Worker of the Year for 2026. He was among 12 winners honoured at the President's Palace in Valletta, which also gave veteran sports journalist Fr Hilary Tagliaferro a Lifetime Achievement Award.</description>
-    <content:encoded><![CDATA[<p>London-based technology entrepreneur and AI specialist Marlon Grech, founder of Thynk and former chief technology officer at RightShip, was named Malta&#x27;s Worker of the Year for 2026. He was among 12 winners honoured at the President&#x27;s Palace in Valletta, which also gave veteran sports journalist Fr Hilary Tagliaferro a Lifetime Achievement Award.</p><p><img src="/img/a0aba15cf4cf7eee4ebd9cd065e45d69ca729477-1795886639-e41c8084-1200x630.jpg" alt="National Worker of the Year awards ceremony" /></p><p><em>Sources: Times of Malta, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Sun, 29 Nov 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">a36f2f337b359dc6c8fa2130ee04a972</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-29</source>
-    <media:content url="/img/a0aba15cf4cf7eee4ebd9cd065e45d69ca729477-1795886639-e41c8084-1200x630.jpg" medium="image" />
-    <enclosure url="/img/a0aba15cf4cf7eee4ebd9cd065e45d69ca729477-1795886639-e41c8084-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Marsa man charged with lodging false report of attack</title>
-    <link>https://newsbook.com.mt/ragel-jammetti-li-ghamel-rapport-falz-fejn-allega-li-kien-gie-mahtuf-u-misruq/</link>
-    <description>A 47-year-old from Marsa was charged with lodging a false police report alleging he had been strangled and robbed, a court heard. He was also accused of committing a lesser offence knowing the allegations were false, and of breaching bail conditions, and was ordered to sign daily at the Ħamrun police station and deposit a €5,000 personal guarantee.</description>
-    <content:encoded><![CDATA[<p>A 47-year-old from Marsa was charged with lodging a false police report alleging he had been strangled and robbed, a court heard. He was also accused of committing a lesser offence knowing the allegations were false, and of breaching bail conditions, and was ordered to sign daily at the Ħamrun police station and deposit a €5,000 personal guarantee.</p><p><img src="/img/Depot-Pulizija-2-scaled.jpg" alt="Police station" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
-    <pubDate>Sun, 29 Nov 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">46ab7a697fc16a33a1ea21e84f4020ba</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-29</source>
-    <media:content url="/img/Depot-Pulizija-2-scaled.jpg" medium="image" />
-    <enclosure url="/img/Depot-Pulizija-2-scaled.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Borg asks whether any recommendations in Caruana's population report were adopted</title>
-    <link>https://timesofmalta.com/article/borg-questions-recommendations-caruana-report-implemented.1137864</link>
-    <description>Nationalist Party leader Alex Borg, speaking by phone from China, questioned whether the government implemented any recommendation in Clyde Caruana's population growth report, which cost close to €90,000 and has been shelved. Caruana is due to livestream a three-hour explainer on Monday. Borg also called the budget eco-tax hike a knee-jerk reaction and repeated the PN's proposal for seasonal eco-contribution rates.</description>
-    <content:encoded><![CDATA[<p>Nationalist Party leader Alex Borg, speaking by phone from China, questioned whether the government implemented any recommendation in Clyde Caruana&#x27;s population growth report, which cost close to €90,000 and has been shelved. Caruana is due to livestream a three-hour explainer on Monday. Borg also called the budget eco-tax hike a knee-jerk reaction and repeated the PN&#x27;s proposal for seasonal eco-contribution rates.</p><p><img src="/img/bc3b6f802d4448562d2227e6c278489e19d71948-1795949573-ca236c89-1200x630.jpeg" alt="Nationalist Party leader Alex Borg speaking from China" /></p><p><em>Sources: Times of Malta, Newsbook Malta, MaltaToday</em></p>]]></content:encoded>
-    <pubDate>Sun, 29 Nov 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">61caf32202a80429adfff81e1bd21ec6</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-29</source>
-    <media:content url="/img/bc3b6f802d4448562d2227e6c278489e19d71948-1795949573-ca236c89-1200x630.jpeg" medium="image" />
-    <enclosure url="/img/bc3b6f802d4448562d2227e6c278489e19d71948-1795949573-ca236c89-1200x630.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Rescuer was led to missing toddler by dogs' barking</title>
-    <link>https://timesofmalta.com/article/rescuer-led-missing-toddler-dogs-barking.1137865</link>
-    <description>The two-year-old boy who went missing for several hours in Żejtun on Saturday was found in a corner of a field after a Red Cross volunteer followed the sound of dogs barking, the Times of Malta reported. The operation involved 233 officers and more than 55 rescue vehicles from the CPD, police, AFM, Red Cross, St John Ambulance and K9Malta. The boy, awake but traumatised after hours in the cold, was found just before midnight and handed to the CPD and a medical team at Mater Dei Hospital.</description>
-    <content:encoded><![CDATA[<p>The two-year-old boy who went missing for several hours in Żejtun on Saturday was found in a corner of a field after a Red Cross volunteer followed the sound of dogs barking, the Times of Malta reported. The operation involved 233 officers and more than 55 rescue vehicles from the CPD, police, AFM, Red Cross, St John Ambulance and K9Malta. The boy, awake but traumatised after hours in the cold, was found just before midnight and handed to the CPD and a medical team at Mater Dei Hospital.</p><p><img src="/img/bf2f481dec02960e45039e8ba2b876c6d56ef368-1795950709-57f60534-1200x630.jpg" alt="Rescuers searching for the missing two-year-old in Żejtun" /></p><p><em>Sources: Times of Malta, Lovin Malta, Newsbook Malta</em></p>]]></content:encoded>
-    <pubDate>Sun, 29 Nov 2026 10:41:00 +0100</pubDate>
-    <guid isPermaLink="false">3973df1b5405b7ce39a85d23240c3674</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-29</source>
-    <media:content url="/img/bf2f481dec02960e45039e8ba2b876c6d56ef368-1795950709-57f60534-1200x630.jpg" medium="image" />
-    <enclosure url="/img/bf2f481dec02960e45039e8ba2b876c6d56ef368-1795950709-57f60534-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Momentum opposes approval of 122-unit Nigret development</title>
-    <link>https://www.independent.com.mt/articles/2026-11-29/local-news/Nigret-development-eroding-countryside-and-serves-as-unfulfilled-election-pledge-Momentum-6736295081</link>
-    <description>Partit Momentum said the Planning Authority's approval of a 122-unit residential development in the Nigret area of Żurrieq represents another significant loss of agricultural land and open countryside. Alastair Farrugia said the decision follows years of objections from residents and environmental organisations and that the government cannot keep blaming predecessors without introducing legislative change. Żurrieq residents have launched a €10,000 appeal to fund five planning appeals against developments in the area.</description>
-    <content:encoded><![CDATA[<p>Partit Momentum said the Planning Authority&#x27;s approval of a 122-unit residential development in the Nigret area of Żurrieq represents another significant loss of agricultural land and open countryside. Alastair Farrugia said the decision follows years of objections from residents and environmental organisations and that the government cannot keep blaming predecessors without introducing legislative change. Żurrieq residents have launched a €10,000 appeal to fund five planning appeals against developments in the area.</p><p><img src="/img/651381e3d5e2.jpg" alt="Agricultural land in the Nigret area of Żurrieq" /></p><p><em>Sources: Malta Independent, MaltaToday</em></p>]]></content:encoded>
-    <pubDate>Sun, 29 Nov 2026 10:15:00 +0100</pubDate>
-    <guid isPermaLink="false">5f6a47512205b862b324ab6f06c0864d</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-29</source>
-    <media:content url="/img/651381e3d5e2.jpg" medium="image" />
-    <enclosure url="/img/651381e3d5e2.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>No injuries in Saqqajja traffic incident that caused heavy congestion</title>
-    <link>https://newsbook.com.mt/hadd-ma-twegga-fincident-fi-triq-is-saqqajja-li-kkawza-traffiku-qawwi/</link>
-    <description>A traffic incident at about 8pm on Saturday in Triq is-Saqqajja caused heavy congestion, with queues of cars building up for long stretches. The incident happened when a car lost control and crashed into a wall near the Tattingers discotheque. Nobody was injured and no health consequences were reported for those involved.</description>
-    <content:encoded><![CDATA[<p>A traffic incident at about 8pm on Saturday in Triq is-Saqqajja caused heavy congestion, with queues of cars building up for long stretches. The incident happened when a car lost control and crashed into a wall near the Tattingers discotheque. Nobody was injured and no health consequences were reported for those involved.</p><p><img src="/img/saqqajja_3.jpg" alt="Traffic congestion on Triq is-Saqqajja" /></p><p><em>Sources: Newsbook Malta</em></p>]]></content:encoded>
-    <pubDate>Sun, 29 Nov 2026 08:28:00 +0100</pubDate>
-    <guid isPermaLink="false">73e27831343bf55f5f90f3525a4d5ee7</guid>
+    <title>MUŻA opens interactive Holodomor exhibition in Valletta</title>
+    <link>https://newsbook.com.mt/wirja-interattiva-fil-muza-tfakkar-il-genocidju-tal-holodomor-fl-ukrajna/</link>
+    <description>An interactive exhibition by Ukrainian artist Yulia Fedorovych commemorating the Holodomor famine is on show at the MUŻA in Valletta, organised by the Ukrainian Community Foundation in Malta with the support of the Irish Embassy. The augmented-reality posters tell the story of the famine of 1932-33 and are viewed through a phone app, with the slashed "O" in the title standing for the silence of the victims. The exhibition runs until 2 December, daily from 9am to 5pm.</description>
+    <content:encoded><![CDATA[<p>An interactive exhibition by Ukrainian artist Yulia Fedorovych commemorating the Holodomor famine is on show at the MUŻA in Valletta, organised by the Ukrainian Community Foundation in Malta with the support of the Irish Embassy. The augmented-reality posters tell the story of the famine of 1932-33 and are viewed through a phone app, with the slashed &quot;O&quot; in the title standing for the silence of the victims. The exhibition runs until 2 December, daily from 9am to 5pm.</p><p><img src="/img/Holodomor-MUZA-Ukraine-Ukrajna-1.jpg" alt="Holodomor interactive exhibition at the MUŻA in Valletta" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
+    <pubDate>Mon, 30 Nov 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">4d672e7d88ea1fc178b24ade566d65da</guid>
     <category>Infrastructure &amp; Transport</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-29</source>
-    <media:content url="/img/saqqajja_3.jpg" medium="image" />
-    <enclosure url="/img/saqqajja_3.jpg" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-30</source>
+    <media:content url="/img/Holodomor-MUZA-Ukraine-Ukrajna-1.jpg" medium="image" />
+    <enclosure url="/img/Holodomor-MUZA-Ukraine-Ukrajna-1.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>Eco-tax hike is 'unpleasant part of budget', tourism minister says</title>
-    <link>https://www.independent.com.mt/articles/2026-11-29/local-news/Eco-tax-hike-is-unpleasant-part-of-budget-there-is-no-other-way-to-put-it-tourism-minister-says-6736295048</link>
-    <description>Tourism Minister Jo Etienne Abela conceded that the eco-tax increase to €8 or €10 per night is "the unpleasant part of the budget" and did not rule out that the revenue helps fund the €1,000 super bonus. He declined to say whether he knew the figure before budget day or whether he personally supports the measure, saying budgets draw from a central pool and cannot be judged measure by measure. Official figures cited show arrivals up 17% to nearly 3.6 million while spending per visitor fell from €912 to €890.</description>
-    <content:encoded><![CDATA[<p>Tourism Minister Jo Etienne Abela conceded that the eco-tax increase to €8 or €10 per night is &quot;the unpleasant part of the budget&quot; and did not rule out that the revenue helps fund the €1,000 super bonus. He declined to say whether he knew the figure before budget day or whether he personally supports the measure, saying budgets draw from a central pool and cannot be judged measure by measure. Official figures cited show arrivals up 17% to nearly 3.6 million while spending per visitor fell from €912 to €890.</p><p><img src="/img/3b540fc2cfb3.jpg" alt="Tourism Minister Jo Etienne Abela" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
-    <pubDate>Sun, 29 Nov 2026 08:00:00 +0100</pubDate>
-    <guid isPermaLink="false">47f14e854270f9595678975ad6c891ba</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-29</source>
-    <media:content url="/img/3b540fc2cfb3.jpg" medium="image" />
-    <enclosure url="/img/3b540fc2cfb3.jpg" length="0" type="image/jpeg" />
+    <title>Albanian community marks Independence and Liberation Days in Valletta</title>
+    <link>https://lovinmalta.com/news/local/watch-maltas-albanian-community-takes-to-the-streets-to-celebrate-independence-and-liberation-days/</link>
+    <description>Members of Maltas Albanian community took to the streets with national flags and traditional music to mark Albanias Independence Day and Liberation Day, celebrated on 28 and 29 November. The events commemorate Albanias declaration of independence from the Ottoman Empire in 1912 and its liberation from Nazi occupation in 1944. Similar celebrations have been held in Malta in previous years.</description>
+    <content:encoded><![CDATA[<p>Members of Maltas Albanian community took to the streets with national flags and traditional music to mark Albanias Independence Day and Liberation Day, celebrated on 28 and 29 November. The events commemorate Albanias declaration of independence from the Ottoman Empire in 1912 and its liberation from Nazi occupation in 1944. Similar celebrations have been held in Malta in previous years.</p><p><img src="/img/GABE-FB-COVER-14-1-1024x536.jpg" alt="Malta&#x27;s Albanian community celebrating Independence and Liberation Days" /></p><p><em>Sources: Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Mon, 30 Nov 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">6183c992d695a5d59ec328e875ba9394</guid>
+    <category>General</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-30</source>
+    <media:content url="/img/GABE-FB-COVER-14-1-1024x536.jpg" medium="image" />
+    <enclosure url="/img/GABE-FB-COVER-14-1-1024x536.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>Maltese man held without charge in Libya released after 28 months</title>
-    <link>https://timesofmalta.com/article/maltese-man-held-charge-libya-released-28-months.1137861</link>
-    <description>Pawlu Attard, detained in Libyan prisons without charge since July 2024, was released and returned to Malta on Sunday morning. Home Affairs Minister Glenn Bedingfield said government-level discussions had been under way for months and that authorities had kept constant contact with Attard's family. The release was announced by Neville Gafà, who said he negotiated with Libyan authorities in Tripoli and visited Attard in prison; officials from the Office of the Prime Minister were also involved.</description>
-    <content:encoded><![CDATA[<p>Pawlu Attard, detained in Libyan prisons without charge since July 2024, was released and returned to Malta on Sunday morning. Home Affairs Minister Glenn Bedingfield said government-level discussions had been under way for months and that authorities had kept constant contact with Attard&#x27;s family. The release was announced by Neville Gafà, who said he negotiated with Libyan authorities in Tripoli and visited Attard in prison; officials from the Office of the Prime Minister were also involved.</p><p><img src="/img/7f188a620490aa6e61ec4f679e54681585ce2d71-1795935115-9565a06d-1200x630.jpg" alt="Pawlu Attard returning to Malta after 28 months in Libyan custody" /></p><p><em>Sources: Times of Malta, Newsbook Malta, Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Sun, 29 Nov 2026 07:38:00 +0100</pubDate>
-    <guid isPermaLink="false">c96b5b025fd09c536d22f63e733f537c</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-29</source>
-    <media:content url="/img/7f188a620490aa6e61ec4f679e54681585ce2d71-1795935115-9565a06d-1200x630.jpg" medium="image" />
-    <enclosure url="/img/7f188a620490aa6e61ec4f679e54681585ce2d71-1795935115-9565a06d-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>'Explosion' in sightings of dangerous jellyfish off Malta</title>
-    <link>https://timesofmalta.com/article/explosion-sightings-dangerous-jellyfish-off-malta.1137845</link>
-    <description>Sightings of the invasive nomadic jellyfish (Rhopilema nomadica) in Maltese waters rose sharply over the past month, with at least 10 recorded in November alone, marine biologist Prof. Alan Deidun said. The species, first spotted locally in 2010, has been sighted from Xwejni to Sliema, with some individuals exceeding a 35cm bell diameter. Researchers are establishing whether it is breeding locally or being carried in by currents.</description>
-    <content:encoded><![CDATA[<p>Sightings of the invasive nomadic jellyfish (Rhopilema nomadica) in Maltese waters rose sharply over the past month, with at least 10 recorded in November alone, marine biologist Prof. Alan Deidun said. The species, first spotted locally in 2010, has been sighted from Xwejni to Sliema, with some individuals exceeding a 35cm bell diameter. Researchers are establishing whether it is breeding locally or being carried in by currents.</p><p><img src="/img/9c39e3e4fd52c44c9822a3256d14eac5377ad175-1795886124-086bee2c-1200x630.jpg" alt="Nomadic jellyfish spotted off Malta" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Sun, 29 Nov 2026 06:46:00 +0100</pubDate>
-    <guid isPermaLink="false">73cc6d95facb77ebe90e65732b81f33f</guid>
-    <category>Environment</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-29</source>
-    <media:content url="/img/9c39e3e4fd52c44c9822a3256d14eac5377ad175-1795886124-086bee2c-1200x630.jpg" medium="image" />
-    <enclosure url="/img/9c39e3e4fd52c44c9822a3256d14eac5377ad175-1795886124-086bee2c-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Criminal probe into minister's phantom job 'stalled', sources say</title>
-    <link>https://timesofmalta.com/article/criminal-probe-conclusions-minister-phantom-job-stalled.1137846</link>
-    <description>The criminal investigation into Minister Rosianne Cutajar's consultant job at the Institute for Tourism Studies has been concluded but effectively stalled since last year, sources said. The inquiry followed a 2023 auditor general report describing the employment as contrived, fraudulent and irregular. Neither the police nor the attorney general has decided whether to prosecute. Cutajar said she fully cooperated and is not privy to details of the ongoing investigations.</description>
-    <content:encoded><![CDATA[<p>The criminal investigation into Minister Rosianne Cutajar&#x27;s consultant job at the Institute for Tourism Studies has been concluded but effectively stalled since last year, sources said. The inquiry followed a 2023 auditor general report describing the employment as contrived, fraudulent and irregular. Neither the police nor the attorney general has decided whether to prosecute. Cutajar said she fully cooperated and is not privy to details of the ongoing investigations.</p><p><img src="/img/203aff56e1e7673e2e9fd5a7d493870d7becef6a-1795883959-95d3a75e-1200x630.jpg" alt="Minister Rosianne Cutajar" /></p><p><em>Sources: Times of Malta, Newsbook Malta</em></p>]]></content:encoded>
-    <pubDate>Sun, 29 Nov 2026 06:40:00 +0100</pubDate>
-    <guid isPermaLink="false">445278dde31c99af4f0287759e1b3c40</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-29</source>
-    <media:content url="/img/203aff56e1e7673e2e9fd5a7d493870d7becef6a-1795883959-95d3a75e-1200x630.jpg" medium="image" />
-    <enclosure url="/img/203aff56e1e7673e2e9fd5a7d493870d7becef6a-1795883959-95d3a75e-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>List of prison officials' names found held by life-sentence prisoner</title>
-    <link>https://www.maltatoday.com.mt/news/national/146015/prison_guard_names_on_list_held_by_dangerous_prisoner_</link>
-    <description>A list containing the names, addresses and personal details of several prison officials was found in the possession of an inmate serving life, MaltaToday reported. Sources said the list was held by George Degiorgio, one of the hitmen convicted over the murder of Daphne Caruana Galizia. Prison sources said the officials concerned were informed and precautionary measures taken, and the security minister alleged misinformation. The find came weeks after mobile phones were discovered in prison cells.</description>
-    <content:encoded><![CDATA[<p>A list containing the names, addresses and personal details of several prison officials was found in the possession of an inmate serving life, MaltaToday reported. Sources said the list was held by George Degiorgio, one of the hitmen convicted over the murder of Daphne Caruana Galizia. Prison sources said the officials concerned were informed and precautionary measures taken, and the security minister alleged misinformation. The find came weeks after mobile phones were discovered in prison cells.</p><p><img src="/img/63_copy_of_article_covers_-_new_(4).png" alt="Prison security" /></p><p><em>Sources: MaltaToday</em></p>]]></content:encoded>
-    <pubDate>Sun, 29 Nov 2026 06:15:00 +0100</pubDate>
-    <guid isPermaLink="false">86a89c3763595ae199e1e1c2c7fe6c45</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-29</source>
-    <media:content url="/img/63_copy_of_article_covers_-_new_(4).png" medium="image" />
-    <enclosure url="/img/63_copy_of_article_covers_-_new_(4).png" length="0" type="image/jpeg" />
+    <title>Maltese couples turning abroad for IVF as public system stalls</title>
+    <link>https://www.maltatoday.com.mt/news/national/146019/the_maltese_couples_pushed_to_have_ivf_treatment_abroad</link>
+    <description>A MaltaToday investigation reports that couples unable to access Malta's free IVF service within reasonable timeframes are travelling to Greece, Spain, Cyprus and the UK, paying thousands for treatment. One couple was advised not to join the Mater Dei waiting list at all and later conceived in Greece, while others cite repeated delays and missing information. Fertility clinics abroad say demand from Maltese patients is high enough that doctors now travel to Malta for consultations.</description>
+    <content:encoded><![CDATA[<p>A MaltaToday investigation reports that couples unable to access Malta&#x27;s free IVF service within reasonable timeframes are travelling to Greece, Spain, Cyprus and the UK, paying thousands for treatment. One couple was advised not to join the Mater Dei waiting list at all and later conceived in Greece, while others cite repeated delays and missing information. Fertility clinics abroad say demand from Maltese patients is high enough that doctors now travel to Malta for consultations.</p><p><img src="/img/lc_ivf_article_.png" alt="Maltese couples seeking IVF treatment abroad" /></p><p><em>Sources: Malta Today</em></p>]]></content:encoded>
+    <pubDate>Mon, 30 Nov 2026 06:00:00 +0100</pubDate>
+    <guid isPermaLink="false">9c601bdb73906d4ef780538023602a64</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-11-30</source>
+    <media:content url="/img/lc_ivf_article_.png" medium="image" />
+    <enclosure url="/img/lc_ivf_article_.png" length="0" type="image/jpeg" />
   </item>
 </channel>
 </rss>
