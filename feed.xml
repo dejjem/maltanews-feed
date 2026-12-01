@@ -9,8 +9,8 @@
   <link>https://maltanews.pages.dev/</link>
   <description>Daily Malta news digest, automated. Curated from local Maltese news sources.</description>
   <language>en-mt</language>
-  <lastBuildDate>Tue, 01 Dec 2026 06:31:20 +0100</lastBuildDate>
-  <pubDate>Tue, 01 Dec 2026 12:00:00 +0100</pubDate>
+  <lastBuildDate>Tue, 01 Dec 2026 13:30:44 +0100</lastBuildDate>
+  <pubDate>Tue, 01 Dec 2026 12:45:00 +0100</pubDate>
   <generator>Hermes Malta News pipeline v3 + RSS</generator>
   <managingEditor>dejjem@gmail.com (Mark Micallef)</managingEditor>
   <atom:link href="https://maltanews.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
@@ -19,6 +19,66 @@
     <title>Malta News Today</title>
     <link>https://maltanews.pages.dev/</link>
   </image>
+  <item>
+    <title>Hotel room blaze in Paceville prompts brief evacuation</title>
+    <link>https://timesofmalta.com/article/hotel-room-blaze-causes-brief-evacuation.1137943</link>
+    <description>Guests at the Ikyk Hotel were briefly evacuated as a precaution after a fire broke out in a sixth-floor room at around 11am on Tuesday. The blaze is believed to have started from an electric kettle and was controlled quickly, with no injuries reported.</description>
+    <content:encoded><![CDATA[<p>Guests at the Ikyk Hotel were briefly evacuated as a precaution after a fire broke out in a sixth-floor room at around 11am on Tuesday. The blaze is believed to have started from an electric kettle and was controlled quickly, with no injuries reported.</p><p><img src="/img/f13a40336646d762cb36b9a277fb951c8d37c4c5-1796125736-84a22b89-1200x630.jpeg" alt="Fire in a hotel room in Paceville" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Tue, 01 Dec 2026 12:45:00 +0100</pubDate>
+    <guid isPermaLink="false">f5f3e8e59797b0e4d0588ec2ca1b7337</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-01</source>
+    <media:content url="/img/f13a40336646d762cb36b9a277fb951c8d37c4c5-1796125736-84a22b89-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/f13a40336646d762cb36b9a277fb951c8d37c4c5-1796125736-84a22b89-1200x630.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Man jailed 18 months over Paceville drug offences</title>
+    <link>https://timesofmalta.com/article/man-jailed-18-months-admitting-drug-charges.1137939</link>
+    <description>Hernan Raul Rodriguez Marin, a 31-year-old Colombian national, was jailed for 18 months and fined €1,500 after admitting to several drug offences, including possession and trafficking. The case followed a March 2026 police observation of a motorcycle repeatedly being ridden and stopped on Wilġa Street, Paceville; the court acquitted him of criminal association and money laundering charges.</description>
+    <content:encoded><![CDATA[<p>Hernan Raul Rodriguez Marin, a 31-year-old Colombian national, was jailed for 18 months and fined €1,500 after admitting to several drug offences, including possession and trafficking. The case followed a March 2026 police observation of a motorcycle repeatedly being ridden and stopped on Wilġa Street, Paceville; the court acquitted him of criminal association and money laundering charges.</p><p><img src="/img/85088b8a3c694e5480cc1c23d2b735d547e2ea77-1796125033-dbd25e94-1200x630.jpg" alt="Malta court" /></p><p><em>Sources: Times of Malta, Malta Today</em></p>]]></content:encoded>
+    <pubDate>Tue, 01 Dec 2026 12:24:00 +0100</pubDate>
+    <guid isPermaLink="false">d77fe4ef574f0da65041fe522041d124</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-01</source>
+    <media:content url="/img/85088b8a3c694e5480cc1c23d2b735d547e2ea77-1796125033-dbd25e94-1200x630.jpg" medium="image" />
+    <enclosure url="/img/85088b8a3c694e5480cc1c23d2b735d547e2ea77-1796125033-dbd25e94-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Msida road connection closed as drivers face delays</title>
+    <link>https://lovinmalta.com/news/local/major-msida-road-connection-closed-as-drivers-face-traffic-and-delays/</link>
+    <description>The link from the Msida Creek area to Valley Road was closed on Sunday 29 November as part of the Msida Creek Project, disrupting motorists heading from Msida towards Birkirkara. Infrastructure Malta advised drivers of light vehicles to follow diversion signage and expect congestion on surrounding routes.</description>
+    <content:encoded><![CDATA[<p>The link from the Msida Creek area to Valley Road was closed on Sunday 29 November as part of the Msida Creek Project, disrupting motorists heading from Msida towards Birkirkara. Infrastructure Malta advised drivers of light vehicles to follow diversion signage and expect congestion on surrounding routes.</p><p><img src="/img/Dylan-Covers-3-65-1024x536.jpg" alt="Roadworks closing the Msida Creek connection to Valley Road" /></p><p><em>Sources: Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Tue, 01 Dec 2026 12:17:00 +0100</pubDate>
+    <guid isPermaLink="false">05262d1966f4ab8ed663494d719d9b3d</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-01</source>
+    <media:content url="/img/Dylan-Covers-3-65-1024x536.jpg" medium="image" />
+    <enclosure url="/img/Dylan-Covers-3-65-1024x536.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Aquaculture output value rose 28.6% to €246.8m</title>
+    <link>https://timesofmalta.com/article/aquaculture-industry-total-output-value-2468m-last-year.1137937</link>
+    <description>The National Statistics Office said Malta's aquaculture and tuna farming industry generated €246.8m in output value last year, up €55.0m or 28.6% on 2024. Gross value added rose 81.6% to €56.4m even as intermediate consumption increased by €29.6m.</description>
+    <content:encoded><![CDATA[<p>The National Statistics Office said Malta&#x27;s aquaculture and tuna farming industry generated €246.8m in output value last year, up €55.0m or 28.6% on 2024. Gross value added rose 81.6% to €56.4m even as intermediate consumption increased by €29.6m.</p><p><img src="/img/32647ad6075353c707d9cafeced0e3f295d8797b-1796123844-6fc931e2-1200x630.jpg" alt="Fish farm in Malta" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Tue, 01 Dec 2026 12:07:00 +0100</pubDate>
+    <guid isPermaLink="false">df55e0a2785a0208bf726e5d009312f8</guid>
+    <category>General</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-01</source>
+    <media:content url="/img/32647ad6075353c707d9cafeced0e3f295d8797b-1796123844-6fc931e2-1200x630.jpg" medium="image" />
+    <enclosure url="/img/32647ad6075353c707d9cafeced0e3f295d8797b-1796123844-6fc931e2-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Transport Malta launches festive "Think Twice" road safety drive</title>
+    <link>https://www.maltatoday.com.mt/news/national/146072/think_twice_transport_malta_warns_commuters_during_the_holiday_seasaon</link>
+    <description>Transport Malta started its annual festive road safety initiative, "Aħsibha Darbtejn", expanding its presence on major roads to combine traffic enforcement with motorist assistance ahead of the holiday season. The authority stressed that enforcement alone cannot remove road hazards without driver compliance.</description>
+    <content:encoded><![CDATA[<p>Transport Malta started its annual festive road safety initiative, &quot;Aħsibha Darbtejn&quot;, expanding its presence on major roads to combine traffic enforcement with motorist assistance ahead of the holiday season. The authority stressed that enforcement alone cannot remove road hazards without driver compliance.</p><p><img src="/img/whatsapp_image_2026-02-02_at_18.16.55.jpeg" alt="Traffic on Maltese roads during the festive season" /></p><p><em>Sources: Malta Today</em></p>]]></content:encoded>
+    <pubDate>Tue, 01 Dec 2026 12:02:00 +0100</pubDate>
+    <guid isPermaLink="false">1a0eca910131c881beeb00fc091d3de3</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-01</source>
+    <media:content url="/img/whatsapp_image_2026-02-02_at_18.16.55.jpeg" medium="image" />
+    <enclosure url="/img/whatsapp_image_2026-02-02_at_18.16.55.jpeg" length="0" type="image/jpeg" />
+  </item>
   <item>
     <title>Caruana defends budget measures on non-EU workers after release of 2018 population report</title>
     <link>https://timesofmalta.com/article/caruana-continues-defend-tcn-measure-convinced-understand.1137922</link>
@@ -174,6 +234,114 @@
     <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-01</source>
     <media:content url="/img/FB-COVER-CHAR-6-4-1024x536.jpg" medium="image" />
     <enclosure url="/img/FB-COVER-CHAR-6-4-1024x536.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Gas cylinder blast in Swatar forces evacuation of 40 residents and wrecks cars</title>
+    <link>https://timesofmalta.com/article/we-helpless-swatar-residents-recall-shower-glass-blast.1137931</link>
+    <description>A powerful explosion at 5:15am on the corner of Triq it-Torri and Triq Girgor Gatt in Swatar tore through a shop and damaged the apartment block above it, police said. Some 40 residents were evacuated after structural damage was reported, with glass and debris carpeting the street and at least five cars wrecked. Police said they had excluded the use of explosives and pointed to a gas cylinder as the likely cause; no serious injuries were confirmed, though residents reported cuts from shattered glass and an emergency support centre opened at Swatar Church.</description>
+    <content:encoded><![CDATA[<p>A powerful explosion at 5:15am on the corner of Triq it-Torri and Triq Girgor Gatt in Swatar tore through a shop and damaged the apartment block above it, police said. Some 40 residents were evacuated after structural damage was reported, with glass and debris carpeting the street and at least five cars wrecked. Police said they had excluded the use of explosives and pointed to a gas cylinder as the likely cause; no serious injuries were confirmed, though residents reported cuts from shattered glass and an emergency support centre opened at Swatar Church.</p><p><img src="/img/bb1719f6c2723f8e18569610e608e2aa695dc026-1796119700-f7ee84b2-1200x630.png" alt="Damage and debris in Swatar after the morning explosion" /></p><p><em>Sources: Times of Malta, Malta Today, Newsbook, Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Tue, 01 Dec 2026 11:58:00 +0100</pubDate>
+    <guid isPermaLink="false">f78ef391659ecbd4ce3a7b9ac439dbc9</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-01</source>
+    <media:content url="/img/bb1719f6c2723f8e18569610e608e2aa695dc026-1796119700-f7ee84b2-1200x630.png" medium="image" />
+    <enclosure url="/img/bb1719f6c2723f8e18569610e608e2aa695dc026-1796119700-f7ee84b2-1200x630.png" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Tourist arrivals up 6.6% in October, NSO reports</title>
+    <link>https://timesofmalta.com/article/tourist-arrivals-66-october.1137936</link>
+    <description>Malta welcomed 444,631 tourists in October, 6.6% more than a year earlier, with nights spent rising 7.8% to 2.8 million and total tourist expenditure up 6.6% to €466.5 million. In the first ten months of 2026 inbound tourists reached 4,044,124, up 15.8% on the same period of 2025.</description>
+    <content:encoded><![CDATA[<p>Malta welcomed 444,631 tourists in October, 6.6% more than a year earlier, with nights spent rising 7.8% to 2.8 million and total tourist expenditure up 6.6% to €466.5 million. In the first ten months of 2026 inbound tourists reached 4,044,124, up 15.8% on the same period of 2025.</p><p><img src="/img/135803da9755359e0c8c61bffae0600a4b0de156-1796122470-98acae16-1200x630.jpg" alt="Tourists in Malta" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Tue, 01 Dec 2026 11:43:00 +0100</pubDate>
+    <guid isPermaLink="false">8871d650307d33fca0441a427f733d1a</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-01</source>
+    <media:content url="/img/135803da9755359e0c8c61bffae0600a4b0de156-1796122470-98acae16-1200x630.jpg" medium="image" />
+    <enclosure url="/img/135803da9755359e0c8c61bffae0600a4b0de156-1796122470-98acae16-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Malta Business Bureau urges EU to ease ETS burden on island economies</title>
+    <link>https://thebusinesspicture.com/2026/12/01/malta-business-bureau-urges-eu-to-ease-ets-burden-on-island-economies/</link>
+    <description>The Malta Business Bureau called for a permanent 50% ETS derogation for cargo and passenger vessels serving islands with no fixed road or rail link to the mainland. Addressing a policy roundtable in Brussels, MBB CEO Mario Xuereb warned that the current framework raises costs for Maltese businesses and households without delivering meaningful environmental benefits.</description>
+    <content:encoded><![CDATA[<p>The Malta Business Bureau called for a permanent 50% ETS derogation for cargo and passenger vessels serving islands with no fixed road or rail link to the mainland. Addressing a policy roundtable in Brussels, MBB CEO Mario Xuereb warned that the current framework raises costs for Maltese businesses and households without delivering meaningful environmental benefits.</p><p><img src="/img/MOupGm74lGZlQXOa.jpg" alt="Malta Business Bureau delegation in Brussels" /></p><p><em>Sources: The Business Picture</em></p>]]></content:encoded>
+    <pubDate>Tue, 01 Dec 2026 11:30:00 +0100</pubDate>
+    <guid isPermaLink="false">d104e4e120798249eb27651117f63fd8</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-01</source>
+    <media:content url="/img/MOupGm74lGZlQXOa.jpg" medium="image" />
+    <enclosure url="/img/MOupGm74lGZlQXOa.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Justin Borg jailed for 40 years for the murder of Chantelle Chetcuti</title>
+    <link>https://timesofmalta.com/article/man-jailed-40-years-admitting-partner-murder.1137929</link>
+    <description>Justin Borg, 39, pleaded guilty in the Criminal Court to fatally stabbing his former partner, 34-year-old mother of two Chantelle Chetcuti, outside St Patrick's Club in Żabbar in February 2020. He registered the guilty plea moments before a jury trial and was sentenced to 40 years in prison plus €20,911.92 in court costs, the maximum available before life imprisonment. Chetcuti's sister said the family felt the term fails to reflect the harm done to them and to her children.</description>
+    <content:encoded><![CDATA[<p>Justin Borg, 39, pleaded guilty in the Criminal Court to fatally stabbing his former partner, 34-year-old mother of two Chantelle Chetcuti, outside St Patrick&#x27;s Club in Żabbar in February 2020. He registered the guilty plea moments before a jury trial and was sentenced to 40 years in prison plus €20,911.92 in court costs, the maximum available before life imprisonment. Chetcuti&#x27;s sister said the family felt the term fails to reflect the harm done to them and to her children.</p><p><img src="/img/9153a4c48719208e8f8c1eb9720886119e4abfe2-1796117386-b3e5b6d7-1200x630.jpg" alt="Justin Borg jailed for 40 years for the murder of Chantelle Chetcuti" /></p><p><em>Sources: Times of Malta, Malta Today, Newsbook, Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Tue, 01 Dec 2026 10:22:00 +0100</pubDate>
+    <guid isPermaLink="false">3dc7b19c5d153f0a861a830f4623e418</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-01</source>
+    <media:content url="/img/9153a4c48719208e8f8c1eb9720886119e4abfe2-1796117386-b3e5b6d7-1200x630.jpg" medium="image" />
+    <enclosure url="/img/9153a4c48719208e8f8c1eb9720886119e4abfe2-1796117386-b3e5b6d7-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Grimaldi boss: EU emissions levy has stopped the group growing in Europe</title>
+    <link>https://thebusinesspicture.com/2026/12/01/no-european-growth-since-eu-environmental-levy-says-shipping-boss/</link>
+    <description>Grimaldi Group managing director Emanuele Grimaldi said the group is "not growing at all within Europe" since the introduction of the EU Emissions Trading System, with a probable small reduction in activity on Baltic and other "motorways of the sea" routes. The shipping group has strong links to Malta and is expanding elsewhere.</description>
+    <content:encoded><![CDATA[<p>Grimaldi Group managing director Emanuele Grimaldi said the group is &quot;not growing at all within Europe&quot; since the introduction of the EU Emissions Trading System, with a probable small reduction in activity on Baltic and other &quot;motorways of the sea&quot; routes. The shipping group has strong links to Malta and is expanding elsewhere.</p><p><img src="/img/RyvdEPvpwTgsP108.jpg" alt="Grimaldi Group managing director Emanuele Grimaldi" /></p><p><em>Sources: The Business Picture</em></p>]]></content:encoded>
+    <pubDate>Tue, 01 Dec 2026 10:08:00 +0100</pubDate>
+    <guid isPermaLink="false">f14c71b9b38118d6b9672366871ea1b4</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-01</source>
+    <media:content url="/img/RyvdEPvpwTgsP108.jpg" medium="image" />
+    <enclosure url="/img/RyvdEPvpwTgsP108.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Cleansing and Maintenance Division to be split into 16 zones</title>
+    <link>https://www.maltatoday.com.mt/news/national/146070/cleansing_and_maintenance_division_to_be_restructured_</link>
+    <description>Public Works Minister Alison Zerafa Civelli announced the restructuring of the Cleansing and Maintenance Division into four sections and 16 operational zones. Each locality will fall under a clearly defined area of responsibility covering street cleaning, public spaces, beaches and coastal areas, in a bid to improve efficiency.</description>
+    <content:encoded><![CDATA[<p>Public Works Minister Alison Zerafa Civelli announced the restructuring of the Cleansing and Maintenance Division into four sections and 16 operational zones. Each locality will fall under a clearly defined area of responsibility covering street cleaning, public spaces, beaches and coastal areas, in a bid to improve efficiency.</p><p><img src="/img/38_copy_of_article_covers_-_new_(7).png" alt="Cleansing and maintenance services in Malta" /></p><p><em>Sources: Malta Today</em></p>]]></content:encoded>
+    <pubDate>Tue, 01 Dec 2026 10:08:00 +0100</pubDate>
+    <guid isPermaLink="false">7c07b7f964493bdc99d900a75032b16f</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-01</source>
+    <media:content url="/img/38_copy_of_article_covers_-_new_(7).png" medium="image" />
+    <enclosure url="/img/38_copy_of_article_covers_-_new_(7).png" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Council of Europe urges Malta to strengthen human rights guarantees</title>
+    <link>https://timesofmalta.com/article/malta-urged-strengthen-human-right-guarantees.1137925</link>
+    <description>Commissioner for Human Rights Michael O'Flaherty, following a four-day visit, called on Maltese authorities to strengthen human rights guarantees and press ahead with reforms. He welcomed government commitments but urged action on designating a National Human Rights Institution, enhancing media freedom and protecting asylum seekers and migrants, and expressed concern about rising intolerance and the integration of foreign residents.</description>
+    <content:encoded><![CDATA[<p>Commissioner for Human Rights Michael O&#x27;Flaherty, following a four-day visit, called on Maltese authorities to strengthen human rights guarantees and press ahead with reforms. He welcomed government commitments but urged action on designating a National Human Rights Institution, enhancing media freedom and protecting asylum seekers and migrants, and expressed concern about rising intolerance and the integration of foreign residents.</p><p><img src="/img/c314c266d95256b3882297bf119b4fb9a3dbfd65-1796110027-7bd489a4-1200x630.jpg" alt="Council of Europe Commissioner for Human Rights Michael O&#x27;Flaherty" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Tue, 01 Dec 2026 08:17:00 +0100</pubDate>
+    <guid isPermaLink="false">409c64559b9ab59182307b73af8dda10</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-01</source>
+    <media:content url="/img/c314c266d95256b3882297bf119b4fb9a3dbfd65-1796110027-7bd489a4-1200x630.jpg" medium="image" />
+    <enclosure url="/img/c314c266d95256b3882297bf119b4fb9a3dbfd65-1796110027-7bd489a4-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Two more generators installed at db Group's Pembroke site despite enforcement action</title>
+    <link>https://timesofmalta.com/article/residents-fume-generators-added-db-pembroke-site.1137823</link>
+    <description>Two additional generators have been placed beside residents' homes at db Group's City Centre development in Pembroke, on top of 12 units already facing apartments in Triq Pietru D'Armenia. Residents have renewed complaints about noise and exhaust fumes while the Planning Authority has formal enforcement action against the developer open since September.</description>
+    <content:encoded><![CDATA[<p>Two additional generators have been placed beside residents&#x27; homes at db Group&#x27;s City Centre development in Pembroke, on top of 12 units already facing apartments in Triq Pietru D&#x27;Armenia. Residents have renewed complaints about noise and exhaust fumes while the Planning Authority has formal enforcement action against the developer open since September.</p><p><img src="/img/ec7f121895118a0ef8417b1142d240aa1be95d24-1795864906-3b8fdeb5-1200x630.jpg" alt="Generator units beside homes at the db Group City Centre site in Pembroke" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Tue, 01 Dec 2026 07:00:00 +0100</pubDate>
+    <guid isPermaLink="false">0d1a6cce43701a42e137d30066cfea03</guid>
+    <category>General</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-01</source>
+    <media:content url="/img/ec7f121895118a0ef8417b1142d240aa1be95d24-1795864906-3b8fdeb5-1200x630.jpg" medium="image" />
+    <enclosure url="/img/ec7f121895118a0ef8417b1142d240aa1be95d24-1795864906-3b8fdeb5-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>30,900 registered organ donors in Malta, with more women than men</title>
+    <link>https://newsbook.com.mt/30900-donatur-tal-organi-fmalta-aktar-nisa-milli-rgiel/</link>
+    <description>Health Minister Ian Borg told Parliament that 30,900 people were registered as organ donors at the end of October 2026, of whom 19,025 were women and 11,873 men. The figures were published in reply to a question by Labour MP Romilda Zarb, with 7,035 donors aged 61 and over.</description>
+    <content:encoded><![CDATA[<p>Health Minister Ian Borg told Parliament that 30,900 people were registered as organ donors at the end of October 2026, of whom 19,025 were women and 11,873 men. The figures were published in reply to a question by Labour MP Romilda Zarb, with 7,035 donors aged 61 and over.</p><p><img src="/img/Hands-Holding-a-Heart-for-Donation.jpg" alt="Hands holding a heart representing organ donation" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
+    <pubDate>Tue, 01 Dec 2026 06:30:00 +0100</pubDate>
+    <guid isPermaLink="false">d164c13745e6c26607b6d177df42cc85</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-01</source>
+    <media:content url="/img/Hands-Holding-a-Heart-for-Donation.jpg" medium="image" />
+    <enclosure url="/img/Hands-Holding-a-Heart-for-Donation.jpg" length="0" type="image/jpeg" />
   </item>
 </channel>
 </rss>
