@@ -9,8 +9,8 @@
   <link>https://maltanews.pages.dev/</link>
   <description>Daily Malta news digest, automated. Curated from local Maltese news sources.</description>
   <language>en-mt</language>
-  <lastBuildDate>Wed, 02 Dec 2026 06:30:24 +0100</lastBuildDate>
-  <pubDate>Wed, 02 Dec 2026 12:00:00 +0100</pubDate>
+  <lastBuildDate>Wed, 02 Dec 2026 13:30:48 +0100</lastBuildDate>
+  <pubDate>Wed, 02 Dec 2026 12:50:00 +0100</pubDate>
   <generator>Hermes Malta News pipeline v3 + RSS</generator>
   <managingEditor>dejjem@gmail.com (Mark Micallef)</managingEditor>
   <atom:link href="https://maltanews.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
@@ -19,6 +19,54 @@
     <title>Malta News Today</title>
     <link>https://maltanews.pages.dev/</link>
   </image>
+  <item>
+    <title>Maltese flower carpet tradition enters UNESCO intangible heritage list</title>
+    <link>https://newsbook.com.mt/l-infjorata-u-t-twapet-tal-fjuri-maltin-fil-lista-tal-wirt-kulturali-tal-unesco/</link>
+    <description>The tradition of flower carpets and festive compositions with natural materials was inscribed on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity, in a joint nomination with Belgium, Italy, Mexico and Spain. The decision was taken at the 21st session of the Intergovernmental Committee in Xiamen, China, recognising the Maltese practice of l-Inġjorata and salt-and-rose arrangements linked to Corpus Christi and village feasts.</description>
+    <content:encoded><![CDATA[<p>The tradition of flower carpets and festive compositions with natural materials was inscribed on UNESCO&#x27;s Representative List of the Intangible Cultural Heritage of Humanity, in a joint nomination with Belgium, Italy, Mexico and Spain. The decision was taken at the 21st session of the Intergovernmental Committee in Xiamen, China, recognising the Maltese practice of l-Inġjorata and salt-and-rose arrangements linked to Corpus Christi and village feasts.</p><p><img src="/img/Image1.jpeg" alt="Maltese flower carpet tradition" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
+    <pubDate>Wed, 02 Dec 2026 12:50:00 +0100</pubDate>
+    <guid isPermaLink="false">7ff303df7b42b071a86a20fa584dc795</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-02</source>
+    <media:content url="/img/Image1.jpeg" medium="image" />
+    <enclosure url="/img/Image1.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Momentum urges finance minister not to renege on eco-tax pledge to local councils</title>
+    <link>https://timesofmalta.com/article/ecotax-revenue-managed-local-councils-momentum-insists.1137987</link>
+    <description>Momentum spokesperson Kyle Pullicino said eco-tax revenue should be administered by local councils, noting a previous government pledge that a third of the tourist eco-contribution would go directly to them. He said Finance Minister Clyde Caruana's statement in parliament that the revenue will be managed by a central government entity runs the opposite way to the purpose of eco-taxes, which is to compensate localities bearing the effects of intense tourism.</description>
+    <content:encoded><![CDATA[<p>Momentum spokesperson Kyle Pullicino said eco-tax revenue should be administered by local councils, noting a previous government pledge that a third of the tourist eco-contribution would go directly to them. He said Finance Minister Clyde Caruana&#x27;s statement in parliament that the revenue will be managed by a central government entity runs the opposite way to the purpose of eco-taxes, which is to compensate localities bearing the effects of intense tourism.</p><p><img src="/img/21c897024f8dfecaffa1e6a7c178fd51ba166ec1-1796212588-30373060-1200x630.jpg" alt="Eco-tax revenue discussion" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Wed, 02 Dec 2026 12:47:00 +0100</pubDate>
+    <guid isPermaLink="false">73e69d78ce045d08691cda86bbb0096e</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-02</source>
+    <media:content url="/img/21c897024f8dfecaffa1e6a7c178fd51ba166ec1-1796212588-30373060-1200x630.jpg" medium="image" />
+    <enclosure url="/img/21c897024f8dfecaffa1e6a7c178fd51ba166ec1-1796212588-30373060-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Union bodies slam health authorities over MAM vice-president's treatment</title>
+    <link>https://timesofmalta.com/article/health-authorities-slammed-mam-vicepresident-treatment.1137983</link>
+    <description>The Malta Federation of Professional Associations and the CMTU backed the MAM doctors' union, which says its vice-president resigned after what it describes as intimidation by management of the primary healthcare service. The dispute centres on plans to install point-of-care testing equipment in health centres, which the health service says speeds up diagnosis and the union fears could delay treatment of serious cases.</description>
+    <content:encoded><![CDATA[<p>The Malta Federation of Professional Associations and the CMTU backed the MAM doctors&#x27; union, which says its vice-president resigned after what it describes as intimidation by management of the primary healthcare service. The dispute centres on plans to install point-of-care testing equipment in health centres, which the health service says speeds up diagnosis and the union fears could delay treatment of serious cases.</p><p><img src="/img/7a108973ddc20921a85a8bfa8110dc0be5910cbe-1796211758-cb4b88aa-1200x630.jpg" alt="Doctors&#x27; union dispute over point-of-care testing" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Wed, 02 Dec 2026 12:26:00 +0100</pubDate>
+    <guid isPermaLink="false">7e37a8c48b8f4d4cebaed2b107dbe48a</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-02</source>
+    <media:content url="/img/7a108973ddc20921a85a8bfa8110dc0be5910cbe-1796211758-cb4b88aa-1200x630.jpg" medium="image" />
+    <enclosure url="/img/7a108973ddc20921a85a8bfa8110dc0be5910cbe-1796211758-cb4b88aa-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Animal rights NGO asks all 68 councils to drop live animals from nativity scenes</title>
+    <link>https://www.maltatoday.com.mt/news/national/146102/animal_rights_ngo_calls_for_christmas_nativity_scenes_without_live_animals</link>
+    <description>A Maltese animal rights NGO has written to all 68 local councils in Malta and Gozo asking them to exclude live animals from this year's Christmas nativity scenes, saying it has already received positive replies from Swieqi and St Paul's Bay. It is urging residents to contact their councils to support the proposal, and has pushed back against criticism of the campaign.</description>
+    <content:encoded><![CDATA[<p>A Maltese animal rights NGO has written to all 68 local councils in Malta and Gozo asking them to exclude live animals from this year&#x27;s Christmas nativity scenes, saying it has already received positive replies from Swieqi and St Paul&#x27;s Bay. It is urging residents to contact their councils to support the proposal, and has pushed back against criticism of the campaign.</p><p><img src="/img/2_nativity.jpg" alt="Christmas nativity scene" /></p><p><em>Sources: MaltaToday</em></p>]]></content:encoded>
+    <pubDate>Wed, 02 Dec 2026 12:21:00 +0100</pubDate>
+    <guid isPermaLink="false">50850eca30e77fe1a158cd3e17725f25</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-02</source>
+    <media:content url="/img/2_nativity.jpg" medium="image" />
+    <enclosure url="/img/2_nativity.jpg" length="0" type="image/jpeg" />
+  </item>
   <item>
     <title>Swatar apartment block left in 'dangerous state' after blast, works suspended overnight</title>
     <link>https://timesofmalta.com/article/swatar-blast-building-dangerous-state-glenn-bedingfield-says.1137963</link>
@@ -150,6 +198,126 @@
     <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-02</source>
     <media:content url="/img/qorti-ghawdex-court-gozo-2.jpg" medium="image" />
     <enclosure url="/img/qorti-ghawdex-court-gozo-2.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Women's Lobby urges legal standing for victims in plea deals after 40-year Chetcuti sentence</title>
+    <link>https://timesofmalta.com/article/action-needed-controversial-deal-chantelle-chetcuti-murder-case-lobby.1137982</link>
+    <description>The Malta Women's Lobby said the 40-year sentence for Justin Borg, who admitted stabbing Chantelle Chetcuti in February 2020, showed the justice system failing the family at every stage. It wants victims and relatives given standing in plea bargaining, a formal system of victim impact statements, stricter bail where a confession is made, and powers for courts to restrict remission and parole in femicide cases — noting the sentence could mean as little as 23 years.</description>
+    <content:encoded><![CDATA[<p>The Malta Women&#x27;s Lobby said the 40-year sentence for Justin Borg, who admitted stabbing Chantelle Chetcuti in February 2020, showed the justice system failing the family at every stage. It wants victims and relatives given standing in plea bargaining, a formal system of victim impact statements, stricter bail where a confession is made, and powers for courts to restrict remission and parole in femicide cases — noting the sentence could mean as little as 23 years.</p><p><img src="/img/c41a187ec8f8d2851fb1aa37ba0bce17eb00b177-1796210376-49891061-1200x630.jpg" alt="Malta Women&#x27;s Lobby statement on the Chetcuti case" /></p><p><em>Sources: Times of Malta, MaltaToday, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Wed, 02 Dec 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">e9eb7794a0678c6dc5c2b12e60b2ab12</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-02</source>
+    <media:content url="/img/c41a187ec8f8d2851fb1aa37ba0bce17eb00b177-1796210376-49891061-1200x630.jpg" medium="image" />
+    <enclosure url="/img/c41a187ec8f8d2851fb1aa37ba0bce17eb00b177-1796210376-49891061-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Former policeman gets suspended sentence for threatening PN MP Mark Anthony Sammut</title>
+    <link>https://timesofmalta.com/article/former-policeman-gets-suspended-sentence-fine-threatening-mp.1137977</link>
+    <description>Retired police officer Patrick Attard, 59, pleaded guilty to using electronic communications equipment to issue threats with intent to incite hatred after a Facebook comment urging MP Sammut to kill himself. Magistrate Nadine Sant Lia handed down six months' imprisonment suspended for one year, a €500 fine and a three-year restraining order.</description>
+    <content:encoded><![CDATA[<p>Retired police officer Patrick Attard, 59, pleaded guilty to using electronic communications equipment to issue threats with intent to incite hatred after a Facebook comment urging MP Sammut to kill himself. Magistrate Nadine Sant Lia handed down six months&#x27; imprisonment suspended for one year, a €500 fine and a three-year restraining order.</p><p><img src="/img/416c903b1431d425bbb5beb1b165dd13b952b05e-1796201703-977cb373-1200x630.jpg" alt="Court ruling on threats made online" /></p><p><em>Sources: Times of Malta, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Wed, 02 Dec 2026 09:49:00 +0100</pubDate>
+    <guid isPermaLink="false">af63d90f02aebb7dc3adff19a6630786</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-02</source>
+    <media:content url="/img/416c903b1431d425bbb5beb1b165dd13b952b05e-1796201703-977cb373-1200x630.jpg" medium="image" />
+    <enclosure url="/img/416c903b1431d425bbb5beb1b165dd13b952b05e-1796201703-977cb373-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Housing Authority appoints first risk manager after review of 1,500 blocks</title>
+    <link>https://www.maltatoday.com.mt/news/national/146098/housing_authority_appoints_first_risk_manager_following_assessment_of_1500_residential_blocks</link>
+    <description>The Housing Authority commissioned a hazardous structure risk assessment covering roughly 1,500 residential blocks and individual properties after appointing its first risk manager and setting up a dedicated risk committee, with advisory firm NOUV overseeing the work. The review mapped weaknesses in existing procedures and produced a risk register grading dangers across eight categories, with phased recommendations whose implementation has already begun.</description>
+    <content:encoded><![CDATA[<p>The Housing Authority commissioned a hazardous structure risk assessment covering roughly 1,500 residential blocks and individual properties after appointing its first risk manager and setting up a dedicated risk committee, with advisory firm NOUV overseeing the work. The review mapped weaknesses in existing procedures and produced a risk register grading dangers across eight categories, with phased recommendations whose implementation has already begun.</p><p><img src="/img/2_an-evolving-authority2.jpg" alt="Housing Authority building" /></p><p><em>Sources: MaltaToday, The Business Picture</em></p>]]></content:encoded>
+    <pubDate>Wed, 02 Dec 2026 09:49:00 +0100</pubDate>
+    <guid isPermaLink="false">fc0bb0749c6c50d642e836d3528c0d07</guid>
+    <category>General</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-02</source>
+    <media:content url="/img/2_an-evolving-authority2.jpg" medium="image" />
+    <enclosure url="/img/2_an-evolving-authority2.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Swatar blast: residents return briefly to collect belongings as block remains propped up</title>
+    <link>https://timesofmalta.com/article/residents-allowed-pick-belongings-devastated-swatar-apartment-block.1137975</link>
+    <description>About 40 residents of the Swatar apartment block hit by Tuesday's 5.13am explosion spent the night in neighbours' homes, a church shelter and an elderly home after being ordered out. On Wednesday morning residents were escorted in by Civil Protection Department officers to collect belongings, while officials cleared debris from the underlying shop to reach gas cylinders. The building, described by Security Minister Glenn Bedingfield as structurally dangerous, has been propped up pending an architects' assessment, and a magisterial inquiry led by magistrate Joe Mifsud continues.</description>
+    <content:encoded><![CDATA[<p>About 40 residents of the Swatar apartment block hit by Tuesday&#x27;s 5.13am explosion spent the night in neighbours&#x27; homes, a church shelter and an elderly home after being ordered out. On Wednesday morning residents were escorted in by Civil Protection Department officers to collect belongings, while officials cleared debris from the underlying shop to reach gas cylinders. The building, described by Security Minister Glenn Bedingfield as structurally dangerous, has been propped up pending an architects&#x27; assessment, and a magisterial inquiry led by magistrate Joe Mifsud continues.</p><p><img src="/img/6329e27327aa0f14929d021a438bc7aacc04f92f-1796201144-52a974b7-1200x630.jpeg" alt="Damaged apartment block in Swatar after the explosion" /></p><p><em>Sources: Times of Malta, Times of Malta, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Wed, 02 Dec 2026 09:27:00 +0100</pubDate>
+    <guid isPermaLink="false">362d81bf4bedd394dc43daf6b8f61b61</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-02</source>
+    <media:content url="/img/6329e27327aa0f14929d021a438bc7aacc04f92f-1796201144-52a974b7-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/6329e27327aa0f14929d021a438bc7aacc04f92f-1796201144-52a974b7-1200x630.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>64-year-old man grievously injured after car overturns in Nadur, Gozo</title>
+    <link>https://lovinmalta.com/news/local/watch-64-year-old-man-grievously-injured-after-car-overturns-in-gozo/</link>
+    <description>A 64-year-old Nadur resident suffered grievous injuries when the Hyundai Tucson he was driving overturned at around 8pm on Tuesday in Triq ir-Rabat, known as Tax-Xħajma. Civil Protection Department officers and a medical team assisted the man, who was taken to Gozo General Hospital. Police are still investigating the circumstances of the crash.</description>
+    <content:encoded><![CDATA[<p>A 64-year-old Nadur resident suffered grievous injuries when the Hyundai Tucson he was driving overturned at around 8pm on Tuesday in Triq ir-Rabat, known as Tax-Xħajma. Civil Protection Department officers and a medical team assisted the man, who was taken to Gozo General Hospital. Police are still investigating the circumstances of the crash.</p><p><img src="/img/Dylan-Covers-3-71-1024x536.jpg" alt="Scene of car accident in Nadur, Gozo" /></p><p><em>Sources: Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Wed, 02 Dec 2026 09:14:00 +0100</pubDate>
+    <guid isPermaLink="false">02a2aa59652e64fb1edd06f820e6b4cd</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-02</source>
+    <media:content url="/img/Dylan-Covers-3-71-1024x536.jpg" medium="image" />
+    <enclosure url="/img/Dylan-Covers-3-71-1024x536.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Poacher apprehended after shooting Golden Plovers at night near Zebbuġ</title>
+    <link>https://timesofmalta.com/article/poacher-caught-redhanded-shooting-golden-plovers-night.1137973</link>
+    <description>Malta Ranger Unit volunteers spotted a man allegedly shooting Golden Plovers outside permitted hunting hours near Zebbuġ and alerted the police, whose Environment Protection Unit apprehended him after a short chase and seized his shotgun and the birds. The rangers said plover migration is increasing and poaching is peaking, and urged the public to report electronic callers or shooting more than two hours after sunset.</description>
+    <content:encoded><![CDATA[<p>Malta Ranger Unit volunteers spotted a man allegedly shooting Golden Plovers outside permitted hunting hours near Zebbuġ and alerted the police, whose Environment Protection Unit apprehended him after a short chase and seized his shotgun and the birds. The rangers said plover migration is increasing and poaching is peaking, and urged the public to report electronic callers or shooting more than two hours after sunset.</p><p><img src="/img/5eb1e5900dcbe3370d616880db5daa9e9f9e5ab7-1796199667-588b9b48-1200x630.jpeg" alt="Police arrest on poaching" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Wed, 02 Dec 2026 09:09:00 +0100</pubDate>
+    <guid isPermaLink="false">b28ef6b9466748c927fb431f277aad45</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-02</source>
+    <media:content url="/img/5eb1e5900dcbe3370d616880db5daa9e9f9e5ab7-1796199667-588b9b48-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/5eb1e5900dcbe3370d616880db5daa9e9f9e5ab7-1796199667-588b9b48-1200x630.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Domain Academy taken over by entrepreneur Robert Darmanin</title>
+    <link>https://timesofmalta.com/article/domain-academy-expand-educational-opportunities-new-ownership-a2.1137972</link>
+    <description>The Mosta-based private education group Domain Academy and English Domain have been acquired by Robert Darmanin, a former finance executive and chief operating officer of the group. Darmanin said his priorities are expanding accredited qualifications, investing in campus facilities and digital learning infrastructure, integrating AI, and strengthening links with employers and international academic partners.</description>
+    <content:encoded><![CDATA[<p>The Mosta-based private education group Domain Academy and English Domain have been acquired by Robert Darmanin, a former finance executive and chief operating officer of the group. Darmanin said his priorities are expanding accredited qualifications, investing in campus facilities and digital learning infrastructure, integrating AI, and strengthening links with employers and international academic partners.</p><p><img src="/img/1da74c143fde9561f19f5cef27449077d93d06ea-1796197478-c654ec45-1200x630.jpg" alt="Domain Academy campus" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Wed, 02 Dec 2026 08:43:00 +0100</pubDate>
+    <guid isPermaLink="false">99de80e91efeb2a43d2a9d18fdf586de</guid>
+    <category>Health &amp; Education</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-02</source>
+    <media:content url="/img/1da74c143fde9561f19f5cef27449077d93d06ea-1796197478-c654ec45-1200x630.jpg" medium="image" />
+    <enclosure url="/img/1da74c143fde9561f19f5cef27449077d93d06ea-1796197478-c654ec45-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>'On Positive Lips' digital platform and exhibition launched for World AIDS Day</title>
+    <link>https://timesofmalta.com/article/interactive-website-exhibition-launched-world-aids-day.1137970</link>
+    <description>NGO Checkpoint Malta and artist Emma Grima launched an interactive digital storytelling platform and a companion exhibition at the Malta Postal Museum Arts Hub in Valletta. The exhibition runs from Wednesday 2 December to Saturday 5 December, opening daily from 10am to 4pm and on Saturday from 10am to 2pm, marking World AIDS Day.</description>
+    <content:encoded><![CDATA[<p>NGO Checkpoint Malta and artist Emma Grima launched an interactive digital storytelling platform and a companion exhibition at the Malta Postal Museum Arts Hub in Valletta. The exhibition runs from Wednesday 2 December to Saturday 5 December, opening daily from 10am to 4pm and on Saturday from 10am to 2pm, marking World AIDS Day.</p><p><img src="/img/01c45a120128e6c692291378a0b477422f6a0326-1796194734-ff16df05-1200x630.jpeg" alt="World AIDS Day exhibition at the Malta Postal Museum" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Wed, 02 Dec 2026 07:48:00 +0100</pubDate>
+    <guid isPermaLink="false">239e146611593058b5b063cb6790169a</guid>
+    <category>General</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-02</source>
+    <media:content url="/img/01c45a120128e6c692291378a0b477422f6a0326-1796194734-ff16df05-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/01c45a120128e6c692291378a0b477422f6a0326-1796194734-ff16df05-1200x630.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>116-vehicle cab firm appeals Transport Malta licence suspension</title>
+    <link>https://timesofmalta.com/article/cab-fleet-says-tm-suspended-halfway-deadline.1137966</link>
+    <description>My Planet Cab Ride Limited has appealed to the Administrative Review Tribunal after Transport Malta suspended the licence of its three Ħamrun garages, registered for 40 of its 116 Y-plate cabs, saying it breached rules on parking and planning permits. The company says the suspension came before the 28-day remedy deadline it had been given, and has filed an urgent request for its fleet to return to the road pending the appeal.</description>
+    <content:encoded><![CDATA[<p>My Planet Cab Ride Limited has appealed to the Administrative Review Tribunal after Transport Malta suspended the licence of its three Ħamrun garages, registered for 40 of its 116 Y-plate cabs, saying it breached rules on parking and planning permits. The company says the suspension came before the 28-day remedy deadline it had been given, and has filed an urgent request for its fleet to return to the road pending the appeal.</p><p><img src="/img/86446aec74be94af31a5c371c9adcf84d6c62a62-1796148362-fea12b20-1200x630.jpg" alt="Cab company garages" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Wed, 02 Dec 2026 06:22:00 +0100</pubDate>
+    <guid isPermaLink="false">a921677d7ad920a2c843886f050406ec</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-02</source>
+    <media:content url="/img/86446aec74be94af31a5c371c9adcf84d6c62a62-1796148362-fea12b20-1200x630.jpg" medium="image" />
+    <enclosure url="/img/86446aec74be94af31a5c371c9adcf84d6c62a62-1796148362-fea12b20-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Government approves bill with wider protection for journalists and new threat-assessment body</title>
+    <link>https://timesofmalta.com/article/security-service-among-organisations-assess-threats-life-new-bill.1137957</link>
+    <description>The cabinet approved a bill drafted by Justice Minister Clifton Grima with four reform pillars, including stronger protection for journalists, the formalisation of a security body involving the Malta Security Service to assess threats against individuals, aggravated assault on journalists on duty and new provisions against SLAPP claims. At a press conference in Castille, Prime Minister Robert Abela said the government was giving journalists protection "without precedent". The bill also reforms the Ethics and Public Service Codes Commission, asset recovery and confiscation, and whistleblower protection.</description>
+    <content:encoded><![CDATA[<p>The cabinet approved a bill drafted by Justice Minister Clifton Grima with four reform pillars, including stronger protection for journalists, the formalisation of a security body involving the Malta Security Service to assess threats against individuals, aggravated assault on journalists on duty and new provisions against SLAPP claims. At a press conference in Castille, Prime Minister Robert Abela said the government was giving journalists protection &quot;without precedent&quot;. The bill also reforms the Ethics and Public Service Codes Commission, asset recovery and confiscation, and whistleblower protection.</p><p><img src="/img/86d441b4ffdb860ba15e2726ea19c00c5648c039-1796139751-f3c1ae6f-1200x630.jpg" alt="Justice Minister Clifton Grima" /></p><p><em>Sources: Times of Malta, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Wed, 02 Dec 2026 06:16:00 +0100</pubDate>
+    <guid isPermaLink="false">32e2698074f09b22afa57783619fb2b9</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-02</source>
+    <media:content url="/img/86d441b4ffdb860ba15e2726ea19c00c5648c039-1796139751-f3c1ae6f-1200x630.jpg" medium="image" />
+    <enclosure url="/img/86d441b4ffdb860ba15e2726ea19c00c5648c039-1796139751-f3c1ae6f-1200x630.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
     <title>Review of 2018 population report: Malta's growth outran its infrastructure</title>
