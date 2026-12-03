@@ -9,8 +9,8 @@
   <link>https://maltanews.pages.dev/</link>
   <description>Daily Malta news digest, automated. Curated from local Maltese news sources.</description>
   <language>en-mt</language>
-  <lastBuildDate>Thu, 03 Dec 2026 06:30:42 +0100</lastBuildDate>
-  <pubDate>Thu, 03 Dec 2026 12:00:00 +0100</pubDate>
+  <lastBuildDate>Thu, 03 Dec 2026 13:31:13 +0100</lastBuildDate>
+  <pubDate>Thu, 03 Dec 2026 12:51:00 +0100</pubDate>
   <generator>Hermes Malta News pipeline v3 + RSS</generator>
   <managingEditor>dejjem@gmail.com (Mark Micallef)</managingEditor>
   <atom:link href="https://maltanews.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
@@ -19,6 +19,66 @@
     <title>Malta News Today</title>
     <link>https://maltanews.pages.dev/</link>
   </image>
+  <item>
+    <title>Dog rescued from Siġġiewi fireworks factory after explosion</title>
+    <link>https://www.maltatoday.com.mt/news/court_and_police/146128/watch__dog_rescued_from_siiewi_fireworks_factory_following_major_explosion</link>
+    <description>Brownie, a dog that used to stay at the St Nicholas fireworks factory, was rescued by the Armed Forces of Malta's Explosive Ordnance Disposal team following Wednesday evening's explosion. The rescue came as emergency services continued operations at the site, which remains too dangerous to enter. Separately, the Second Chance Horse Rescue confirmed all its horses were safe and sound after the nearby blast.</description>
+    <content:encoded><![CDATA[<p>Brownie, a dog that used to stay at the St Nicholas fireworks factory, was rescued by the Armed Forces of Malta&#x27;s Explosive Ordnance Disposal team following Wednesday evening&#x27;s explosion. The rescue came as emergency services continued operations at the site, which remains too dangerous to enter. Separately, the Second Chance Horse Rescue confirmed all its horses were safe and sound after the nearby blast.</p><p><img src="/img/935653819_1692739665631867_255338129813254481_n.jpeg" alt="Dog rescued from the fireworks factory" /></p><p><em>Sources: Malta Today, Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Thu, 03 Dec 2026 12:51:00 +0100</pubDate>
+    <guid isPermaLink="false">dd2cf423fc0590e0fcd6d76121ae2c5d</guid>
+    <category>General</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-03</source>
+    <media:content url="/img/935653819_1692739665631867_255338129813254481_n.jpeg" medium="image" />
+    <enclosure url="/img/935653819_1692739665631867_255338129813254481_n.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Malta records largest EU drop in share of tertiary STEM students</title>
+    <link>https://lovinmalta.com/news/local/malta-records-largest-drop-in-share-of-stem-students-across-eu/</link>
+    <description>Eurostat figures show Malta registered the largest fall in the proportion of tertiary students enrolled in science, technology, engineering and mathematics across the EU between 2015 and 2024, at 8.2 percentage points. Poland recorded the second-largest decrease at 6.4 points and Cyprus followed at 3.6, while Ireland saw the biggest increase. The EU average was broadly stable, and Malta's figures do not necessarily mean fewer students in total.</description>
+    <content:encoded><![CDATA[<p>Eurostat figures show Malta registered the largest fall in the proportion of tertiary students enrolled in science, technology, engineering and mathematics across the EU between 2015 and 2024, at 8.2 percentage points. Poland recorded the second-largest decrease at 6.4 points and Cyprus followed at 3.6, while Ireland saw the biggest increase. The EU average was broadly stable, and Malta&#x27;s figures do not necessarily mean fewer students in total.</p><p><img src="/img/GABE-FB-COVER-17-1024x536.jpg" alt="Eurostat STEM education data" /></p><p><em>Sources: Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Thu, 03 Dec 2026 12:35:00 +0100</pubDate>
+    <guid isPermaLink="false">bec1e5cd70b49bed3358e8fc67f97a5d</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-03</source>
+    <media:content url="/img/GABE-FB-COVER-17-1024x536.jpg" medium="image" />
+    <enclosure url="/img/GABE-FB-COVER-17-1024x536.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Two extra floors approved at Tarġa Square, Naxxar despite heritage objections</title>
+    <link>https://www.maltatoday.com.mt/environment/planning/146127/planning_authority_approves_two_additional_floors_at_tara_square_naxxar_despite_heritage_objections</link>
+    <description>The Planning Authority approved two additional full floors on Block B of the Tarġa Square development at the former Naxxar car park, raising the apartment count from 136 to 152 and the building height to 31.7 metres. The Superintendence of Cultural Heritage had objected over the height and impact on views and vistas, while Naxxar mayor Christopher Deguara and NGO representative Romano Cassar voted against.</description>
+    <content:encoded><![CDATA[<p>The Planning Authority approved two additional full floors on Block B of the Tarġa Square development at the former Naxxar car park, raising the apartment count from 136 to 152 and the building height to 31.7 metres. The Superintendence of Cultural Heritage had objected over the height and impact on views and vistas, while Naxxar mayor Christopher Deguara and NGO representative Romano Cassar voted against.</p><p><img src="/img/6_jd_naxxar_sia.jpeg" alt="Tarġa Square development in Naxxar" /></p><p><em>Sources: Malta Today</em></p>]]></content:encoded>
+    <pubDate>Thu, 03 Dec 2026 12:31:00 +0100</pubDate>
+    <guid isPermaLink="false">c69f5e416586b0cc574bb9221a6c18b9</guid>
+    <category>General</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-03</source>
+    <media:content url="/img/6_jd_naxxar_sia.jpeg" medium="image" />
+    <enclosure url="/img/6_jd_naxxar_sia.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Maltese man freed after Spain drops €153 million fuel fraud arrest warrant</title>
+    <link>https://timesofmalta.com/article/maltese-man-153m-fuel-fraud-freed-spain-drops-arrest-warrant.1138046</link>
+    <description>A Maltese man held in connection with an alleged €153 million international fuel fraud network has been freed after Spain dropped the arrest warrant against him. The case forms part of "Operation Vulcan", a joint police operation with Europol and Eurojust that saw 19 arrests — 17 in Spain, one in Malta and one in Bulgaria — plus around 30 searches, the seizure of 62 vehicles, 22 properties and the freezing of 294 bank accounts. Investigators say the network had been operating since 2021, using a web of shell companies to systematically avoid VAT on fuel trade.</description>
+    <content:encoded><![CDATA[<p>A Maltese man held in connection with an alleged €153 million international fuel fraud network has been freed after Spain dropped the arrest warrant against him. The case forms part of &quot;Operation Vulcan&quot;, a joint police operation with Europol and Eurojust that saw 19 arrests — 17 in Spain, one in Malta and one in Bulgaria — plus around 30 searches, the seizure of 62 vehicles, 22 properties and the freezing of 294 bank accounts. Investigators say the network had been operating since 2021, using a web of shell companies to systematically avoid VAT on fuel trade.</p><p><img src="/img/9ec000e40cad8d6f7e0a36e375aff9c70a7ea731-1796297817-48aeaa72-1200x630.png" alt="Fuel fraud investigation" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Thu, 03 Dec 2026 12:30:00 +0100</pubDate>
+    <guid isPermaLink="false">b53c3ddee825338d1b1a53ffb2b53538</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-03</source>
+    <media:content url="/img/9ec000e40cad8d6f7e0a36e375aff9c70a7ea731-1796297817-48aeaa72-1200x630.png" medium="image" />
+    <enclosure url="/img/9ec000e40cad8d6f7e0a36e375aff9c70a7ea731-1796297817-48aeaa72-1200x630.png" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Planning Authority renews permit for 6,500sqm Kalkara Valley development in 9-2 vote</title>
+    <link>https://www.maltatoday.com.mt/environment/planning/146126/planning_authority_renews_permit_for_6500sqm_kalkara_valley_development_in_92_vote</link>
+    <description>The Planning Authority approved the renewal of a permit for 85 residential units and 130 car spaces on undeveloped land in Kalkara Valley, owned by the Fino group's Portokal Limited. The vote was 9-2, with the Kalkara Local Council and NGO representative Romano Cassar opposing, arguing the valley is an important green lung and questioning whether the renewal should have been treated as a full application under post-2015 environment policies.</description>
+    <content:encoded><![CDATA[<p>The Planning Authority approved the renewal of a permit for 85 residential units and 130 car spaces on undeveloped land in Kalkara Valley, owned by the Fino group&#x27;s Portokal Limited. The vote was 9-2, with the Kalkara Local Council and NGO representative Romano Cassar opposing, arguing the valley is an important green lung and questioning whether the renewal should have been treated as a full application under post-2015 environment policies.</p><p><img src="/img/33_copy_of_article_covers_-_new_(9).png" alt="Kalkara Valley development site" /></p><p><em>Sources: Malta Today</em></p>]]></content:encoded>
+    <pubDate>Thu, 03 Dec 2026 12:02:00 +0100</pubDate>
+    <guid isPermaLink="false">deb5c74634a5b6a72444c748ecc488f7</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-03</source>
+    <media:content url="/img/33_copy_of_article_covers_-_new_(9).png" medium="image" />
+    <enclosure url="/img/33_copy_of_article_covers_-_new_(9).png" length="0" type="image/jpeg" />
+  </item>
   <item>
     <title>Fireworks factory explosion in Siġġiewi leaves one man in critical condition, two others injured</title>
     <link>https://timesofmalta.com/article/three-injured-one-critically-san-nikola-fireworks-factory-explosion.1138018</link>
@@ -162,6 +222,78 @@
     <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-03</source>
     <media:content url="/img/slave.jpg" medium="image" />
     <enclosure url="/img/slave.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>€4 million Siġġiewi social housing project to deliver 34 units</title>
+    <link>https://lovinmalta.com/news/watch-34-new-social-housing-units-to-be-built-for-vulnerable-families-in-siggiewi/</link>
+    <description>A new €4 million social housing project in Triq it-Tank, Siġġiewi, will provide 34 residential units for vulnerable families, along with 16 garages and 18 parking spaces. Housing and Lands Minister Owen Bonnici, who visited the site, said the project is being carried out by Housing Projects Solutions Ltd with works due to be completed by the second quarter of 2028.</description>
+    <content:encoded><![CDATA[<p>A new €4 million social housing project in Triq it-Tank, Siġġiewi, will provide 34 residential units for vulnerable families, along with 16 garages and 18 parking spaces. Housing and Lands Minister Owen Bonnici, who visited the site, said the project is being carried out by Housing Projects Solutions Ltd with works due to be completed by the second quarter of 2028.</p><p><img src="/img/FB-COVER-CHAR-2-2-1024x536.jpg" alt="Siġġiewi social housing project" /></p><p><em>Sources: Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Thu, 03 Dec 2026 11:45:00 +0100</pubDate>
+    <guid isPermaLink="false">c4896e466243c91b78afd26593dd0949</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-03</source>
+    <media:content url="/img/FB-COVER-CHAR-2-2-1024x536.jpg" medium="image" />
+    <enclosure url="/img/FB-COVER-CHAR-2-2-1024x536.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Accused admits murdering Jean Paul Busuttil in Bidnija road rage shooting</title>
+    <link>https://timesofmalta.com/article/man-admits-murdering-jean-paul-busuttil-bidnija-roadrage-shooting.1138041</link>
+    <description>Mohamed Hamdan, a 46-year-old Libyan national born in Syria, admitted before the criminal court on Thursday to all charges including the murder of Jean Paul Busuttil, who was shot dead in Bidnija in June 2025 after an argument over a minor traffic collision. The court reminded him that the admission carries a maximum punishment of life imprisonment before he confirmed his guilty plea. The case dates back to the morning of 29 June 2025, when Hamdan collided with Busuttil's Volvo while riding the wrong way on a country lane; Busuttil tried to walk to hospital but died shortly after arrival at Mater Dei.</description>
+    <content:encoded><![CDATA[<p>Mohamed Hamdan, a 46-year-old Libyan national born in Syria, admitted before the criminal court on Thursday to all charges including the murder of Jean Paul Busuttil, who was shot dead in Bidnija in June 2025 after an argument over a minor traffic collision. The court reminded him that the admission carries a maximum punishment of life imprisonment before he confirmed his guilty plea. The case dates back to the morning of 29 June 2025, when Hamdan collided with Busuttil&#x27;s Volvo while riding the wrong way on a country lane; Busuttil tried to walk to hospital but died shortly after arrival at Mater Dei.</p><p><img src="/img/721510cfccfd4c2fef8a7812abdf9ada7d289cc6-1796293255-790d9665-1200x630.jpg" alt="Jean Paul Busuttil case" /></p><p><em>Sources: Times of Malta, Malta Independent, Malta Today, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Thu, 03 Dec 2026 11:20:00 +0100</pubDate>
+    <guid isPermaLink="false">23a4028c5057faf5531fc01d7f610459</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-03</source>
+    <media:content url="/img/721510cfccfd4c2fef8a7812abdf9ada7d289cc6-1796293255-790d9665-1200x630.jpg" medium="image" />
+    <enclosure url="/img/721510cfccfd4c2fef8a7812abdf9ada7d289cc6-1796293255-790d9665-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Cutajar to push for fake social media profiles to be made illegal</title>
+    <link>https://www.independent.com.mt/articles/2026-12-03/local-news/Equality-Minister-says-she-will-be-pushing-to-criminalise-fake-social-media-profiles-6736295198</link>
+    <description>Speaking in parliament while presenting her ministry's budget estimates, Equality Minister Rosianne Cutajar said she would push to make fake social media profiles illegal across the board, without needing to prove a specific profile caused harm. She also raised concerns about heavy screen time among children and reiterated plans for higher fines on illegal cannabis consumption.</description>
+    <content:encoded><![CDATA[<p>Speaking in parliament while presenting her ministry&#x27;s budget estimates, Equality Minister Rosianne Cutajar said she would push to make fake social media profiles illegal across the board, without needing to prove a specific profile caused harm. She also raised concerns about heavy screen time among children and reiterated plans for higher fines on illegal cannabis consumption.</p><p><img src="/img/a9913191ec52.jpg" alt="Social media and online profiles" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Thu, 03 Dec 2026 10:33:00 +0100</pubDate>
+    <guid isPermaLink="false">fb88f650cee1ad787efb7713d2a5d975</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-03</source>
+    <media:content url="/img/a9913191ec52.jpg" medium="image" />
+    <enclosure url="/img/a9913191ec52.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Bedingfield says Siġġiewi blast site still too dangerous, vows fireworks law reform</title>
+    <link>https://www.independent.com.mt/articles/2026-12-03/local-news/Bedingfield-warns-Siggiewi-blasts-site-remains-dangerous-says-legislative-changes-must-happen-6736295197</link>
+    <description>Home Affairs Minister Glenn Bedingfield said on Thursday morning that fires were still burning in parts of the San Nikola fireworks factory and that emergency personnel had not yet been cleared to enter, urging the public to stay away. Speaking at the site, he convened the committee tasked with reforming fireworks laws — working with Magistrate Joe Mifsud — and said legislative changes would be pushed through as soon as possible, noting this was the second major fireworks factory explosion in six months. The Wednesday evening blast at about 7.55pm injured three people, one of whom remains in hospital with serious injuries. Opposition ADPD said the government should publish the inquiry and commission reports it holds, including the Salina inquiry and the commission chaired by lawyer Zrinzo Azzopardi.</description>
+    <content:encoded><![CDATA[<p>Home Affairs Minister Glenn Bedingfield said on Thursday morning that fires were still burning in parts of the San Nikola fireworks factory and that emergency personnel had not yet been cleared to enter, urging the public to stay away. Speaking at the site, he convened the committee tasked with reforming fireworks laws — working with Magistrate Joe Mifsud — and said legislative changes would be pushed through as soon as possible, noting this was the second major fireworks factory explosion in six months. The Wednesday evening blast at about 7.55pm injured three people, one of whom remains in hospital with serious injuries. Opposition ADPD said the government should publish the inquiry and commission reports it holds, including the Salina inquiry and the commission chaired by lawyer Zrinzo Azzopardi.</p><p><img src="/img/whatsapp_image_2026-12-03_at_08.35.05.jpeg" alt="Emergency services at the San Nikola fireworks factory in Siġġiewi" /></p><p><em>Sources: Malta Independent, Times of Malta, Malta Today</em></p>]]></content:encoded>
+    <pubDate>Thu, 03 Dec 2026 10:02:00 +0100</pubDate>
+    <guid isPermaLink="false">d49c58f125124423e92e5436c0f7aa92</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-03</source>
+    <media:content url="/img/whatsapp_image_2026-12-03_at_08.35.05.jpeg" medium="image" />
+    <enclosure url="/img/whatsapp_image_2026-12-03_at_08.35.05.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Swatar explosion likely caused by gas leaked from cylinder</title>
+    <link>https://www.maltatoday.com.mt/news/national/146124/swatar_explosion_likely_caused_by_concentration_of_gas_that_leaked_from_a_cylinder</link>
+    <description>The explosion that shook a Swatar apartment block on Tuesday was likely caused by a concentration of gas leaking from a cylinder, MaltaToday has learnt. All 10 LPG cylinders belonging to the food store where the blast occurred were accounted for, ruling out a cylinder explosion itself. About 40 residents were evacuated and the building's structure is being assessed.</description>
+    <content:encoded><![CDATA[<p>The explosion that shook a Swatar apartment block on Tuesday was likely caused by a concentration of gas leaking from a cylinder, MaltaToday has learnt. All 10 LPG cylinders belonging to the food store where the blast occurred were accounted for, ruling out a cylinder explosion itself. About 40 residents were evacuated and the building&#x27;s structure is being assessed.</p><p><img src="/img/3_jjb00026.jpeg" alt="Swatar apartment block" /></p><p><em>Sources: Malta Today</em></p>]]></content:encoded>
+    <pubDate>Thu, 03 Dec 2026 09:11:00 +0100</pubDate>
+    <guid isPermaLink="false">0428a8aca82808dfe3a5e073dfd88bf5</guid>
+    <category>General</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-03</source>
+    <media:content url="/img/3_jjb00026.jpeg" medium="image" />
+    <enclosure url="/img/3_jjb00026.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>EU commissioner confident of tobacco tax deal despite Malta's opposition</title>
+    <link>https://timesofmalta.com/article/eu-commissioner-confident-tobacco-tax-deal-despite-malta-opposition.1138019</link>
+    <description>The EU tax commissioner expressed confidence that a deal would be reached on the proposed Tobacco Taxation Directive, which would raise minimum rates and extend taxation to nicotine pouches and vapes. Malta is the only member state objecting to the proposal, with talks with the prime minister due in Malta on Thursday.</description>
+    <content:encoded><![CDATA[<p>The EU tax commissioner expressed confidence that a deal would be reached on the proposed Tobacco Taxation Directive, which would raise minimum rates and extend taxation to nicotine pouches and vapes. Malta is the only member state objecting to the proposal, with talks with the prime minister due in Malta on Thursday.</p><p><img src="/img/56eba0ebacd5a230a8aa463f92244a70734a6075-1796230780-22b71fce-1200x630.jpg" alt="Tobacco products" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Thu, 03 Dec 2026 06:30:00 +0100</pubDate>
+    <guid isPermaLink="false">11366c6adfddb974d50103c358773ece</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-03</source>
+    <media:content url="/img/56eba0ebacd5a230a8aa463f92244a70734a6075-1796230780-22b71fce-1200x630.jpg" medium="image" />
+    <enclosure url="/img/56eba0ebacd5a230a8aa463f92244a70734a6075-1796230780-22b71fce-1200x630.jpg" length="0" type="image/jpeg" />
   </item>
 </channel>
 </rss>
