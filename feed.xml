@@ -9,8 +9,8 @@
   <link>https://maltanews.pages.dev/</link>
   <description>Daily Malta news digest, automated. Curated from local Maltese news sources.</description>
   <language>en-mt</language>
-  <lastBuildDate>Fri, 04 Dec 2026 06:31:17 +0100</lastBuildDate>
-  <pubDate>Fri, 04 Dec 2026 12:00:00 +0100</pubDate>
+  <lastBuildDate>Fri, 04 Dec 2026 13:30:35 +0100</lastBuildDate>
+  <pubDate>Fri, 04 Dec 2026 12:30:00 +0100</pubDate>
   <generator>Hermes Malta News pipeline v3 + RSS</generator>
   <managingEditor>dejjem@gmail.com (Mark Micallef)</managingEditor>
   <atom:link href="https://maltanews.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
@@ -19,6 +19,42 @@
     <title>Malta News Today</title>
     <link>https://maltanews.pages.dev/</link>
   </image>
+  <item>
+    <title>Maltese youths allowed to study or work in UK capped at 500 in 2027</title>
+    <link>https://timesofmalta.com/article/number-maltese-youths-allowed-study-work-uk-capped-500.1138109</link>
+    <description>The number of young Maltese people who can study or work in the UK in 2027 has been capped at 500, according to British media. The limit is set under the UK-EU youth mobility scheme, which allows up to 100,000 young people from each bloc to live, work and study in the other's countries for up to three years, and covers those aged between 18 and 31. The cap comes five years after the UK stopped participating in the Erasmus+ exchange programme, and several Maltese students travel to the UK on exchange programmes during their undergraduate years or for postgraduate study.</description>
+    <content:encoded><![CDATA[<p>The number of young Maltese people who can study or work in the UK in 2027 has been capped at 500, according to British media. The limit is set under the UK-EU youth mobility scheme, which allows up to 100,000 young people from each bloc to live, work and study in the other&#x27;s countries for up to three years, and covers those aged between 18 and 31. The cap comes five years after the UK stopped participating in the Erasmus+ exchange programme, and several Maltese students travel to the UK on exchange programmes during their undergraduate years or for postgraduate study.</p><p><img src="/img/f6f5309765f695a9f36b1a358722245a83c94d1a-1796383432-a82604a4-1200x630.jpg" alt="UK youth mobility scheme" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Fri, 04 Dec 2026 12:30:00 +0100</pubDate>
+    <guid isPermaLink="false">2a707028441d923f78d089e582bd139a</guid>
+    <category>Health &amp; Education</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-04</source>
+    <media:content url="/img/f6f5309765f695a9f36b1a358722245a83c94d1a-1796383432-a82604a4-1200x630.jpg" medium="image" />
+    <enclosure url="/img/f6f5309765f695a9f36b1a358722245a83c94d1a-1796383432-a82604a4-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>MEPs say Malta must tap direct EU funds to overcome island disadvantages</title>
+    <link>https://timesofmalta.com/article/malta-tap-direct-eu-funds-better-use-funding-mechanisms-meps-say.1138118</link>
+    <description>MEPs Peter Agius and Thomas Bajada said Malta must do more to secure direct EU funding for major infrastructure projects and use funding mechanisms to overcome the disadvantages of being an island. The comments came at a conference on the upcoming EU budget organised by the Malta Business Bureau and the European Parliament Office in Malta, as negotiations on the EU's next seven-year budget heat up. EU leaders are expected to continue discussions through December in the hope of striking a deal before the new year, with disagreement remaining over the size of the budget and how the EU will raise its own funds through new taxes on areas such as gaming, technology and decarbonisation.</description>
+    <content:encoded><![CDATA[<p>MEPs Peter Agius and Thomas Bajada said Malta must do more to secure direct EU funding for major infrastructure projects and use funding mechanisms to overcome the disadvantages of being an island. The comments came at a conference on the upcoming EU budget organised by the Malta Business Bureau and the European Parliament Office in Malta, as negotiations on the EU&#x27;s next seven-year budget heat up. EU leaders are expected to continue discussions through December in the hope of striking a deal before the new year, with disagreement remaining over the size of the budget and how the EU will raise its own funds through new taxes on areas such as gaming, technology and decarbonisation.</p><p><img src="/img/53be8d779fdf232626cf81b42421b7d9a44eb2c5-1796385156-a3f4a611-1200x630.png" alt="EU budget conference in Malta" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Fri, 04 Dec 2026 12:27:00 +0100</pubDate>
+    <guid isPermaLink="false">9f8cc760c61fb821ce792d7a91516187</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-04</source>
+    <media:content url="/img/53be8d779fdf232626cf81b42421b7d9a44eb2c5-1796385156-a3f4a611-1200x630.png" medium="image" />
+    <enclosure url="/img/53be8d779fdf232626cf81b42421b7d9a44eb2c5-1796385156-a3f4a611-1200x630.png" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>PN leader Alex Borg pledges to restore a Malta Maritime Authority</title>
+    <link>https://www.maltatoday.com.mt/news/national/146154/pn_leader_alex_borg_pledges_to_restore_malta_maritime_authority</link>
+    <description>Opposition leader Alex Borg said a Nationalist government would set up a dedicated Malta Maritime Authority, separate from Transport Malta, with a minister given specific responsibility for the sector. He said Malta needed a national maritime strategy backed by an implementation plan, allocated resources, deadlines and measurable results, and offered to work with the government and industry on it. Borg said disrupted trade routes, competition from neighbouring ports, new environmental obligations and political instability were reshaping an industry that supplies food and medicines and sustains thousands of livelihoods, and called for growth in maritime finance, insurance, yacht repair and services around Europe's largest ship registry.</description>
+    <content:encoded><![CDATA[<p>Opposition leader Alex Borg said a Nationalist government would set up a dedicated Malta Maritime Authority, separate from Transport Malta, with a minister given specific responsibility for the sector. He said Malta needed a national maritime strategy backed by an implementation plan, allocated resources, deadlines and measurable results, and offered to work with the government and industry on it. Borg said disrupted trade routes, competition from neighbouring ports, new environmental obligations and political instability were reshaping an industry that supplies food and medicines and sustains thousands of livelihoods, and called for growth in maritime finance, insurance, yacht repair and services around Europe&#x27;s largest ship registry.</p><p><img src="/img/9e38a2c4801e.jpg" alt="Malta Maritime Authority proposal" /></p><p><em>Sources: Malta Today, Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Fri, 04 Dec 2026 12:20:00 +0100</pubDate>
+    <guid isPermaLink="false">8b04203148c11ef341a09dd0a6a447e5</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-04</source>
+    <media:content url="/img/9e38a2c4801e.jpg" medium="image" />
+    <enclosure url="/img/9e38a2c4801e.jpg" length="0" type="image/jpeg" />
+  </item>
   <item>
     <title>Fireworks factory safety reform recommendations expected by January</title>
     <link>https://timesofmalta.com/article/fireworks-factory-safety-reform-recommendations-expected-january.1138084</link>
@@ -126,6 +162,126 @@
     <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-04</source>
     <media:content url="/img/2551d2283260.jpg" medium="image" />
     <enclosure url="/img/2551d2283260.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Proposed restaurant in protected Dwejra park sparks alarm</title>
+    <link>https://timesofmalta.com/article/unacceptable-alarm-raised-proposed-restaurant-dwejra.1138113</link>
+    <description>The Gozo NGO Wirt Għawdex has asked the Planning Authority to refuse application PA/08050/26 in its entirety, calling the proposed restaurant at Ta' Gangu in Pjazza tad-Dwejra "unacceptable" and a "non-starter". The application would convert a pre-1967 building into a Class 4D restaurant with signage and an electricity substation, inside a designated park zone that is also a conservation area, a special protection area, a dark sky heritage area and a Natura 2000 site. The NGO said the lack of an electricity supply to date has helped preserve Dwejra's natural environment.</description>
+    <content:encoded><![CDATA[<p>The Gozo NGO Wirt Għawdex has asked the Planning Authority to refuse application PA/08050/26 in its entirety, calling the proposed restaurant at Ta&#x27; Gangu in Pjazza tad-Dwejra &quot;unacceptable&quot; and a &quot;non-starter&quot;. The application would convert a pre-1967 building into a Class 4D restaurant with signage and an electricity substation, inside a designated park zone that is also a conservation area, a special protection area, a dark sky heritage area and a Natura 2000 site. The NGO said the lack of an electricity supply to date has helped preserve Dwejra&#x27;s natural environment.</p><p><img src="/img/a206d5953a2377e6f400d76f096529d36cf783d2-1796380833-81970323-1200x630.png" alt="Dwejra heritage park in Gozo" /></p><p><em>Sources: Times of Malta, Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Fri, 04 Dec 2026 11:52:00 +0100</pubDate>
+    <guid isPermaLink="false">c58e10780c0e19d92ce93b361c1d3bfa</guid>
+    <category>Environment</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-04</source>
+    <media:content url="/img/a206d5953a2377e6f400d76f096529d36cf783d2-1796380833-81970323-1200x630.png" medium="image" />
+    <enclosure url="/img/a206d5953a2377e6f400d76f096529d36cf783d2-1796380833-81970323-1200x630.png" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Explosives expert to enter Siġġiewi fireworks factory to determine blast cause</title>
+    <link>https://lovinmalta.com/news/local/explosives-expert-to-enter-siggiewi-fireworks-factory-today-to-investigate-cause-of-explosion/</link>
+    <description>An explosives expert was due to enter the San Nikola fireworks factory in Siġġiewi on Friday afternoon, almost two days after the explosion that injured three people. The perimeter around the site had been cleared, paving the way for on-site investigations as part of the magisterial inquiry, aimed at establishing where Wednesday evening's explosion originated and what caused it. Home Affairs Minister Glenn Bedingfield said earlier that the fire was still burning and temperatures remained high, with officials using equipment to pinpoint where flames remained in areas they could not reach.</description>
+    <content:encoded><![CDATA[<p>An explosives expert was due to enter the San Nikola fireworks factory in Siġġiewi on Friday afternoon, almost two days after the explosion that injured three people. The perimeter around the site had been cleared, paving the way for on-site investigations as part of the magisterial inquiry, aimed at establishing where Wednesday evening&#x27;s explosion originated and what caused it. Home Affairs Minister Glenn Bedingfield said earlier that the fire was still burning and temperatures remained high, with officials using equipment to pinpoint where flames remained in areas they could not reach.</p><p><img src="/img/GABE-FB-COVER-33-1024x536.jpg" alt="Siġġiewi fireworks factory investigation" /></p><p><em>Sources: Lovin Malta, Malta Today</em></p>]]></content:encoded>
+    <pubDate>Fri, 04 Dec 2026 11:47:00 +0100</pubDate>
+    <guid isPermaLink="false">8e94fed4f5064d3f298714a6c3260a74</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-04</source>
+    <media:content url="/img/GABE-FB-COVER-33-1024x536.jpg" medium="image" />
+    <enclosure url="/img/GABE-FB-COVER-33-1024x536.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Equality minister says children are skipping school to play GTA VI</title>
+    <link>https://timesofmalta.com/article/children-skipping-school-play-gta-equality-minister-says.1138110</link>
+    <description>Equality Minister Rosianne Cutajar said children were skipping school to play Grand Theft Auto VI, a game intended for adults over 18, speaking on One TV's Bil-Fatti. She questioned the effectiveness of online age restrictions and said parents should take responsibility for their children's relationship with social media. The latest edition of the Rockstar Games franchise has sold more than 50 million copies worldwide, and critics have long accused the series of glorifying violence and encouraging criminal behaviour in players.</description>
+    <content:encoded><![CDATA[<p>Equality Minister Rosianne Cutajar said children were skipping school to play Grand Theft Auto VI, a game intended for adults over 18, speaking on One TV&#x27;s Bil-Fatti. She questioned the effectiveness of online age restrictions and said parents should take responsibility for their children&#x27;s relationship with social media. The latest edition of the Rockstar Games franchise has sold more than 50 million copies worldwide, and critics have long accused the series of glorifying violence and encouraging criminal behaviour in players.</p><p><img src="/img/3f4ac6da13dd8d7e5782ac806382fe6454303ceb-1796380544-fc1fd047-1200x630.png" alt="Grand Theft Auto VI game" /></p><p><em>Sources: Times of Malta, Malta Today</em></p>]]></content:encoded>
+    <pubDate>Fri, 04 Dec 2026 11:46:00 +0100</pubDate>
+    <guid isPermaLink="false">f7df946975522523c1c015b881193339</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-04</source>
+    <media:content url="/img/3f4ac6da13dd8d7e5782ac806382fe6454303ceb-1796380544-fc1fd047-1200x630.png" medium="image" />
+    <enclosure url="/img/3f4ac6da13dd8d7e5782ac806382fe6454303ceb-1796380544-fc1fd047-1200x630.png" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Serbians in Malta have until Saturday to register for presidential election</title>
+    <link>https://timesofmalta.com/article/serbians-malta-saturday-register-presidential-election.1138111</link>
+    <description>Serbian nationals resident in Malta have until midnight on Saturday to register to vote in Serbia's presidential election on 27 December. Those wishing to cast their ballot in Malta must apply to the Serbian embassy office in Floriana, even if they registered for October's parliamentary election, by emailing a signed form with a copy of a Serbian passport or identity card. The community group Malta Stands with Students is offering assistance to applicants and reported that 91.3% of 1,375 registered Serbian voters in Malta had turned out for October's election.</description>
+    <content:encoded><![CDATA[<p>Serbian nationals resident in Malta have until midnight on Saturday to register to vote in Serbia&#x27;s presidential election on 27 December. Those wishing to cast their ballot in Malta must apply to the Serbian embassy office in Floriana, even if they registered for October&#x27;s parliamentary election, by emailing a signed form with a copy of a Serbian passport or identity card. The community group Malta Stands with Students is offering assistance to applicants and reported that 91.3% of 1,375 registered Serbian voters in Malta had turned out for October&#x27;s election.</p><p><img src="/img/9e5ce7e1a84840160cc709b12f4edeff6be9951d-1796380823-ce56c8d5-1200x630.jpg" alt="Serbian community in Malta" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Fri, 04 Dec 2026 11:36:00 +0100</pubDate>
+    <guid isPermaLink="false">a4419f4488f5e3ec1ce6167d3c45003a</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-04</source>
+    <media:content url="/img/9e5ce7e1a84840160cc709b12f4edeff6be9951d-1796380823-ce56c8d5-1200x630.jpg" medium="image" />
+    <enclosure url="/img/9e5ce7e1a84840160cc709b12f4edeff6be9951d-1796380823-ce56c8d5-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Saint James Hospital rejects audit findings of irregularities in emergency care outsourcing</title>
+    <link>https://timesofmalta.com/article/saint-james-hospital-says-charged-fair-emergency-outsourcing-rates.1138107</link>
+    <description>Saint James Hospital on Friday rejected any suggestion of irregularity in how it delivered the state emergency service, and asked the National Audit Office to clarify the private hospital's role under the contract. The hospital's chief executive, Jean Claude Muscat, said in a letter that the hospital had charged fairly for the care it provided and had followed the established procedures and terms of the contract. The intervention came after the NAO report found that the cost of outsourcing certain medical procedures was substantially higher than initially envisaged. Muscat said media coverage of the audit had given a misleading impression of how care was delivered.</description>
+    <content:encoded><![CDATA[<p>Saint James Hospital on Friday rejected any suggestion of irregularity in how it delivered the state emergency service, and asked the National Audit Office to clarify the private hospital&#x27;s role under the contract. The hospital&#x27;s chief executive, Jean Claude Muscat, said in a letter that the hospital had charged fairly for the care it provided and had followed the established procedures and terms of the contract. The intervention came after the NAO report found that the cost of outsourcing certain medical procedures was substantially higher than initially envisaged. Muscat said media coverage of the audit had given a misleading impression of how care was delivered.</p><p><img src="/img/74123211bc56f92d74d3609919f6e79d7c746c30-1796380197-0e535c00-1200x630.jpg" alt="Saint James Hospital" /></p><p><em>Sources: Times of Malta, Newsbook, Malta Today, Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Fri, 04 Dec 2026 11:30:00 +0100</pubDate>
+    <guid isPermaLink="false">e1d05f73c185f767a0f535a08ce301fa</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-04</source>
+    <media:content url="/img/74123211bc56f92d74d3609919f6e79d7c746c30-1796380197-0e535c00-1200x630.jpg" medium="image" />
+    <enclosure url="/img/74123211bc56f92d74d3609919f6e79d7c746c30-1796380197-0e535c00-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Boy injured in Baħar iċ-Ċagħaq boat crash returns home after four weeks</title>
+    <link>https://timesofmalta.com/article/a-second-chance-life-boy-victim-boating-accident-returns-home.1138099</link>
+    <description>Ben Caruana Rizzo, 14, who was found unconscious after the boat he was on crashed into the Is-Sikka s-Safra reef off Baħar iċ-Ċagħaq last month, is returning home after four weeks in hospital. His mother, Yanika Rizzo, said the family had been given a "second chance at life" and thanked the medical staff who shared in his recovery. Ben was critically injured and underwent delicate surgery, while his father Keith Caruana, 48, died in the same incident and another man, Daniel Buttigieg, was also critically injured and continues to recover.</description>
+    <content:encoded><![CDATA[<p>Ben Caruana Rizzo, 14, who was found unconscious after the boat he was on crashed into the Is-Sikka s-Safra reef off Baħar iċ-Ċagħaq last month, is returning home after four weeks in hospital. His mother, Yanika Rizzo, said the family had been given a &quot;second chance at life&quot; and thanked the medical staff who shared in his recovery. Ben was critically injured and underwent delicate surgery, while his father Keith Caruana, 48, died in the same incident and another man, Daniel Buttigieg, was also critically injured and continues to recover.</p><p><img src="/img/5b6bc6e7f3476eaee4979d565351e2470115bd01-1796377305-a52a87e8-1200x630.jpg" alt="Ben Caruana Rizzo returning home" /></p><p><em>Sources: Times of Malta, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Fri, 04 Dec 2026 11:00:00 +0100</pubDate>
+    <guid isPermaLink="false">ce9a4f0e608dbac5aaea26b007b2a29f</guid>
+    <category>Health &amp; Education</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-04</source>
+    <media:content url="/img/5b6bc6e7f3476eaee4979d565351e2470115bd01-1796377305-a52a87e8-1200x630.jpg" medium="image" />
+    <enclosure url="/img/5b6bc6e7f3476eaee4979d565351e2470115bd01-1796377305-a52a87e8-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>No annual VRT test for cars older than 10 years after EU proposal abandoned</title>
+    <link>https://newsbook.com.mt/ebda-vrt-kull-sena-ghal-karozzi-ta-aktar-minn-10-snin/</link>
+    <description>The European Commission's proposal to require annual VRT tests for cars older than 10 years, instead of every two years, has been abandoned, Transport Minister Chris Bonnett confirmed on Thursday. The original proposal had drawn opposition from several quarters including Maltese MEPs Daniel Attard and Peter Agius, who argued it would place a disproportionate burden on Maltese drivers, who own some of Europe's oldest vehicle fleets with an average age of over 16 years. Bonnett said Malta would continue to make representations on the issue.</description>
+    <content:encoded><![CDATA[<p>The European Commission&#x27;s proposal to require annual VRT tests for cars older than 10 years, instead of every two years, has been abandoned, Transport Minister Chris Bonnett confirmed on Thursday. The original proposal had drawn opposition from several quarters including Maltese MEPs Daniel Attard and Peter Agius, who argued it would place a disproportionate burden on Maltese drivers, who own some of Europe&#x27;s oldest vehicle fleets with an average age of over 16 years. Bonnett said Malta would continue to make representations on the issue.</p><p><img src="/img/Chris-Bonnet-Launch-TM-Roads-1.jpg" alt="Chris Bonnett, Minister for Transport" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
+    <pubDate>Fri, 04 Dec 2026 10:42:00 +0100</pubDate>
+    <guid isPermaLink="false">ab241cf14ee0c66f4c3136b78d1b1e4a</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-04</source>
+    <media:content url="/img/Chris-Bonnet-Launch-TM-Roads-1.jpg" medium="image" />
+    <enclosure url="/img/Chris-Bonnet-Launch-TM-Roads-1.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Two suspects in drug-trafficking ring granted bail six days after arrest</title>
+    <link>https://timesofmalta.com/article/two-suspects-drugtrafficking-ring-granted-bail-six-days-arrest.1138098</link>
+    <description>Two of four people suspected of forming part of an alleged drug-trafficking ring were granted bail six days after their arrest, the court heard. Owen Cremona, 27, and his mother Iris Cremona, 53, both from Tarxien, were arrained on charges including drug trafficking, money laundering and criminal association, while Jacob Cachia, 22, and Luana Bonnici, 24, face similar counts. All four pleaded not guilty. Investigating inspector Francesco Mizzi told Magistrate Kevin Azzopardi that the Drug Squad had spent several months investigating the four before arrests were made.</description>
+    <content:encoded><![CDATA[<p>Two of four people suspected of forming part of an alleged drug-trafficking ring were granted bail six days after their arrest, the court heard. Owen Cremona, 27, and his mother Iris Cremona, 53, both from Tarxien, were arrained on charges including drug trafficking, money laundering and criminal association, while Jacob Cachia, 22, and Luana Bonnici, 24, face similar counts. All four pleaded not guilty. Investigating inspector Francesco Mizzi told Magistrate Kevin Azzopardi that the Drug Squad had spent several months investigating the four before arrests were made.</p><p><img src="/img/43277d26d3a25f0e90c83a06603c58a6b3f51d4d-1796375675-6bdec070-1200x630.jpg" alt="Drug trafficking court case" /></p><p><em>Sources: Times of Malta, Malta Today</em></p>]]></content:encoded>
+    <pubDate>Fri, 04 Dec 2026 10:15:00 +0100</pubDate>
+    <guid isPermaLink="false">4a45c2f52d8707492987476a9e65fb56</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-04</source>
+    <media:content url="/img/43277d26d3a25f0e90c83a06603c58a6b3f51d4d-1796375675-6bdec070-1200x630.jpg" medium="image" />
+    <enclosure url="/img/43277d26d3a25f0e90c83a06603c58a6b3f51d4d-1796375675-6bdec070-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Robert Aquilina's wife asks PM Abela to call off attacks on the family</title>
+    <link>https://timesofmalta.com/article/robert-aquilina-wife-reports-pl-persecutors-robert-abela.1138092</link>
+    <description>Jeanette Aquilina, wife of Repubblika co-founder Robert Aquilina, wrote to Prime Minister Robert Abela and the PL chief executive asking them to rein in party journalists and loyalists she said were "persecuting" her husband and their family. She said the "persecution" revolves around alleged illegal leaks from the police over an argument she had with her husband in 2025, when she was taken to a police station to give a statement. She named Neville Gafa, Karl Stagno Navarra and Manuel Cuschieri as responsible, and asked Abela to act as he did weeks earlier when Gafa attacked MEP Thomas Bajada.</description>
+    <content:encoded><![CDATA[<p>Jeanette Aquilina, wife of Repubblika co-founder Robert Aquilina, wrote to Prime Minister Robert Abela and the PL chief executive asking them to rein in party journalists and loyalists she said were &quot;persecuting&quot; her husband and their family. She said the &quot;persecution&quot; revolves around alleged illegal leaks from the police over an argument she had with her husband in 2025, when she was taken to a police station to give a statement. She named Neville Gafa, Karl Stagno Navarra and Manuel Cuschieri as responsible, and asked Abela to act as he did weeks earlier when Gafa attacked MEP Thomas Bajada.</p><p><img src="/img/ea3525d02e562f8f2b1325cec8394ac0fe5f1a8b-1796374581-15af8ade-1200x630.jpg" alt="Robert Aquilina and Jeanette Aquilina" /></p><p><em>Sources: Times of Malta, Newsbook, Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Fri, 04 Dec 2026 09:30:00 +0100</pubDate>
+    <guid isPermaLink="false">2820463b7395e92ee7c8a9d3b342b624</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-04</source>
+    <media:content url="/img/ea3525d02e562f8f2b1325cec8394ac0fe5f1a8b-1796374581-15af8ade-1200x630.jpg" medium="image" />
+    <enclosure url="/img/ea3525d02e562f8f2b1325cec8394ac0fe5f1a8b-1796374581-15af8ade-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Motorcyclist grievously injured in Xemxija bypass crash</title>
+    <link>https://timesofmalta.com/article/motorcyclist-grievously-injured-xemxija-bypass.1138089</link>
+    <description>A 31-year-old motorcyclist from Luqa was grievously injured late on Thursday when he lost control of his Honda CBR on the Xemxija bypass at around 11pm. Police said the man fell and was rushed to Mater Dei Hospital, where he was later certified with serious injuries. A medical team and ambulance attended the scene, and police investigations are ongoing.</description>
+    <content:encoded><![CDATA[<p>A 31-year-old motorcyclist from Luqa was grievously injured late on Thursday when he lost control of his Honda CBR on the Xemxija bypass at around 11pm. Police said the man fell and was rushed to Mater Dei Hospital, where he was later certified with serious injuries. A medical team and ambulance attended the scene, and police investigations are ongoing.</p><p><img src="/img/57c42391c9f2a1315abb5ac35993eb07c3883ea3-1796370018-b351518e-1200x630.jpeg" alt="Traffic accident on the Xemxija bypass" /></p><p><em>Sources: Times of Malta, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Fri, 04 Dec 2026 08:30:00 +0100</pubDate>
+    <guid isPermaLink="false">37c5380629bdb83c7d152c801a55db18</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-04</source>
+    <media:content url="/img/57c42391c9f2a1315abb5ac35993eb07c3883ea3-1796370018-b351518e-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/57c42391c9f2a1315abb5ac35993eb07c3883ea3-1796370018-b351518e-1200x630.jpeg" length="0" type="image/jpeg" />
   </item>
 </channel>
 </rss>
