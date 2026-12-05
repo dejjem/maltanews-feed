@@ -9,8 +9,8 @@
   <link>https://maltanews.pages.dev/</link>
   <description>Daily Malta news digest, automated. Curated from local Maltese news sources.</description>
   <language>en-mt</language>
-  <lastBuildDate>Sat, 05 Dec 2026 06:30:28 +0100</lastBuildDate>
-  <pubDate>Sat, 05 Dec 2026 12:00:00 +0100</pubDate>
+  <lastBuildDate>Sat, 05 Dec 2026 13:30:46 +0100</lastBuildDate>
+  <pubDate>Sat, 05 Dec 2026 12:40:00 +0100</pubDate>
   <generator>Hermes Malta News pipeline v3 + RSS</generator>
   <managingEditor>dejjem@gmail.com (Mark Micallef)</managingEditor>
   <atom:link href="https://maltanews.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
@@ -19,6 +19,30 @@
     <title>Malta News Today</title>
     <link>https://maltanews.pages.dev/</link>
   </image>
+  <item>
+    <title>ADPD says Caruana population report shows government ignored warnings</title>
+    <link>https://timesofmalta.com/article/adpd-caruana-report-shows-government-ignored-population-warnings.1138183</link>
+    <description>ADPD-The Green Party accused Finance Minister Clyde Caruana of complicity in an economic model after he presented a €90,000 population-growth report commissioned in 2018 but shelved for years. Chairperson Sandra Gauci said the government allowed the construction industry to keep expanding, citing more than 12,300 flats added in 2025 and 5,200 hotel and guesthouse rooms over two and a half years. Spokesperson Mario Mallia called budget measures targeting non-EU nationals racist and populist and said the country was filling a financial hole created by vote-buying.</description>
+    <content:encoded><![CDATA[<p>ADPD-The Green Party accused Finance Minister Clyde Caruana of complicity in an economic model after he presented a €90,000 population-growth report commissioned in 2018 but shelved for years. Chairperson Sandra Gauci said the government allowed the construction industry to keep expanding, citing more than 12,300 flats added in 2025 and 5,200 hotel and guesthouse rooms over two and a half years. Spokesperson Mario Mallia called budget measures targeting non-EU nationals racist and populist and said the country was filling a financial hole created by vote-buying.</p><p><img src="/img/6bc080e6f787da29f37d7a50ef94da6066e4d6a7-1796471013-d5a5c651-1200x630.png" alt="Population growth and housing in Malta" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Sat, 05 Dec 2026 12:40:00 +0100</pubDate>
+    <guid isPermaLink="false">793b7bd60d71541ead741a7f9f5f037b</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-05</source>
+    <media:content url="/img/6bc080e6f787da29f37d7a50ef94da6066e4d6a7-1796471013-d5a5c651-1200x630.png" medium="image" />
+    <enclosure url="/img/6bc080e6f787da29f37d7a50ef94da6066e4d6a7-1796471013-d5a5c651-1200x630.png" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>MGRM honoured at Premju għall-Arti</title>
+    <link>https://timesofmalta.com/article/mgrm-honoured-premju-ghallarti-years-human-rights-work.1138181</link>
+    <description>The Malta LGBTIQ Rights Movement received the President's Honour for Sociocultural Contribution at the Premju għall-Arti awards at Teatru Manoel, presented by President Myriam Spiteri Debono and attended by Arts Minister Malcolm Paul Agius Galea. Arts Council Malta said a record 527 nominations were received this year. The Correctional Services Agency project Floating Fragments was named Best Artistic Project of the Year, while Ġilduża from the Notarial Archives Foundation won Best Project: Tradition and Cultural Heritage and the Public Voting Award.</description>
+    <content:encoded><![CDATA[<p>The Malta LGBTIQ Rights Movement received the President&#x27;s Honour for Sociocultural Contribution at the Premju għall-Arti awards at Teatru Manoel, presented by President Myriam Spiteri Debono and attended by Arts Minister Malcolm Paul Agius Galea. Arts Council Malta said a record 527 nominations were received this year. The Correctional Services Agency project Floating Fragments was named Best Artistic Project of the Year, while Ġilduża from the Notarial Archives Foundation won Best Project: Tradition and Cultural Heritage and the Public Voting Award.</p><p><img src="/img/6eb545dc7d6e27995b0e61147452dafca846409c-1796470664-2b92c63d-1200x630.png" alt="Premju għall-Arti award ceremony" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Sat, 05 Dec 2026 12:34:00 +0100</pubDate>
+    <guid isPermaLink="false">94cec8496ef2940daf705d357216598a</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-05</source>
+    <media:content url="/img/6eb545dc7d6e27995b0e61147452dafca846409c-1796470664-2b92c63d-1200x630.png" medium="image" />
+    <enclosure url="/img/6eb545dc7d6e27995b0e61147452dafca846409c-1796470664-2b92c63d-1200x630.png" length="0" type="image/jpeg" />
+  </item>
   <item>
     <title>Armed Forces to carry out controlled explosions at Siġġiewi fireworks factory</title>
     <link>https://timesofmalta.com/article/controlled-explosions-take-place-siggiewi-fireworks-factory-saturday.1138164</link>
@@ -126,6 +150,102 @@
     <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-05</source>
     <media:content url="/img/5a70ef48251be03ba2fda154b8e72dcca64cca68-1796399404-c9e584c7-1200x630.jpg" medium="image" />
     <enclosure url="/img/5a70ef48251be03ba2fda154b8e72dcca64cca68-1796399404-c9e584c7-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Momentum calls for urgent fire safety review and compulsory insurance for fireworks factories</title>
+    <link>https://timesofmalta.com/article/momentum-calls-fire-safety-review.1138176</link>
+    <description>Momentum has called for an urgent review of Malta's fire and industrial safety regulations after seven major fires and explosions in just over a year, including this week's Siġġiewi fireworks factory blast and the Swatar explosion that evacuated around 40 residents. The party also wants third-party liability insurance to be made a condition of every fireworks factory licence, noting such cover is compulsory when fireworks are let off at public events but not when they are manufactured. Executive member Katya Compagno said the incidents were "not simply isolated emergencies", warning that urban expansion is bringing homes closer to industrial sites and that fires release hazardous substances that contaminate soil and affect farmland and nearby communities.</description>
+    <content:encoded><![CDATA[<p>Momentum has called for an urgent review of Malta&#x27;s fire and industrial safety regulations after seven major fires and explosions in just over a year, including this week&#x27;s Siġġiewi fireworks factory blast and the Swatar explosion that evacuated around 40 residents. The party also wants third-party liability insurance to be made a condition of every fireworks factory licence, noting such cover is compulsory when fireworks are let off at public events but not when they are manufactured. Executive member Katya Compagno said the incidents were &quot;not simply isolated emergencies&quot;, warning that urban expansion is bringing homes closer to industrial sites and that fires release hazardous substances that contaminate soil and affect farmland and nearby communities.</p><p><img src="/img/49a3c25bf13ade0c6925396918885589414247ff-1796467160-73228295-1200x630.jpeg" alt="Fire and industrial safety incidents in Malta" /></p><p><em>Sources: Times of Malta, Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Sat, 05 Dec 2026 11:33:00 +0100</pubDate>
+    <guid isPermaLink="false">d0da3ff339ec51453ff418da3acfa376</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-05</source>
+    <media:content url="/img/49a3c25bf13ade0c6925396918885589414247ff-1796467160-73228295-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/49a3c25bf13ade0c6925396918885589414247ff-1796467160-73228295-1200x630.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Siġġiewi community holds prayer vigil for Ian Muscat</title>
+    <link>https://newsbook.com.mt/velja-ta-talb-ghal-ian-muscat-il-komunita-siggiwija-ghadha-mahsuda-bdak-li-gara/</link>
+    <description>A special prayer vigil for Ian Muscat, who suffered serious burns in the Siġġiewi fireworks factory explosion, was to be held at the church on the eve of the town feast. Archpriest Fr Josef Mifsud said the community "is still shocked by what happened" but was moved by the solidarity of societies which cancelled the preparations for the feast day. Muscat remains in critical but stable condition after operations on Friday for the burns he suffered.</description>
+    <content:encoded><![CDATA[<p>A special prayer vigil for Ian Muscat, who suffered serious burns in the Siġġiewi fireworks factory explosion, was to be held at the church on the eve of the town feast. Archpriest Fr Josef Mifsud said the community &quot;is still shocked by what happened&quot; but was moved by the solidarity of societies which cancelled the preparations for the feast day. Muscat remains in critical but stable condition after operations on Friday for the burns he suffered.</p><p><img src="/img/Arcipriet-Fr-Josef-Siggiewi.jpg" alt="Archpriest Fr Josef Mifsud of Siġġiewi" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
+    <pubDate>Sat, 05 Dec 2026 11:03:00 +0100</pubDate>
+    <guid isPermaLink="false">0fb8c135a1a1c7bc573073a5e27f2a00</guid>
+    <category>General</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-05</source>
+    <media:content url="/img/Arcipriet-Fr-Josef-Siggiewi.jpg" medium="image" />
+    <enclosure url="/img/Arcipriet-Fr-Josef-Siggiewi.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>AFM carries out controlled explosions at Siġġiewi fireworks factory</title>
+    <link>https://lovinmalta.com/news/local/afm-begins-controlled-explosion-operations-at-siggiewi-fireworks-factory/</link>
+    <description>The Armed Forces of Malta began a series of controlled explosions on Saturday morning at the San Nikola fireworks factory in Siġġiewi to eliminate any remaining danger at the site, in coordination with Magistrate Joe Mifsud. A plume of smoke was seen rising from the factory. Once the work is complete, the AFM, Civil Protection Department and forensics officers will be able to enter the site to continue the investigation into Wednesday's blast, which left one man critically injured. Residents were warned in advance that loud explosions could be heard.</description>
+    <content:encoded><![CDATA[<p>The Armed Forces of Malta began a series of controlled explosions on Saturday morning at the San Nikola fireworks factory in Siġġiewi to eliminate any remaining danger at the site, in coordination with Magistrate Joe Mifsud. A plume of smoke was seen rising from the factory. Once the work is complete, the AFM, Civil Protection Department and forensics officers will be able to enter the site to continue the investigation into Wednesday&#x27;s blast, which left one man critically injured. Residents were warned in advance that loud explosions could be heard.</p><p><img src="/img/Dylan-Covers-3-2026-12-05T101035.233-1024x536.jpg" alt="Controlled explosion at the Siġġiewi fireworks factory" /></p><p><em>Sources: Lovin Malta, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Sat, 05 Dec 2026 10:11:00 +0100</pubDate>
+    <guid isPermaLink="false">27c47f7c72cc5c60782d354017ae1663</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-05</source>
+    <media:content url="/img/Dylan-Covers-3-2026-12-05T101035.233-1024x536.jpg" medium="image" />
+    <enclosure url="/img/Dylan-Covers-3-2026-12-05T101035.233-1024x536.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>ADPD publishes MHRA-MTA eco-tax deal, accuses hotels lobby of conflict of interest</title>
+    <link>https://timesofmalta.com/article/adpd-publishes-mhramta-tourist-ecotax-deal.1138172</link>
+    <description>ADPD-The Green Party published an agreement between the Malta Hotels and Restaurants Association and the Malta Tourism Authority, obtained through a freedom of information request, under which the MHRA collects the tourist eco-contribution from short-let operators who compete with its own members. The party called the arrangement a clear case of bad governance and said the MTA's plans for spending the revenue would benefit residents little. Chairperson Sandra Gauci repeated the party's call for eco-tax revenue to go directly to local councils, describing the tax as a cash cow for the MHRA. The MTA delegated several administrative and operational responsibilities to the MHRA under a framework in force since 1 July 2026.</description>
+    <content:encoded><![CDATA[<p>ADPD-The Green Party published an agreement between the Malta Hotels and Restaurants Association and the Malta Tourism Authority, obtained through a freedom of information request, under which the MHRA collects the tourist eco-contribution from short-let operators who compete with its own members. The party called the arrangement a clear case of bad governance and said the MTA&#x27;s plans for spending the revenue would benefit residents little. Chairperson Sandra Gauci repeated the party&#x27;s call for eco-tax revenue to go directly to local councils, describing the tax as a cash cow for the MHRA. The MTA delegated several administrative and operational responsibilities to the MHRA under a framework in force since 1 July 2026.</p><p><img src="/img/f341ff665287e4d89f0aabe795488da559da14fd-1796459987-aaf27d42-1200x630.png" alt="Malta Hotels and Restaurants Association" /></p><p><em>Sources: Times of Malta, Malta Today, Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Sat, 05 Dec 2026 09:34:00 +0100</pubDate>
+    <guid isPermaLink="false">41814e0f7033b1597b2ef4ae5e66e862</guid>
+    <category>Economy</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-05</source>
+    <media:content url="/img/f341ff665287e4d89f0aabe795488da559da14fd-1796459987-aaf27d42-1200x630.png" medium="image" />
+    <enclosure url="/img/f341ff665287e4d89f0aabe795488da559da14fd-1796459987-aaf27d42-1200x630.png" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Twelve NGOs demand outright refusal of Dwejra restaurant plan</title>
+    <link>https://timesofmalta.com/article/twelve-ngos-demand-outright-refusal-dwejra-restaurant-plan.1138171</link>
+    <description>Twelve environmental, heritage and astronomy groups have asked the Planning Authority to refuse outright application PA/08050/26, which would turn a building at Dwejra, Gozo into a restaurant and require an Enemalta substation. The signatories said the site lies in the Core Zone of the Qawra/Dwejra Heritage Park, where the approved 2005 Action Plan permits only listed land uses, and cited a 2019 Court of Appeal ruling that revoked a permit for externalised activities at the existing Dwejra restaurant. BirdLife Malta, Din l-Art Ħelwa, Moviment Graffitti, the Astronomical Society of Malta and others signed the statement, warning of light pollution, noise and disturbance to protected shearwaters.</description>
+    <content:encoded><![CDATA[<p>Twelve environmental, heritage and astronomy groups have asked the Planning Authority to refuse outright application PA/08050/26, which would turn a building at Dwejra, Gozo into a restaurant and require an Enemalta substation. The signatories said the site lies in the Core Zone of the Qawra/Dwejra Heritage Park, where the approved 2005 Action Plan permits only listed land uses, and cited a 2019 Court of Appeal ruling that revoked a permit for externalised activities at the existing Dwejra restaurant. BirdLife Malta, Din l-Art Ħelwa, Moviment Graffitti, the Astronomical Society of Malta and others signed the statement, warning of light pollution, noise and disturbance to protected shearwaters.</p><p><img src="/img/2b075d983dcc7bc393f06e82f9e133a290e7e580-1796459466-27f4624a-1200x630.jpg" alt="Dwejra, Gozo" /></p><p><em>Sources: Times of Malta, Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Sat, 05 Dec 2026 09:29:00 +0100</pubDate>
+    <guid isPermaLink="false">26ad5c718f12ee3338ac7279f1572266</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-05</source>
+    <media:content url="/img/2b075d983dcc7bc393f06e82f9e133a290e7e580-1796459466-27f4624a-1200x630.jpg" medium="image" />
+    <enclosure url="/img/2b075d983dcc7bc393f06e82f9e133a290e7e580-1796459466-27f4624a-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Independent experts appointed for Paceville collapse inquiry</title>
+    <link>https://www.maltatoday.com.mt/news/national/146174/independent_experts_appointed_to_investigate_paceville_construction_site_collapse</link>
+    <description>The Building and Construction Authority and the Occupational Health and Safety Authority have launched separate investigations into Friday's collapse of a building already under demolition in Paceville, with independent experts Adrian Mifsud and Robert Musumeci to conduct the technical investigation. Officials confirmed nobody was injured or trapped under the rubble. The authorities said the immediate priority was safeguarding workers, residents and the public, and that the investigations would establish the circumstances of the incident. Footage of the immediate aftermath, showing debris and rescuers with a search dog, was also released.</description>
+    <content:encoded><![CDATA[<p>The Building and Construction Authority and the Occupational Health and Safety Authority have launched separate investigations into Friday&#x27;s collapse of a building already under demolition in Paceville, with independent experts Adrian Mifsud and Robert Musumeci to conduct the technical investigation. Officials confirmed nobody was injured or trapped under the rubble. The authorities said the immediate priority was safeguarding workers, residents and the public, and that the investigations would establish the circumstances of the incident. Footage of the immediate aftermath, showing debris and rescuers with a search dog, was also released.</p><p><img src="/img/whatsapp_image_2026-12-05_at_08.19.43.jpeg" alt="Paceville construction site collapse" /></p><p><em>Sources: Malta Today, Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Sat, 05 Dec 2026 08:57:00 +0100</pubDate>
+    <guid isPermaLink="false">5d77661275cd4157b779dcf055697138</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-05</source>
+    <media:content url="/img/whatsapp_image_2026-12-05_at_08.19.43.jpeg" medium="image" />
+    <enclosure url="/img/whatsapp_image_2026-12-05_at_08.19.43.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Children watch hunters shoot protected Shelduck</title>
+    <link>https://timesofmalta.com/article/children-witness-hunters-shoot-protected-shelduck-birdlife-malta-says.1138170</link>
+    <description>Children on a BirdLife Malta Nature Guardians outing saw two hunters shoot a protected Common Shelduck near Wied il-Għasel, Għajn Riħana on 28 November, with staff calling police and filming the incident. Environmental Protection Unit officers recovered the dead bird and the hunters are expected to be charged. BirdLife Malta said the children were visibly distressed and appealed to Prime Minister Robert Abela not to reduce penalties under the bird conservation regulations, noting Malta is bound by the Bern Convention and committed to cutting illegal bird killing by 50% by 2030.</description>
+    <content:encoded><![CDATA[<p>Children on a BirdLife Malta Nature Guardians outing saw two hunters shoot a protected Common Shelduck near Wied il-Għasel, Għajn Riħana on 28 November, with staff calling police and filming the incident. Environmental Protection Unit officers recovered the dead bird and the hunters are expected to be charged. BirdLife Malta said the children were visibly distressed and appealed to Prime Minister Robert Abela not to reduce penalties under the bird conservation regulations, noting Malta is bound by the Bern Convention and committed to cutting illegal bird killing by 50% by 2030.</p><p><img src="/img/a_hunter_retrieves_a_dead_shelduck_that_he_had_just_shot..png" alt="Dead protected Shelduck retrieved by a hunter" /></p><p><em>Sources: Times of Malta, Malta Today, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Sat, 05 Dec 2026 08:19:00 +0100</pubDate>
+    <guid isPermaLink="false">af25a7f5ff781cd431d771e5ecf1dbe8</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-05</source>
+    <media:content url="/img/a_hunter_retrieves_a_dead_shelduck_that_he_had_just_shot..png" medium="image" />
+    <enclosure url="/img/a_hunter_retrieves_a_dead_shelduck_that_he_had_just_shot..png" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Teenager grievously injured in Marsa Range Rover crash</title>
+    <link>https://timesofmalta.com/article/teenager-grievously-injured-range-rover-crashes-barriers-marsa.1138169</link>
+    <description>A 19-year-old man from Iklin was grievously injured when he lost control of his Range Rover in Marsa shortly after 1.15am and crashed into metal barriers lining Triq Aldo Moro. Police were informed at around 1.15am, and a medical team and ambulance took the driver to Mater Dei Hospital, where he was later certified grievously injured. Preliminary investigations indicate the driver lost control of the vehicle, and police investigations are ongoing.</description>
+    <content:encoded><![CDATA[<p>A 19-year-old man from Iklin was grievously injured when he lost control of his Range Rover in Marsa shortly after 1.15am and crashed into metal barriers lining Triq Aldo Moro. Police were informed at around 1.15am, and a medical team and ambulance took the driver to Mater Dei Hospital, where he was later certified grievously injured. Preliminary investigations indicate the driver lost control of the vehicle, and police investigations are ongoing.</p><p><img src="/img/7cee3ec71e3ba82295910dc0d83920c30f9748e3-1796454035-c1d3b140-1200x630.jpeg" alt="Crash scene in Marsa" /></p><p><em>Sources: Times of Malta, Malta Today, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Sat, 05 Dec 2026 07:59:00 +0100</pubDate>
+    <guid isPermaLink="false">5503daaf4769f9abfe0db036b794e58f</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-05</source>
+    <media:content url="/img/7cee3ec71e3ba82295910dc0d83920c30f9748e3-1796454035-c1d3b140-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/7cee3ec71e3ba82295910dc0d83920c30f9748e3-1796454035-c1d3b140-1200x630.jpeg" length="0" type="image/jpeg" />
   </item>
   <item>
     <title>Aquilina claims inspector confirmed police leak</title>
