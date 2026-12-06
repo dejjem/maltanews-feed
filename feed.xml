@@ -9,8 +9,8 @@
   <link>https://maltanews.pages.dev/</link>
   <description>Daily Malta news digest, automated. Curated from local Maltese news sources.</description>
   <language>en-mt</language>
-  <lastBuildDate>Sun, 06 Dec 2026 13:31:58 +0100</lastBuildDate>
-  <pubDate>Sun, 06 Dec 2026 12:41:00 +0100</pubDate>
+  <lastBuildDate>Sun, 06 Dec 2026 16:47:09 +0100</lastBuildDate>
+  <pubDate>Sun, 06 Dec 2026 13:49:00 +0100</pubDate>
   <generator>Hermes Malta News pipeline v3 + RSS</generator>
   <managingEditor>dejjem@gmail.com (Mark Micallef)</managingEditor>
   <atom:link href="https://maltanews.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
@@ -19,6 +19,30 @@
     <title>Malta News Today</title>
     <link>https://maltanews.pages.dev/</link>
   </image>
+  <item>
+    <title>LifeStar names Jean Paul Fabri as CEO from January 2027</title>
+    <link>https://thebusinesspicture.com/2026/12/06/lifestar-names-jean-paul-fabri-as-ceo/</link>
+    <description>LifeStar Holding plc has appointed Jean Paul Fabri as chief executive effective 1 January 2027, succeeding Roberto Apap Bologna, who has led the group since December 2022 and steps down at the end of the year. Fabri joined the groups leadership as interim acting CEO of LifeStar Insurance in October 2026 and previously served on the insurers board.</description>
+    <content:encoded><![CDATA[<p>LifeStar Holding plc has appointed Jean Paul Fabri as chief executive effective 1 January 2027, succeeding Roberto Apap Bologna, who has led the group since December 2022 and steps down at the end of the year. Fabri joined the groups leadership as interim acting CEO of LifeStar Insurance in October 2026 and previously served on the insurers board.</p><p><img src="/img/jbLBJr3aNsKrx2EQ.png" alt="LifeStar Holdings" /></p><p><em>Sources: The Business Picture</em></p>]]></content:encoded>
+    <pubDate>Sun, 06 Dec 2026 13:49:00 +0100</pubDate>
+    <guid isPermaLink="false">f5427cf67c0e73804e6616a737e96f11</guid>
+    <category>General</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
+    <media:content url="/img/jbLBJr3aNsKrx2EQ.png" medium="image" />
+    <enclosure url="/img/jbLBJr3aNsKrx2EQ.png" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>PN to table justice reform bill, renames al Safi club after Pietru Pawl Busuttil</title>
+    <link>https://www.maltatoday.com.mt/news/national/146213/pn_to_table_justice_reform_bill_on_thursday</link>
+    <description>Opposition leader Alex Borg said the Nationalist Party will present its omnibus justice reform bill in parliament on Thursday 10 December, arguing that justice delayed is justice denied and that dozens of criminal cases had become time-barred through years of delay. The proposals, drawn up with a team of experts, cover separation of powers, police independence, judicial independence and media freedom, and Borg asked both parties to support them. On the same day, Borg announced that the PNs al Safi club would be renamed Dar Pietru Pawl Busuttil, commemorating the man framed for the 1986 murder of PN activist Raymond Caruana.</description>
+    <content:encoded><![CDATA[<p>Opposition leader Alex Borg said the Nationalist Party will present its omnibus justice reform bill in parliament on Thursday 10 December, arguing that justice delayed is justice denied and that dozens of criminal cases had become time-barred through years of delay. The proposals, drawn up with a team of experts, cover separation of powers, police independence, judicial independence and media freedom, and Borg asked both parties to support them. On the same day, Borg announced that the PNs al Safi club would be renamed Dar Pietru Pawl Busuttil, commemorating the man framed for the 1986 murder of PN activist Raymond Caruana.</p><p><img src="/img/3004047a88886ed83efc165b57c0ff5511c1596d-1796557959-d756779a-1200x630.png" alt="Alex Borg at the PN club in Hal Safi" /></p><p><em>Sources: Malta Today, Malta Independent, Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Sun, 06 Dec 2026 13:24:00 +0100</pubDate>
+    <guid isPermaLink="false">875cc3b4747022d6d442cb715aa6b83b</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
+    <media:content url="/img/3004047a88886ed83efc165b57c0ff5511c1596d-1796557959-d756779a-1200x630.png" medium="image" />
+    <enclosure url="/img/3004047a88886ed83efc165b57c0ff5511c1596d-1796557959-d756779a-1200x630.png" length="0" type="image/jpeg" />
+  </item>
   <item>
     <title>Abela expects rule-of-law bills to become law in early January</title>
     <link>https://www.maltatoday.com.mt/news/national/146212/abela_expects_ruleoflaw_bills_to_become_law_in_early_january</link>
@@ -167,7 +191,7 @@
     <title>Resident says he reported Paceville demolition site five weeks before collapse</title>
     <link>https://timesofmalta.com/article/resident-says-reported-paceville-site-authorities-weeks-ago.1138204</link>
     <description>A resident says he filed a report with the Building and Construction Authority and the Occupational Health and Safety Authority on 27 October about the Paceville site, days before a partly demolished building collapsed onto St Georges Street on Friday night. The BCA said the commencement notice for the works postdated the complaint and that investigations are ongoing. Authorities secured the site with concrete blocks and reopened the road in under 24 hours, with no injuries reported.</description>
-    <content:encoded><![CDATA[<p>A resident says he filed a report with the Building and Construction Authority and the Occupational Health and Safety Authority on 27 October about the Paceville site, days before a partly demolished building collapsed onto St Georges Street on Friday night. The BCA said the commencement notice for the works postdated the complaint and that investigations are ongoing. Authorities secured the site with concrete blocks and reopened the road in under 24 hours, with no injuries reported.</p><p><img src="/img/0a1e665eb891743318d27a431634e762c886f397-1796549503-ef9a1a58-1200x630.jpg" alt="Paceville construction site" /></p><p><em>Sources: Times of Malta, Malta Today</em></p>]]></content:encoded>
+    <content:encoded><![CDATA[<p>A resident says he filed a report with the Building and Construction Authority and the Occupational Health and Safety Authority on 27 October about the Paceville site, days before a partly demolished building collapsed onto St Georges Street on Friday night. The BCA said the commencement notice for the works postdated the complaint and that investigations are ongoing. Authorities secured the site with concrete blocks and reopened the road in under 24 hours, with no injuries reported.</p><p><img src="/img/0a1e665eb891743318d27a431634e762c886f397-1796549503-ef9a1a58-1200x630.jpg" alt="Paceville construction site" /></p><p><em>Sources: Times of Malta, Malta Today, Malta Independent</em></p>]]></content:encoded>
     <pubDate>Sun, 06 Dec 2026 10:25:00 +0100</pubDate>
     <guid isPermaLink="false">723be3b2abe42798276e460a405a266f</guid>
     <category>Courts &amp; Crime</category>
@@ -203,7 +227,7 @@
     <title>Caruana population report: Malta cannot replace foreign workers, health and transport systems under pressure</title>
     <link>https://www.independent.com.mt/articles/2026-12-06/local-news/Caruana-report-Malta-cannot-replace-foreign-workers-with-its-own-people-6736295256</link>
     <description>The long-shelved 2018 population report compiled by Finance Minister Clyde Caruana and released on Monday concludes that Malta had virtually exhausted its domestic labour supply and cannot sustain growth without foreign workers, with the fertility rate falling to 0.98 in 2025. It warns that population growth increases pressure on Mater Dei Hospitals emergency department and public health care centres, and records that public transport journeys rose 73% since 2017 while the bus fleet grew only 35%. Foreign workers numbered about 42,000 in 2017 against 135,417 by the end of last year.</description>
-    <content:encoded><![CDATA[<p>The long-shelved 2018 population report compiled by Finance Minister Clyde Caruana and released on Monday concludes that Malta had virtually exhausted its domestic labour supply and cannot sustain growth without foreign workers, with the fertility rate falling to 0.98 in 2025. It warns that population growth increases pressure on Mater Dei Hospitals emergency department and public health care centres, and records that public transport journeys rose 73% since 2017 while the bus fleet grew only 35%. Foreign workers numbered about 42,000 in 2017 against 135,417 by the end of last year.</p><p><img src="/img/eb2d5a9209ea.jpg" alt="Clyde Caruana population report" /></p><p><em>Sources: Malta Independent, Malta Independent</em></p>]]></content:encoded>
+    <content:encoded><![CDATA[<p>The long-shelved 2018 population report compiled by Finance Minister Clyde Caruana and released on Monday concludes that Malta had virtually exhausted its domestic labour supply and cannot sustain growth without foreign workers, with the fertility rate falling to 0.98 in 2025. It warns that population growth increases pressure on Mater Dei Hospitals emergency department and public health care centres, and records that public transport journeys rose 73% since 2017 while the bus fleet grew only 35%. Foreign workers numbered about 42,000 in 2017 against 135,417 by the end of last year.</p><p><img src="/img/eb2d5a9209ea.jpg" alt="Clyde Caruana population report" /></p><p><em>Sources: Malta Independent, Malta Independent, Malta Independent</em></p>]]></content:encoded>
     <pubDate>Sun, 06 Dec 2026 09:00:00 +0100</pubDate>
     <guid isPermaLink="false">0423b6757219ec6bf3f991456b854dc5</guid>
     <category>Politics</category>
@@ -234,6 +258,18 @@
     <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
     <media:content url="/img/6038f5dd7a42ebf0e17945e5fe51546f2a482083-1796485533-1643152f-1200x630.jpg" medium="image" />
     <enclosure url="/img/6038f5dd7a42ebf0e17945e5fe51546f2a482083-1796485533-1643152f-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Central Bank revises cheque rules from January 2027</title>
+    <link>https://www.independent.com.mt/articles/2026-12-06/business-news/Revisions-to-CBM-Directive-No-19-6736295203</link>
+    <description>The Central Bank of Malta is introducing revisions to Directive No. 19, applying from 1 January 2027. The minimum amount for which a cheque can be issued rises from above 20 to at least 50, the validity of cheques is cut from six months to three, and cheques must be deposited into the account of the person or organisation named on them. The Bank said the changes are intended to make payments more efficient, secure and transparent as part of a wider push away from cash without restricting access to it.</description>
+    <content:encoded><![CDATA[<p>The Central Bank of Malta is introducing revisions to Directive No. 19, applying from 1 January 2027. The minimum amount for which a cheque can be issued rises from above 20 to at least 50, the validity of cheques is cut from six months to three, and cheques must be deposited into the account of the person or organisation named on them. The Bank said the changes are intended to make payments more efficient, secure and transparent as part of a wider push away from cash without restricting access to it.</p><p><img src="/img/559510431d5c.jpg" alt="Central Bank of Malta cheque directive" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Sun, 06 Dec 2026 07:00:00 +0100</pubDate>
+    <guid isPermaLink="false">6a72f8694fe5604adc6a80249ee66dfa</guid>
+    <category>Economy</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
+    <media:content url="/img/559510431d5c.jpg" medium="image" />
+    <enclosure url="/img/559510431d5c.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
     <title>Swatar blast leaves 16 residents without long-term accommodation</title>
@@ -282,6 +318,18 @@
     <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
     <media:content url="/img/1120f81f9544.jpg" medium="image" />
     <enclosure url="/img/1120f81f9544.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>PN marks 40th anniversary of Raymond Caruana murder; author says he has evidence</title>
+    <link>https://timesofmalta.com/article/i-evidence-solve-raymond-caruana-murder.1138189</link>
+    <description>Forty years after PN activist Raymond Caruana was gunned down at the Gudja club in December 1986, the Nationalist Party held a commemoration with leader Alex Borg saying democracy is never won once and for all and that institutions must serve citizens. Journalist and author Dione Borg said he holds documents that could help solve the case and that some of those implicated are still alive, offering them to authorities only if a serious, independent investigation involving foreign investigators is guaranteed. Caruanas family is still awaiting justice.</description>
+    <content:encoded><![CDATA[<p>Forty years after PN activist Raymond Caruana was gunned down at the Gudja club in December 1986, the Nationalist Party held a commemoration with leader Alex Borg saying democracy is never won once and for all and that institutions must serve citizens. Journalist and author Dione Borg said he holds documents that could help solve the case and that some of those implicated are still alive, offering them to authorities only if a serious, independent investigation involving foreign investigators is guaranteed. Caruanas family is still awaiting justice.</p><p><img src="/img/c2a848de17fe17548b5bb40802dedf78183410f8-1796482536-ca24f88e-1200x630.jpeg" alt="Raymond Caruana commemoration in Gudja" /></p><p><em>Sources: Times of Malta, Malta Independent, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Sun, 06 Dec 2026 06:08:00 +0100</pubDate>
+    <guid isPermaLink="false">12f7daeea3e5a83b5019ed752801daba</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
+    <media:content url="/img/c2a848de17fe17548b5bb40802dedf78183410f8-1796482536-ca24f88e-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/c2a848de17fe17548b5bb40802dedf78183410f8-1796482536-ca24f88e-1200x630.jpeg" length="0" type="image/jpeg" />
   </item>
   <item>
     <title>Fireworks licence inquiry finds police records inaccurate and out of date</title>
