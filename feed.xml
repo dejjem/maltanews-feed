@@ -9,8 +9,8 @@
   <link>https://maltanews.pages.dev/</link>
   <description>Daily Malta news digest, automated. Curated from local Maltese news sources.</description>
   <language>en-mt</language>
-  <lastBuildDate>Sun, 06 Dec 2026 06:31:12 +0100</lastBuildDate>
-  <pubDate>Sun, 06 Dec 2026 12:00:00 +0100</pubDate>
+  <lastBuildDate>Sun, 06 Dec 2026 13:31:58 +0100</lastBuildDate>
+  <pubDate>Sun, 06 Dec 2026 12:41:00 +0100</pubDate>
   <generator>Hermes Malta News pipeline v3 + RSS</generator>
   <managingEditor>dejjem@gmail.com (Mark Micallef)</managingEditor>
   <atom:link href="https://maltanews.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
@@ -19,6 +19,30 @@
     <title>Malta News Today</title>
     <link>https://maltanews.pages.dev/</link>
   </image>
+  <item>
+    <title>Abela expects rule-of-law bills to become law in early January</title>
+    <link>https://www.maltatoday.com.mt/news/national/146212/abela_expects_ruleoflaw_bills_to_become_law_in_early_january</link>
+    <description>Robert Abela said parliament should debate the governments rule-of-law proposals next week with the measures becoming law in the first days of 2027. Three sections of the Constitution would be amended to expressly recognise freedom of expression, media freedom and the states duty to protect journalists and their sources, alongside a single comprehensive asset declaration for MPs, wider whistleblower protection and higher penalties for offences against journalists.</description>
+    <content:encoded><![CDATA[<p>Robert Abela said parliament should debate the governments rule-of-law proposals next week with the measures becoming law in the first days of 2027. Three sections of the Constitution would be amended to expressly recognise freedom of expression, media freedom and the states duty to protect journalists and their sources, alongside a single comprehensive asset declaration for MPs, wider whistleblower protection and higher penalties for offences against journalists.</p><p><img src="/img/55692761476_111c28a919_o.jpg.jpeg" alt="Parliament and rule of law legislation" /></p><p><em>Sources: Malta Today</em></p>]]></content:encoded>
+    <pubDate>Sun, 06 Dec 2026 12:41:00 +0100</pubDate>
+    <guid isPermaLink="false">8794265e1c70c7305c06ce9d89e4affc</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
+    <media:content url="/img/55692761476_111c28a919_o.jpg.jpeg" medium="image" />
+    <enclosure url="/img/55692761476_111c28a919_o.jpg.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Abela accuses PN of trying to scare off foreign investors</title>
+    <link>https://timesofmalta.com/article/delia-trying-scare-off-foreign-investors-questioning-incentives-pm.1138207</link>
+    <description>Speaking at a Labour Party activity in Paola, Prime Minister Robert Abela accused the Nationalist Party and Shadow Finance Minister Adrian Delia of trying to scare foreign companies out of Malta by weaponising parliamentary questions about the fiscal incentives offered to them. Abela said foreign firms investing in Malta contribute 6 billion to the economy and employ 45,000 workers, and warned they could relocate if the incentives were seen to be at risk. He said the government will not allow livelihoods to be endangered and assured the incentives will remain in place, adding that Maltas economy has grown from 8 billion in 2012 to 25 billion today.</description>
+    <content:encoded><![CDATA[<p>Speaking at a Labour Party activity in Paola, Prime Minister Robert Abela accused the Nationalist Party and Shadow Finance Minister Adrian Delia of trying to scare foreign companies out of Malta by weaponising parliamentary questions about the fiscal incentives offered to them. Abela said foreign firms investing in Malta contribute 6 billion to the economy and employ 45,000 workers, and warned they could relocate if the incentives were seen to be at risk. He said the government will not allow livelihoods to be endangered and assured the incentives will remain in place, adding that Maltas economy has grown from 8 billion in 2012 to 25 billion today.</p><p><img src="/img/9674730cfa8e9fda78680aeee580ede5b67d7e05-1796556670-3e2796ae-1200x630.jpeg" alt="Robert Abela and Adrian Delia" /></p><p><em>Sources: Times of Malta, Malta Independent, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Sun, 06 Dec 2026 12:29:00 +0100</pubDate>
+    <guid isPermaLink="false">0bedbb9d31d93284ac0c9966442c526c</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
+    <media:content url="/img/9674730cfa8e9fda78680aeee580ede5b67d7e05-1796556670-3e2796ae-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/9674730cfa8e9fda78680aeee580ede5b67d7e05-1796556670-3e2796ae-1200x630.jpeg" length="0" type="image/jpeg" />
+  </item>
   <item>
     <title>BCA suspends works at all sites linked to those behind Paceville building collapse</title>
     <link>https://timesofmalta.com/article/bca-halts-works-sites-involving-behind-collapsed-paceville-building.1138196</link>
@@ -126,6 +150,126 @@
     <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
     <media:content url="/img/5fd5a99aa287683b21059417fe34237da1bcc3db-1796488434-3246c68a-1200x630.jpg" medium="image" />
     <enclosure url="/img/5fd5a99aa287683b21059417fe34237da1bcc3db-1796488434-3246c68a-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Malta records its driest November in over a decade</title>
+    <link>https://www.maltatoday.com.mt/news/national/146209/malta_records_its_driest_november_in_over_a_decade</link>
+    <description>The Meteorological Office at Malta International Airport measured just 25.2 mm of rain in November against a climatic norm of 89.0 mm, a 71.7% shortfall, with only six rainy days compared with an average of 12. Autumn rainfall totaled 184.6 mm, 18.3% below the seasonal norm, although September was 60.1% above its monthly average. Temperatures were broadly in line with seasonal norms.</description>
+    <content:encoded><![CDATA[<p>The Meteorological Office at Malta International Airport measured just 25.2 mm of rain in November against a climatic norm of 89.0 mm, a 71.7% shortfall, with only six rainy days compared with an average of 12. Autumn rainfall totaled 184.6 mm, 18.3% below the seasonal norm, although September was 60.1% above its monthly average. Temperatures were broadly in line with seasonal norms.</p><p><img src="/img/Temp-Novembru_MIA.jpg" alt="Rainfall gauge at Malta International Airport" /></p><p><em>Sources: Malta Today, Malta Independent, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Sun, 06 Dec 2026 11:23:00 +0100</pubDate>
+    <guid isPermaLink="false">4714dad949dab21fca60f3c5f39dd5c8</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
+    <media:content url="/img/Temp-Novembru_MIA.jpg" medium="image" />
+    <enclosure url="/img/Temp-Novembru_MIA.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Resident says he reported Paceville demolition site five weeks before collapse</title>
+    <link>https://timesofmalta.com/article/resident-says-reported-paceville-site-authorities-weeks-ago.1138204</link>
+    <description>A resident says he filed a report with the Building and Construction Authority and the Occupational Health and Safety Authority on 27 October about the Paceville site, days before a partly demolished building collapsed onto St Georges Street on Friday night. The BCA said the commencement notice for the works postdated the complaint and that investigations are ongoing. Authorities secured the site with concrete blocks and reopened the road in under 24 hours, with no injuries reported.</description>
+    <content:encoded><![CDATA[<p>A resident says he filed a report with the Building and Construction Authority and the Occupational Health and Safety Authority on 27 October about the Paceville site, days before a partly demolished building collapsed onto St Georges Street on Friday night. The BCA said the commencement notice for the works postdated the complaint and that investigations are ongoing. Authorities secured the site with concrete blocks and reopened the road in under 24 hours, with no injuries reported.</p><p><img src="/img/0a1e665eb891743318d27a431634e762c886f397-1796549503-ef9a1a58-1200x630.jpg" alt="Paceville construction site" /></p><p><em>Sources: Times of Malta, Malta Today</em></p>]]></content:encoded>
+    <pubDate>Sun, 06 Dec 2026 10:25:00 +0100</pubDate>
+    <guid isPermaLink="false">723be3b2abe42798276e460a405a266f</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
+    <media:content url="/img/0a1e665eb891743318d27a431634e762c886f397-1796549503-ef9a1a58-1200x630.jpg" medium="image" />
+    <enclosure url="/img/0a1e665eb891743318d27a431634e762c886f397-1796549503-ef9a1a58-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Repubblika sets programme for Civic Constitutional Convention</title>
+    <link>https://www.independent.com.mt/articles/2026-12-06/local-news/Repubblika-announces-programme-for-Civic-Constitutional-Convention-6736295284</link>
+    <description>Repubblika announced the programme for its Civic Constitutional Convention, inviting the public to a discussion on Maltas Constitution, democratic institutions and the future of governance. The convention will be held on Saturday 12 December from 9am to 2pm at the University of Maltas Valletta Campus, bringing together contributors from different professional and academic backgrounds to examine constitutional reform.</description>
+    <content:encoded><![CDATA[<p>Repubblika announced the programme for its Civic Constitutional Convention, inviting the public to a discussion on Maltas Constitution, democratic institutions and the future of governance. The convention will be held on Saturday 12 December from 9am to 2pm at the University of Maltas Valletta Campus, bringing together contributors from different professional and academic backgrounds to examine constitutional reform.</p><p><img src="/img/44bf075c2040.jpg" alt="Repubblika Civic Constitutional Convention" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Sun, 06 Dec 2026 10:12:00 +0100</pubDate>
+    <guid isPermaLink="false">d8c10a90ff0a6055d729875f49d35372</guid>
+    <category>Health &amp; Education</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
+    <media:content url="/img/44bf075c2040.jpg" medium="image" />
+    <enclosure url="/img/44bf075c2040.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Momentum backs victims families call for justice reform</title>
+    <link>https://timesofmalta.com/article/momentum-backs-calls-justice-reform-chantelle-chetcuti-murder-case.1138203</link>
+    <description>Momentum said the government must reform the criminal justice system after Justin Borg was jailed for 40 years for the murder of Chantelle Chetcuti under a plea agreement reached without the familys involvement. The party backed calls for victims families to be heard before plea deals are approved, the introduction of formal victim impact statements, stronger protection during proceedings and after release, and greater transparency over sentencing, remission and parole.</description>
+    <content:encoded><![CDATA[<p>Momentum said the government must reform the criminal justice system after Justin Borg was jailed for 40 years for the murder of Chantelle Chetcuti under a plea agreement reached without the familys involvement. The party backed calls for victims families to be heard before plea deals are approved, the introduction of formal victim impact statements, stronger protection during proceedings and after release, and greater transparency over sentencing, remission and parole.</p><p><img src="/img/63d664b5ceca9d4ea0eaabb6298b562cd1763109-1796545984-eff5667c-1200x630.jpg" alt="Chantelle Chetcuti case" /></p><p><em>Sources: Times of Malta, Malta Today, Malta Independent, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Sun, 06 Dec 2026 09:29:00 +0100</pubDate>
+    <guid isPermaLink="false">0ab19a259c7b4ad9eb7b02b5460b28eb</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
+    <media:content url="/img/63d664b5ceca9d4ea0eaabb6298b562cd1763109-1796545984-eff5667c-1200x630.jpg" medium="image" />
+    <enclosure url="/img/63d664b5ceca9d4ea0eaabb6298b562cd1763109-1796545984-eff5667c-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Caruana population report: Malta cannot replace foreign workers, health and transport systems under pressure</title>
+    <link>https://www.independent.com.mt/articles/2026-12-06/local-news/Caruana-report-Malta-cannot-replace-foreign-workers-with-its-own-people-6736295256</link>
+    <description>The long-shelved 2018 population report compiled by Finance Minister Clyde Caruana and released on Monday concludes that Malta had virtually exhausted its domestic labour supply and cannot sustain growth without foreign workers, with the fertility rate falling to 0.98 in 2025. It warns that population growth increases pressure on Mater Dei Hospitals emergency department and public health care centres, and records that public transport journeys rose 73% since 2017 while the bus fleet grew only 35%. Foreign workers numbered about 42,000 in 2017 against 135,417 by the end of last year.</description>
+    <content:encoded><![CDATA[<p>The long-shelved 2018 population report compiled by Finance Minister Clyde Caruana and released on Monday concludes that Malta had virtually exhausted its domestic labour supply and cannot sustain growth without foreign workers, with the fertility rate falling to 0.98 in 2025. It warns that population growth increases pressure on Mater Dei Hospitals emergency department and public health care centres, and records that public transport journeys rose 73% since 2017 while the bus fleet grew only 35%. Foreign workers numbered about 42,000 in 2017 against 135,417 by the end of last year.</p><p><img src="/img/eb2d5a9209ea.jpg" alt="Clyde Caruana population report" /></p><p><em>Sources: Malta Independent, Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Sun, 06 Dec 2026 09:00:00 +0100</pubDate>
+    <guid isPermaLink="false">0423b6757219ec6bf3f991456b854dc5</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
+    <media:content url="/img/eb2d5a9209ea.jpg" medium="image" />
+    <enclosure url="/img/eb2d5a9209ea.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Migrants Commission: workers renting half a bed amid housing pressure</title>
+    <link>https://www.independent.com.mt/articles/2026-12-06/local-news/People-are-renting-half-a-bed-Migrants-Commission-raises-concern-over-workers-living-conditions-6736295261</link>
+    <description>Migrants Commission director Fr Jesmond Schembri said soaring rental costs are pushing migrant workers into overcrowded accommodation, citing cases of workers sharing the same bed in shifts and one person sleeping on a roof. He said most health and safety accidents on construction sites involve migrant workers, pointing to Maltese employers failing to provide adequate safety equipment and tools, and to migrants being paid less than other workers.</description>
+    <content:encoded><![CDATA[<p>Migrants Commission director Fr Jesmond Schembri said soaring rental costs are pushing migrant workers into overcrowded accommodation, citing cases of workers sharing the same bed in shifts and one person sleeping on a roof. He said most health and safety accidents on construction sites involve migrant workers, pointing to Maltese employers failing to provide adequate safety equipment and tools, and to migrants being paid less than other workers.</p><p><img src="/img/49e013da8d03.jpg" alt="Migrant workers in Malta" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Sun, 06 Dec 2026 07:30:00 +0100</pubDate>
+    <guid isPermaLink="false">d8bd3da0d0e66049fe8f5fba0c674295</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
+    <media:content url="/img/49e013da8d03.jpg" medium="image" />
+    <enclosure url="/img/49e013da8d03.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Attorney General lawyer denies prison visit to Yorgen Fenech</title>
+    <link>https://timesofmalta.com/article/lawyer-disputes-prison-records-yorgen-fenech-visit-switching-sides.1138193</link>
+    <description>Charles Mercieca denied visiting Yorgen Fenech in prison while still working at the Attorney Generals Office, calling official prison records a fabrication. Records submitted in court state Mercieca met Fenech on 3 January 2020, weeks after the businessman was formally charged over the assassination of Daphne Caruana Galizia, and again days after Mercieca resigned. Mercieca has asked the Director of Prisons to preserve CCTV footage from that day.</description>
+    <content:encoded><![CDATA[<p>Charles Mercieca denied visiting Yorgen Fenech in prison while still working at the Attorney Generals Office, calling official prison records a fabrication. Records submitted in court state Mercieca met Fenech on 3 January 2020, weeks after the businessman was formally charged over the assassination of Daphne Caruana Galizia, and again days after Mercieca resigned. Mercieca has asked the Director of Prisons to preserve CCTV footage from that day.</p><p><img src="/img/6038f5dd7a42ebf0e17945e5fe51546f2a482083-1796485533-1643152f-1200x630.jpg" alt="Yorgen Fenech and Charles Mercieca" /></p><p><em>Sources: Times of Malta, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Sun, 06 Dec 2026 07:00:00 +0100</pubDate>
+    <guid isPermaLink="false">aa9790010d0135fb1cbfe952a6759de9</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
+    <media:content url="/img/6038f5dd7a42ebf0e17945e5fe51546f2a482083-1796485533-1643152f-1200x630.jpg" medium="image" />
+    <enclosure url="/img/6038f5dd7a42ebf0e17945e5fe51546f2a482083-1796485533-1643152f-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Swatar blast leaves 16 residents without long-term accommodation</title>
+    <link>https://timesofmalta.com/article/who-give-home-people-swatar-blast-leaves-16-limbo.1138199</link>
+    <description>As many as 16 people, including a pregnant woman, are still seeking alternative accommodation after Tuesdays explosion in Swatar, with a public appeal launched to help displaced residents. Investigators uncovered an illegal kitchen operating in the buildings underground garages and found 10 unexploded gas cylinders, casting doubt on the initial hypothesis that a cylinder exploded. About 40 people were evacuated from the block and neighbouring properties.</description>
+    <content:encoded><![CDATA[<p>As many as 16 people, including a pregnant woman, are still seeking alternative accommodation after Tuesdays explosion in Swatar, with a public appeal launched to help displaced residents. Investigators uncovered an illegal kitchen operating in the buildings underground garages and found 10 unexploded gas cylinders, casting doubt on the initial hypothesis that a cylinder exploded. About 40 people were evacuated from the block and neighbouring properties.</p><p><img src="/img/f07405a05b5dd96a7e404b696341eae2b3afbf14-1796499339-2d1d7f36-1200x630.jpeg" alt="Swatar building blast" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Sun, 06 Dec 2026 06:30:00 +0100</pubDate>
+    <guid isPermaLink="false">2c40c9667b6e989f043c88ee5b39b22e</guid>
+    <category>General</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
+    <media:content url="/img/f07405a05b5dd96a7e404b696341eae2b3afbf14-1796499339-2d1d7f36-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/f07405a05b5dd96a7e404b696341eae2b3afbf14-1796499339-2d1d7f36-1200x630.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Author says he has evidence that could solve Raymond Caruana murder</title>
+    <link>https://timesofmalta.com/article/i-evidence-solve-raymond-caruana-murder.1138189</link>
+    <description>Forty years after PN activist Raymond Caruana was gunned down at the Gudja club in December 1986, journalist and author Dione Borg said he holds documents that could help solve the case and that some of the people implicated are still alive. Speaking at the site of the killing, Borg said he is prepared to hand over the documents but only if authorities guarantee a serious, independent investigation involving foreign investigators.</description>
+    <content:encoded><![CDATA[<p>Forty years after PN activist Raymond Caruana was gunned down at the Gudja club in December 1986, journalist and author Dione Borg said he holds documents that could help solve the case and that some of the people implicated are still alive. Speaking at the site of the killing, Borg said he is prepared to hand over the documents but only if authorities guarantee a serious, independent investigation involving foreign investigators.</p><p><img src="/img/c2a848de17fe17548b5bb40802dedf78183410f8-1796482536-ca24f88e-1200x630.jpeg" alt="Raymond Caruana commemoration in Gudja" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Sun, 06 Dec 2026 06:30:00 +0100</pubDate>
+    <guid isPermaLink="false">5681d03f9ee0d8de762683d58d9dcb8d</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
+    <media:content url="/img/c2a848de17fe17548b5bb40802dedf78183410f8-1796482536-ca24f88e-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/c2a848de17fe17548b5bb40802dedf78183410f8-1796482536-ca24f88e-1200x630.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Brussels probing Maltas budget measures targeting third country nationals</title>
+    <link>https://www.maltatoday.com.mt/news/national/146181/brussels_probing_governments_tcn_budget_measures</link>
+    <description>The European Commission is examining Maltas budget package for non-EU third country nationals amid doubts over its conformity with the Single Permit Directive. From January, TCNs who are not long-term residents will lose free public transport and childcare and will be excluded from the 1,000 super bonus, while facing new fees of 83 a month to retain a driving licence and 400 a year as an infrastructure contribution. Finance Minister Clyde Caruana said the measures will save 43 million.</description>
+    <content:encoded><![CDATA[<p>The European Commission is examining Maltas budget package for non-EU third country nationals amid doubts over its conformity with the Single Permit Directive. From January, TCNs who are not long-term residents will lose free public transport and childcare and will be excluded from the 1,000 super bonus, while facing new fees of 83 a month to retain a driving licence and 400 a year as an infrastructure contribution. Finance Minister Clyde Caruana said the measures will save 43 million.</p><p><img src="/img/4_jjb01225.jpeg" alt="Third country nationals in Malta" /></p><p><em>Sources: Malta Today</em></p>]]></content:encoded>
+    <pubDate>Sun, 06 Dec 2026 06:15:00 +0100</pubDate>
+    <guid isPermaLink="false">1a49b8d4fea1a54291456a556a5058d6</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
+    <media:content url="/img/4_jjb01225.jpeg" medium="image" />
+    <enclosure url="/img/4_jjb01225.jpeg" length="0" type="image/jpeg" />
   </item>
   <item>
     <title>PN marks 40th anniversary of Raymond Caruanas killing</title>
