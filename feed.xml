@@ -9,8 +9,8 @@
   <link>https://maltanews.pages.dev/</link>
   <description>Daily Malta news digest, automated. Curated from local Maltese news sources.</description>
   <language>en-mt</language>
-  <lastBuildDate>Sun, 06 Dec 2026 16:55:46 +0100</lastBuildDate>
-  <pubDate>Sun, 06 Dec 2026 13:49:00 +0100</pubDate>
+  <lastBuildDate>Mon, 07 Dec 2026 13:31:41 +0100</lastBuildDate>
+  <pubDate>Mon, 07 Dec 2026 12:51:00 +0100</pubDate>
   <generator>Hermes Malta News pipeline v3 + RSS</generator>
   <managingEditor>dejjem@gmail.com (Mark Micallef)</managingEditor>
   <atom:link href="https://maltanews.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
@@ -20,376 +20,172 @@
     <link>https://maltanews.pages.dev/</link>
   </image>
   <item>
-    <title>LifeStar names Jean Paul Fabri as CEO from January 2027</title>
-    <link>https://thebusinesspicture.com/2026/12/06/lifestar-names-jean-paul-fabri-as-ceo/</link>
-    <description>LifeStar Holding plc has appointed Jean Paul Fabri as chief executive effective 1 January 2027, succeeding Roberto Apap Bologna, who has led the group since December 2022 and steps down at the end of the year. Fabri joined the group’s leadership as interim acting CEO of LifeStar Insurance in October 2026 and previously served on the insurer’s board.</description>
-    <content:encoded><![CDATA[<p>LifeStar Holding plc has appointed Jean Paul Fabri as chief executive effective 1 January 2027, succeeding Roberto Apap Bologna, who has led the group since December 2022 and steps down at the end of the year. Fabri joined the group’s leadership as interim acting CEO of LifeStar Insurance in October 2026 and previously served on the insurer’s board.</p><p><img src="/img/jbLBJr3aNsKrx2EQ.png" alt="LifeStar Holdings" /></p><p><em>Sources: The Business Picture</em></p>]]></content:encoded>
-    <pubDate>Sun, 06 Dec 2026 13:49:00 +0100</pubDate>
-    <guid isPermaLink="false">f5427cf67c0e73804e6616a737e96f11</guid>
-    <category>General</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
-    <media:content url="/img/jbLBJr3aNsKrx2EQ.png" medium="image" />
-    <enclosure url="/img/jbLBJr3aNsKrx2EQ.png" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>PN to table justice reform bill, renames al Safi club after Pietru Pawl Busuttil</title>
-    <link>https://www.maltatoday.com.mt/news/national/146213/pn_to_table_justice_reform_bill_on_thursday</link>
-    <description>Opposition leader Alex Borg said the Nationalist Party will present its omnibus justice reform bill in parliament on Thursday 10 December, arguing that justice delayed is justice denied and that dozens of criminal cases had become time-barred through years of delay. The proposals, drawn up with a team of experts, cover separation of powers, police independence, judicial independence and media freedom, and Borg asked both parties to support them. On the same day, Borg announced that the PNs al Safi club would be renamed Dar Pietru Pawl Busuttil, commemorating the man framed for the 1986 murder of PN activist Raymond Caruana.</description>
-    <content:encoded><![CDATA[<p>Opposition leader Alex Borg said the Nationalist Party will present its omnibus justice reform bill in parliament on Thursday 10 December, arguing that justice delayed is justice denied and that dozens of criminal cases had become time-barred through years of delay. The proposals, drawn up with a team of experts, cover separation of powers, police independence, judicial independence and media freedom, and Borg asked both parties to support them. On the same day, Borg announced that the PNs al Safi club would be renamed Dar Pietru Pawl Busuttil, commemorating the man framed for the 1986 murder of PN activist Raymond Caruana.</p><p><img src="/img/3004047a88886ed83efc165b57c0ff5511c1596d-1796557959-d756779a-1200x630.png" alt="Alex Borg at the PN club in Hal Safi" /></p><p><em>Sources: Malta Today, Malta Independent, Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Sun, 06 Dec 2026 13:24:00 +0100</pubDate>
-    <guid isPermaLink="false">875cc3b4747022d6d442cb715aa6b83b</guid>
+    <title>PN warns Malta's aviation sector is losing local talent</title>
+    <link>https://timesofmalta.com/article/pn-warns-malta-aviation-sector-losing-local-talent.1138246</link>
+    <description>Marking International Civil Aviation Day, the Nationalist Party said the sector needs more career opportunities and pledged to strengthen it. The party questioned why the government has yet to publish the aviation action plan promised by end-2023 and a progress report due at end-2024, arguing that without targets and public reporting the strategy amounts to a list of aspirations.</description>
+    <content:encoded><![CDATA[<p>Marking International Civil Aviation Day, the Nationalist Party said the sector needs more career opportunities and pledged to strengthen it. The party questioned why the government has yet to publish the aviation action plan promised by end-2023 and a progress report due at end-2024, arguing that without targets and public reporting the strategy amounts to a list of aspirations.</p><p><img src="/img/430b8ceee99675d57b49252fced6f7650742afcc-1796644344-60ef1765-1200x630.jpg" alt="Aviation sector" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Mon, 07 Dec 2026 12:51:00 +0100</pubDate>
+    <guid isPermaLink="false">167c7c3540b4daf109aea52e014e1161</guid>
     <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
-    <media:content url="/img/3004047a88886ed83efc165b57c0ff5511c1596d-1796557959-d756779a-1200x630.png" medium="image" />
-    <enclosure url="/img/3004047a88886ed83efc165b57c0ff5511c1596d-1796557959-d756779a-1200x630.png" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-07</source>
+    <media:content url="/img/430b8ceee99675d57b49252fced6f7650742afcc-1796644344-60ef1765-1200x630.jpg" medium="image" />
+    <enclosure url="/img/430b8ceee99675d57b49252fced6f7650742afcc-1796644344-60ef1765-1200x630.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>PN to table justice reform bill, renames Ħal Safi club after Pietru Pawl Busuttil</title>
-    <link>https://www.maltatoday.com.mt/news/national/146213/pn_to_table_justice_reform_bill_on_thursday</link>
-    <description>Opposition leader Alex Borg said the Nationalist Party will present its omnibus justice reform bill in parliament on Thursday 10 December, arguing that “justice delayed is justice denied” and that dozens of criminal cases had become time-barred through years of delay. The proposals, drawn up with a team of experts, cover separation of powers, police independence, judicial independence and media freedom, and Borg asked both parties to support them. On the same day, Borg announced that the PN’s Ħal Safi club would be renamed Dar Pietru Pawl Busuttil, commemorating the man framed for the 1986 murder of PN activist Raymond Caruana.</description>
-    <content:encoded><![CDATA[<p>Opposition leader Alex Borg said the Nationalist Party will present its omnibus justice reform bill in parliament on Thursday 10 December, arguing that “justice delayed is justice denied” and that dozens of criminal cases had become time-barred through years of delay. The proposals, drawn up with a team of experts, cover separation of powers, police independence, judicial independence and media freedom, and Borg asked both parties to support them. On the same day, Borg announced that the PN’s Ħal Safi club would be renamed Dar Pietru Pawl Busuttil, commemorating the man framed for the 1986 murder of PN activist Raymond Caruana.</p><p><img src="/img/3004047a88886ed83efc165b57c0ff5511c1596d-1796557959-d756779a-1200x630.png" alt="Alex Borg at the PN club in Hal Safi" /></p><p><em>Sources: Malta Today, Malta Independent, Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Sun, 06 Dec 2026 13:24:00 +0100</pubDate>
-    <guid isPermaLink="false">db646e2212b050cf4d1a2012c9fb4292</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
-    <media:content url="/img/3004047a88886ed83efc165b57c0ff5511c1596d-1796557959-d756779a-1200x630.png" medium="image" />
-    <enclosure url="/img/3004047a88886ed83efc165b57c0ff5511c1596d-1796557959-d756779a-1200x630.png" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Abela expects rule-of-law bills to become law in early January</title>
-    <link>https://www.maltatoday.com.mt/news/national/146212/abela_expects_ruleoflaw_bills_to_become_law_in_early_january</link>
-    <description>Robert Abela said parliament should debate the government’s rule-of-law proposals next week with the measures becoming law in the first days of 2027. Three sections of the Constitution would be amended to expressly recognise freedom of expression, media freedom and the state’s duty to protect journalists and their sources, alongside a single comprehensive asset declaration for MPs, wider whistleblower protection and higher penalties for offences against journalists.</description>
-    <content:encoded><![CDATA[<p>Robert Abela said parliament should debate the government’s rule-of-law proposals next week with the measures becoming law in the first days of 2027. Three sections of the Constitution would be amended to expressly recognise freedom of expression, media freedom and the state’s duty to protect journalists and their sources, alongside a single comprehensive asset declaration for MPs, wider whistleblower protection and higher penalties for offences against journalists.</p><p><img src="/img/55692761476_111c28a919_o.jpg.jpeg" alt="Parliament and rule of law legislation" /></p><p><em>Sources: Malta Today</em></p>]]></content:encoded>
-    <pubDate>Sun, 06 Dec 2026 12:41:00 +0100</pubDate>
-    <guid isPermaLink="false">8794265e1c70c7305c06ce9d89e4affc</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
-    <media:content url="/img/55692761476_111c28a919_o.jpg.jpeg" medium="image" />
-    <enclosure url="/img/55692761476_111c28a919_o.jpg.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Abela accuses PN of trying to scare off foreign investors</title>
-    <link>https://timesofmalta.com/article/delia-trying-scare-off-foreign-investors-questioning-incentives-pm.1138207</link>
-    <description>Speaking at a Labour Party activity in Paola, Prime Minister Robert Abela accused the Nationalist Party and Shadow Finance Minister Adrian Delia of trying to scare foreign companies out of Malta by weaponising parliamentary questions about the fiscal incentives offered to them. Abela said foreign firms investing in Malta contribute €6 billion to the economy and employ 45,000 workers, and warned they could relocate if the incentives were seen to be at risk. He said the government will not allow livelihoods to be endangered and assured the incentives will remain in place, adding that Malta’s economy has grown from €8 billion in 2012 to €25 billion today.</description>
-    <content:encoded><![CDATA[<p>Speaking at a Labour Party activity in Paola, Prime Minister Robert Abela accused the Nationalist Party and Shadow Finance Minister Adrian Delia of trying to scare foreign companies out of Malta by weaponising parliamentary questions about the fiscal incentives offered to them. Abela said foreign firms investing in Malta contribute €6 billion to the economy and employ 45,000 workers, and warned they could relocate if the incentives were seen to be at risk. He said the government will not allow livelihoods to be endangered and assured the incentives will remain in place, adding that Malta’s economy has grown from €8 billion in 2012 to €25 billion today.</p><p><img src="/img/9674730cfa8e9fda78680aeee580ede5b67d7e05-1796556670-3e2796ae-1200x630.jpeg" alt="Robert Abela and Adrian Delia" /></p><p><em>Sources: Times of Malta, Malta Independent, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Sun, 06 Dec 2026 12:29:00 +0100</pubDate>
-    <guid isPermaLink="false">0bedbb9d31d93284ac0c9966442c526c</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
-    <media:content url="/img/9674730cfa8e9fda78680aeee580ede5b67d7e05-1796556670-3e2796ae-1200x630.jpeg" medium="image" />
-    <enclosure url="/img/9674730cfa8e9fda78680aeee580ede5b67d7e05-1796556670-3e2796ae-1200x630.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>BCA suspends works at all sites linked to those behind Paceville building collapse</title>
-    <link>https://timesofmalta.com/article/bca-halts-works-sites-involving-behind-collapsed-paceville-building.1138196</link>
-    <description>The Building and Construction Authority has issued a stop-work order covering every construction site in Malta and Gozo run by the same parties responsible for the Paceville site where a partly demolished building collapsed on Friday evening. The site was sealed with concrete blocks and St Georges Street in Paceville reopened to pedestrians and traffic within 24 hours, with no injuries reported. Sites not in demolition or excavation phases are to be released after inspection, while remaining works stay suspended pending checks. A shop assistant working next door described narrowly escaping the falling masonry and scaffolding.</description>
-    <content:encoded><![CDATA[<p>The Building and Construction Authority has issued a stop-work order covering every construction site in Malta and Gozo run by the same parties responsible for the Paceville site where a partly demolished building collapsed on Friday evening. The site was sealed with concrete blocks and St Georges Street in Paceville reopened to pedestrians and traffic within 24 hours, with no injuries reported. Sites not in demolition or excavation phases are to be released after inspection, while remaining works stay suspended pending checks. A shop assistant working next door described narrowly escaping the falling masonry and scaffolding.</p><p><img src="/img/50f9820166d4ffd5f5ba71cdd7c64b3d6d745a98-1796493004-600ba2d5-1200x630.jpeg" alt="Construction site in Paceville sealed off after building collapse" /></p><p><em>Sources: Times of Malta, Malta Independent, Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Sun, 06 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">68f4f85f6c0baa832e55d3c60bc4281c</guid>
+    <title>Malta posts third-highest EU rise in air passenger traffic</title>
+    <link>https://lovinmalta.com/news/local/malta-records-third-highest-increase-in-air-passenger-traffic-across-eu/</link>
+    <description>New Eurostat figures show Malta registered a 12.3% increase in air passengers in 2025 compared with 2024, placing it behind only Slovakia (+20.8%) and Poland (+12.5%) and well above the EU average of 4.9%. Across the EU, 1.09 billion passengers travelled by air in 2025, while air freight and mail rose 3.8% to 14.8 million tonnes.</description>
+    <content:encoded><![CDATA[<p>New Eurostat figures show Malta registered a 12.3% increase in air passengers in 2025 compared with 2024, placing it behind only Slovakia (+20.8%) and Poland (+12.5%) and well above the EU average of 4.9%. Across the EU, 1.09 billion passengers travelled by air in 2025, while air freight and mail rose 3.8% to 14.8 million tonnes.</p><p><img src="/img/FB-COVER-RIANA-2-1024x536.jpg" alt="Air passenger traffic statistics" /></p><p><em>Sources: Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Mon, 07 Dec 2026 12:25:00 +0100</pubDate>
+    <guid isPermaLink="false">310962e20a07a224089f9196cc1681c3</guid>
     <category>Infrastructure &amp; Transport</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
-    <media:content url="/img/50f9820166d4ffd5f5ba71cdd7c64b3d6d745a98-1796493004-600ba2d5-1200x630.jpeg" medium="image" />
-    <enclosure url="/img/50f9820166d4ffd5f5ba71cdd7c64b3d6d745a98-1796493004-600ba2d5-1200x630.jpeg" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-07</source>
+    <media:content url="/img/FB-COVER-RIANA-2-1024x536.jpg" medium="image" />
+    <enclosure url="/img/FB-COVER-RIANA-2-1024x536.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>MHRA granted exclusive eco-tax collection rights in seven-year deal</title>
-    <link>https://newsbook.com.mt/l-mhra-tinghata-dritt-esklussiv-li-tigbor-l-eko-taxxa-u-e600000-fis-sena/</link>
-    <description>A seven-year agreement between the Malta Tourism Authority and the Malta Hotels and Restaurants Association gives the MHRA exclusive rights to collect the tourism eco-contribution, with a guaranteed annual fee of 600,000 excluding VAT. The deal was signed on 8 April 2026 and took effect on 1 July, and was disclosed by the ADPD following a freedom of information request. The MHRA takes responsibility for issuing invoices, collecting payments and pursuing non-payers, with funds deposited directly into an MTA bank account.</description>
-    <content:encoded><![CDATA[<p>A seven-year agreement between the Malta Tourism Authority and the Malta Hotels and Restaurants Association gives the MHRA exclusive rights to collect the tourism eco-contribution, with a guaranteed annual fee of 600,000 excluding VAT. The deal was signed on 8 April 2026 and took effect on 1 July, and was disclosed by the ADPD following a freedom of information request. The MHRA takes responsibility for issuing invoices, collecting payments and pursuing non-payers, with funds deposited directly into an MTA bank account.</p><p><img src="/img/clyde-caruana-tony-zahra.jpg" alt="Clyde Caruana and Tony Zahra" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
-    <pubDate>Sun, 06 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">5b47747f13d57d45ba8142c7705d45fb</guid>
+    <title>EU committee to vote on tougher firearms trafficking laws</title>
+    <link>https://timesofmalta.com/article/eu-committee-vote-tougher-firearms-trafficking-laws.1138244</link>
+    <description>The European Parliament's Civil Liberties, Justice and Home Affairs Committee votes Monday evening on a report by Swedish MEP Evin Incir proposing rules to combat illegal firearms trafficking, harmonising criminal offences and penalties across the EU. Negotiations with the Council are expected to follow. The vote comes days after EU justice ministers agreed their negotiating position and after a conference hosted by Maltese MEP Alex Agius Saliba in Brussels.</description>
+    <content:encoded><![CDATA[<p>The European Parliament&#x27;s Civil Liberties, Justice and Home Affairs Committee votes Monday evening on a report by Swedish MEP Evin Incir proposing rules to combat illegal firearms trafficking, harmonising criminal offences and penalties across the EU. Negotiations with the Council are expected to follow. The vote comes days after EU justice ministers agreed their negotiating position and after a conference hosted by Maltese MEP Alex Agius Saliba in Brussels.</p><p><img src="/img/b50dd7a4de296ff24c7115254f402b61355464e0-1796642252-486f59a1-1200x630.jpg" alt="European Parliament committee vote on firearms trafficking" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Mon, 07 Dec 2026 12:16:00 +0100</pubDate>
+    <guid isPermaLink="false">2ebd5b1958c7ae736dc7dac8d204b870</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-07</source>
+    <media:content url="/img/b50dd7a4de296ff24c7115254f402b61355464e0-1796642252-486f59a1-1200x630.jpg" medium="image" />
+    <enclosure url="/img/b50dd7a4de296ff24c7115254f402b61355464e0-1796642252-486f59a1-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Kayakers raise alarm over crumbling Grand Harbour heritage structures</title>
+    <link>https://timesofmalta.com/article/kayakers-alarm-deteriorating-state-historic-grand-harbour-structures.1138235</link>
+    <description>Two kayakers behind the Get Out and Kayak Malta page have documented missing stonework, crumbling walls, deep cracks and deteriorating foundations at historic waterfront sites including the thermal baths below Villa Bighi and Fort Ricasoli. The pair say the damage is often hidden from view on land and questioned who is responsible for the preservation of the structures, whether they are monitored, and whether restoration plans exist.</description>
+    <content:encoded><![CDATA[<p>Two kayakers behind the Get Out and Kayak Malta page have documented missing stonework, crumbling walls, deep cracks and deteriorating foundations at historic waterfront sites including the thermal baths below Villa Bighi and Fort Ricasoli. The pair say the damage is often hidden from view on land and questioned who is responsible for the preservation of the structures, whether they are monitored, and whether restoration plans exist.</p><p><img src="/img/e0669546aed4b96ffa9e0c6b6fdabc850a012a59-1796637623-9b35a369-1200x630.png" alt="Deteriorating Grand Harbour historic structures" /></p><p><em>Sources: Times of Malta, Lovin Malta, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Mon, 07 Dec 2026 11:52:00 +0100</pubDate>
+    <guid isPermaLink="false">e84757754cd3410b2c0372356d9ba639</guid>
+    <category>General</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-07</source>
+    <media:content url="/img/e0669546aed4b96ffa9e0c6b6fdabc850a012a59-1796637623-9b35a369-1200x630.png" medium="image" />
+    <enclosure url="/img/e0669546aed4b96ffa9e0c6b6fdabc850a012a59-1796637623-9b35a369-1200x630.png" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Court declares e-money firm MTACC insolvent after owner 'vanishes'</title>
+    <link>https://timesofmalta.com/article/court-declares-emoney-firm-mtacc-insolvent-owner-vanishes.1137873</link>
+    <description>MTACC Limited, which operated under the brand name ePayService, has been declared insolvent by the court after clients were left unable to retrieve their funds and the company's owner reportedly vanished. Its licence was cancelled by the Malta Financial Services Authority last year over serious concerns. According to court testimony, numerous depositors and suppliers are unable to be repaid, and audit firm PwC was appointed by the MFSA to take control of the company.</description>
+    <content:encoded><![CDATA[<p>MTACC Limited, which operated under the brand name ePayService, has been declared insolvent by the court after clients were left unable to retrieve their funds and the company&#x27;s owner reportedly vanished. Its licence was cancelled by the Malta Financial Services Authority last year over serious concerns. According to court testimony, numerous depositors and suppliers are unable to be repaid, and audit firm PwC was appointed by the MFSA to take control of the company.</p><p><img src="/img/fab8dd66e97b4d094bedc4d3668182fb6a19e974-1796640299-260cf8f7-1200x630.png" alt="Court declares e-money firm insolvent" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Mon, 07 Dec 2026 11:45:00 +0100</pubDate>
+    <guid isPermaLink="false">52979e31bde9e059241f17110d33bb46</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-07</source>
+    <media:content url="/img/fab8dd66e97b4d094bedc4d3668182fb6a19e974-1796640299-260cf8f7-1200x630.png" medium="image" />
+    <enclosure url="/img/fab8dd66e97b4d094bedc4d3668182fb6a19e974-1796640299-260cf8f7-1200x630.png" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Repubblika asks police to explain why the Justyne Caruana probe was allowed to lapse</title>
+    <link>https://lovinmalta.com/news/local/repubblika-questions-why-police-allowed-justyne-caruana-investigation-to-reportedly-lapse/</link>
+    <description>The NGO Repubblika has called on the Police Commissioner to explain why an investigation into former Education Minister Justyne Caruana was reportedly allowed to become time-barred. Police questioned Caruana and former footballer Daniel Bogdanovic in 2022 before reportedly shelving the case in silence, with the police declining to comment on the confidential matter. Repubblika said silence had the same effect as a decision not to prosecute, without anyone having to assume public responsibility.</description>
+    <content:encoded><![CDATA[<p>The NGO Repubblika has called on the Police Commissioner to explain why an investigation into former Education Minister Justyne Caruana was reportedly allowed to become time-barred. Police questioned Caruana and former footballer Daniel Bogdanovic in 2022 before reportedly shelving the case in silence, with the police declining to comment on the confidential matter. Repubblika said silence had the same effect as a decision not to prosecute, without anyone having to assume public responsibility.</p><p><img src="/img/GABE-FB-COVER-51-1024x536.jpg" alt="Repubblika statement on the Caruana investigation" /></p><p><em>Sources: Lovin Malta, Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Mon, 07 Dec 2026 11:21:00 +0100</pubDate>
+    <guid isPermaLink="false">70c7cbf2e3341aad376169f940fcf81d</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-07</source>
+    <media:content url="/img/GABE-FB-COVER-51-1024x536.jpg" medium="image" />
+    <enclosure url="/img/GABE-FB-COVER-51-1024x536.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Sliema and Cottonera fast ferries suspended over strong winds</title>
+    <link>https://newsbook.com.mt/il-fast-ferries-ta-tas-sliema-u-tal-kottonera-sospizi/</link>
+    <description>The fast ferries serving Tas-Sliema and tal-Kottonera were suspended on Monday because of strong winds battering the harbour. One service was asked to make use of alternative transport until further notice, with another notice expected on when the service will resume normal operation.</description>
+    <content:encoded><![CDATA[<p>The fast ferries serving Tas-Sliema and tal-Kottonera were suspended on Monday because of strong winds battering the harbour. One service was asked to make use of alternative transport until further notice, with another notice expected on when the service will resume normal operation.</p><p><img src="/img/Fast-ferry-bugibba.jpg" alt="Fast ferries serving Sliema and Cottonera" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
+    <pubDate>Mon, 07 Dec 2026 11:18:00 +0100</pubDate>
+    <guid isPermaLink="false">be915f319aff611dc2870cf935c8736b</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-07</source>
+    <media:content url="/img/Fast-ferry-bugibba.jpg" medium="image" />
+    <enclosure url="/img/Fast-ferry-bugibba.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Zelensky awards Malta-based MOAS co-founder Ukraine's Order of Merit</title>
+    <link>https://timesofmalta.com/article/zelensky-honours-founder-maltabased-moas-ukraine-order-merit.1138238</link>
+    <description>Ukrainian President Volodymyr Zelensky has awarded Christopher Catrambone, co-founder of the Malta-based humanitarian organisation MOAS, the Order of Merit, Third Class, for his contribution to humanitarian efforts and support for Ukraine. He is one of only three foreign nationals honoured under a presidential decree signed on December 4, ahead of International Volunteer Day, as MOAS continues medical evacuation operations in increasingly dangerous conditions.</description>
+    <content:encoded><![CDATA[<p>Ukrainian President Volodymyr Zelensky has awarded Christopher Catrambone, co-founder of the Malta-based humanitarian organisation MOAS, the Order of Merit, Third Class, for his contribution to humanitarian efforts and support for Ukraine. He is one of only three foreign nationals honoured under a presidential decree signed on December 4, ahead of International Volunteer Day, as MOAS continues medical evacuation operations in increasingly dangerous conditions.</p><p><img src="/img/16dd58f38e1f33931d2abc718727e2c43931f999-1796638715-084b49ba-1200x630.jpeg" alt="MOAS co-founder Christopher Catrambone honoured by Ukraine" /></p><p><em>Sources: Times of Malta, Malta Independent, MaltaToday, Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Mon, 07 Dec 2026 11:17:00 +0100</pubDate>
+    <guid isPermaLink="false">6633994cd0127e01a27f7fbfcfb58c29</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-07</source>
+    <media:content url="/img/16dd58f38e1f33931d2abc718727e2c43931f999-1796638715-084b49ba-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/16dd58f38e1f33931d2abc718727e2c43931f999-1796638715-084b49ba-1200x630.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Armed Forces continue controlled explosions at Siġġiewi fireworks factory after last week's blast</title>
+    <link>https://timesofmalta.com/article/controlled-explosions-siggiewi-fireworks-factory-monday.1138236</link>
+    <description>The Armed Forces of Malta said further controlled explosions would be carried out on Monday at the St Nicholas fireworks factory site in Siġġiewi, where a large explosion occurred last week. The AFM's Explosive Ordnance Disposal Section is working to neutralise hazardous explosive material and unexploded remnants at the site, in coordination with inquiring magistrate Joe Mifsud, and warned that loud noises could be heard throughout the day. The operation is part of an ongoing effort to render the site safe.</description>
+    <content:encoded><![CDATA[<p>The Armed Forces of Malta said further controlled explosions would be carried out on Monday at the St Nicholas fireworks factory site in Siġġiewi, where a large explosion occurred last week. The AFM&#x27;s Explosive Ordnance Disposal Section is working to neutralise hazardous explosive material and unexploded remnants at the site, in coordination with inquiring magistrate Joe Mifsud, and warned that loud noises could be heard throughout the day. The operation is part of an ongoing effort to render the site safe.</p><p><img src="/img/aa4b20c3e9958b27b59e0f87a2405e40fa101b74-1796636980-d629387a-1200x630.jpeg" alt="Armed Forces controlled explosions at the Siġġiewi fireworks factory site" /></p><p><em>Sources: Times of Malta, MaltaToday, Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Mon, 07 Dec 2026 10:48:00 +0100</pubDate>
+    <guid isPermaLink="false">cd1cc136a4fb9370bbad56e5aabaae45</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-07</source>
+    <media:content url="/img/aa4b20c3e9958b27b59e0f87a2405e40fa101b74-1796636980-d629387a-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/aa4b20c3e9958b27b59e0f87a2405e40fa101b74-1796636980-d629387a-1200x630.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Film producers say rebate rules cut local productions out of public funds</title>
+    <link>https://timesofmalta.com/article/film-rebate-rules-deprive-local-films-funds-producers-say.1138198</link>
+    <description>Local producers say Malta Film Commission rules that block cash rebates unless productions pay Hollywood-style crew rates unfairly shut smaller local films out of the funds. They acknowledge standardised rates prevent abuse but argue smaller budgets cannot absorb them, and have called for a tiered system tied to each film's total budget. The Malta Entertainment Industry and Arts Association separately said it supports better pay for Maltese and Gozitan workers.</description>
+    <content:encoded><![CDATA[<p>Local producers say Malta Film Commission rules that block cash rebates unless productions pay Hollywood-style crew rates unfairly shut smaller local films out of the funds. They acknowledge standardised rates prevent abuse but argue smaller budgets cannot absorb them, and have called for a tiered system tied to each film&#x27;s total budget. The Malta Entertainment Industry and Arts Association separately said it supports better pay for Maltese and Gozitan workers.</p><p><img src="/img/28159c406fa50a26f729d8fdc7f767369b44c79a-1796636440-182cf57f-1200x630.png" alt="Maltese film producers and the Malta Film Commission" /></p><p><em>Sources: Times of Malta, Malta Independent, MaltaToday, Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Mon, 07 Dec 2026 10:38:00 +0100</pubDate>
+    <guid isPermaLink="false">693e152283e0b677a672d4b3df4708ab</guid>
     <category>Economy</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
-    <media:content url="/img/clyde-caruana-tony-zahra.jpg" medium="image" />
-    <enclosure url="/img/clyde-caruana-tony-zahra.jpg" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-07</source>
+    <media:content url="/img/28159c406fa50a26f729d8fdc7f767369b44c79a-1796636440-182cf57f-1200x630.png" medium="image" />
+    <enclosure url="/img/28159c406fa50a26f729d8fdc7f767369b44c79a-1796636440-182cf57f-1200x630.png" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>Momentum demands urgent review of fire and industrial safety rules</title>
-    <link>https://newsbook.com.mt/momentum-jitlob-revizjoni-urgenti-tal-mizuri-tas-sigurta-kontra-n-nirien-u-fis-siti-industrijali/</link>
-    <description>Momentum called for tougher safety oversight, more effective enforcement and compulsory third-party liability insurance for fireworks factories after a year of fires at industrial and waste sites and explosions at fireworks plants, including the St Nicholas factory in Siġġiewi this week.</description>
-    <content:encoded><![CDATA[<p>Momentum called for tougher safety oversight, more effective enforcement and compulsory third-party liability insurance for fireworks factories after a year of fires at industrial and waste sites and explosions at fireworks plants, including the St Nicholas factory in Siġġiewi this week.</p><p><img src="/img/2026.12.02-Siggiewi-Fireworks-Factory-Explosion-3.jpeg" alt="Siggiewi fireworks factory explosion" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
-    <pubDate>Sun, 06 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">7469fb44239f646c60734b3a187567e4</guid>
+    <title>Andrew Mangion loses appeal over 'gruesome' photographs in Eleanor Mangion Walker murder trial</title>
+    <link>https://timesofmalta.com/article/jurors-see-gruesome-photos-eleanor-mangion-walker-murder-trial.1138231</link>
+    <description>The Court of Criminal Appeal, presided over by Chief Justice Mark Chetcuti, dismissed Andrew Mangion's objections to the photographic evidence in the trial over the 2016 murder of his estranged wife Eleanor Mangion Walker, who was found dead in a Qormi warehouse. Jurors will be shown images of the victim and her injuries, which the defence described as gruesome, and the court also rejected requests concerning media coverage of the case.</description>
+    <content:encoded><![CDATA[<p>The Court of Criminal Appeal, presided over by Chief Justice Mark Chetcuti, dismissed Andrew Mangion&#x27;s objections to the photographic evidence in the trial over the 2016 murder of his estranged wife Eleanor Mangion Walker, who was found dead in a Qormi warehouse. Jurors will be shown images of the victim and her injuries, which the defence described as gruesome, and the court also rejected requests concerning media coverage of the case.</p><p><img src="/img/75d86cef0bffd93ca078b91e653b7d72ded31ce3-1796634451-2e1d3fb1-1200x630.png" alt="Court of Appeal ruling in the Eleanor Mangion Walker murder trial" /></p><p><em>Sources: Times of Malta, Malta Independent, MaltaToday, Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Mon, 07 Dec 2026 10:06:00 +0100</pubDate>
+    <guid isPermaLink="false">663e1f79f5bfff4e70a8e52e0eb4ff88</guid>
     <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
-    <media:content url="/img/2026.12.02-Siggiewi-Fireworks-Factory-Explosion-3.jpeg" medium="image" />
-    <enclosure url="/img/2026.12.02-Siggiewi-Fireworks-Factory-Explosion-3.jpeg" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-07</source>
+    <media:content url="/img/75d86cef0bffd93ca078b91e653b7d72ded31ce3-1796634451-2e1d3fb1-1200x630.png" medium="image" />
+    <enclosure url="/img/75d86cef0bffd93ca078b91e653b7d72ded31ce3-1796634451-2e1d3fb1-1200x630.png" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>MV Nikolaus chartered as temporary first step in Gozo Channel fleet renewal</title>
-    <link>https://newsbook.com.mt/vapur-flok-mv-nikolaus-bhala-l-ewwel-pass-temporanju-sakemm-jinbnew-2-vapuri-godda/</link>
-    <description>The Gozo ministry confirmed that a fourth Caronte Tourist vessel is being chartered for the Nikolaos channel while the two new ferries promised under the Gozo Channel fleet strategy are built, saying the measure is temporary and aimed at improving passenger services in the interim.</description>
-    <content:encoded><![CDATA[<p>The Gozo ministry confirmed that a fourth Caronte Tourist vessel is being chartered for the Nikolaos channel while the two new ferries promised under the Gozo Channel fleet strategy are built, saying the measure is temporary and aimed at improving passenger services in the interim.</p><p><img src="/img/budget-2027-Gozo-Channel-Ghawdex-Nikolaus-ferry-vapur-scaled.jpg" alt="Gozo Channel ferry" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
-    <pubDate>Sun, 06 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">50997b16f8a287661df9e90775b485f9</guid>
-    <category>General</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
-    <media:content url="/img/budget-2027-Gozo-Channel-Ghawdex-Nikolaus-ferry-vapur-scaled.jpg" medium="image" />
-    <enclosure url="/img/budget-2027-Gozo-Channel-Ghawdex-Nikolaus-ferry-vapur-scaled.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Film crews to move to a 10+1-hour working day from 2027</title>
-    <link>https://lovinmalta.com/news/local/maltas-film-crews-to-move-to-new-101-hour-working-day-in-2027/</link>
-    <description>Malta Film Commissioner Johann Grech announced a 10+1-hour standard working day for film crews from 2027 along with stricter crew rate guidelines, insisting that productions using cash rebates of up to 50% must meet Film Commission standards. The General Workers Union backed the measures but said public money must come with clear obligations for local workers pay and conditions.</description>
-    <content:encoded><![CDATA[<p>Malta Film Commissioner Johann Grech announced a 10+1-hour standard working day for film crews from 2027 along with stricter crew rate guidelines, insisting that productions using cash rebates of up to 50% must meet Film Commission standards. The General Workers Union backed the measures but said public money must come with clear obligations for local workers pay and conditions.</p><p><img src="/img/Dylan-Covers-3-2026-12-05T163207.916-1024x536.jpg" alt="Film crew at work in Malta" /></p><p><em>Sources: Lovin Malta, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Sun, 06 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">a131c1a873245b908ff3bcc888fb35a2</guid>
+    <title>Momentum files data protection complaint over MTA's €150,000 football club sponsorship</title>
+    <link>https://timesofmalta.com/article/momentum-complaint-mta-sponsorship-joseph-portelli-football-club.1138229</link>
+    <description>Momentum has filed an official complaint with the Information and Data Protection Commissioner over the Malta Tourism Authority's reported €150,000 sponsorship of fifth-division Italian football club Ars et Labor Ferrara, formerly SPAL. The appeal, lodged by party general secretary Mark Camilleri Gambin, follows the MTA's blanket refusal on December 1 to a Freedom of Information request seeking documentation on the deal, which had originally been submitted on August 23.</description>
+    <content:encoded><![CDATA[<p>Momentum has filed an official complaint with the Information and Data Protection Commissioner over the Malta Tourism Authority&#x27;s reported €150,000 sponsorship of fifth-division Italian football club Ars et Labor Ferrara, formerly SPAL. The appeal, lodged by party general secretary Mark Camilleri Gambin, follows the MTA&#x27;s blanket refusal on December 1 to a Freedom of Information request seeking documentation on the deal, which had originally been submitted on August 23.</p><p><img src="/img/634f0b2cd94e2b458ff77b7f18a25f18ee8f8e40-1796633313-539179a4-1200x630.jpg" alt="MTA sponsorship of an Italian football club" /></p><p><em>Sources: Times of Malta, Malta Independent, MaltaToday, Lovin Malta, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Mon, 07 Dec 2026 09:47:00 +0100</pubDate>
+    <guid isPermaLink="false">6a3d3141e79537bd8f3462bdcdb9cc64</guid>
     <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
-    <media:content url="/img/Dylan-Covers-3-2026-12-05T163207.916-1024x536.jpg" medium="image" />
-    <enclosure url="/img/Dylan-Covers-3-2026-12-05T163207.916-1024x536.jpg" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-07</source>
+    <media:content url="/img/634f0b2cd94e2b458ff77b7f18a25f18ee8f8e40-1796633313-539179a4-1200x630.jpg" medium="image" />
+    <enclosure url="/img/634f0b2cd94e2b458ff77b7f18a25f18ee8f8e40-1796633313-539179a4-1200x630.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>Appeal filed against magistrates order in continuing court case</title>
-    <link>https://newsbook.com.mt/imfittex-fuq-ordni-tal-magistrat-brabta-ma-kaz-fil-qorti/</link>
-    <description>Juan Carlos Vieira Peixoto has filed an appeal against a magistrates order relating to a case before the courts. The Malta Police Force has appealed for public help to locate him, asking anyone with information to contact the General Police District on 21 224001 or 119, quoting warrant number 56/2026.</description>
-    <content:encoded><![CDATA[<p>Juan Carlos Vieira Peixoto has filed an appeal against a magistrates order relating to a case before the courts. The Malta Police Force has appealed for public help to locate him, asking anyone with information to contact the General Police District on 21 224001 or 119, quoting warrant number 56/2026.</p><p><img src="/img/Juan-Carlos-Vieira-Peixoto-persuna-mfittxija-Ritratt_-Ufficcju-tal-Komunikazzjoni-Il-Korp-tal-Pulizija-ta-Malta.jpg" alt="Police press office" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
-    <pubDate>Sun, 06 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">093f9d7716b1d5cbce6f7a159488926c</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
-    <media:content url="/img/Juan-Carlos-Vieira-Peixoto-persuna-mfittxija-Ritratt_-Ufficcju-tal-Komunikazzjoni-Il-Korp-tal-Pulizija-ta-Malta.jpg" medium="image" />
-    <enclosure url="/img/Juan-Carlos-Vieira-Peixoto-persuna-mfittxija-Ritratt_-Ufficcju-tal-Komunikazzjoni-Il-Korp-tal-Pulizija-ta-Malta.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Sister of murdered woman urges legal reforms in letter to PM</title>
-    <link>https://www.maltatoday.com.mt/news/national/146206/chantelle_chetcutis_sister_calls_for_legal_reforms_after_40year_murder_sentence</link>
-    <description>Stacey Camilleri appealed to Prime Minister Robert Abela to change Maltas laws on voluntary homicide after her sister Chantelle Chetcutis killer was sentenced to 40 years. She raised bail conditions, the length of proceedings, the right of relatives to be heard before plea-bargained sentences, and sentence remission and parole, saying the family was not challenging the courts decision but seeking reforms for other victims families.</description>
-    <content:encoded><![CDATA[<p>Stacey Camilleri appealed to Prime Minister Robert Abela to change Maltas laws on voluntary homicide after her sister Chantelle Chetcutis killer was sentenced to 40 years. She raised bail conditions, the length of proceedings, the right of relatives to be heard before plea-bargained sentences, and sentence remission and parole, saying the family was not challenging the courts decision but seeking reforms for other victims families.</p><p><img src="/img/chantelle_chetcuti_murder.jpg" alt="Chantelle Chetcuti case" /></p><p><em>Sources: Malta Today</em></p>]]></content:encoded>
-    <pubDate>Sun, 06 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">1679ed3abf92c3e115b61ca9dfa7a2b9</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
-    <media:content url="/img/chantelle_chetcuti_murder.jpg" medium="image" />
-    <enclosure url="/img/chantelle_chetcuti_murder.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Volunteering centres pass 2,000 bookings in first ten months of 2026</title>
-    <link>https://timesofmalta.com/article/volunteering-centres-record-2000-bookings-2026.1138194</link>
-    <description>The Malta Council for the Voluntary Sector said its five centres registered 2,015 bookings by early November, ahead of the 1,897 recorded across the whole of 2025. Xewkija was the most used with 502 bookings, followed by Valletta, Rabat, Birkirkara and the new Paola centre opened last September.</description>
-    <content:encoded><![CDATA[<p>The Malta Council for the Voluntary Sector said its five centres registered 2,015 bookings by early November, ahead of the 1,897 recorded across the whole of 2025. Xewkija was the most used with 502 bookings, followed by Valletta, Rabat, Birkirkara and the new Paola centre opened last September.</p><p><img src="/img/217f14bec8b2faf6c6b27f79e3aef85fd614ba8c-1796487215-d91677d7-1200x630.jpg" alt="Volunteering centre" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Sun, 06 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">41f4ff89b9392c00c144114839cae464</guid>
-    <category>General</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
-    <media:content url="/img/217f14bec8b2faf6c6b27f79e3aef85fd614ba8c-1796487215-d91677d7-1200x630.jpg" medium="image" />
-    <enclosure url="/img/217f14bec8b2faf6c6b27f79e3aef85fd614ba8c-1796487215-d91677d7-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>S.T.A.N.D. and veteran broadcaster Victor Formosa win Premju Mikiel Azzopardi</title>
-    <link>https://timesofmalta.com/article/disability-ngo-veteran-broadcaster-premju-mons-mikiel-azzopardi.1138195</link>
-    <description>Disability NGO S.T.A.N.D., which supports young people with disabilities in Qawra, and veteran broadcaster Victor Formosa were awarded the 2026 Premju Mons. Mikiel Azzopardi during a concert at the Metropolitan Cathedral of St Paul in Mdina on Friday evening.</description>
-    <content:encoded><![CDATA[<p>Disability NGO S.T.A.N.D., which supports young people with disabilities in Qawra, and veteran broadcaster Victor Formosa were awarded the 2026 Premju Mons. Mikiel Azzopardi during a concert at the Metropolitan Cathedral of St Paul in Mdina on Friday evening.</p><p><img src="/img/5fd5a99aa287683b21059417fe34237da1bcc3db-1796488434-3246c68a-1200x630.jpg" alt="Premju Mons. Mikiel Azzopardi award" /></p><p><em>Sources: Times of Malta, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Sun, 06 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">db80c439658032e7e7d1cf40499b895e</guid>
+    <title>Żibel warns of severe illegal dumping at Għallis Natura 2000 site</title>
+    <link>https://www.independent.com.mt/articles/2026-12-07/local-news/Zibel-raises-alarm-over-illegal-dumping-near-Ghallis-Natura-2000-site-6736295297</link>
+    <description>Environmental NGO Żibel has called on authorities to act on what it describes as an increasingly severe illegal dumping problem at Gġallis along the Coast Road, warning that waste is being carried into the sea and onto surrounding coastal rocks. The organisation said the location, originally de-managed, continues to attract dumping, and questioned which enforcement bodies are responsible.</description>
+    <content:encoded><![CDATA[<p>Environmental NGO Żibel has called on authorities to act on what it describes as an increasingly severe illegal dumping problem at Gġallis along the Coast Road, warning that waste is being carried into the sea and onto surrounding coastal rocks. The organisation said the location, originally de-managed, continues to attract dumping, and questioned which enforcement bodies are responsible.</p><p><img src="/img/262b251b6525.jpg" alt="Illegal dumping near the Għallis Natura 2000 site" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Mon, 07 Dec 2026 08:20:00 +0100</pubDate>
+    <guid isPermaLink="false">8e1320b1a414935ef42fce947894917a</guid>
     <category>Infrastructure &amp; Transport</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
-    <media:content url="/img/5fd5a99aa287683b21059417fe34237da1bcc3db-1796488434-3246c68a-1200x630.jpg" medium="image" />
-    <enclosure url="/img/5fd5a99aa287683b21059417fe34237da1bcc3db-1796488434-3246c68a-1200x630.jpg" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-07</source>
+    <media:content url="/img/262b251b6525.jpg" medium="image" />
+    <enclosure url="/img/262b251b6525.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>Malta records its driest November in over a decade</title>
-    <link>https://www.maltatoday.com.mt/news/national/146209/malta_records_its_driest_november_in_over_a_decade</link>
-    <description>The Meteorological Office at Malta International Airport measured just 25.2 mm of rain in November against a climatic norm of 89.0 mm, a 71.7% shortfall, with only six rainy days compared with an average of 12. Autumn rainfall totaled 184.6 mm, 18.3% below the seasonal norm, although September was 60.1% above its monthly average. Temperatures were broadly in line with seasonal norms.</description>
-    <content:encoded><![CDATA[<p>The Meteorological Office at Malta International Airport measured just 25.2 mm of rain in November against a climatic norm of 89.0 mm, a 71.7% shortfall, with only six rainy days compared with an average of 12. Autumn rainfall totaled 184.6 mm, 18.3% below the seasonal norm, although September was 60.1% above its monthly average. Temperatures were broadly in line with seasonal norms.</p><p><img src="/img/Temp-Novembru_MIA.jpg" alt="Rainfall gauge at Malta International Airport" /></p><p><em>Sources: Malta Today, Malta Independent, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Sun, 06 Dec 2026 11:23:00 +0100</pubDate>
-    <guid isPermaLink="false">4714dad949dab21fca60f3c5f39dd5c8</guid>
-    <category>Infrastructure &amp; Transport</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
-    <media:content url="/img/Temp-Novembru_MIA.jpg" medium="image" />
-    <enclosure url="/img/Temp-Novembru_MIA.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Resident says he reported Paceville demolition site five weeks before collapse</title>
-    <link>https://timesofmalta.com/article/resident-says-reported-paceville-site-authorities-weeks-ago.1138204</link>
-    <description>A resident says he filed a report with the Building and Construction Authority and the Occupational Health and Safety Authority on 27 October about the Paceville site, days before a partly demolished building collapsed onto St George’s Street on Friday night. The BCA said the commencement notice for the works postdated the complaint and that investigations are ongoing. Authorities secured the site with concrete blocks and reopened the road in under 24 hours, with no injuries reported.</description>
-    <content:encoded><![CDATA[<p>A resident says he filed a report with the Building and Construction Authority and the Occupational Health and Safety Authority on 27 October about the Paceville site, days before a partly demolished building collapsed onto St George’s Street on Friday night. The BCA said the commencement notice for the works postdated the complaint and that investigations are ongoing. Authorities secured the site with concrete blocks and reopened the road in under 24 hours, with no injuries reported.</p><p><img src="/img/0a1e665eb891743318d27a431634e762c886f397-1796549503-ef9a1a58-1200x630.jpg" alt="Paceville construction site" /></p><p><em>Sources: Times of Malta, Malta Today, Malta Independent</em></p>]]></content:encoded>
-    <pubDate>Sun, 06 Dec 2026 10:25:00 +0100</pubDate>
-    <guid isPermaLink="false">723be3b2abe42798276e460a405a266f</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
-    <media:content url="/img/0a1e665eb891743318d27a431634e762c886f397-1796549503-ef9a1a58-1200x630.jpg" medium="image" />
-    <enclosure url="/img/0a1e665eb891743318d27a431634e762c886f397-1796549503-ef9a1a58-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Repubblika sets programme for Civic Constitutional Convention</title>
-    <link>https://www.independent.com.mt/articles/2026-12-06/local-news/Repubblika-announces-programme-for-Civic-Constitutional-Convention-6736295284</link>
-    <description>Repubblika announced the programme for its Civic Constitutional Convention, inviting the public to a discussion on Malta’s Constitution, democratic institutions and the future of governance. The convention will be held on Saturday 12 December from 9am to 2pm at the University of Malta’s Valletta Campus, bringing together contributors from different professional and academic backgrounds to examine constitutional reform.</description>
-    <content:encoded><![CDATA[<p>Repubblika announced the programme for its Civic Constitutional Convention, inviting the public to a discussion on Malta’s Constitution, democratic institutions and the future of governance. The convention will be held on Saturday 12 December from 9am to 2pm at the University of Malta’s Valletta Campus, bringing together contributors from different professional and academic backgrounds to examine constitutional reform.</p><p><img src="/img/44bf075c2040.jpg" alt="Repubblika Civic Constitutional Convention" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
-    <pubDate>Sun, 06 Dec 2026 10:12:00 +0100</pubDate>
-    <guid isPermaLink="false">d8c10a90ff0a6055d729875f49d35372</guid>
-    <category>Health &amp; Education</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
-    <media:content url="/img/44bf075c2040.jpg" medium="image" />
-    <enclosure url="/img/44bf075c2040.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Momentum backs victims families call for justice reform</title>
-    <link>https://timesofmalta.com/article/momentum-backs-calls-justice-reform-chantelle-chetcuti-murder-case.1138203</link>
-    <description>Momentum said the government must reform the criminal justice system after Justin Borg was jailed for 40 years for the murder of Chantelle Chetcuti under a plea agreement reached without the familys involvement. The party backed calls for victims families to be heard before plea deals are approved, the introduction of formal victim impact statements, stronger protection during proceedings and after release, and greater transparency over sentencing, remission and parole.</description>
-    <content:encoded><![CDATA[<p>Momentum said the government must reform the criminal justice system after Justin Borg was jailed for 40 years for the murder of Chantelle Chetcuti under a plea agreement reached without the familys involvement. The party backed calls for victims families to be heard before plea deals are approved, the introduction of formal victim impact statements, stronger protection during proceedings and after release, and greater transparency over sentencing, remission and parole.</p><p><img src="/img/63d664b5ceca9d4ea0eaabb6298b562cd1763109-1796545984-eff5667c-1200x630.jpg" alt="Chantelle Chetcuti case" /></p><p><em>Sources: Times of Malta, Malta Today, Malta Independent, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Sun, 06 Dec 2026 09:29:00 +0100</pubDate>
-    <guid isPermaLink="false">0ab19a259c7b4ad9eb7b02b5460b28eb</guid>
+    <title>PN leader Alex Borg denies asking magistrate to set up meeting with Neville Gafà</title>
+    <link>https://timesofmalta.com/article/i-never-asked-magistrate-set-meeting-neville-gafa-alex-borg-says.1138217</link>
+    <description>Alex Borg has denied asking Magistrate Donatella Frendo Dimech to arrange a meeting with Neville Gafà, a blogger and former government adviser. His flat denial comes despite a report by the commissioner for standards of the judiciary, Toni Abela, recommending disciplinary action against the magistrate for allegedly trying to broker the meeting, based on a Gafà report that included an allegedly compromising WhatsApp message.</description>
+    <content:encoded><![CDATA[<p>Alex Borg has denied asking Magistrate Donatella Frendo Dimech to arrange a meeting with Neville Gafà, a blogger and former government adviser. His flat denial comes despite a report by the commissioner for standards of the judiciary, Toni Abela, recommending disciplinary action against the magistrate for allegedly trying to broker the meeting, based on a Gafà report that included an allegedly compromising WhatsApp message.</p><p><img src="/img/3d9a744466bca1096e1432489b5c0da073c366f5-1796620661-a4344109-1200x630.png" alt="Alex Borg statement on the Neville Gafà meeting" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Mon, 07 Dec 2026 06:11:00 +0100</pubDate>
+    <guid isPermaLink="false">d6696d5d8d68357ddc3959cad38eabf9</guid>
     <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
-    <media:content url="/img/63d664b5ceca9d4ea0eaabb6298b562cd1763109-1796545984-eff5667c-1200x630.jpg" medium="image" />
-    <enclosure url="/img/63d664b5ceca9d4ea0eaabb6298b562cd1763109-1796545984-eff5667c-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Momentum backs victims’ families’ call for justice reform</title>
-    <link>https://timesofmalta.com/article/momentum-backs-calls-justice-reform-chantelle-chetcuti-murder-case.1138203</link>
-    <description>Momentum said the government must reform the criminal justice system after Justin Borg was jailed for 40 years for the murder of Chantelle Chetcuti under a plea agreement reached without the family’s involvement. The party backed calls for victims’ families to be heard before plea deals are approved, the introduction of formal victim impact statements, stronger protection during proceedings and after release, and greater transparency over sentencing, remission and parole.</description>
-    <content:encoded><![CDATA[<p>Momentum said the government must reform the criminal justice system after Justin Borg was jailed for 40 years for the murder of Chantelle Chetcuti under a plea agreement reached without the family’s involvement. The party backed calls for victims’ families to be heard before plea deals are approved, the introduction of formal victim impact statements, stronger protection during proceedings and after release, and greater transparency over sentencing, remission and parole.</p><p><img src="/img/63d664b5ceca9d4ea0eaabb6298b562cd1763109-1796545984-eff5667c-1200x630.jpg" alt="Chantelle Chetcuti case" /></p><p><em>Sources: Times of Malta, Malta Today, Malta Independent, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Sun, 06 Dec 2026 09:29:00 +0100</pubDate>
-    <guid isPermaLink="false">c3f74035a7e9e91783f76ff0d22f3274</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
-    <media:content url="/img/63d664b5ceca9d4ea0eaabb6298b562cd1763109-1796545984-eff5667c-1200x630.jpg" medium="image" />
-    <enclosure url="/img/63d664b5ceca9d4ea0eaabb6298b562cd1763109-1796545984-eff5667c-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Caruana population report: Malta cannot replace foreign workers, health and transport systems under pressure</title>
-    <link>https://www.independent.com.mt/articles/2026-12-06/local-news/Caruana-report-Malta-cannot-replace-foreign-workers-with-its-own-people-6736295256</link>
-    <description>The long-shelved 2018 population report compiled by Finance Minister Clyde Caruana and released on Monday concludes that Malta had virtually exhausted its domestic labour supply and cannot sustain growth without foreign workers, with the fertility rate falling to 0.98 in 2025. It warns that population growth increases pressure on Mater Dei Hospital’s emergency department and public health care centres, and records that public transport journeys rose 73% since 2017 while the bus fleet grew only 35%. Foreign workers numbered about 42,000 in 2017 against 135,417 by the end of last year.</description>
-    <content:encoded><![CDATA[<p>The long-shelved 2018 population report compiled by Finance Minister Clyde Caruana and released on Monday concludes that Malta had virtually exhausted its domestic labour supply and cannot sustain growth without foreign workers, with the fertility rate falling to 0.98 in 2025. It warns that population growth increases pressure on Mater Dei Hospital’s emergency department and public health care centres, and records that public transport journeys rose 73% since 2017 while the bus fleet grew only 35%. Foreign workers numbered about 42,000 in 2017 against 135,417 by the end of last year.</p><p><img src="/img/eb2d5a9209ea.jpg" alt="Clyde Caruana population report" /></p><p><em>Sources: Malta Independent, Malta Independent, Malta Independent</em></p>]]></content:encoded>
-    <pubDate>Sun, 06 Dec 2026 09:00:00 +0100</pubDate>
-    <guid isPermaLink="false">0423b6757219ec6bf3f991456b854dc5</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
-    <media:content url="/img/eb2d5a9209ea.jpg" medium="image" />
-    <enclosure url="/img/eb2d5a9209ea.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Migrants Commission: workers renting half a bed amid housing pressure</title>
-    <link>https://www.independent.com.mt/articles/2026-12-06/local-news/People-are-renting-half-a-bed-Migrants-Commission-raises-concern-over-workers-living-conditions-6736295261</link>
-    <description>Migrants Commission director Fr Jesmond Schembri said soaring rental costs are pushing migrant workers into overcrowded accommodation, citing cases of workers sharing the same bed in shifts and one person sleeping on a roof. He said most health and safety accidents on construction sites involve migrant workers, pointing to Maltese employers failing to provide adequate safety equipment and tools, and to migrants being paid less than other workers.</description>
-    <content:encoded><![CDATA[<p>Migrants Commission director Fr Jesmond Schembri said soaring rental costs are pushing migrant workers into overcrowded accommodation, citing cases of workers sharing the same bed in shifts and one person sleeping on a roof. He said most health and safety accidents on construction sites involve migrant workers, pointing to Maltese employers failing to provide adequate safety equipment and tools, and to migrants being paid less than other workers.</p><p><img src="/img/49e013da8d03.jpg" alt="Migrant workers in Malta" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
-    <pubDate>Sun, 06 Dec 2026 07:30:00 +0100</pubDate>
-    <guid isPermaLink="false">d8bd3da0d0e66049fe8f5fba0c674295</guid>
-    <category>Infrastructure &amp; Transport</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
-    <media:content url="/img/49e013da8d03.jpg" medium="image" />
-    <enclosure url="/img/49e013da8d03.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Migrants Commission: workers ‘renting half a bed’ amid housing pressure</title>
-    <link>https://www.independent.com.mt/articles/2026-12-06/local-news/People-are-renting-half-a-bed-Migrants-Commission-raises-concern-over-workers-living-conditions-6736295261</link>
-    <description>Migrants Commission director Fr Jesmond Schembri said soaring rental costs are pushing migrant workers into overcrowded accommodation, citing cases of workers sharing the same bed in shifts and one person sleeping on a roof. He said most health and safety accidents on construction sites involve migrant workers, pointing to Maltese employers failing to provide adequate safety equipment and tools, and to migrants being paid less than other workers.</description>
-    <content:encoded><![CDATA[<p>Migrants Commission director Fr Jesmond Schembri said soaring rental costs are pushing migrant workers into overcrowded accommodation, citing cases of workers sharing the same bed in shifts and one person sleeping on a roof. He said most health and safety accidents on construction sites involve migrant workers, pointing to Maltese employers failing to provide adequate safety equipment and tools, and to migrants being paid less than other workers.</p><p><img src="/img/49e013da8d03.jpg" alt="Migrant workers in Malta" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
-    <pubDate>Sun, 06 Dec 2026 07:30:00 +0100</pubDate>
-    <guid isPermaLink="false">3b6a3eaf297697d5062393374130a610</guid>
-    <category>Infrastructure &amp; Transport</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
-    <media:content url="/img/49e013da8d03.jpg" medium="image" />
-    <enclosure url="/img/49e013da8d03.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Attorney General lawyer denies prison visit to Yorgen Fenech</title>
-    <link>https://timesofmalta.com/article/lawyer-disputes-prison-records-yorgen-fenech-visit-switching-sides.1138193</link>
-    <description>Charles Mercieca denied visiting Yorgen Fenech in prison while still working at the Attorney General’s Office, calling official prison records a fabrication. Records submitted in court state Mercieca met Fenech on 3 January 2020, weeks after the businessman was formally charged over the assassination of Daphne Caruana Galizia, and again days after Mercieca resigned. Mercieca has asked the Director of Prisons to preserve CCTV footage from that day.</description>
-    <content:encoded><![CDATA[<p>Charles Mercieca denied visiting Yorgen Fenech in prison while still working at the Attorney General’s Office, calling official prison records a fabrication. Records submitted in court state Mercieca met Fenech on 3 January 2020, weeks after the businessman was formally charged over the assassination of Daphne Caruana Galizia, and again days after Mercieca resigned. Mercieca has asked the Director of Prisons to preserve CCTV footage from that day.</p><p><img src="/img/6038f5dd7a42ebf0e17945e5fe51546f2a482083-1796485533-1643152f-1200x630.jpg" alt="Yorgen Fenech and Charles Mercieca" /></p><p><em>Sources: Times of Malta, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Sun, 06 Dec 2026 07:00:00 +0100</pubDate>
-    <guid isPermaLink="false">aa9790010d0135fb1cbfe952a6759de9</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
-    <media:content url="/img/6038f5dd7a42ebf0e17945e5fe51546f2a482083-1796485533-1643152f-1200x630.jpg" medium="image" />
-    <enclosure url="/img/6038f5dd7a42ebf0e17945e5fe51546f2a482083-1796485533-1643152f-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Central Bank revises cheque rules from January 2027</title>
-    <link>https://www.independent.com.mt/articles/2026-12-06/business-news/Revisions-to-CBM-Directive-No-19-6736295203</link>
-    <description>The Central Bank of Malta is introducing revisions to Directive No. 19, applying from 1 January 2027. The minimum amount for which a cheque can be issued rises from above €20 to at least €50, the validity of cheques is cut from six months to three, and cheques must be deposited into the account of the person or organisation named on them. The Bank said the changes are intended to make payments more efficient, secure and transparent as part of a wider push away from cash without restricting access to it.</description>
-    <content:encoded><![CDATA[<p>The Central Bank of Malta is introducing revisions to Directive No. 19, applying from 1 January 2027. The minimum amount for which a cheque can be issued rises from above €20 to at least €50, the validity of cheques is cut from six months to three, and cheques must be deposited into the account of the person or organisation named on them. The Bank said the changes are intended to make payments more efficient, secure and transparent as part of a wider push away from cash without restricting access to it.</p><p><img src="/img/559510431d5c.jpg" alt="Central Bank of Malta cheque directive" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
-    <pubDate>Sun, 06 Dec 2026 07:00:00 +0100</pubDate>
-    <guid isPermaLink="false">6a72f8694fe5604adc6a80249ee66dfa</guid>
-    <category>Economy</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
-    <media:content url="/img/559510431d5c.jpg" medium="image" />
-    <enclosure url="/img/559510431d5c.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Swatar blast leaves 16 residents without long-term accommodation</title>
-    <link>https://timesofmalta.com/article/who-give-home-people-swatar-blast-leaves-16-limbo.1138199</link>
-    <description>As many as 16 people, including a pregnant woman, are still seeking alternative accommodation after Tuesday’s explosion in Swatar, with a public appeal launched to help displaced residents. Investigators uncovered an illegal “kitchen” operating in the building’s underground garages and found 10 unexploded gas cylinders, casting doubt on the initial hypothesis that a cylinder exploded. About 40 people were evacuated from the block and neighbouring properties.</description>
-    <content:encoded><![CDATA[<p>As many as 16 people, including a pregnant woman, are still seeking alternative accommodation after Tuesday’s explosion in Swatar, with a public appeal launched to help displaced residents. Investigators uncovered an illegal “kitchen” operating in the building’s underground garages and found 10 unexploded gas cylinders, casting doubt on the initial hypothesis that a cylinder exploded. About 40 people were evacuated from the block and neighbouring properties.</p><p><img src="/img/f07405a05b5dd96a7e404b696341eae2b3afbf14-1796499339-2d1d7f36-1200x630.jpeg" alt="Swatar building blast" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Sun, 06 Dec 2026 06:30:00 +0100</pubDate>
-    <guid isPermaLink="false">2c40c9667b6e989f043c88ee5b39b22e</guid>
-    <category>General</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
-    <media:content url="/img/f07405a05b5dd96a7e404b696341eae2b3afbf14-1796499339-2d1d7f36-1200x630.jpeg" medium="image" />
-    <enclosure url="/img/f07405a05b5dd96a7e404b696341eae2b3afbf14-1796499339-2d1d7f36-1200x630.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Author says he has evidence that could solve Raymond Caruana murder</title>
-    <link>https://timesofmalta.com/article/i-evidence-solve-raymond-caruana-murder.1138189</link>
-    <description>Forty years after PN activist Raymond Caruana was gunned down at the Gudja club in December 1986, journalist and author Dione Borg said he holds documents that could help solve the case and that some of the people implicated are still alive. Speaking at the site of the killing, Borg said he is prepared to hand over the documents but only if authorities guarantee a serious, independent investigation involving foreign investigators.</description>
-    <content:encoded><![CDATA[<p>Forty years after PN activist Raymond Caruana was gunned down at the Gudja club in December 1986, journalist and author Dione Borg said he holds documents that could help solve the case and that some of the people implicated are still alive. Speaking at the site of the killing, Borg said he is prepared to hand over the documents but only if authorities guarantee a serious, independent investigation involving foreign investigators.</p><p><img src="/img/c2a848de17fe17548b5bb40802dedf78183410f8-1796482536-ca24f88e-1200x630.jpeg" alt="Raymond Caruana commemoration in Gudja" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Sun, 06 Dec 2026 06:30:00 +0100</pubDate>
-    <guid isPermaLink="false">5681d03f9ee0d8de762683d58d9dcb8d</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
-    <media:content url="/img/c2a848de17fe17548b5bb40802dedf78183410f8-1796482536-ca24f88e-1200x630.jpeg" medium="image" />
-    <enclosure url="/img/c2a848de17fe17548b5bb40802dedf78183410f8-1796482536-ca24f88e-1200x630.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Brussels probing Maltas budget measures targeting third country nationals</title>
-    <link>https://www.maltatoday.com.mt/news/national/146181/brussels_probing_governments_tcn_budget_measures</link>
-    <description>The European Commission is examining Maltas budget package for non-EU third country nationals amid doubts over its conformity with the Single Permit Directive. From January, TCNs who are not long-term residents will lose free public transport and childcare and will be excluded from the 1,000 super bonus, while facing new fees of 83 a month to retain a driving licence and 400 a year as an infrastructure contribution. Finance Minister Clyde Caruana said the measures will save 43 million.</description>
-    <content:encoded><![CDATA[<p>The European Commission is examining Maltas budget package for non-EU third country nationals amid doubts over its conformity with the Single Permit Directive. From January, TCNs who are not long-term residents will lose free public transport and childcare and will be excluded from the 1,000 super bonus, while facing new fees of 83 a month to retain a driving licence and 400 a year as an infrastructure contribution. Finance Minister Clyde Caruana said the measures will save 43 million.</p><p><img src="/img/4_jjb01225.jpeg" alt="Third country nationals in Malta" /></p><p><em>Sources: Malta Today</em></p>]]></content:encoded>
-    <pubDate>Sun, 06 Dec 2026 06:15:00 +0100</pubDate>
-    <guid isPermaLink="false">1a49b8d4fea1a54291456a556a5058d6</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
-    <media:content url="/img/4_jjb01225.jpeg" medium="image" />
-    <enclosure url="/img/4_jjb01225.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Brussels probing Malta’s budget measures targeting third country nationals</title>
-    <link>https://www.maltatoday.com.mt/news/national/146181/brussels_probing_governments_tcn_budget_measures</link>
-    <description>The European Commission is examining Malta’s budget package for non-EU third country nationals amid doubts over its conformity with the Single Permit Directive. From January, TCNs who are not long-term residents will lose free public transport and childcare and will be excluded from the €1,000 super bonus, while facing new fees of €83 a month to retain a driving licence and €400 a year as an infrastructure contribution. Finance Minister Clyde Caruana said the measures will save €43 million.</description>
-    <content:encoded><![CDATA[<p>The European Commission is examining Malta’s budget package for non-EU third country nationals amid doubts over its conformity with the Single Permit Directive. From January, TCNs who are not long-term residents will lose free public transport and childcare and will be excluded from the €1,000 super bonus, while facing new fees of €83 a month to retain a driving licence and €400 a year as an infrastructure contribution. Finance Minister Clyde Caruana said the measures will save €43 million.</p><p><img src="/img/4_jjb01225.jpeg" alt="Third country nationals in Malta" /></p><p><em>Sources: Malta Today</em></p>]]></content:encoded>
-    <pubDate>Sun, 06 Dec 2026 06:15:00 +0100</pubDate>
-    <guid isPermaLink="false">0d057f7e022ff7d47b27bb5eee3a911e</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
-    <media:content url="/img/4_jjb01225.jpeg" medium="image" />
-    <enclosure url="/img/4_jjb01225.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>PN marks 40th anniversary of Raymond Caruanas killing</title>
-    <link>https://www.independent.com.mt/articles/2026-12-06/local-news/PN-marks-40th-anniversary-of-killing-of-Raymond-Caruana-6736295274</link>
-    <description>Nationalist Party leader Alex Borg said at the partys Gudja club, where 26-year-old Raymond Caruana was killed 40 years ago, that the PN would bring a bill forward for a second reading to improve the countrys institutions and their ability to deliver justice. A bust of Raymond Caruana by sculptor Indri Attard was unveiled during the commemoration.</description>
-    <content:encoded><![CDATA[<p>Nationalist Party leader Alex Borg said at the partys Gudja club, where 26-year-old Raymond Caruana was killed 40 years ago, that the PN would bring a bill forward for a second reading to improve the countrys institutions and their ability to deliver justice. A bust of Raymond Caruana by sculptor Indri Attard was unveiled during the commemoration.</p><p><img src="/img/1120f81f9544.jpg" alt="PN 40th anniversary commemoration" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
-    <pubDate>Sun, 06 Dec 2026 06:08:00 +0100</pubDate>
-    <guid isPermaLink="false">a578385e402267f5b3503b9d16969d16</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
-    <media:content url="/img/1120f81f9544.jpg" medium="image" />
-    <enclosure url="/img/1120f81f9544.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>PN marks 40th anniversary of Raymond Caruana murder; author says he has evidence</title>
-    <link>https://timesofmalta.com/article/i-evidence-solve-raymond-caruana-murder.1138189</link>
-    <description>Forty years after PN activist Raymond Caruana was gunned down at the Gudja club in December 1986, the Nationalist Party held a commemoration with leader Alex Borg saying democracy is never won once and for all and that institutions must serve citizens. Journalist and author Dione Borg said he holds documents that could help solve the case and that some of those implicated are still alive, offering them to authorities only if a serious, independent investigation involving foreign investigators is guaranteed. Caruana’s family is still awaiting justice.</description>
-    <content:encoded><![CDATA[<p>Forty years after PN activist Raymond Caruana was gunned down at the Gudja club in December 1986, the Nationalist Party held a commemoration with leader Alex Borg saying democracy is never won once and for all and that institutions must serve citizens. Journalist and author Dione Borg said he holds documents that could help solve the case and that some of those implicated are still alive, offering them to authorities only if a serious, independent investigation involving foreign investigators is guaranteed. Caruana’s family is still awaiting justice.</p><p><img src="/img/c2a848de17fe17548b5bb40802dedf78183410f8-1796482536-ca24f88e-1200x630.jpeg" alt="Raymond Caruana commemoration in Gudja" /></p><p><em>Sources: Times of Malta, Malta Independent, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Sun, 06 Dec 2026 06:08:00 +0100</pubDate>
-    <guid isPermaLink="false">12f7daeea3e5a83b5019ed752801daba</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
-    <media:content url="/img/c2a848de17fe17548b5bb40802dedf78183410f8-1796482536-ca24f88e-1200x630.jpeg" medium="image" />
-    <enclosure url="/img/c2a848de17fe17548b5bb40802dedf78183410f8-1796482536-ca24f88e-1200x630.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Fireworks licence inquiry finds police records inaccurate and out of date</title>
-    <link>https://www.maltatoday.com.mt/news/national/146179/fireworks_licence_police_records_contain_inaccurate_information_</link>
-    <description>The inquiry into the Salini fireworks factory blast found that police records on fireworks manufacturers and licensees were inconsistent and not updated, with at least three individuals files not updated accordingly. It recommends replacing the four separate spreadsheets kept by the Malta Police Forces Weapons Office with a single centralised, auditable electronic licensing system.</description>
-    <content:encoded><![CDATA[<p>The inquiry into the Salini fireworks factory blast found that police records on fireworks manufacturers and licensees were inconsistent and not updated, with at least three individuals files not updated accordingly. It recommends replacing the four separate spreadsheets kept by the Malta Police Forces Weapons Office with a single centralised, auditable electronic licensing system.</p><p><img src="/img/fireworks_inquiry.png" alt="Fireworks factory" /></p><p><em>Sources: Malta Today</em></p>]]></content:encoded>
-    <pubDate>Sun, 06 Dec 2026 06:00:00 +0100</pubDate>
-    <guid isPermaLink="false">75f6263dcb630c941e970d285318f67f</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-06</source>
-    <media:content url="/img/fireworks_inquiry.png" medium="image" />
-    <enclosure url="/img/fireworks_inquiry.png" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-07</source>
+    <media:content url="/img/3d9a744466bca1096e1432489b5c0da073c366f5-1796620661-a4344109-1200x630.png" medium="image" />
+    <enclosure url="/img/3d9a744466bca1096e1432489b5c0da073c366f5-1796620661-a4344109-1200x630.png" length="0" type="image/jpeg" />
   </item>
 </channel>
 </rss>
