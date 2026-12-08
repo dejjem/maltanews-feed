@@ -9,8 +9,8 @@
   <link>https://maltanews.pages.dev/</link>
   <description>Daily Malta news digest, automated. Curated from local Maltese news sources.</description>
   <language>en-mt</language>
-  <lastBuildDate>Tue, 08 Dec 2026 06:31:29 +0100</lastBuildDate>
-  <pubDate>Tue, 08 Dec 2026 12:00:00 +0100</pubDate>
+  <lastBuildDate>Tue, 08 Dec 2026 13:31:46 +0100</lastBuildDate>
+  <pubDate>Tue, 08 Dec 2026 12:26:00 +0100</pubDate>
   <generator>Hermes Malta News pipeline v3 + RSS</generator>
   <managingEditor>dejjem@gmail.com (Mark Micallef)</managingEditor>
   <atom:link href="https://maltanews.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
@@ -19,6 +19,42 @@
     <title>Malta News Today</title>
     <link>https://maltanews.pages.dev/</link>
   </image>
+  <item>
+    <title>Car hits barrier in Ħ'Attard, cars forced onto verge</title>
+    <link>https://newsbook.com.mt/ara-karozzi-kostretti-juzaw-il-bankina-wara-li-karozza-dahlet-fbarrikata/</link>
+    <description>A driver lost control of his car and crashed into an iron barrier at the side of Triq l-Imdina in Ħ'Attard shortly before noon, coming to rest against two parked vehicles. No one was injured and no medical team was needed, but several cars were forced onto the verge towards Valletta until Transport Malta officials arrived and reopened the road.</description>
+    <content:encoded><![CDATA[<p>A driver lost control of his car and crashed into an iron barrier at the side of Triq l-Imdina in Ħ&#x27;Attard shortly before noon, coming to rest against two parked vehicles. No one was injured and no medical team was needed, but several cars were forced onto the verge towards Valletta until Transport Malta officials arrived and reopened the road.</p><p><img src="/img/Car-accident-near-Alfa-Gardens-Attard.jpg" alt="Car that crashed into a barrier in Attard" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
+    <pubDate>Tue, 08 Dec 2026 12:26:00 +0100</pubDate>
+    <guid isPermaLink="false">479103f5934b02b8b61b3d567680246f</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-08</source>
+    <media:content url="/img/Car-accident-near-Alfa-Gardens-Attard.jpg" medium="image" />
+    <enclosure url="/img/Car-accident-near-Alfa-Gardens-Attard.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Paola health hub to close overnight on Friday for maintenance</title>
+    <link>https://timesofmalta.com/article/paola-health-hub-close-overnight-friday-maintenance.1138289</link>
+    <description>The Ċensu Moran regional health centre in Paola will close from 8pm on Friday 11 December until 7am on Saturday 12 December for essential maintenance. All services, including X-ray, will be redirected to the Floriana Health Centre, where staffing has been reinforced to handle expected demand.</description>
+    <content:encoded><![CDATA[<p>The Ċensu Moran regional health centre in Paola will close from 8pm on Friday 11 December until 7am on Saturday 12 December for essential maintenance. All services, including X-ray, will be redirected to the Floriana Health Centre, where staffing has been reinforced to handle expected demand.</p><p><img src="/img/fc8eae1a04b9adc843ea8f7df5a9c725c4103856-1796728944-a53b5933-1200x630.jpg" alt="Health centre" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Tue, 08 Dec 2026 12:21:00 +0100</pubDate>
+    <guid isPermaLink="false">a0873a05d9e6189f8d4035a82c109aea</guid>
+    <category>Health &amp; Education</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-08</source>
+    <media:content url="/img/fc8eae1a04b9adc843ea8f7df5a9c725c4103856-1796728944-a53b5933-1200x630.jpg" medium="image" />
+    <enclosure url="/img/fc8eae1a04b9adc843ea8f7df5a9c725c4103856-1796728944-a53b5933-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Sliema mayor raises safety concerns over billboard swaying in strong winds</title>
+    <link>https://timesofmalta.com/article/sliema-mayor-raises-safety-concerns-billboard-swaying-strong-winds.1138288</link>
+    <description>The Sliema mayor raised the alarm after a large billboard anchored in a concrete block in the central reservation at the Ferries was filmed swaying in strong winds on Tuesday morning. The Meteorological Office had a yellow warning for strong easterly and northeasterly winds in force. Questions were raised over who permits such structures and certifies their structural safety; workers were later seen securing the billboard in place.</description>
+    <content:encoded><![CDATA[<p>The Sliema mayor raised the alarm after a large billboard anchored in a concrete block in the central reservation at the Ferries was filmed swaying in strong winds on Tuesday morning. The Meteorological Office had a yellow warning for strong easterly and northeasterly winds in force. Questions were raised over who permits such structures and certifies their structural safety; workers were later seen securing the billboard in place.</p><p><img src="/img/c18deb5b250c1cbc6975daadb69cda41a385dbb2-1796727763-dc5e00d7-1200x630.png" alt="Large billboard swaying in strong winds at Sliema" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Tue, 08 Dec 2026 12:01:00 +0100</pubDate>
+    <guid isPermaLink="false">173d013c021c5c3861b6e517314d9e9b</guid>
+    <category>General</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-08</source>
+    <media:content url="/img/c18deb5b250c1cbc6975daadb69cda41a385dbb2-1796727763-dc5e00d7-1200x630.png" medium="image" />
+    <enclosure url="/img/c18deb5b250c1cbc6975daadb69cda41a385dbb2-1796727763-dc5e00d7-1200x630.png" length="0" type="image/jpeg" />
+  </item>
   <item>
     <title>Opposition leader Adrian Delia protests Abela's order that ministers not answer his questions</title>
     <link>https://timesofmalta.com/article/delia-protests-abela-order-parliamentary-questions-answered.1138263</link>
@@ -126,6 +162,102 @@
     <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-08</source>
     <media:content url="/img/Image-26.jpeg" medium="image" />
     <enclosure url="/img/Image-26.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Four Salini fireworks factory licences suspended</title>
+    <link>https://www.maltatoday.com.mt/news/national/146232/police_suspend_four_licences_of_people_tied_to_salini_fireworks_blast</link>
+    <description>Four people tied to the Ta' Lourdes fireworks factory at Salini have had their licences suspended after an inquiring magistrate recommended it, MaltaToday reported. Police inspectors are analysing magistrate Joe Mifsud's inquiry report, which found a number of shortcomings. The Salini factory exploded on 1 June at around 6.30am, rattling buildings and shattering windows across surrounding areas.</description>
+    <content:encoded><![CDATA[<p>Four people tied to the Ta&#x27; Lourdes fireworks factory at Salini have had their licences suspended after an inquiring magistrate recommended it, MaltaToday reported. Police inspectors are analysing magistrate Joe Mifsud&#x27;s inquiry report, which found a number of shortcomings. The Salini factory exploded on 1 June at around 6.30am, rattling buildings and shattering windows across surrounding areas.</p><p><img src="/img/fireworks_inquiry.png" alt="Fireworks factory inquiry" /></p><p><em>Sources: Malta Today</em></p>]]></content:encoded>
+    <pubDate>Tue, 08 Dec 2026 11:14:00 +0100</pubDate>
+    <guid isPermaLink="false">d6872c59dcd0e7d154514bafb67673a1</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-08</source>
+    <media:content url="/img/fireworks_inquiry.png" medium="image" />
+    <enclosure url="/img/fireworks_inquiry.png" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>All remaining explosives removed from Siġġiewi fireworks factory</title>
+    <link>https://newsbook.com.mt/tnehha-l-materjal-splussiv-kollu-li-kien-ghad-fadal-fil-kamra-tan-nar-fis-siggiewi/</link>
+    <description>All explosive material still inside the St Nicholas firework room at Siġġiewi was removed after the Armed Forces carried out controlled explosions at the site to eliminate any remaining danger and allow investigators to continue safely. The move was coordinated among the various forces involved, following the explosion at the factory last week.</description>
+    <content:encoded><![CDATA[<p>All explosive material still inside the St Nicholas firework room at Siġġiewi was removed after the Armed Forces carried out controlled explosions at the site to eliminate any remaining danger and allow investigators to continue safely. The move was coordinated among the various forces involved, following the explosion at the factory last week.</p><p><img src="/img/Spluzjonijiet-Kamra-Nar-Siggiewi.jpeg" alt="Siġġiewi fireworks factory site after controlled explosions" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
+    <pubDate>Tue, 08 Dec 2026 10:59:00 +0100</pubDate>
+    <guid isPermaLink="false">f4d53335c73f36d2dddfd894e752961f</guid>
+    <category>General</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-08</source>
+    <media:content url="/img/Spluzjonijiet-Kamra-Nar-Siggiewi.jpeg" medium="image" />
+    <enclosure url="/img/Spluzjonijiet-Kamra-Nar-Siggiewi.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Two migrant women brought ashore at Ċirkewwa after medical evacuation from rescue ship</title>
+    <link>https://timesofmalta.com/article/bad-weather-hampers-afm-evacuation-migrants-rescue-ship.1138283</link>
+    <description>Two women needing medical treatment were brought ashore at Ċirkewwa by the Armed Forces of Malta on Tuesday morning after being evacuated from the SOS Méditerranée rescue vessel Ocean Viking. An earlier attempt to reach the vessel was called off because of adverse weather, with a yellow warning for strong winds in force. The Ocean Viking had rescued 32 people from a dinghy in distress on Monday; the migrants, including unaccompanied children, had been at sea for several days after leaving Garabulli, Libya, and were described as exhausted and suffering from dizziness.</description>
+    <content:encoded><![CDATA[<p>Two women needing medical treatment were brought ashore at Ċirkewwa by the Armed Forces of Malta on Tuesday morning after being evacuated from the SOS Méditerranée rescue vessel Ocean Viking. An earlier attempt to reach the vessel was called off because of adverse weather, with a yellow warning for strong winds in force. The Ocean Viking had rescued 32 people from a dinghy in distress on Monday; the migrants, including unaccompanied children, had been at sea for several days after leaving Garabulli, Libya, and were described as exhausted and suffering from dizziness.</p><p><img src="/img/5b99764f5808a509928a95bf2d595736b7c69553-1796725475-3afe8fed-1200x630.jpeg" alt="AFM vessel Melita II bringing two migrant women ashore at Cirkewwa" /></p><p><em>Sources: Times of Malta, Newsbook, Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Tue, 08 Dec 2026 10:11:00 +0100</pubDate>
+    <guid isPermaLink="false">02abf6f390b7691b9280d8d7b30ef52d</guid>
+    <category>Environment</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-08</source>
+    <media:content url="/img/5b99764f5808a509928a95bf2d595736b7c69553-1796725475-3afe8fed-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/5b99764f5808a509928a95bf2d595736b7c69553-1796725475-3afe8fed-1200x630.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Eight-storey hotel proposed on narrow St Paul's Bay street</title>
+    <link>https://timesofmalta.com/article/eightstorey-hotel-proposed-narrow-st-paul-bay-street.1137917</link>
+    <description>A proposed 59-room, eight-storey hotel in a residential street in St Paul's Bay has drawn objections from residents, the local council and Din l-Art Ħelwa over traffic, noise and loss of parking. The application (PA/06341/26) would demolish 20th-century buildings at 60, 62 and 64, Triq il-Parroċċa for a 27.5-metre-high hotel with basement amenities.</description>
+    <content:encoded><![CDATA[<p>A proposed 59-room, eight-storey hotel in a residential street in St Paul&#x27;s Bay has drawn objections from residents, the local council and Din l-Art Ħelwa over traffic, noise and loss of parking. The application (PA/06341/26) would demolish 20th-century buildings at 60, 62 and 64, Triq il-Parroċċa for a 27.5-metre-high hotel with basement amenities.</p><p><img src="/img/6b2eab9d37c322c72abc423390585d7c460cc4c0-1796061239-81854c19-1200x630.jpeg" alt="Residential street in St Paul&#x27;s Bay" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Tue, 08 Dec 2026 09:40:00 +0100</pubDate>
+    <guid isPermaLink="false">9584d733abe1e88e176bc1b68aa9520a</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-08</source>
+    <media:content url="/img/6b2eab9d37c322c72abc423390585d7c460cc4c0-1796061239-81854c19-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/6b2eab9d37c322c72abc423390585d7c460cc4c0-1796061239-81854c19-1200x630.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Construction project managers to be formally regulated</title>
+    <link>https://timesofmalta.com/article/construction-project-managers-formally-regulated.1138281</link>
+    <description>Legislative amendments are expected in the coming months to formally recognise and regulate the project manager profession, Infrastructure Minister Jonathan Attard told the Malta Chamber of Construction Management's annual general meeting. He said the reform, part of the government's electoral manifesto, would establish a clear regulatory framework and clearer responsibilities, alongside wider work on planning appeals reform and the DC15 policy.</description>
+    <content:encoded><![CDATA[<p>Legislative amendments are expected in the coming months to formally recognise and regulate the project manager profession, Infrastructure Minister Jonathan Attard told the Malta Chamber of Construction Management&#x27;s annual general meeting. He said the reform, part of the government&#x27;s electoral manifesto, would establish a clear regulatory framework and clearer responsibilities, alongside wider work on planning appeals reform and the DC15 policy.</p><p><img src="/img/1b1fd7c6be36fb87c70b3130ff658b752edf69cf-1796718929-dfe52cf0-1200x630.jpg" alt="Construction site" /></p><p><em>Sources: Times of Malta, Malta Independent, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Tue, 08 Dec 2026 09:34:00 +0100</pubDate>
+    <guid isPermaLink="false">6bb6760f31a88118c1680d84f1e597d2</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-08</source>
+    <media:content url="/img/1b1fd7c6be36fb87c70b3130ff658b752edf69cf-1796718929-dfe52cf0-1200x630.jpg" medium="image" />
+    <enclosure url="/img/1b1fd7c6be36fb87c70b3130ff658b752edf69cf-1796718929-dfe52cf0-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Man grievously injured in Gżira car crash</title>
+    <link>https://timesofmalta.com/article/man-grievously-injured-gzira-traffic-accident.1138280</link>
+    <description>A man was grievously injured and two others slightly injured when a BMW 318 collided with a Skoda Superb in Triq Mikiel Anton Vassalli at around 4am. Police said the BMW was driven by a 26-year-old from Attard carrying two Indian passengers, aged 28 and 27; the Skoda driver has not been identified. Firefighters freed a trapped driver and the three injured men were taken to Mater Dei Hospital.</description>
+    <content:encoded><![CDATA[<p>A man was grievously injured and two others slightly injured when a BMW 318 collided with a Skoda Superb in Triq Mikiel Anton Vassalli at around 4am. Police said the BMW was driven by a 26-year-old from Attard carrying two Indian passengers, aged 28 and 27; the Skoda driver has not been identified. Firefighters freed a trapped driver and the three injured men were taken to Mater Dei Hospital.</p><p><img src="/img/9016efddefa1f6dbf1370aee3d386a27e57f7f88-1796717957-b22ed3fb-1200x630.jpeg" alt="Scene of the traffic accident in Gzira" /></p><p><em>Sources: Times of Malta, Newsbook, Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Tue, 08 Dec 2026 09:07:00 +0100</pubDate>
+    <guid isPermaLink="false">2f5dde57f57f52e19f572829e71ccf31</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-08</source>
+    <media:content url="/img/9016efddefa1f6dbf1370aee3d386a27e57f7f88-1796717957-b22ed3fb-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/9016efddefa1f6dbf1370aee3d386a27e57f7f88-1796717957-b22ed3fb-1200x630.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>EU committee backs 50% ETS exemption for Malta shipping</title>
+    <link>https://timesofmalta.com/article/eu-committee-backs-halving-ets-charges-shipping-malta.1138279</link>
+    <description>The European Parliament's Environment Committee backed amendments by Nationalist MEP Peter Agius that would halve Emissions Trading System charges on goods shipped to and from Malta for seven years, voting 54 to 31 with two abstentions. The package also sets a 2034 deadline to begin phasing out exemptions for goods transport between Malta and Gozo, which Labour MEP Thomas Bajada criticised; the Labour Party said on Tuesday it will table a plenary amendment to keep a full, permanent ETS exemption for the Malta-Gozo route.</description>
+    <content:encoded><![CDATA[<p>The European Parliament&#x27;s Environment Committee backed amendments by Nationalist MEP Peter Agius that would halve Emissions Trading System charges on goods shipped to and from Malta for seven years, voting 54 to 31 with two abstentions. The package also sets a 2034 deadline to begin phasing out exemptions for goods transport between Malta and Gozo, which Labour MEP Thomas Bajada criticised; the Labour Party said on Tuesday it will table a plenary amendment to keep a full, permanent ETS exemption for the Malta-Gozo route.</p><p><img src="/img/b9488da73570e8b79f69b8cf4920279a183d936e-1796717029-16b27719-1200x630.jpg" alt="Shipping at a Mediterranean port" /></p><p><em>Sources: Times of Malta, Malta Independent, Malta Independent, Malta Today</em></p>]]></content:encoded>
+    <pubDate>Tue, 08 Dec 2026 09:02:00 +0100</pubDate>
+    <guid isPermaLink="false">963f498001d273012efb6942227e0cff</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-08</source>
+    <media:content url="/img/b9488da73570e8b79f69b8cf4920279a183d936e-1796717029-16b27719-1200x630.jpg" medium="image" />
+    <enclosure url="/img/b9488da73570e8b79f69b8cf4920279a183d936e-1796717029-16b27719-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>BCA pledges to publish national building codes 'in the near future'</title>
+    <link>https://timesofmalta.com/article/architects-urge-publication-draft-building-codes-submitted-september.1138275</link>
+    <description>The Building and Construction Authority said it is reviewing the draft National Building and Construction Code and will publish it 'in the near future' for public consultation, after the Kamra tal-Periti and other groups urged immediate release. The calls follow Friday's building collapse in Paceville and two other serious incidents in the same week. Two NGOs and 13 resident groups separately accused the BCA and OHSA of serious dereliction of duty and called for the codes, submitted almost three months ago, to be published.</description>
+    <content:encoded><![CDATA[<p>The Building and Construction Authority said it is reviewing the draft National Building and Construction Code and will publish it &#x27;in the near future&#x27; for public consultation, after the Kamra tal-Periti and other groups urged immediate release. The calls follow Friday&#x27;s building collapse in Paceville and two other serious incidents in the same week. Two NGOs and 13 resident groups separately accused the BCA and OHSA of serious dereliction of duty and called for the codes, submitted almost three months ago, to be published.</p><p><img src="/img/f9c7d817b8533f441abf2bbfaa3c19f1d7413689-1796712786-1af0d0f5-1200x630.jpeg" alt="Building under construction in Malta" /></p><p><em>Sources: Times of Malta, Newsbook, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Tue, 08 Dec 2026 07:53:00 +0100</pubDate>
+    <guid isPermaLink="false">6780a11fcca528a247c899531707afad</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-08</source>
+    <media:content url="/img/f9c7d817b8533f441abf2bbfaa3c19f1d7413689-1796712786-1af0d0f5-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/f9c7d817b8533f441abf2bbfaa3c19f1d7413689-1796712786-1af0d0f5-1200x630.jpeg" length="0" type="image/jpeg" />
   </item>
 </channel>
 </rss>
