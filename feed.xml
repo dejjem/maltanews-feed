@@ -9,8 +9,8 @@
   <link>https://maltanews.pages.dev/</link>
   <description>Daily Malta news digest, automated. Curated from local Maltese news sources.</description>
   <language>en-mt</language>
-  <lastBuildDate>Wed, 09 Dec 2026 06:30:44 +0100</lastBuildDate>
-  <pubDate>Wed, 09 Dec 2026 12:00:00 +0100</pubDate>
+  <lastBuildDate>Wed, 09 Dec 2026 13:31:01 +0100</lastBuildDate>
+  <pubDate>Wed, 09 Dec 2026 12:24:00 +0100</pubDate>
   <generator>Hermes Malta News pipeline v3 + RSS</generator>
   <managingEditor>dejjem@gmail.com (Mark Micallef)</managingEditor>
   <atom:link href="https://maltanews.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
@@ -19,6 +19,18 @@
     <title>Malta News Today</title>
     <link>https://maltanews.pages.dev/</link>
   </image>
+  <item>
+    <title>Malta withdraws objection to EU tobacco tax reform after assurances from Commission</title>
+    <link>https://newsbook.com.mt/malta-tirtira-l-oggezzjoni-taghha-ghar-riforma-dwar-it-taxxa-fuq-it-tabakk/</link>
+    <description>The Maltese government has withdrawn its objections to the proposed EU reform of tobacco taxation rules, after giving the European Commission assurances on how much the minimum rates would rise, when they would take effect and the fiscal-policy flexibility it would retain. Malta was the only country objecting to the proposal, which aims to make tobacco and vaping products less accessible by raising minimum rates and extending rules on cigarettes, electronic cigarettes and nicotine pouches. EU ambassadors of the 27 member states have now unanimously accepted the compromise text, pending finance ministers' approval.</description>
+    <content:encoded><![CDATA[<p>The Maltese government has withdrawn its objections to the proposed EU reform of tobacco taxation rules, after giving the European Commission assurances on how much the minimum rates would rise, when they would take effect and the fiscal-policy flexibility it would retain. Malta was the only country objecting to the proposal, which aims to make tobacco and vaping products less accessible by raising minimum rates and extending rules on cigarettes, electronic cigarettes and nicotine pouches. EU ambassadors of the 27 member states have now unanimously accepted the compromise text, pending finance ministers&#x27; approval.</p><p><img src="/img/health-campaigners-call-for-a-tobacco-levy-to-help-smokers-quit-476551312-5a44ca85a76d2.jpg" alt="Tobacco and cigarette products" /></p><p><em>Sources: Newsbook Malta</em></p>]]></content:encoded>
+    <pubDate>Wed, 09 Dec 2026 12:24:00 +0100</pubDate>
+    <guid isPermaLink="false">74f8ef18f50df2bd59b7ce2013c53013</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-09</source>
+    <media:content url="/img/health-campaigners-call-for-a-tobacco-levy-to-help-smokers-quit-476551312-5a44ca85a76d2.jpg" medium="image" />
+    <enclosure url="/img/health-campaigners-call-for-a-tobacco-levy-to-help-smokers-quit-476551312-5a44ca85a76d2.jpg" length="0" type="image/jpeg" />
+  </item>
   <item>
     <title>SiGMA restructuring cuts six jobs in Malta as group reshapes global offices</title>
     <link>https://timesofmalta.com/article/sigma-restructuring-affects-108-roles-including-six-malta.1138305</link>
@@ -56,25 +68,97 @@
     <enclosure url="/img/FB-COVER-CHAR-2-11-1024x536.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>More Maltese expect living standards to worsen, Eurobarometer shows</title>
+    <title>KM Malta Airlines to launch direct Cairo flights from March 2027</title>
+    <link>https://timesofmalta.com/article/km-malta-airlines-announces-new-direct-flight-destination.1138328</link>
+    <description>KM Malta Airlines will operate direct flights between Malta and Cairo from 28 March 2027, three times a week, departing Malta on Tuesdays, Thursdays and Sundays with evening departures arriving in Cairo in the early hours. Chairman David Curmi said the route strengthens Malta's connectivity with North Africa and supports tourism and business links with Egypt.</description>
+    <content:encoded><![CDATA[<p>KM Malta Airlines will operate direct flights between Malta and Cairo from 28 March 2027, three times a week, departing Malta on Tuesdays, Thursdays and Sundays with evening departures arriving in Cairo in the early hours. Chairman David Curmi said the route strengthens Malta&#x27;s connectivity with North Africa and supports tourism and business links with Egypt.</p><p><img src="/img/6fb706767b78ff3308ba95f799f7adab77aeabe0-1796813909-aef9daff-1200x630.jpg" alt="KM Malta Airlines aircraft" /></p><p><em>Sources: Times of Malta, Malta Today, Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Wed, 09 Dec 2026 11:57:00 +0100</pubDate>
+    <guid isPermaLink="false">206c0aa472582255063503085be1a096</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-09</source>
+    <media:content url="/img/6fb706767b78ff3308ba95f799f7adab77aeabe0-1796813909-aef9daff-1200x630.jpg" medium="image" />
+    <enclosure url="/img/6fb706767b78ff3308ba95f799f7adab77aeabe0-1796813909-aef9daff-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Man jailed for five years over 78 cocaine capsules swallowed in stomach</title>
+    <link>https://timesofmalta.com/article/man-jailed-five-years-smuggling-78-capsules-cocaine-stomach.1138325</link>
+    <description>A 41-year-old Colombian national was sentenced to five years' imprisonment and fined €8,000 after admitting to importing cocaine into Malta. Police arrested him at Malta International Airport in September 2023 and a CT scan found 78 capsules containing 768 grams of cocaine with 68% purity, worth about €45,000. Judge Natasha Galea Sciberras took his guilty plea and cooperation into account.</description>
+    <content:encoded><![CDATA[<p>A 41-year-old Colombian national was sentenced to five years&#x27; imprisonment and fined €8,000 after admitting to importing cocaine into Malta. Police arrested him at Malta International Airport in September 2023 and a CT scan found 78 capsules containing 768 grams of cocaine with 68% purity, worth about €45,000. Judge Natasha Galea Sciberras took his guilty plea and cooperation into account.</p><p><img src="/img/b3aa91de4d582b0ab0e6e2e71de196e9b0d15cf6-1796813083-f3f6b8d0-1200x630.jpg" alt="Courts of Malta" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Wed, 09 Dec 2026 11:31:00 +0100</pubDate>
+    <guid isPermaLink="false">98bf127eaa04bff34b591669de6e22aa</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-09</source>
+    <media:content url="/img/b3aa91de4d582b0ab0e6e2e71de196e9b0d15cf6-1796813083-f3f6b8d0-1200x630.jpg" medium="image" />
+    <enclosure url="/img/b3aa91de4d582b0ab0e6e2e71de196e9b0d15cf6-1796813083-f3f6b8d0-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Roberta Metsola nominated by EPP for historic third term as European Parliament president</title>
+    <link>https://timesofmalta.com/article/roberta-metsola-nominated-epp-historic-third-term-european-parliament.1138320</link>
+    <description>Maltese MEP and European Parliament president Roberta Metsola has been formally nominated by the European People's Party Group as its candidate for a third term in the top EU post. The nomination followed a unanimous vote by EPP MEPs on Wednesday, and was announced by Nationalist Party MEP David Casa. Metsola said she was standing again "with a deep sense of duty and responsibility" and "to finish what we started", pointing to the next long-term EU budget and to making Europe "safer, fairer, simpler and more prosperous".</description>
+    <content:encoded><![CDATA[<p>Maltese MEP and European Parliament president Roberta Metsola has been formally nominated by the European People&#x27;s Party Group as its candidate for a third term in the top EU post. The nomination followed a unanimous vote by EPP MEPs on Wednesday, and was announced by Nationalist Party MEP David Casa. Metsola said she was standing again &quot;with a deep sense of duty and responsibility&quot; and &quot;to finish what we started&quot;, pointing to the next long-term EU budget and to making Europe &quot;safer, fairer, simpler and more prosperous&quot;.</p><p><img src="/img/86b5bab8557bc8cec5e1991cc55b7d7f1c6f5025-1796808897-21ab49f6-1200x630.jpeg" alt="Roberta Metsola addressing the European Parliament" /></p><p><em>Sources: Times of Malta, Newsbook Malta, Malta Independent, Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Wed, 09 Dec 2026 10:37:00 +0100</pubDate>
+    <guid isPermaLink="false">8cc6b70563f04b2d04d311eaa0f4afb6</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-09</source>
+    <media:content url="/img/86b5bab8557bc8cec5e1991cc55b7d7f1c6f5025-1796808897-21ab49f6-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/86b5bab8557bc8cec5e1991cc55b7d7f1c6f5025-1796808897-21ab49f6-1200x630.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Malta records largest EU drop in share of STEM tertiary students</title>
+    <link>https://www.independent.com.mt/articles/2026-12-09/local-news/Malta-records-largest-drop-in-share-of-STEM-students-in-tertiary-education-among-EU-27-6736295341</link>
+    <description>A Eurostat study has found Malta had the lowest share of science, technology, engineering and mathematics students in tertiary education among EU countries in 2024, at 13.2% against an EU average of 27.1%. Malta also recorded the largest drop between 2015 and 2024, down 8.2 percentage points, ahead of Poland at -6.4%. Only 7% of Maltese aged 15 to 74 have STEM backgrounds, the eighth lowest share in the EU.</description>
+    <content:encoded><![CDATA[<p>A Eurostat study has found Malta had the lowest share of science, technology, engineering and mathematics students in tertiary education among EU countries in 2024, at 13.2% against an EU average of 27.1%. Malta also recorded the largest drop between 2015 and 2024, down 8.2 percentage points, ahead of Poland at -6.4%. Only 7% of Maltese aged 15 to 74 have STEM backgrounds, the eighth lowest share in the EU.</p><p><img src="/img/e11233ef653e.jpg" alt="Students at tertiary education institution" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Wed, 09 Dec 2026 09:01:00 +0100</pubDate>
+    <guid isPermaLink="false">7c2fa5041d06fe0da8c02ac307987320</guid>
+    <category>Health &amp; Education</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-09</source>
+    <media:content url="/img/e11233ef653e.jpg" medium="image" />
+    <enclosure url="/img/e11233ef653e.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Momentum seeks answers on 'wrongly' shelved Justyne Caruana probe</title>
+    <link>https://timesofmalta.com/article/probe-justyne-caruana-may-wrongly-shelved-momentum.1138316</link>
+    <description>Opposition leader Arnold Cassola has asked the Police Commissioner and the Attorney General to clarify reports that the investigation into former education minister Justyne Caruana was shelved because the alleged offences had become time-barred. Momentum argues a 2013 amendment removed prescription for corruption offences by elected officeholders, meaning the 2020 contract awarded to her partner Daniel Bogdanovic should not have become time-barred.</description>
+    <content:encoded><![CDATA[<p>Opposition leader Arnold Cassola has asked the Police Commissioner and the Attorney General to clarify reports that the investigation into former education minister Justyne Caruana was shelved because the alleged offences had become time-barred. Momentum argues a 2013 amendment removed prescription for corruption offences by elected officeholders, meaning the 2020 contract awarded to her partner Daniel Bogdanovic should not have become time-barred.</p><p><img src="/img/469fa25815682f79618f60e8c05e71e643028e0b-1796801130-35749dec-1200x630.jpg" alt="Parliament buildings in Valletta" /></p><p><em>Sources: Times of Malta, Lovin Malta, Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Wed, 09 Dec 2026 08:24:00 +0100</pubDate>
+    <guid isPermaLink="false">9db571c42941fb04eec987ec083f354c</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-09</source>
+    <media:content url="/img/469fa25815682f79618f60e8c05e71e643028e0b-1796801130-35749dec-1200x630.jpg" medium="image" />
+    <enclosure url="/img/469fa25815682f79618f60e8c05e71e643028e0b-1796801130-35749dec-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Grand Master's Palace public access rises from 20% to over 85%</title>
+    <link>https://newsbook.com.mt/minn-20-ghal-aktar-minn-85-il-palazz-tal-gran-mastru-biktar-spazji-pubblici/</link>
+    <description>The part of the Grand Master's Palace now open to the public has grown from around 20% before the restoration project to more than 85% today, opening spaces never previously accessible while preserving the official residence of the President of the Republic. Project head David Zahra said the €42 million restoration also required specialist work on coffered timber ceilings, wall frescoes and painted stonework.</description>
+    <content:encoded><![CDATA[<p>The part of the Grand Master&#x27;s Palace now open to the public has grown from around 20% before the restoration project to more than 85% today, opening spaces never previously accessible while preserving the official residence of the President of the Republic. Project head David Zahra said the €42 million restoration also required specialist work on coffered timber ceilings, wall frescoes and painted stonework.</p><p><img src="/img/palazz-tal-granmastru-valletta-sala-tal-arazzi-2-scaled.jpg" alt="Grand Master&#x27;s Palace in Valletta" /></p><p><em>Sources: Newsbook Malta</em></p>]]></content:encoded>
+    <pubDate>Wed, 09 Dec 2026 06:30:00 +0100</pubDate>
+    <guid isPermaLink="false">aa4d497d9c11c304b0c14606ddc8b59e</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-09</source>
+    <media:content url="/img/palazz-tal-granmastru-valletta-sala-tal-arazzi-2-scaled.jpg" medium="image" />
+    <enclosure url="/img/palazz-tal-granmastru-valletta-sala-tal-arazzi-2-scaled.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Eurobarometer: Maltese want EU funding tied to rule of law, but expect living standards to worsen</title>
     <link>https://timesofmalta.com/article/maltese-expect-standard-living-worsen-improve.1138303</link>
-    <description>A new European Parliament Eurobarometer published on Wednesday found 31 per cent of Maltese respondents expect their standard of living to worsen over the next five years, against 24 per cent who expect improvement, with almost half of 15-to-24-year-olds pessimistic. Inflation and the cost of living remain the top priority for 55 per cent of those surveyed.</description>
-    <content:encoded><![CDATA[<p>A new European Parliament Eurobarometer published on Wednesday found 31 per cent of Maltese respondents expect their standard of living to worsen over the next five years, against 24 per cent who expect improvement, with almost half of 15-to-24-year-olds pessimistic. Inflation and the cost of living remain the top priority for 55 per cent of those surveyed.</p><p><img src="/img/5643ef955a266bd7accd3d013f129e9548d40d65-1796742888-0659e833-1200x630.jpg" alt="European Parliament Eurobarometer slide on living standards" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <description>A European Parliament Special Eurobarometer published on Wednesday found that 96% of Maltese respondents want EU funding to be conditional on their government's respect for the rule of law and democratic principles, against an EU average of 86%. The same survey found 31% of Maltese expect their standard of living to worsen over the next five years against 24% expecting improvement, with 65% optimistic about Malta's future.</description>
+    <content:encoded><![CDATA[<p>A European Parliament Special Eurobarometer published on Wednesday found that 96% of Maltese respondents want EU funding to be conditional on their government&#x27;s respect for the rule of law and democratic principles, against an EU average of 86%. The same survey found 31% of Maltese expect their standard of living to worsen over the next five years against 24% expecting improvement, with 65% optimistic about Malta&#x27;s future.</p><p><img src="/img/5643ef955a266bd7accd3d013f129e9548d40d65-1796742888-0659e833-1200x630.jpg" alt="European Parliament Eurobarometer survey results" /></p><p><em>Sources: Times of Malta, Malta Independent, Newsbook Malta</em></p>]]></content:encoded>
     <pubDate>Wed, 09 Dec 2026 06:13:00 +0100</pubDate>
-    <guid isPermaLink="false">aca7a849661f05c7cbb4c6af9b495bd2</guid>
+    <guid isPermaLink="false">f14aa1f33a9fe68a2f182889628911ec</guid>
     <category>Politics</category>
     <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-09</source>
     <media:content url="/img/5643ef955a266bd7accd3d013f129e9548d40d65-1796742888-0659e833-1200x630.jpg" medium="image" />
     <enclosure url="/img/5643ef955a266bd7accd3d013f129e9548d40d65-1796742888-0659e833-1200x630.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>Chamber of Architects urges authorities not to stall information sharing on Paceville building collapse</title>
+    <title>Chamber of Architects presses for building codes after Paceville collapse</title>
     <link>https://timesofmalta.com/article/do-stall-information-sharing-paceville-collapse-architects-chamber.1138307</link>
-    <description>Chamber of Architects and Civil Engineers president Andre Pizzuto has asked the authorities not to stall handing over the information the professional body needs for its own investigation into Friday's collapse of a partly demolished building in Paceville. The collapse on St George's Street, opposite Mercury Towers, sent masonry and scaffolding crashing onto the street and into a neighbouring site, narrowly missing pedestrians. The Building and Construction Authority has issued a stop-work order covering sites run by the same individuals and appointed two independent experts, while the Agius Group said the block that came down was a neighbouring site worked on by another contractor.</description>
-    <content:encoded><![CDATA[<p>Chamber of Architects and Civil Engineers president Andre Pizzuto has asked the authorities not to stall handing over the information the professional body needs for its own investigation into Friday&#x27;s collapse of a partly demolished building in Paceville. The collapse on St George&#x27;s Street, opposite Mercury Towers, sent masonry and scaffolding crashing onto the street and into a neighbouring site, narrowly missing pedestrians. The Building and Construction Authority has issued a stop-work order covering sites run by the same individuals and appointed two independent experts, while the Agius Group said the block that came down was a neighbouring site worked on by another contractor.</p><p><img src="/img/fa25eebc8c112065b30b5019f825a58062be9645-1796745005-6a8ce4f7-1200x630.jpg" alt="Chamber of Architects and Civil Engineers president Andre Pizzuto" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <description>The Chamber of Architects and Civil Engineers has demanded that authorities not stall handing over the information it needs for its own investigation into Friday's collapse of a partly demolished building in Paceville, and has called for the national building and construction codes to be published immediately. The Building and Construction Authority has issued a stop-work order and appointed two independent experts.</description>
+    <content:encoded><![CDATA[<p>The Chamber of Architects and Civil Engineers has demanded that authorities not stall handing over the information it needs for its own investigation into Friday&#x27;s collapse of a partly demolished building in Paceville, and has called for the national building and construction codes to be published immediately. The Building and Construction Authority has issued a stop-work order and appointed two independent experts.</p><p><img src="/img/fa25eebc8c112065b30b5019f825a58062be9645-1796745005-6a8ce4f7-1200x630.jpg" alt="Building site in Paceville" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
     <pubDate>Wed, 09 Dec 2026 06:10:00 +0100</pubDate>
-    <guid isPermaLink="false">45bd90a27baff39d7203653e3dc97fbb</guid>
-    <category>Politics</category>
+    <guid isPermaLink="false">e9cb748da3687ab639ac522b3f33f17d</guid>
+    <category>Courts &amp; Crime</category>
     <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-09</source>
     <media:content url="/img/fa25eebc8c112065b30b5019f825a58062be9645-1796745005-6a8ce4f7-1200x630.jpg" medium="image" />
     <enclosure url="/img/fa25eebc8c112065b30b5019f825a58062be9645-1796745005-6a8ce4f7-1200x630.jpg" length="0" type="image/jpeg" />
