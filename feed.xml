@@ -9,8 +9,8 @@
   <link>https://maltanews.pages.dev/</link>
   <description>Daily Malta news digest, automated. Curated from local Maltese news sources.</description>
   <language>en-mt</language>
-  <lastBuildDate>Fri, 11 Dec 2026 06:31:41 +0100</lastBuildDate>
-  <pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate>
+  <lastBuildDate>Fri, 11 Dec 2026 13:31:30 +0100</lastBuildDate>
+  <pubDate>Fri, 11 Dec 2026 12:26:00 +0100</pubDate>
   <generator>Hermes Malta News pipeline v3 + RSS</generator>
   <managingEditor>dejjem@gmail.com (Mark Micallef)</managingEditor>
   <atom:link href="https://maltanews.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
@@ -19,6 +19,30 @@
     <title>Malta News Today</title>
     <link>https://maltanews.pages.dev/</link>
   </image>
+  <item>
+    <title>Cannabis smuggler who hid 10kg in fuel tank gets nine years</title>
+    <link>https://timesofmalta.com/article/cannabis-smuggler-hid-drugs-mercedes-fuel-tank-gets-nine-years.1138434</link>
+    <description>Nicu-Cristinel Stirbu, a Romanian national residing in Germany, pleaded guilty to importing 10kg of cannabis concealed in the fuel tank of his Mercedes after arriving by catamaran from Sicily in February 2024. He was sentenced to nine years in prison and fined €15,000.</description>
+    <content:encoded><![CDATA[<p>Nicu-Cristinel Stirbu, a Romanian national residing in Germany, pleaded guilty to importing 10kg of cannabis concealed in the fuel tank of his Mercedes after arriving by catamaran from Sicily in February 2024. He was sentenced to nine years in prison and fined €15,000.</p><p><img src="/img/b5468b0048c612ebba466199364febc0ec0c79cf-1796988595-9d270a75-1200x630.jpg" alt="Cannabis trafficking case in court" /></p><p><em>Sources: Times of Malta, Malta Today</em></p>]]></content:encoded>
+    <pubDate>Fri, 11 Dec 2026 12:26:00 +0100</pubDate>
+    <guid isPermaLink="false">5ceb9821c3ee00f7e38b5ed5ab9da67b</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-11</source>
+    <media:content url="/img/b5468b0048c612ebba466199364febc0ec0c79cf-1796988595-9d270a75-1200x630.jpg" medium="image" />
+    <enclosure url="/img/b5468b0048c612ebba466199364febc0ec0c79cf-1796988595-9d270a75-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>BirdLife Malta weighs appeal after court rejects spring hunting challenge</title>
+    <link>https://lovinmalta.com/news/local/birdlife-malta-considers-appeal-after-court-rejects-spring-hunting-challenge/</link>
+    <description>The environmental NGO said it was disappointed by the judgment rejecting its legal challenge to the 2022 spring hunting season for turtle-doves, and will study the reasoning before deciding whether to appeal. It also said it would inform the European Commission, which is challenging Malta's practice at EU level.</description>
+    <content:encoded><![CDATA[<p>The environmental NGO said it was disappointed by the judgment rejecting its legal challenge to the 2022 spring hunting season for turtle-doves, and will study the reasoning before deciding whether to appeal. It also said it would inform the European Commission, which is challenging Malta&#x27;s practice at EU level.</p><p><img src="/img/GABE-FB-COVER-8-1-1024x536.jpg" alt="BirdLife Malta on the court ruling" /></p><p><em>Sources: Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Fri, 11 Dec 2026 12:15:00 +0100</pubDate>
+    <guid isPermaLink="false">114faca762c3904bd23b7945db117fde</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-11</source>
+    <media:content url="/img/GABE-FB-COVER-8-1-1024x536.jpg" medium="image" />
+    <enclosure url="/img/GABE-FB-COVER-8-1-1024x536.jpg" length="0" type="image/jpeg" />
+  </item>
   <item>
     <title>PN omnibus bill on Daphne inquiry recommendations defeated; Borg calls for cross-party deal</title>
     <link>https://timesofmalta.com/article/daphne-caruana-galizia-murder-mastermind-still-loose-alex-borg.1138408</link>
@@ -138,6 +162,114 @@
     <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-11</source>
     <media:content url="/img/Dylan-Covers-3-2026-12-10T164405.174-1024x536.jpg" medium="image" />
     <enclosure url="/img/Dylan-Covers-3-2026-12-10T164405.174-1024x536.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Man who allegedly swallowed cocaine and a weighing scale granted bail</title>
+    <link>https://timesofmalta.com/article/man-allegedly-injured-officer-swallowed-cocaine-scales-granted-bail.1138429</link>
+    <description>Lorenc Selimaj, 40, was granted bail with a curfew, a €1,000 deposit and a €9,000 personal guarantee after the court heard testimony from the police sergeant injured during his arrest.</description>
+    <content:encoded><![CDATA[<p>Lorenc Selimaj, 40, was granted bail with a curfew, a €1,000 deposit and a €9,000 personal guarantee after the court heard testimony from the police sergeant injured during his arrest.</p><p><img src="/img/f1e984bbacd5a8ee2519a5396c7a05800de88059-1796986349-abbd9181-1200x630.jpg" alt="Court bail hearing" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Fri, 11 Dec 2026 11:50:00 +0100</pubDate>
+    <guid isPermaLink="false">2b20b88280149e173ae9faab9d92580a</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-11</source>
+    <media:content url="/img/f1e984bbacd5a8ee2519a5396c7a05800de88059-1796986349-abbd9181-1200x630.jpg" medium="image" />
+    <enclosure url="/img/f1e984bbacd5a8ee2519a5396c7a05800de88059-1796986349-abbd9181-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Nine deaths by suicide recorded in Malta in September and October</title>
+    <link>https://lovinmalta.com/news/local/nine-people-died-by-suicide-in-malta-in-september-and-october-2026/</link>
+    <description>Figures tabled in Parliament by Home Affairs Minister Glenn Bedingfield showed nine suicide deaths in the two months, seven men and two women aged between 23 and 75, answering a question by PN MP Graziella Attard Previ. The response did not provide a consolidated 2026 figure.</description>
+    <content:encoded><![CDATA[<p>Figures tabled in Parliament by Home Affairs Minister Glenn Bedingfield showed nine suicide deaths in the two months, seven men and two women aged between 23 and 75, answering a question by PN MP Graziella Attard Previ. The response did not provide a consolidated 2026 figure.</p><p><img src="/img/GABE-FB-COVER-3-1-1024x536.jpg" alt="Suicide statistics in Malta" /></p><p><em>Sources: Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Fri, 11 Dec 2026 11:25:00 +0100</pubDate>
+    <guid isPermaLink="false">48176db0ea2e4c2e2fd1686791d9db0f</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-11</source>
+    <media:content url="/img/GABE-FB-COVER-3-1-1024x536.jpg" medium="image" />
+    <enclosure url="/img/GABE-FB-COVER-3-1-1024x536.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>€367.7 million in residential property sales registered in November</title>
+    <link>https://timesofmalta.com/article/promise-sale-agreements-16-november.1138428</link>
+    <description>NSO figures show 1,109 final deeds of sale in November, up 1.9% year on year, with promise of sale agreements up 16% to 1,439. St Paul's Bay led both counts.</description>
+    <content:encoded><![CDATA[<p>NSO figures show 1,109 final deeds of sale in November, up 1.9% year on year, with promise of sale agreements up 16% to 1,439. St Paul&#x27;s Bay led both counts.</p><p><img src="/img/bdff5513d12ea5b7f76344ba9c8eb4f8373aa841-1796985276-733288b6-1200x630.jpg" alt="Residential property sales data" /></p><p><em>Sources: Times of Malta, Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Fri, 11 Dec 2026 11:15:00 +0100</pubDate>
+    <guid isPermaLink="false">ecec06c90a4f9289595c43da4f03c3b8</guid>
+    <category>General</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-11</source>
+    <media:content url="/img/bdff5513d12ea5b7f76344ba9c8eb4f8373aa841-1796985276-733288b6-1200x630.jpg" medium="image" />
+    <enclosure url="/img/bdff5513d12ea5b7f76344ba9c8eb4f8373aa841-1796985276-733288b6-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>EU moves to tighten emissions loophole affecting Mediterranean ports</title>
+    <link>https://timesofmalta.com/article/med-ports-included-emissions-measures-lobbying-malta.1138218</link>
+    <description>Climate Commissioner Wopke Hoekstra said the number of Mediterranean ports covered by EU emissions measures would rise from two to about 30, closing a route for shipping firms to avoid the emissions trading system. He attributed the change to Malta's intervention.</description>
+    <content:encoded><![CDATA[<p>Climate Commissioner Wopke Hoekstra said the number of Mediterranean ports covered by EU emissions measures would rise from two to about 30, closing a route for shipping firms to avoid the emissions trading system. He attributed the change to Malta&#x27;s intervention.</p><p><img src="/img/ab7e70472a5a7a4bb64003cd6dc866fac4b407b9-1796577202-184533ef-1200x630.jpg" alt="EU emissions rules for Mediterranean ports" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Fri, 11 Dec 2026 10:45:00 +0100</pubDate>
+    <guid isPermaLink="false">9f3654c4af6ee92a0faeec713bf72703</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-11</source>
+    <media:content url="/img/ab7e70472a5a7a4bb64003cd6dc866fac4b407b9-1796577202-184533ef-1200x630.jpg" medium="image" />
+    <enclosure url="/img/ab7e70472a5a7a4bb64003cd6dc866fac4b407b9-1796577202-184533ef-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Gozo tourism operators urge MPs to delay eco-contribution increase</title>
+    <link>https://timesofmalta.com/article/help-us-delay-ecocontribution-gozo-tourism-operators-urge-mps.1138421</link>
+    <description>The Gozo Tourism Association asked MPs to postpone the eco-contribution rise due on 1 January 2027 until 1 July, warning of financial and operational strain for accommodation and travel operators who already sold packages at the current €1.50 nightly rate. It also asks for the Gozo contribution to be capped at seven nights.</description>
+    <content:encoded><![CDATA[<p>The Gozo Tourism Association asked MPs to postpone the eco-contribution rise due on 1 January 2027 until 1 July, warning of financial and operational strain for accommodation and travel operators who already sold packages at the current €1.50 nightly rate. It also asks for the Gozo contribution to be capped at seven nights.</p><p><img src="/img/3943e956a6cf6a4520b141aba63c109cf169a7ef-1796981993-a76d8054-1200x630.jpg" alt="Gozo tourism and eco-contribution" /></p><p><em>Sources: Times of Malta, Newsbook Malta</em></p>]]></content:encoded>
+    <pubDate>Fri, 11 Dec 2026 10:15:00 +0100</pubDate>
+    <guid isPermaLink="false">4fcafe25ed92af52d05c856983d0640a</guid>
+    <category>Economy</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-11</source>
+    <media:content url="/img/3943e956a6cf6a4520b141aba63c109cf169a7ef-1796981993-a76d8054-1200x630.jpg" medium="image" />
+    <enclosure url="/img/3943e956a6cf6a4520b141aba63c109cf169a7ef-1796981993-a76d8054-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Malta International Airport donates over €35,000 to three children's charities</title>
+    <link>https://timesofmalta.com/article/airport-donates-35000-three-charities-chosen-employees.1138423</link>
+    <description>Angela House, Fondazzjoni Sebħ and Puttinu Cares were chosen by airport employees as beneficiaries of the new Christmas initiative, which funds extracurricular activities, gifts for residents and entertainment equipment.</description>
+    <content:encoded><![CDATA[<p>Angela House, Fondazzjoni Sebħ and Puttinu Cares were chosen by airport employees as beneficiaries of the new Christmas initiative, which funds extracurricular activities, gifts for residents and entertainment equipment.</p><p><img src="/img/daad28e2c8908cb2d741fee514f446a29db52141-1796980157-c90b272c-1200x630.jpg" alt="Malta International Airport charity donation" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Fri, 11 Dec 2026 10:05:00 +0100</pubDate>
+    <guid isPermaLink="false">fb5973f46adb3fdd74b8a4abbfd478fa</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-11</source>
+    <media:content url="/img/daad28e2c8908cb2d741fee514f446a29db52141-1796980157-c90b272c-1200x630.jpg" medium="image" />
+    <enclosure url="/img/daad28e2c8908cb2d741fee514f446a29db52141-1796980157-c90b272c-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Court confirms €150,000 for heirs of airport employee dismissed after anxiety collapse</title>
+    <link>https://timesofmalta.com/article/court-confirms-150k-heirs-employee-dismissed-anxiety-breakdown.1138308</link>
+    <description>The appeals court upheld the Industrial Tribunal's finding that Malta International Airport unfairly dismissed and discriminated against a senior technical administrator who collapsed at work in 2016 and was dismissed on ill-health grounds ten months later.</description>
+    <content:encoded><![CDATA[<p>The appeals court upheld the Industrial Tribunal&#x27;s finding that Malta International Airport unfairly dismissed and discriminated against a senior technical administrator who collapsed at work in 2016 and was dismissed on ill-health grounds ten months later.</p><p><img src="/img/646ecfacfcb5ae86053d9f4b04a44a9e1e5d6dc4-1796745208-f38e6046-1200x630.jpg" alt="Airport employee compensation case" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Fri, 11 Dec 2026 07:10:00 +0100</pubDate>
+    <guid isPermaLink="false">dcbf17bc84a1cb49720549f92ef3063b</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-11</source>
+    <media:content url="/img/646ecfacfcb5ae86053d9f4b04a44a9e1e5d6dc4-1796745208-f38e6046-1200x630.jpg" medium="image" />
+    <enclosure url="/img/646ecfacfcb5ae86053d9f4b04a44a9e1e5d6dc4-1796745208-f38e6046-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Bernice Cilia's family tells UN conference how opportunities to save her were missed</title>
+    <link>https://timesofmalta.com/article/bernice-cassar-brother-recalls-breaking-news-murder-children.1138407</link>
+    <description>Relatives of Bernice Cilia, murdered in 2022, addressed a United Nations conference on femicide in Vienna, describing how her eight-year-old son realised something terrible had happened when his uncle arrived at school to break the news.</description>
+    <content:encoded><![CDATA[<p>Relatives of Bernice Cilia, murdered in 2022, addressed a United Nations conference on femicide in Vienna, describing how her eight-year-old son realised something terrible had happened when his uncle arrived at school to break the news.</p><p><img src="/img/027293a629aa7fd4ce875295fa35b7200743cf5c-1796973112-503fcddd-1200x630.jpg" alt="Bernice Cilia family at UN conference" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Fri, 11 Dec 2026 06:50:00 +0100</pubDate>
+    <guid isPermaLink="false">74f5052479f019045bf283626ae36369</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-11</source>
+    <media:content url="/img/027293a629aa7fd4ce875295fa35b7200743cf5c-1796973112-503fcddd-1200x630.jpg" medium="image" />
+    <enclosure url="/img/027293a629aa7fd4ce875295fa35b7200743cf5c-1796973112-503fcddd-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Labour MEP Agius Saliba refuses to back Metsola's third term</title>
+    <link>https://timesofmalta.com/article/agius-saliba-refuses-back-metsola-third-term-pm-pledges-support.1138405</link>
+    <description>The head of Labour's EP delegation said his position is now firmer than when he abstained in 2024, while the government backs the EPP candidate. Thomas Bajada signalled likely support and Daniel Attard another abstention ahead of the 19 January vote.</description>
+    <content:encoded><![CDATA[<p>The head of Labour&#x27;s EP delegation said his position is now firmer than when he abstained in 2024, while the government backs the EPP candidate. Thomas Bajada signalled likely support and Daniel Attard another abstention ahead of the 19 January vote.</p><p><img src="/img/75a755445c742129115256658a9f2ae787fb4f20-1796921659-c671281c-1200x630.jpg" alt="Roberta Metsola nomination" /></p><p><em>Sources: Times of Malta, Newsbook Malta</em></p>]]></content:encoded>
+    <pubDate>Fri, 11 Dec 2026 06:15:00 +0100</pubDate>
+    <guid isPermaLink="false">fa0ef0d3fe716e8d3af604808d890252</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-11</source>
+    <media:content url="/img/75a755445c742129115256658a9f2ae787fb4f20-1796921659-c671281c-1200x630.jpg" medium="image" />
+    <enclosure url="/img/75a755445c742129115256658a9f2ae787fb4f20-1796921659-c671281c-1200x630.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
     <title>Dingli terraced houses set to make way for 74 apartments</title>
