@@ -9,8 +9,8 @@
   <link>https://maltanews.pages.dev/</link>
   <description>Daily Malta news digest, automated. Curated from local Maltese news sources.</description>
   <language>en-mt</language>
-  <lastBuildDate>Sat, 12 Dec 2026 06:32:09 +0100</lastBuildDate>
-  <pubDate>Sat, 12 Dec 2026 12:00:00 +0100</pubDate>
+  <lastBuildDate>Sat, 12 Dec 2026 13:31:30 +0100</lastBuildDate>
+  <pubDate>Sat, 12 Dec 2026 12:17:00 +0100</pubDate>
   <generator>Hermes Malta News pipeline v3 + RSS</generator>
   <managingEditor>dejjem@gmail.com (Mark Micallef)</managingEditor>
   <atom:link href="https://maltanews.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
@@ -19,6 +19,30 @@
     <title>Malta News Today</title>
     <link>https://maltanews.pages.dev/</link>
   </image>
+  <item>
+    <title>Malta climbs two places in UN Human Development Index as 82 Vision 2050 targets register progress</title>
+    <link>https://timesofmalta.com/article/malta-meets-exceeds-62-vision-2050-targets-2026-government.1138483</link>
+    <description>Malta has risen two places in the United Nations Human Development Index to 22nd place, the government said, and reported progress on 82 of the 100 targets in its Malta Vision 2050 strategy, with 62 meeting or exceeding their 2026 milestones. The update was presented by Mark Mallia, head of secretariat at the Office of the Prime Minister, to the Malta Council for Economic and Social Development. Five targets originally earmarked for 2035 have already been met, including a drop in early school leaving to 8.6 per cent, public healthcare staff turnover below 4 per cent, a record 14,700 merchant vessel calls, a EUR10 weekly pension increase and four top-level eSports tournaments. Malta Today and Newsbook reported the same figures.</description>
+    <content:encoded><![CDATA[<p>Malta has risen two places in the United Nations Human Development Index to 22nd place, the government said, and reported progress on 82 of the 100 targets in its Malta Vision 2050 strategy, with 62 meeting or exceeding their 2026 milestones. The update was presented by Mark Mallia, head of secretariat at the Office of the Prime Minister, to the Malta Council for Economic and Social Development. Five targets originally earmarked for 2035 have already been met, including a drop in early school leaving to 8.6 per cent, public healthcare staff turnover below 4 per cent, a record 14,700 merchant vessel calls, a EUR10 weekly pension increase and four top-level eSports tournaments. Malta Today and Newsbook reported the same figures.</p><p><img src="/img/0083961f157802690774e2a3d2251354ecb44c09-1797074627-03699932-1200x630.jpeg" alt="Malta climbs two places in UN Human Development Index as 82 Vision 2050 targets register progress" /></p><p><em>Sources: Times of Malta, Malta Independent, Malta Today, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Sat, 12 Dec 2026 12:17:00 +0100</pubDate>
+    <guid isPermaLink="false">d6d5f9b896520d3eddd9c837f40218a5</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-12</source>
+    <media:content url="/img/0083961f157802690774e2a3d2251354ecb44c09-1797074627-03699932-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/0083961f157802690774e2a3d2251354ecb44c09-1797074627-03699932-1200x630.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Sliema pavement cut off to make way for a 'temporary' Enemalta substation</title>
+    <link>https://timesofmalta.com/article/sliema-pavement-substation-townsquare-enemalta-stivala.1138480</link>
+    <description>A pavement in Sliema has been abruptly closed to accommodate a temporary electrical substation installed to secure electricity supply during works on the large Townsquare development, Enemalta said. The structure occupies part of the pavement on Triq Tigne. The company said the substation was only placed there to accommodate the construction works and that it had not been designed as a permanent feature.</description>
+    <content:encoded><![CDATA[<p>A pavement in Sliema has been abruptly closed to accommodate a temporary electrical substation installed to secure electricity supply during works on the large Townsquare development, Enemalta said. The structure occupies part of the pavement on Triq Tigne. The company said the substation was only placed there to accommodate the construction works and that it had not been designed as a permanent feature.</p><p><img src="/img/8defabc071d0184b322c80af3d90c927d5369f2a-1797071802-507b5478-1200x630.jpeg" alt="Sliema pavement cut off to make way for a &#x27;temporary&#x27; Enemalta substation" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Sat, 12 Dec 2026 12:02:00 +0100</pubDate>
+    <guid isPermaLink="false">d8ef12c26eb964ca98e5f6a643b394ac</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-12</source>
+    <media:content url="/img/8defabc071d0184b322c80af3d90c927d5369f2a-1797071802-507b5478-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/8defabc071d0184b322c80af3d90c927d5369f2a-1797071802-507b5478-1200x630.jpeg" length="0" type="image/jpeg" />
+  </item>
   <item>
     <title>Ryanair data breach exposes details of about 500,000 passengers</title>
     <link>https://timesofmalta.com/article/data-breach-affects-500000-ryanair-passengers.1138467</link>
@@ -126,6 +150,126 @@
     <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-12</source>
     <media:content url="/img/GABE-FB-COVER-16-1-1024x536.jpg" medium="image" />
     <enclosure url="/img/GABE-FB-COVER-16-1-1024x536.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>MEP Peter Agius urges EU action over lithium battery rules delaying Christmas deliveries</title>
+    <link>https://www.independent.com.mt/articles/2026-12-12/local-news/MEP-Peter-Agius-urges-EU-action-as-lithium-ion-battery-rules-delay-Christmas-deliveries-to-Malta-6736295446</link>
+    <description>Consumers in Malta are reporting failed deliveries of products containing lithium ion batteries, with shipments returned to sellers at security screening as dangerous goods, Nationalist MEP Peter Agius told The Malta Independent. He said hearing devices, toys, electric mobility products such as wheelchairs and their replacement batteries cannot be sent by air freight, leaving consumers effectively unable to obtain them. Agius has tabled a parliamentary question with EU Commissioner Stephane Sejourne on the issue, which he said also undermines the Right to Repair Directive.</description>
+    <content:encoded><![CDATA[<p>Consumers in Malta are reporting failed deliveries of products containing lithium ion batteries, with shipments returned to sellers at security screening as dangerous goods, Nationalist MEP Peter Agius told The Malta Independent. He said hearing devices, toys, electric mobility products such as wheelchairs and their replacement batteries cannot be sent by air freight, leaving consumers effectively unable to obtain them. Agius has tabled a parliamentary question with EU Commissioner Stephane Sejourne on the issue, which he said also undermines the Right to Repair Directive.</p><p><img src="/img/e1f5d9906e03.jpg" alt="MEP Peter Agius urges EU action over lithium battery rules delaying Christmas deliveries" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Sat, 12 Dec 2026 11:03:00 +0100</pubDate>
+    <guid isPermaLink="false">36164d1a59b74f565c23854299caf5ad</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-12</source>
+    <media:content url="/img/e1f5d9906e03.jpg" medium="image" />
+    <enclosure url="/img/e1f5d9906e03.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>David Casa urges Maltese language requirement in KM Malta Airlines pilot recruitment</title>
+    <link>https://timesofmalta.com/article/casa-wants-km-malta-introduce-maltese-rule-pilots.1138479</link>
+    <description>Nationalist MEP David Casa has asked Finance Minister Clyde Caruana to review KM Malta Airlines' pilot recruitment rules, arguing that the airline should require pilots to speak or understand Maltese, as several European national carriers do. In a letter dated 9 December, Casa said Maltese pilots face a disadvantage when competing for jobs both in Malta and elsewhere in Europe.</description>
+    <content:encoded><![CDATA[<p>Nationalist MEP David Casa has asked Finance Minister Clyde Caruana to review KM Malta Airlines&#x27; pilot recruitment rules, arguing that the airline should require pilots to speak or understand Maltese, as several European national carriers do. In a letter dated 9 December, Casa said Maltese pilots face a disadvantage when competing for jobs both in Malta and elsewhere in Europe.</p><p><img src="/img/f64ec73b4027c0d9f4507210f6829c98d6e424db-1797068998-9594568d-1200x630.png" alt="David Casa urges Maltese language requirement in KM Malta Airlines pilot recruitment" /></p><p><em>Sources: Times of Malta, Malta Today, Malta Independent, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Sat, 12 Dec 2026 10:45:00 +0100</pubDate>
+    <guid isPermaLink="false">45e1449a8379209695a14e318340314a</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-12</source>
+    <media:content url="/img/f64ec73b4027c0d9f4507210f6829c98d6e424db-1797068998-9594568d-1200x630.png" medium="image" />
+    <enclosure url="/img/f64ec73b4027c0d9f4507210f6829c98d6e424db-1797068998-9594568d-1200x630.png" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Police to repatriate 104 people found living illegally in Malta, minister confirms</title>
+    <link>https://lovinmalta.com/news/local/all-gone-by-tomorrow-malta-to-repatriate-104-more-people-arrested-for-living-here-illegally/</link>
+    <description>Home Affairs Minister Glenn Bedingfield said all 104 people arrested during a 30 November operation in Marsa and Hamrun for living irregularly in Malta will have been repatriated by Saturday. The Immigration Police had worked to arrange the return of each person during the week. The minister said the government respects its international obligations while keeping Malta's security a priority.</description>
+    <content:encoded><![CDATA[<p>Home Affairs Minister Glenn Bedingfield said all 104 people arrested during a 30 November operation in Marsa and Hamrun for living irregularly in Malta will have been repatriated by Saturday. The Immigration Police had worked to arrange the return of each person during the week. The minister said the government respects its international obligations while keeping Malta&#x27;s security a priority.</p><p><img src="/img/Ritratt-ta-Stqarrija-Stampa-PR-679-26-3.jpg" alt="Police to repatriate 104 people found living illegally in Malta, minister confirms" /></p><p><em>Sources: Lovin Malta, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Sat, 12 Dec 2026 10:43:00 +0100</pubDate>
+    <guid isPermaLink="false">324ef443bf33d2a4db4995b21f841bd1</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-12</source>
+    <media:content url="/img/Ritratt-ta-Stqarrija-Stampa-PR-679-26-3.jpg" medium="image" />
+    <enclosure url="/img/Ritratt-ta-Stqarrija-Stampa-PR-679-26-3.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Labour Party marks 52 years since Malta became a Republic</title>
+    <link>https://www.independent.com.mt/articles/2026-12-12/local-news/Labour-Party-marks-52-years-since-Malta-became-a-Republic-6736295443</link>
+    <description>The Labour Party said on Saturday it had commemorated the 52nd anniversary of Malta becoming a Republic, at a ceremony at 13 December Avenue in Marsa attended by Prime Minister and party leader Robert Abela, deputy leaders Ian Borg and Alex Agius Saliba and members of the administration. The party said the milestone marked a fundamental strengthening of sovereignty under Dom Mintoff's government, which appointed Malta's first President as Head of State.</description>
+    <content:encoded><![CDATA[<p>The Labour Party said on Saturday it had commemorated the 52nd anniversary of Malta becoming a Republic, at a ceremony at 13 December Avenue in Marsa attended by Prime Minister and party leader Robert Abela, deputy leaders Ian Borg and Alex Agius Saliba and members of the administration. The party said the milestone marked a fundamental strengthening of sovereignty under Dom Mintoff&#x27;s government, which appointed Malta&#x27;s first President as Head of State.</p><p><img src="/img/9d9b55fe864b.jpg" alt="Labour Party marks 52 years since Malta became a Republic" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Sat, 12 Dec 2026 09:40:00 +0100</pubDate>
+    <guid isPermaLink="false">6cb7a8fe1dfda60a2634bb618c504555</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-12</source>
+    <media:content url="/img/9d9b55fe864b.jpg" medium="image" />
+    <enclosure url="/img/9d9b55fe864b.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>ThinkPeople Nexus and Microsoft Malta sign MoU to back Malta's AI ambitions</title>
+    <link>https://www.independent.com.mt/articles/2026-12-12/business-news/ThinkPeople-Nexus-and-Microsoft-Malta-sign-MoU-to-support-Malta-s-AI-ambitions-6736295441</link>
+    <description>ThinkPeople Nexus and Microsoft Malta Limited have signed a Memorandum of Understanding to strengthen digital and artificial intelligence skills, promote responsible technology adoption and build AI capability across Malta and Gozo. The agreement links Microsoft's global learning resources with ThinkPeople Nexus' local outreach and supports the objectives of Malta's newly launched National AI Strategy 2026-2030. It was signed by Charmaine Farrugia of ThinkPeople Nexus and Yanna Andronopoulou, Microsoft's General Manager for Greece, Cyprus, Malta and the Adriatics.</description>
+    <content:encoded><![CDATA[<p>ThinkPeople Nexus and Microsoft Malta Limited have signed a Memorandum of Understanding to strengthen digital and artificial intelligence skills, promote responsible technology adoption and build AI capability across Malta and Gozo. The agreement links Microsoft&#x27;s global learning resources with ThinkPeople Nexus&#x27; local outreach and supports the objectives of Malta&#x27;s newly launched National AI Strategy 2026-2030. It was signed by Charmaine Farrugia of ThinkPeople Nexus and Yanna Andronopoulou, Microsoft&#x27;s General Manager for Greece, Cyprus, Malta and the Adriatics.</p><p><img src="/img/1bca53a25d53.png" alt="ThinkPeople Nexus and Microsoft Malta sign MoU to back Malta&#x27;s AI ambitions" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Sat, 12 Dec 2026 09:21:00 +0100</pubDate>
+    <guid isPermaLink="false">0631faabb34b9d56cfdff1ea36c2b5f0</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-12</source>
+    <media:content url="/img/1bca53a25d53.png" medium="image" />
+    <enclosure url="/img/1bca53a25d53.png" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Three evacuated after fire breaks out in Sliema apartment</title>
+    <link>https://timesofmalta.com/article/three-evacuated-following-fire-sliema-apartment.1138476</link>
+    <description>Three people were evacuated from a ground-floor apartment on Rudolph Street in Sliema after a fire broke out shortly after 9pm on Friday, the Civil Protection Department said. Firefighters from stations 2 and 4 attended and extinguished the blaze, which caused significant damage, but no injuries were reported. Police from the 7th District and a medical team from Mater Dei hospital were also on scene, and the road was temporarily closed.</description>
+    <content:encoded><![CDATA[<p>Three people were evacuated from a ground-floor apartment on Rudolph Street in Sliema after a fire broke out shortly after 9pm on Friday, the Civil Protection Department said. Firefighters from stations 2 and 4 attended and extinguished the blaze, which caused significant damage, but no injuries were reported. Police from the 7th District and a medical team from Mater Dei hospital were also on scene, and the road was temporarily closed.</p><p><img src="/img/2a0ab65410adf1913e2b55c2badddc00b203b683-1797062297-641d0494-1200x630.jpg" alt="Three evacuated after fire breaks out in Sliema apartment" /></p><p><em>Sources: Times of Malta, Malta Today, Newsbook, Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Sat, 12 Dec 2026 08:55:00 +0100</pubDate>
+    <guid isPermaLink="false">970b9d68daef7a4661d125a28789d7be</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-12</source>
+    <media:content url="/img/2a0ab65410adf1913e2b55c2badddc00b203b683-1797062297-641d0494-1200x630.jpg" medium="image" />
+    <enclosure url="/img/2a0ab65410adf1913e2b55c2badddc00b203b683-1797062297-641d0494-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Planning officials recommend refusal of Gozo minister's cousin's ODZ residence in Nadur</title>
+    <link>https://newsbook.com.mt/rakkomandat-rifjut-ta-dar-odz-ta-kugin-il-ministru-ghal-ghawdex/</link>
+    <description>The Planning Authority is set to recommend refusal of the controversial ODZ residence plans submitted by Ronnie Camilleri, the Gozo minister's cousin, on a site in Triq ta' Hida in Nadur where most of the proposed property falls outside the development zone. A recent report from the planning officer on application PA/5649/26 makes the position clear. About 100 objections were lodged against the plans, and the commission's decision is expected on 12 January, two years after a garage permit for the same site was granted over the planning officer's recommendation to refuse.</description>
+    <content:encoded><![CDATA[<p>The Planning Authority is set to recommend refusal of the controversial ODZ residence plans submitted by Ronnie Camilleri, the Gozo minister&#x27;s cousin, on a site in Triq ta&#x27; Hida in Nadur where most of the proposed property falls outside the development zone. A recent report from the planning officer on application PA/5649/26 makes the position clear. About 100 objections were lodged against the plans, and the commission&#x27;s decision is expected on 12 January, two years after a garage permit for the same site was granted over the planning officer&#x27;s recommendation to refuse.</p><p><img src="/img/pa-5649-26-23.jpg" alt="Planning officials recommend refusal of Gozo minister&#x27;s cousin&#x27;s ODZ residence in Nadur" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
+    <pubDate>Sat, 12 Dec 2026 08:49:00 +0100</pubDate>
+    <guid isPermaLink="false">c3369c13c07c017bbc63d985378a6575</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-12</source>
+    <media:content url="/img/pa-5649-26-23.jpg" medium="image" />
+    <enclosure url="/img/pa-5649-26-23.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Appeals Court annuls Birzebbuga five-storey permit, ruling circulars cannot override local plan height limits</title>
+    <link>https://www.independent.com.mt/articles/2026-12-12/local-news/Appeals-Court-overturns-Birzebbuga-permit-rules-circulars-cannot-override-local-plan-height-limits-6736295438</link>
+    <description>The Court of Appeal has ruled that the Planning Authority cannot use an administrative circular to bypass statutory building height restrictions, annulling a tribunal decision that had approved a five-storey development in Birzebbuga. Delivered on 23 November in Aldo Brincat et al vs Planning Authority and Ruben Magro, the judgment overturned an Environment and Planning Review Tribunal ruling upholding permit PA/02177/22 for a building reaching 17.5 metres in an area where the 1995 Marsaxlokk Bay Local Plan caps development at three storeys.</description>
+    <content:encoded><![CDATA[<p>The Court of Appeal has ruled that the Planning Authority cannot use an administrative circular to bypass statutory building height restrictions, annulling a tribunal decision that had approved a five-storey development in Birzebbuga. Delivered on 23 November in Aldo Brincat et al vs Planning Authority and Ruben Magro, the judgment overturned an Environment and Planning Review Tribunal ruling upholding permit PA/02177/22 for a building reaching 17.5 metres in an area where the 1995 Marsaxlokk Bay Local Plan caps development at three storeys.</p><p><img src="/img/129b7ac50e6d.jpg" alt="Appeals Court annuls Birzebbuga five-storey permit, ruling circulars cannot override local plan height limits" /></p><p><em>Sources: Malta Independent, Malta Today</em></p>]]></content:encoded>
+    <pubDate>Sat, 12 Dec 2026 07:59:00 +0100</pubDate>
+    <guid isPermaLink="false">508ee8f0e2ac75a8cef5e04f8f4365ff</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-12</source>
+    <media:content url="/img/129b7ac50e6d.jpg" medium="image" />
+    <enclosure url="/img/129b7ac50e6d.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>ERA rules no full EIA needed for Xemxija mega-project, demands traffic and emissions checks</title>
+    <link>https://www.independent.com.mt/articles/2026-12-12/local-news/ERA-rules-no-full-EIA-needed-for-Xemxija-mega-project-demands-traffic-noise-and-emissions-checks-6736295437</link>
+    <description>The Environment and Resources Authority has decided that a proposed 140-apartment mixed-use project in Xemxija does not require a full Environmental Impact Assessment, while requesting measures to protect Triq Is-Simar from added traffic noise and an investigation into vehicle emissions. The development, application PA/04199/24 by Polidano Brothers, involves demolishing dilapidated structures, excavating five basement levels, commercial and leisure facilities from levels 0 to 4 and a private rooftop pool, on a site next to the protected Is-Simar wetland.</description>
+    <content:encoded><![CDATA[<p>The Environment and Resources Authority has decided that a proposed 140-apartment mixed-use project in Xemxija does not require a full Environmental Impact Assessment, while requesting measures to protect Triq Is-Simar from added traffic noise and an investigation into vehicle emissions. The development, application PA/04199/24 by Polidano Brothers, involves demolishing dilapidated structures, excavating five basement levels, commercial and leisure facilities from levels 0 to 4 and a private rooftop pool, on a site next to the protected Is-Simar wetland.</p><p><img src="/img/61d2abdb91e1.jpg" alt="ERA rules no full EIA needed for Xemxija mega-project, demands traffic and emissions checks" /></p><p><em>Sources: Malta Independent, Malta Today</em></p>]]></content:encoded>
+    <pubDate>Sat, 12 Dec 2026 07:57:00 +0100</pubDate>
+    <guid isPermaLink="false">392312c2c653db68f372040eae4849dd</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-12</source>
+    <media:content url="/img/61d2abdb91e1.jpg" medium="image" />
+    <enclosure url="/img/61d2abdb91e1.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>EU cage farming ban could raise egg prices and threaten Malta's producers</title>
+    <link>https://timesofmalta.com/article/eu-ban-cage-farming-threaten-local-egg-producers.1138466</link>
+    <description>Egg prices in Malta could rise under a proposed EU ban on cage farming, with producers warning that the country's chronic shortage of agricultural land could threaten local egg production. Malta is more reliant on cage farming than any other EU state, with 99 per cent of laying hen capacity in enriched cages against an EU average of 34.5 per cent, according to EU figures. The European Commission unveiled long-term plans on Wednesday to phase out the practice across the bloc.</description>
+    <content:encoded><![CDATA[<p>Egg prices in Malta could rise under a proposed EU ban on cage farming, with producers warning that the country&#x27;s chronic shortage of agricultural land could threaten local egg production. Malta is more reliant on cage farming than any other EU state, with 99 per cent of laying hen capacity in enriched cages against an EU average of 34.5 per cent, according to EU figures. The European Commission unveiled long-term plans on Wednesday to phase out the practice across the bloc.</p><p><img src="/img/2e2cceac16ff2a4717e2ea5deff9c93dc8556cef-1797011055-e2823ddf-1200x630.jpg" alt="EU cage farming ban could raise egg prices and threaten Malta&#x27;s producers" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Sat, 12 Dec 2026 06:35:00 +0100</pubDate>
+    <guid isPermaLink="false">e2f58452d2779869d65f4e146b005f71</guid>
+    <category>General</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-12</source>
+    <media:content url="/img/2e2cceac16ff2a4717e2ea5deff9c93dc8556cef-1797011055-e2823ddf-1200x630.jpg" medium="image" />
+    <enclosure url="/img/2e2cceac16ff2a4717e2ea5deff9c93dc8556cef-1797011055-e2823ddf-1200x630.jpg" length="0" type="image/jpeg" />
   </item>
 </channel>
 </rss>
