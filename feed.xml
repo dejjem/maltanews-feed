@@ -9,8 +9,8 @@
   <link>https://maltanews.pages.dev/</link>
   <description>Daily Malta news digest, automated. Curated from local Maltese news sources.</description>
   <language>en-mt</language>
-  <lastBuildDate>Sat, 12 Dec 2026 16:32:37 +0100</lastBuildDate>
-  <pubDate>Sat, 12 Dec 2026 14:36:00 +0100</pubDate>
+  <lastBuildDate>Sun, 13 Dec 2026 06:31:32 +0100</lastBuildDate>
+  <pubDate>Sun, 13 Dec 2026 12:00:00 +0100</pubDate>
   <generator>Hermes Malta News pipeline v3 + RSS</generator>
   <managingEditor>dejjem@gmail.com (Mark Micallef)</managingEditor>
   <atom:link href="https://maltanews.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
@@ -20,316 +20,64 @@
     <link>https://maltanews.pages.dev/</link>
   </image>
   <item>
-    <title>Maltese connection surfaces in Italian EUR4 million money laundering probe</title>
-    <link>https://newsbook.com.mt/rabta-ma-malta-fkaz-ta-frodi-ta-e4-miljuni-fl-italja/</link>
-    <description>Thirty-eight people are under investigation in Italy over alleged laundering of EUR4 million, with victims claiming their funds were invested in a financial services company registered in Malta. Around 40 people lost their money, among them members of disciplined forces and professionals from the Salento region. Investigators allege the money was channelled through foreign platforms and that investors were misled into thinking funds were transferred to companies linked to a licensed financial operator in Malta. The suspect list includes former financial consultant Andreina Falcone, 55, said to have been acting with the help of Chinese nationals living in northern Italy. The Guardia di Finanza investigation began in September 2025.</description>
-    <content:encoded><![CDATA[<p>Thirty-eight people are under investigation in Italy over alleged laundering of EUR4 million, with victims claiming their funds were invested in a financial services company registered in Malta. Around 40 people lost their money, among them members of disciplined forces and professionals from the Salento region. Investigators allege the money was channelled through foreign platforms and that investors were misled into thinking funds were transferred to companies linked to a licensed financial operator in Malta. The suspect list includes former financial consultant Andreina Falcone, 55, said to have been acting with the help of Chinese nationals living in northern Italy. The Guardia di Finanza investigation began in September 2025.</p><p><img src="/img/guardia-di-finanza.jpeg" alt="Italian money laundering case linked to Malta-registered financial services company" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
-    <pubDate>Sat, 12 Dec 2026 14:36:00 +0100</pubDate>
-    <guid isPermaLink="false">8116ebc82b8546a81b4c1172dee97ec9</guid>
+    <title>No agreement on EU emissions levy revision after long talks</title>
+    <link>https://timesofmalta.com/article/no-agreement-eu-emissions-levy-revision.1138495</link>
+    <description>EU environment ministers failed to reach agreement on revising the Emissions Trading System, which obliges maritime cargo operators calling at EU ports to buy carbon allowances. The Malta environment ministry said negotiations ran for around 12 hours without a deal, with critics arguing the scheme disproportionately hurts island states such as Malta, raising costs for local businesses and households. Italian media reported the talks ended without agreement.</description>
+    <content:encoded><![CDATA[<p>EU environment ministers failed to reach agreement on revising the Emissions Trading System, which obliges maritime cargo operators calling at EU ports to buy carbon allowances. The Malta environment ministry said negotiations ran for around 12 hours without a deal, with critics arguing the scheme disproportionately hurts island states such as Malta, raising costs for local businesses and households. Italian media reported the talks ended without agreement.</p><p><img src="/img/2612ccd29690b54565b933a7d1ba0fa15e68dab4-1797090452-de818390-1200x630.jpg" alt="EU emissions trading system negotiations" /></p><p><em>Sources: Times of Malta, Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Sun, 13 Dec 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">4f44274a14569572fc59c200e69fd9c0</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-13</source>
+    <media:content url="/img/2612ccd29690b54565b933a7d1ba0fa15e68dab4-1797090452-de818390-1200x630.jpg" medium="image" />
+    <enclosure url="/img/2612ccd29690b54565b933a7d1ba0fa15e68dab4-1797090452-de818390-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Repubblika urges open, public constitutional reform process</title>
+    <link>https://newsbook.com.mt/repubblika-tinsisti-dwar-partecipazzjoni-pubblika-fir-riforma-kostituzzjonali/</link>
+    <description>The rule of law NGO Repubblika called on the government and opposition to publicly commit to an open constitutional reform process, so that citizens can influence proposals before political agreement is reached. The appeal came at the party's Civic Constitutional Convention held on the eve of Republic Day, with two bills addressing recommendations of the Daphne Caruana Galizia public inquiry before parliament.</description>
+    <content:encoded><![CDATA[<p>The rule of law NGO Repubblika called on the government and opposition to publicly commit to an open constitutional reform process, so that citizens can influence proposals before political agreement is reached. The appeal came at the party&#x27;s Civic Constitutional Convention held on the eve of Republic Day, with two bills addressing recommendations of the Daphne Caruana Galizia public inquiry before parliament.</p><p><img src="/img/Repubblika-konvenzjoni-kostituzzjonali.jpg" alt="Repubblika constitutional reform convention" /></p><p><em>Sources: Newsbook, Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Sun, 13 Dec 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">bccf5d76ac4c458d5f56968bff58bb39</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-13</source>
+    <media:content url="/img/Repubblika-konvenzjoni-kostituzzjonali.jpg" medium="image" />
+    <enclosure url="/img/Repubblika-konvenzjoni-kostituzzjonali.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Exorcist says Xewkija 'ghost attack' looked genuine</title>
+    <link>https://timesofmalta.com/article/exorcist-says-xewkija-ghost-attack-looked-genuine.1138505</link>
+    <description>The Franciscan exorcist called to a Gozo farmhouse after holidaymakers said they were attacked by a ghost believes the family's distress was genuine, while admitting he saw and heard nothing unusual himself. Fr Marcello Ghirlando, an exorcist for more than 30 years, said in a Times Talk interview that the Xewkija incident looks like a genuine case but that such cases are complicated and take years to determine. In September, Talk.mt reported that Maltese guests staying in Xewkija called police at around 2am claiming they were attacked by a ghost.</description>
+    <content:encoded><![CDATA[<p>The Franciscan exorcist called to a Gozo farmhouse after holidaymakers said they were attacked by a ghost believes the family&#x27;s distress was genuine, while admitting he saw and heard nothing unusual himself. Fr Marcello Ghirlando, an exorcist for more than 30 years, said in a Times Talk interview that the Xewkija incident looks like a genuine case but that such cases are complicated and take years to determine. In September, Talk.mt reported that Maltese guests staying in Xewkija called police at around 2am claiming they were attacked by a ghost.</p><p><img src="/img/c267885d781b6f447a4b7d86e88cd62f3121e4f7-1797098396-fd4db055-1200x630.jpeg" alt="Exorcist interviewed about the Xewkija incident" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Sun, 13 Dec 2026 06:26:00 +0100</pubDate>
+    <guid isPermaLink="false">14fcb959821e16171f96e053fcf92c23</guid>
     <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-12</source>
-    <media:content url="/img/guardia-di-finanza.jpeg" medium="image" />
-    <enclosure url="/img/guardia-di-finanza.jpeg" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-13</source>
+    <media:content url="/img/c267885d781b6f447a4b7d86e88cd62f3121e4f7-1797098396-fd4db055-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/c267885d781b6f447a4b7d86e88cd62f3121e4f7-1797098396-fd4db055-1200x630.jpeg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>Repubblika urges government and opposition to open constitutional reform process to the public</title>
-    <link>https://timesofmalta.com/article/give-citizens-say-constitutional-reform-repubblika-urges.1138468</link>
-    <description>The rule of law NGO Repubblika has called on the government and opposition to publicly commit to an open constitutional reform process, so citizens can influence proposals before political agreement is reached. The appeal came at the NGO's Civic Constitutional Convention, held on the eve of Republic Day, as two bills addressing recommendations of the Daphne Caruana Galizia public inquiry sit before parliament. Repubblika president Vicki Ann Cremona said proposals should be published while they can still be changed and that parties should afterwards explain what they had altered and why. Member Manuel Delia welcomed provisions protecting journalists from vexatious lawsuits and making attacks on journalists an aggravated offence, but questioned their enforceability and asked for independent scrutiny by the OSCE.</description>
-    <content:encoded><![CDATA[<p>The rule of law NGO Repubblika has called on the government and opposition to publicly commit to an open constitutional reform process, so citizens can influence proposals before political agreement is reached. The appeal came at the NGO&#x27;s Civic Constitutional Convention, held on the eve of Republic Day, as two bills addressing recommendations of the Daphne Caruana Galizia public inquiry sit before parliament. Repubblika president Vicki Ann Cremona said proposals should be published while they can still be changed and that parties should afterwards explain what they had altered and why. Member Manuel Delia welcomed provisions protecting journalists from vexatious lawsuits and making attacks on journalists an aggravated offence, but questioned their enforceability and asked for independent scrutiny by the OSCE.</p><p><img src="/img/c1891e8f0fee72f4033b8749d36b9767dd1def3a-1797064682-a2256c94-1200x630.jpeg" alt="Repubblika calls for open constitutional reform process" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Sat, 12 Dec 2026 14:23:00 +0100</pubDate>
-    <guid isPermaLink="false">368f26972ab66352b19a3d5a9c7a5e4c</guid>
+    <title>Court expert questioned over suspected Europol report leak in Yorgen Fenech case</title>
+    <link>https://timesofmalta.com/article/court-expert-questioned-europol-leak-yorgen-fenech-lawyers.1138504</link>
+    <description>Police questioned court-appointed IT expert Martin Bajada on Thursday over the suspected leak of a Europol report to Yorgen Fenech's defence team. The 100-page report, built on data cloned from a mobile phone found in the wreckage of Daphne Caruana Galizia's car, named ex-OPM chief of staff Keith Schembri and ex-minister Chris Cardona as possible instigators and went missing for years. Judge Anthony Vella, who took over the inquiry after magistrate Vella's promotion, was also questioned by police. The compilation of evidence was reopened in 2023, and Bajada's conduct during Fenech's trial, which led to his acquittal, is now in focus.</description>
+    <content:encoded><![CDATA[<p>Police questioned court-appointed IT expert Martin Bajada on Thursday over the suspected leak of a Europol report to Yorgen Fenech&#x27;s defence team. The 100-page report, built on data cloned from a mobile phone found in the wreckage of Daphne Caruana Galizia&#x27;s car, named ex-OPM chief of staff Keith Schembri and ex-minister Chris Cardona as possible instigators and went missing for years. Judge Anthony Vella, who took over the inquiry after magistrate Vella&#x27;s promotion, was also questioned by police. The compilation of evidence was reopened in 2023, and Bajada&#x27;s conduct during Fenech&#x27;s trial, which led to his acquittal, is now in focus.</p><p><img src="/img/bcbe103973377b82cec9de31ffeb25da79024de7-1797097127-2f57abdc-1200x630.jpg" alt="Court expert questioned in Europol leak investigation" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Sun, 13 Dec 2026 06:20:00 +0100</pubDate>
+    <guid isPermaLink="false">6f5e3e245b9cff593c52739594d7beba</guid>
     <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-12</source>
-    <media:content url="/img/c1891e8f0fee72f4033b8749d36b9767dd1def3a-1797064682-a2256c94-1200x630.jpeg" medium="image" />
-    <enclosure url="/img/c1891e8f0fee72f4033b8749d36b9767dd1def3a-1797064682-a2256c94-1200x630.jpeg" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-13</source>
+    <media:content url="/img/bcbe103973377b82cec9de31ffeb25da79024de7-1797097127-2f57abdc-1200x630.jpg" medium="image" />
+    <enclosure url="/img/bcbe103973377b82cec9de31ffeb25da79024de7-1797097127-2f57abdc-1200x630.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>Life-sentence prisoner serving 26 years loses bid for parole eligibility in Santa Lucia murder</title>
-    <link>https://newsbook.com.mt/jitlef-kawza-dwar-il-parole-wiehed-mill-qattiela-ta-koppja-anzjana-fsanta-lucija/</link>
-    <description>A man serving a life sentence for the murder of an elderly couple in Santa Lucia has lost a court case seeking eligibility for parole 25 years after the crime rather than 25 years after the verdict. Brian Vella was convicted of the killing of Gerald and Josephine Grima on 10 February 2000, when the elderly couple were tied up and robbed in their own home. The Court of Appeal rejected his appeal in 2011, and he later opened a case in the Civil Court arguing that authorities were not applying the 25-year parole threshold correctly. Judge Audrey Demicoli ruled the case had reached a final sentence and that the court had no power to redirect it, dismissing his claim.</description>
-    <content:encoded><![CDATA[<p>A man serving a life sentence for the murder of an elderly couple in Santa Lucia has lost a court case seeking eligibility for parole 25 years after the crime rather than 25 years after the verdict. Brian Vella was convicted of the killing of Gerald and Josephine Grima on 10 February 2000, when the elderly couple were tied up and robbed in their own home. The Court of Appeal rejected his appeal in 2011, and he later opened a case in the Civil Court arguing that authorities were not applying the 25-year parole threshold correctly. Judge Audrey Demicoli ruled the case had reached a final sentence and that the court had no power to redirect it, dismissing his claim.</p><p><img src="/img/Brian-Vella.jpg" alt="Life-sentence prisoner loses parole eligibility case in Santa Lucia" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
-    <pubDate>Sat, 12 Dec 2026 13:58:00 +0100</pubDate>
-    <guid isPermaLink="false">952a803dbda46ebe81c288e089f6b3a0</guid>
+    <title>GWU secures majority representation at Malta's EU office in Brussels</title>
+    <link>https://timesofmalta.com/article/gwu-represent-malta-eu-workers-dar-malta.1138478</link>
+    <description>The General Workers' Union has secured majority representation among employees working at Malta's permanent representation to the European Union, the Department of Industrial and Employment Relations confirmed after a membership verification exercise prompted by the union's request for sole recognition for collective bargaining. The union said it now looks forward to talks with the foreign affairs ministry on staff working conditions, without disclosing how many employees were covered.</description>
+    <content:encoded><![CDATA[<p>The General Workers&#x27; Union has secured majority representation among employees working at Malta&#x27;s permanent representation to the European Union, the Department of Industrial and Employment Relations confirmed after a membership verification exercise prompted by the union&#x27;s request for sole recognition for collective bargaining. The union said it now looks forward to talks with the foreign affairs ministry on staff working conditions, without disclosing how many employees were covered.</p><p><img src="/img/0694d50ceb1b73cc3dcba2aa6b3b834f6a1e20e2-1797068196-6bc0cce2-1200x630.jpg" alt="GWU representation at Malta&#x27;s EU representation" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Sun, 13 Dec 2026 06:00:00 +0100</pubDate>
+    <guid isPermaLink="false">1678ba1187d581346046967790b3328a</guid>
     <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-12</source>
-    <media:content url="/img/Brian-Vella.jpg" medium="image" />
-    <enclosure url="/img/Brian-Vella.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Government denies Neville Gafa had a mandate to negotiate Pawlu Attard's release in Libya</title>
-    <link>https://newsbook.com.mt/neville-gafa-sostna-li-mexxa-n-negozjati-il-gvern-jghid-li-qatt-ma-tah-mandat/</link>
-    <description>The government said Neville Gafa had no mandate to negotiate the release of Pawlu Attard, the Maltese held in prison in Libya for 28 months, and that it is not even known whether Gafa spoke to the Libyan government about the case. The position came in a 7 December parliamentary reply from Home Affairs Minister Glenn Bedingfield to a question by Nationalist MP Michael Piccinino. Bedingfield confirmed that discussions on the return of the Maltese man are being held at official level, but the reply cast doubt on Gafa's earlier claim that he had conducted negotiations in Tripoli. Gafa said on 29 November that he had negotiated with Libyan authorities in Tripoli and had visited the prison.</description>
-    <content:encoded><![CDATA[<p>The government said Neville Gafa had no mandate to negotiate the release of Pawlu Attard, the Maltese held in prison in Libya for 28 months, and that it is not even known whether Gafa spoke to the Libyan government about the case. The position came in a 7 December parliamentary reply from Home Affairs Minister Glenn Bedingfield to a question by Nationalist MP Michael Piccinino. Bedingfield confirmed that discussions on the return of the Maltese man are being held at official level, but the reply cast doubt on Gafa&#x27;s earlier claim that he had conducted negotiations in Tripoli. Gafa said on 29 November that he had negotiated with Libyan authorities in Tripoli and had visited the prison.</p><p><img src="/img/Neville-Gafa-Joseph-Muscat-Verdett-Verdict-Yorgen-Fenech-Press-conference-22.jpeg" alt="Government denies giving Neville Gafa a mandate over Pawlu Attard case" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
-    <pubDate>Sat, 12 Dec 2026 13:45:00 +0100</pubDate>
-    <guid isPermaLink="false">19b72615a47acc6f4ca4669aa0993923</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-12</source>
-    <media:content url="/img/Neville-Gafa-Joseph-Muscat-Verdett-Verdict-Yorgen-Fenech-Press-conference-22.jpeg" medium="image" />
-    <enclosure url="/img/Neville-Gafa-Joseph-Muscat-Verdett-Verdict-Yorgen-Fenech-Press-conference-22.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Malta climbs two places in UN Human Development Index as 82 Vision 2050 targets register progress</title>
-    <link>https://timesofmalta.com/article/malta-meets-exceeds-62-vision-2050-targets-2026-government.1138483</link>
-    <description>Malta has risen two places in the United Nations Human Development Index to 22nd place, the government said, and reported progress on 82 of the 100 targets in its Malta Vision 2050 strategy, with 62 meeting or exceeding their 2026 milestones. The update was presented by Mark Mallia, head of secretariat at the Office of the Prime Minister, to the Malta Council for Economic and Social Development. Five targets originally earmarked for 2035 have already been met, including a drop in early school leaving to 8.6 per cent, public healthcare staff turnover below 4 per cent, a record 14,700 merchant vessel calls, a EUR10 weekly pension increase and four top-level eSports tournaments. Malta Today and Newsbook reported the same figures.</description>
-    <content:encoded><![CDATA[<p>Malta has risen two places in the United Nations Human Development Index to 22nd place, the government said, and reported progress on 82 of the 100 targets in its Malta Vision 2050 strategy, with 62 meeting or exceeding their 2026 milestones. The update was presented by Mark Mallia, head of secretariat at the Office of the Prime Minister, to the Malta Council for Economic and Social Development. Five targets originally earmarked for 2035 have already been met, including a drop in early school leaving to 8.6 per cent, public healthcare staff turnover below 4 per cent, a record 14,700 merchant vessel calls, a EUR10 weekly pension increase and four top-level eSports tournaments. Malta Today and Newsbook reported the same figures.</p><p><img src="/img/0083961f157802690774e2a3d2251354ecb44c09-1797074627-03699932-1200x630.jpeg" alt="Malta climbs two places in UN Human Development Index" /></p><p><em>Sources: Times of Malta, Malta Today, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Sat, 12 Dec 2026 12:17:00 +0100</pubDate>
-    <guid isPermaLink="false">d6d5f9b896520d3eddd9c837f40218a5</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-12</source>
-    <media:content url="/img/0083961f157802690774e2a3d2251354ecb44c09-1797074627-03699932-1200x630.jpeg" medium="image" />
-    <enclosure url="/img/0083961f157802690774e2a3d2251354ecb44c09-1797074627-03699932-1200x630.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Sliema pavement cut off to make way for a 'temporary' Enemalta substation</title>
-    <link>https://timesofmalta.com/article/sliema-pavement-substation-townsquare-enemalta-stivala.1138480</link>
-    <description>A pavement in Sliema has been abruptly closed to accommodate a temporary electrical substation installed to secure electricity supply during works on the large Townsquare development, Enemalta said. The structure occupies part of the pavement on Triq Tigne. The company said the substation was only placed there to accommodate the construction works and that it had not been designed as a permanent feature.</description>
-    <content:encoded><![CDATA[<p>A pavement in Sliema has been abruptly closed to accommodate a temporary electrical substation installed to secure electricity supply during works on the large Townsquare development, Enemalta said. The structure occupies part of the pavement on Triq Tigne. The company said the substation was only placed there to accommodate the construction works and that it had not been designed as a permanent feature.</p><p><img src="/img/8defabc071d0184b322c80af3d90c927d5369f2a-1797071802-507b5478-1200x630.jpeg" alt="Sliema pavement cut off to make way for a temporary Enemalta substation" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Sat, 12 Dec 2026 12:02:00 +0100</pubDate>
-    <guid isPermaLink="false">d8ef12c26eb964ca98e5f6a643b394ac</guid>
-    <category>Infrastructure &amp; Transport</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-12</source>
-    <media:content url="/img/8defabc071d0184b322c80af3d90c927d5369f2a-1797071802-507b5478-1200x630.jpeg" medium="image" />
-    <enclosure url="/img/8defabc071d0184b322c80af3d90c927d5369f2a-1797071802-507b5478-1200x630.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Ryanair data breach exposes details of about 500,000 passengers</title>
-    <link>https://timesofmalta.com/article/data-breach-affects-500000-ryanair-passengers.1138467</link>
-    <description>Ryanair said personal data belonging to around 500,000 passengers was compromised after a breach at its third-party payment service provider, APEXX. Names, contact details and booking reference numbers were affected, but no payment information. APEXX has stopped processing Ryanair payments while the incident is investigated, and data protection authorities have been notified. It is not yet known whether any Maltese customers were affected.</description>
-    <content:encoded><![CDATA[<p>Ryanair said personal data belonging to around 500,000 passengers was compromised after a breach at its third-party payment service provider, APEXX. Names, contact details and booking reference numbers were affected, but no payment information. APEXX has stopped processing Ryanair payments while the incident is investigated, and data protection authorities have been notified. It is not yet known whether any Maltese customers were affected.</p><p><img src="/img/663d830003b646921214fbba26ec0dddcf879301-1797012379-166963c4-1200x630.jpg" alt="Ryanair data breach exposes details of about 500,000 passengers" /></p><p><em>Sources: Times of Malta, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Sat, 12 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">cbc4687b9282b0f79a954c474379c6a7</guid>
-    <category>General</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-12</source>
-    <media:content url="/img/663d830003b646921214fbba26ec0dddcf879301-1797012379-166963c4-1200x630.jpg" medium="image" />
-    <enclosure url="/img/663d830003b646921214fbba26ec0dddcf879301-1797012379-166963c4-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Airport parking squeeze as festive rush peaks with 35,366 passengers expected on 27 December</title>
-    <link>https://timesofmalta.com/article/avoid-driving-airport-festive-season-says-mia.1138462</link>
-    <description>Malta International Airport advised passengers to travel by taxi or bus over the festive season as works to reconfigure the main car park limit available spaces. The airport said Christmas Day would be its quietest of the year, with 47 flights and fewer than 7,000 passengers, before traffic peaks two days later on 27 December with some 35,366 passengers, about 10,000 above the December daily average. Newsbook reported that passengers are being urged to consider taxis and bus services between 27 and 31 December.</description>
-    <content:encoded><![CDATA[<p>Malta International Airport advised passengers to travel by taxi or bus over the festive season as works to reconfigure the main car park limit available spaces. The airport said Christmas Day would be its quietest of the year, with 47 flights and fewer than 7,000 passengers, before traffic peaks two days later on 27 December with some 35,366 passengers, about 10,000 above the December daily average. Newsbook reported that passengers are being urged to consider taxis and bus services between 27 and 31 December.</p><p><img src="/img/cfab24b791c2612ee0175e120f928ef5d79b1687-1797005312-7f1e12f9-1200x630.jpg" alt="Airport parking squeeze as festive rush peaks with 35,366 passengers expected on 27 Decemb" /></p><p><em>Sources: Times of Malta, Malta Independent, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Sat, 12 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">faa979f11d6068b93f88bc8917622815</guid>
-    <category>Economy</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-12</source>
-    <media:content url="/img/cfab24b791c2612ee0175e120f928ef5d79b1687-1797005312-7f1e12f9-1200x630.jpg" medium="image" />
-    <enclosure url="/img/cfab24b791c2612ee0175e120f928ef5d79b1687-1797005312-7f1e12f9-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Teen testifies over alleged rape on St Julian’s beach</title>
-    <link>https://timesofmalta.com/article/i-felt-powerless-teen-testifies-alleged-rape-st-julian-beach.1138461</link>
-    <description>An 18-year-old woman told a court on Friday how she repeatedly refused the sexual advances of her alleged aggressor before filing a police report. Speaking remotely during the compilation of evidence against a 20-year-old iGaming worker, she said she initially tried to distance herself from him. The witness said she felt powerless during the ordeal.</description>
-    <content:encoded><![CDATA[<p>An 18-year-old woman told a court on Friday how she repeatedly refused the sexual advances of her alleged aggressor before filing a police report. Speaking remotely during the compilation of evidence against a 20-year-old iGaming worker, she said she initially tried to distance herself from him. The witness said she felt powerless during the ordeal.</p><p><img src="/img/b1cb8daf6b030b7d178059dbe3c98dc6ed72d24b-1797005097-63a4615f-1200x630.jpeg" alt="Teen testifies over alleged rape on St Julian’s beach" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Sat, 12 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">b548c5bf6b728439d40a03cd13cdaddb</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-12</source>
-    <media:content url="/img/b1cb8daf6b030b7d178059dbe3c98dc6ed72d24b-1797005097-63a4615f-1200x630.jpeg" medium="image" />
-    <enclosure url="/img/b1cb8daf6b030b7d178059dbe3c98dc6ed72d24b-1797005097-63a4615f-1200x630.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Msida residents say creek project cost them 260 parking spaces</title>
-    <link>https://timesofmalta.com/article/msida-mayor-warns-parking-roadworks-eroding-quality-life.1138458</link>
-    <description>Msida has lost an estimated 260 parking spaces since work on the Msida Creek project began, with residents reporting journeys of up to half an hour in search of parking. The local council said the situation will worsen in January when a temporary car park in Triq Clarence closes to make way for a home for the elderly. Newsbook reported that the council has been asking for the site to remain a temporary car park for over a year.</description>
-    <content:encoded><![CDATA[<p>Msida has lost an estimated 260 parking spaces since work on the Msida Creek project began, with residents reporting journeys of up to half an hour in search of parking. The local council said the situation will worsen in January when a temporary car park in Triq Clarence closes to make way for a home for the elderly. Newsbook reported that the council has been asking for the site to remain a temporary car park for over a year.</p><p><img src="/img/82c0b1e95fea49585530a1ae2e9525c9d7f37b2b-1797002605-3609f200-1200x630.png" alt="Msida residents say creek project cost them 260 parking spaces" /></p><p><em>Sources: Times of Malta, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Sat, 12 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">7199754edb2bbb38753cde06fdf37688</guid>
-    <category>Infrastructure &amp; Transport</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-12</source>
-    <media:content url="/img/82c0b1e95fea49585530a1ae2e9525c9d7f37b2b-1797002605-3609f200-1200x630.png" medium="image" />
-    <enclosure url="/img/82c0b1e95fea49585530a1ae2e9525c9d7f37b2b-1797002605-3609f200-1200x630.png" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>BirdLife Malta loses court challenge to 2022 spring hunting season</title>
-    <link>https://timesofmalta.com/article/birdlife-loses-court-challenge-2022-spring-hunting-season.1138463</link>
-    <description>BirdLife Malta lost its legal challenge to the government’s decision to open the spring hunting season for turtle doves in 2022. Judge Mark Simiana ruled the NGO had failed to establish that better scientific evidence was available to the authorities at the time, and rejected requests to declare the opening of the season illegal. The court however confirmed BirdLife’s right to invoke the EU Birds Directive directly before Maltese courts when contesting hunting exemptions.</description>
-    <content:encoded><![CDATA[<p>BirdLife Malta lost its legal challenge to the government’s decision to open the spring hunting season for turtle doves in 2022. Judge Mark Simiana ruled the NGO had failed to establish that better scientific evidence was available to the authorities at the time, and rejected requests to declare the opening of the season illegal. The court however confirmed BirdLife’s right to invoke the EU Birds Directive directly before Maltese courts when contesting hunting exemptions.</p><p><img src="/img/20ec8cd541f61187a3984cf354ba01121ae15209-1797007280-7aefe276-1200x630.jpg" alt="BirdLife Malta loses court challenge to 2022 spring hunting season" /></p><p><em>Sources: Times of Malta, Malta Today</em></p>]]></content:encoded>
-    <pubDate>Sat, 12 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">985e4f3c8adf6bc537a6c259358e6a00</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-12</source>
-    <media:content url="/img/20ec8cd541f61187a3984cf354ba01121ae15209-1797007280-7aefe276-1200x630.jpg" medium="image" />
-    <enclosure url="/img/20ec8cd541f61187a3984cf354ba01121ae15209-1797007280-7aefe276-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Abela inaugurates €3.2 million Kerċem Primary School refurbishment</title>
-    <link>https://www.maltatoday.com.mt/news/national/146289/kerem_primary_school_refurbishment_inaugurated</link>
-    <description>Prime Minister Robert Abela inaugurated the refurbishment of Kerċem Primary School, a €3.2 million project covering the school buildings and a redesign of its outdoor and recreational spaces. New areas were created for extracurricular activities, including sports and other pursuits.</description>
-    <content:encoded><![CDATA[<p>Prime Minister Robert Abela inaugurated the refurbishment of Kerċem Primary School, a €3.2 million project covering the school buildings and a redesign of its outdoor and recreational spaces. New areas were created for extracurricular activities, including sports and other pursuits.</p><p><img src="/img/pr262144b.jpeg" alt="Abela inaugurates €3.2 million Kerċem Primary School refurbishment" /></p><p><em>Sources: Malta Today</em></p>]]></content:encoded>
-    <pubDate>Sat, 12 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">f67d785dfcdd6d6c9176c2a5e709a3ab</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-12</source>
-    <media:content url="/img/pr262144b.jpeg" medium="image" />
-    <enclosure url="/img/pr262144b.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Residential promise-of-sale agreements reach two-year high</title>
-    <link>https://thebusinesspicture.com/2026/12/11/residential-promise-of-sale-agreements-reach-two-year-high/</link>
-    <description>Malta recorded 1,439 promise-of-sale agreements for residential property in November, the highest monthly figure since November 2024, according to National Statistics Office data published on Friday. The value of the agreements rose by nearly 31% year on year to €584.2 million, with individual buyers accounting for 88%. St Paul’s Bay recorded the most agreements with 121, followed by Birkirkara and Fgura with 61 each, while 1,109 final deeds of sale were registered.</description>
-    <content:encoded><![CDATA[<p>Malta recorded 1,439 promise-of-sale agreements for residential property in November, the highest monthly figure since November 2024, according to National Statistics Office data published on Friday. The value of the agreements rose by nearly 31% year on year to €584.2 million, with individual buyers accounting for 88%. St Paul’s Bay recorded the most agreements with 121, followed by Birkirkara and Fgura with 61 each, while 1,109 final deeds of sale were registered.</p><p><img src="/img/YPlnMvNSYlzp2gxx-e1797011184836.jpg" alt="Residential promise-of-sale agreements reach two-year high" /></p><p><em>Sources: The Business Picture</em></p>]]></content:encoded>
-    <pubDate>Sat, 12 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">07a5103f6574817265cad15db415ba1b</guid>
-    <category>General</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-12</source>
-    <media:content url="/img/YPlnMvNSYlzp2gxx-e1797011184836.jpg" medium="image" />
-    <enclosure url="/img/YPlnMvNSYlzp2gxx-e1797011184836.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Adrianne Mercieca named Malta’s Volunteer of the Year</title>
-    <link>https://timesofmalta.com/article/behindthescenes-volunteer-wins-national-award.1138460</link>
-    <description>Adrianne Mercieca of the Karl Vella Foundation received the top honour at the 15th National Volunteer Awards, organised by the Malta Council for the Voluntary Sector. Anti-bullying organisation bBrave was named Voluntary Organisation of the Year, while civil society activist Doris Bingley received the Special Award. Zak Borg of the Archconfraternity of St Joseph won the Young Volunteer Award; 79 nominations were received for the seven awards.</description>
-    <content:encoded><![CDATA[<p>Adrianne Mercieca of the Karl Vella Foundation received the top honour at the 15th National Volunteer Awards, organised by the Malta Council for the Voluntary Sector. Anti-bullying organisation bBrave was named Voluntary Organisation of the Year, while civil society activist Doris Bingley received the Special Award. Zak Borg of the Archconfraternity of St Joseph won the Young Volunteer Award; 79 nominations were received for the seven awards.</p><p><img src="/img/7ed8cbcba50ade6cd9fe54774c8a5dbb3b83e1f6-1797004235-3e935b06-1200x630.jpg" alt="Adrianne Mercieca named Malta’s Volunteer of the Year" /></p><p><em>Sources: Times of Malta, Malta Independent</em></p>]]></content:encoded>
-    <pubDate>Sat, 12 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">386a3d7afa1636a489a5f0e8d7eb4782</guid>
-    <category>General</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-12</source>
-    <media:content url="/img/7ed8cbcba50ade6cd9fe54774c8a5dbb3b83e1f6-1797004235-3e935b06-1200x630.jpg" medium="image" />
-    <enclosure url="/img/7ed8cbcba50ade6cd9fe54774c8a5dbb3b83e1f6-1797004235-3e935b06-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Malta to mark 52 years as a republic with Valletta celebrations</title>
-    <link>https://lovinmalta.com/news/local/malta-marks-52-years-as-a-republic-with-celebrations-in-valletta-this-sunday/</link>
-    <description>Malta marks 52 years as a republic on Sunday, 13 December, with commemorative events in Valletta organised by Festivals Malta together with the Office of the President. Celebrations open at 10am with a ceremonial Armed Forces parade in St George’s Square attended by President Myriam Spiteri Debono and Prime Minister Robert Abela. The anniversary marks the 1974 constitutional change that ended the British monarch’s role as Head of State.</description>
-    <content:encoded><![CDATA[<p>Malta marks 52 years as a republic on Sunday, 13 December, with commemorative events in Valletta organised by Festivals Malta together with the Office of the President. Celebrations open at 10am with a ceremonial Armed Forces parade in St George’s Square attended by President Myriam Spiteri Debono and Prime Minister Robert Abela. The anniversary marks the 1974 constitutional change that ended the British monarch’s role as Head of State.</p><p><img src="/img/GABE-FB-COVER-16-1-1024x536.jpg" alt="Malta to mark 52 years as a republic with Valletta celebrations" /></p><p><em>Sources: Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Sat, 12 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">0c29ddf9dbbc3d83eace5c5abc25f762</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-12</source>
-    <media:content url="/img/GABE-FB-COVER-16-1-1024x536.jpg" medium="image" />
-    <enclosure url="/img/GABE-FB-COVER-16-1-1024x536.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>MEP Peter Agius urges EU action over lithium battery rules delaying Christmas deliveries</title>
-    <link>https://www.independent.com.mt/articles/2026-12-12/local-news/MEP-Peter-Agius-urges-EU-action-as-lithium-ion-battery-rules-delay-Christmas-deliveries-to-Malta-6736295446</link>
-    <description>Consumers in Malta are reporting failed deliveries of products containing lithium ion batteries, with shipments returned to sellers at security screening as dangerous goods, Nationalist MEP Peter Agius told The Malta Independent. He said hearing devices, toys, electric mobility products such as wheelchairs and their replacement batteries cannot be sent by air freight, leaving consumers effectively unable to obtain them. Agius has tabled a parliamentary question with EU Commissioner Stephane Sejourne on the issue, which he said also undermines the Right to Repair Directive.</description>
-    <content:encoded><![CDATA[<p>Consumers in Malta are reporting failed deliveries of products containing lithium ion batteries, with shipments returned to sellers at security screening as dangerous goods, Nationalist MEP Peter Agius told The Malta Independent. He said hearing devices, toys, electric mobility products such as wheelchairs and their replacement batteries cannot be sent by air freight, leaving consumers effectively unable to obtain them. Agius has tabled a parliamentary question with EU Commissioner Stephane Sejourne on the issue, which he said also undermines the Right to Repair Directive.</p><p><img src="/img/e1f5d9906e03.jpg" alt="MEP Peter Agius urges EU action over lithium battery rules delaying Christmas deliveries" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
-    <pubDate>Sat, 12 Dec 2026 11:03:00 +0100</pubDate>
-    <guid isPermaLink="false">36164d1a59b74f565c23854299caf5ad</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-12</source>
-    <media:content url="/img/e1f5d9906e03.jpg" medium="image" />
-    <enclosure url="/img/e1f5d9906e03.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>David Casa urges Maltese language requirement in KM Malta Airlines pilot recruitment</title>
-    <link>https://timesofmalta.com/article/casa-wants-km-malta-introduce-maltese-rule-pilots.1138479</link>
-    <description>Nationalist MEP David Casa has asked Finance Minister Clyde Caruana to review KM Malta Airlines' pilot recruitment rules, arguing that the airline should require pilots to speak or understand Maltese, as several European national carriers do. In a letter dated 9 December, Casa said Maltese pilots face a disadvantage when competing for jobs both in Malta and elsewhere in Europe.</description>
-    <content:encoded><![CDATA[<p>Nationalist MEP David Casa has asked Finance Minister Clyde Caruana to review KM Malta Airlines&#x27; pilot recruitment rules, arguing that the airline should require pilots to speak or understand Maltese, as several European national carriers do. In a letter dated 9 December, Casa said Maltese pilots face a disadvantage when competing for jobs both in Malta and elsewhere in Europe.</p><p><img src="/img/f64ec73b4027c0d9f4507210f6829c98d6e424db-1797068998-9594568d-1200x630.png" alt="David Casa urges Maltese language requirement in KM Malta Airlines pilot recruitment" /></p><p><em>Sources: Times of Malta, Malta Today, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Sat, 12 Dec 2026 10:45:00 +0100</pubDate>
-    <guid isPermaLink="false">45e1449a8379209695a14e318340314a</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-12</source>
-    <media:content url="/img/f64ec73b4027c0d9f4507210f6829c98d6e424db-1797068998-9594568d-1200x630.png" medium="image" />
-    <enclosure url="/img/f64ec73b4027c0d9f4507210f6829c98d6e424db-1797068998-9594568d-1200x630.png" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Police to repatriate 104 people found living illegally in Malta, minister confirms</title>
-    <link>https://lovinmalta.com/news/local/all-gone-by-tomorrow-malta-to-repatriate-104-more-people-arrested-for-living-here-illegally/</link>
-    <description>Home Affairs Minister Glenn Bedingfield said all 104 people arrested during a 30 November operation in Marsa and Hamrun for living irregularly in Malta will have been repatriated by Saturday. The Immigration Police had worked to arrange the return of each person during the week. The minister said the government respects its international obligations while keeping Malta's security a priority.</description>
-    <content:encoded><![CDATA[<p>Home Affairs Minister Glenn Bedingfield said all 104 people arrested during a 30 November operation in Marsa and Hamrun for living irregularly in Malta will have been repatriated by Saturday. The Immigration Police had worked to arrange the return of each person during the week. The minister said the government respects its international obligations while keeping Malta&#x27;s security a priority.</p><p><img src="/img/Ritratt-ta-Stqarrija-Stampa-PR-679-26-3.jpg" alt="Police to repatriate 104 people found living illegally in Malta" /></p><p><em>Sources: Lovin Malta, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Sat, 12 Dec 2026 10:43:00 +0100</pubDate>
-    <guid isPermaLink="false">324ef443bf33d2a4db4995b21f841bd1</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-12</source>
-    <media:content url="/img/Ritratt-ta-Stqarrija-Stampa-PR-679-26-3.jpg" medium="image" />
-    <enclosure url="/img/Ritratt-ta-Stqarrija-Stampa-PR-679-26-3.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Labour Party marks 52 years since Malta became a Republic</title>
-    <link>https://www.independent.com.mt/articles/2026-12-12/local-news/Labour-Party-marks-52-years-since-Malta-became-a-Republic-6736295443</link>
-    <description>The Labour Party said on Saturday it had commemorated the 52nd anniversary of Malta becoming a Republic, at a ceremony at 13 December Avenue in Marsa attended by Prime Minister and party leader Robert Abela, deputy leaders Ian Borg and Alex Agius Saliba and members of the administration. The party said the milestone marked a fundamental strengthening of sovereignty under Dom Mintoff's government, which appointed Malta's first President as Head of State.</description>
-    <content:encoded><![CDATA[<p>The Labour Party said on Saturday it had commemorated the 52nd anniversary of Malta becoming a Republic, at a ceremony at 13 December Avenue in Marsa attended by Prime Minister and party leader Robert Abela, deputy leaders Ian Borg and Alex Agius Saliba and members of the administration. The party said the milestone marked a fundamental strengthening of sovereignty under Dom Mintoff&#x27;s government, which appointed Malta&#x27;s first President as Head of State.</p><p><img src="/img/9d9b55fe864b.jpg" alt="Labour Party marks 52 years since Malta became a Republic" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
-    <pubDate>Sat, 12 Dec 2026 09:40:00 +0100</pubDate>
-    <guid isPermaLink="false">6cb7a8fe1dfda60a2634bb618c504555</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-12</source>
-    <media:content url="/img/9d9b55fe864b.jpg" medium="image" />
-    <enclosure url="/img/9d9b55fe864b.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>ThinkPeople Nexus and Microsoft Malta sign MoU to back Malta's AI ambitions</title>
-    <link>https://www.independent.com.mt/articles/2026-12-12/business-news/ThinkPeople-Nexus-and-Microsoft-Malta-sign-MoU-to-support-Malta-s-AI-ambitions-6736295441</link>
-    <description>ThinkPeople Nexus and Microsoft Malta Limited have signed a Memorandum of Understanding to strengthen digital and artificial intelligence skills, promote responsible technology adoption and build AI capability across Malta and Gozo. The agreement links Microsoft's global learning resources with ThinkPeople Nexus' local outreach and supports the objectives of Malta's newly launched National AI Strategy 2026-2030. It was signed by Charmaine Farrugia of ThinkPeople Nexus and Yanna Andronopoulou, Microsoft's General Manager for Greece, Cyprus, Malta and the Adriatics.</description>
-    <content:encoded><![CDATA[<p>ThinkPeople Nexus and Microsoft Malta Limited have signed a Memorandum of Understanding to strengthen digital and artificial intelligence skills, promote responsible technology adoption and build AI capability across Malta and Gozo. The agreement links Microsoft&#x27;s global learning resources with ThinkPeople Nexus&#x27; local outreach and supports the objectives of Malta&#x27;s newly launched National AI Strategy 2026-2030. It was signed by Charmaine Farrugia of ThinkPeople Nexus and Yanna Andronopoulou, Microsoft&#x27;s General Manager for Greece, Cyprus, Malta and the Adriatics.</p><p><img src="/img/1bca53a25d53.png" alt="ThinkPeople Nexus and Microsoft Malta sign MoU to back Malta&#x27;s AI ambitions" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
-    <pubDate>Sat, 12 Dec 2026 09:21:00 +0100</pubDate>
-    <guid isPermaLink="false">0631faabb34b9d56cfdff1ea36c2b5f0</guid>
-    <category>Infrastructure &amp; Transport</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-12</source>
-    <media:content url="/img/1bca53a25d53.png" medium="image" />
-    <enclosure url="/img/1bca53a25d53.png" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Three evacuated after fire breaks out in Sliema apartment</title>
-    <link>https://timesofmalta.com/article/three-evacuated-following-fire-sliema-apartment.1138476</link>
-    <description>Three people were evacuated from a ground-floor apartment on Rudolph Street in Sliema after a fire broke out shortly after 9pm on Friday, the Civil Protection Department said. Firefighters from stations 2 and 4 attended and extinguished the blaze, which caused significant damage, but no injuries were reported. Police from the 7th District and a medical team from Mater Dei hospital were also on scene, and the road was temporarily closed.</description>
-    <content:encoded><![CDATA[<p>Three people were evacuated from a ground-floor apartment on Rudolph Street in Sliema after a fire broke out shortly after 9pm on Friday, the Civil Protection Department said. Firefighters from stations 2 and 4 attended and extinguished the blaze, which caused significant damage, but no injuries were reported. Police from the 7th District and a medical team from Mater Dei hospital were also on scene, and the road was temporarily closed.</p><p><img src="/img/2a0ab65410adf1913e2b55c2badddc00b203b683-1797062297-641d0494-1200x630.jpg" alt="Three evacuated after fire breaks out in Sliema apartment" /></p><p><em>Sources: Times of Malta, Malta Today, Newsbook, Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Sat, 12 Dec 2026 08:55:00 +0100</pubDate>
-    <guid isPermaLink="false">970b9d68daef7a4661d125a28789d7be</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-12</source>
-    <media:content url="/img/2a0ab65410adf1913e2b55c2badddc00b203b683-1797062297-641d0494-1200x630.jpg" medium="image" />
-    <enclosure url="/img/2a0ab65410adf1913e2b55c2badddc00b203b683-1797062297-641d0494-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Planning officials recommend refusal of Gozo minister's cousin's ODZ residence in Nadur</title>
-    <link>https://newsbook.com.mt/rakkomandat-rifjut-ta-dar-odz-ta-kugin-il-ministru-ghal-ghawdex/</link>
-    <description>The Planning Authority is set to recommend refusal of the controversial ODZ residence plans submitted by Ronnie Camilleri, the Gozo minister's cousin, on a site in Triq ta' Hida in Nadur where most of the proposed property falls outside the development zone. A recent report from the planning officer on application PA/5649/26 makes the position clear. About 100 objections were lodged against the plans, and the commission's decision is expected on 12 January, two years after a garage permit for the same site was granted over the planning officer's recommendation to refuse.</description>
-    <content:encoded><![CDATA[<p>The Planning Authority is set to recommend refusal of the controversial ODZ residence plans submitted by Ronnie Camilleri, the Gozo minister&#x27;s cousin, on a site in Triq ta&#x27; Hida in Nadur where most of the proposed property falls outside the development zone. A recent report from the planning officer on application PA/5649/26 makes the position clear. About 100 objections were lodged against the plans, and the commission&#x27;s decision is expected on 12 January, two years after a garage permit for the same site was granted over the planning officer&#x27;s recommendation to refuse.</p><p><img src="/img/pa-5649-26-23.jpg" alt="Planning officials recommend refusal of Gozo minister&#x27;s cousin&#x27;s ODZ residence in Nadur" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
-    <pubDate>Sat, 12 Dec 2026 08:49:00 +0100</pubDate>
-    <guid isPermaLink="false">c3369c13c07c017bbc63d985378a6575</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-12</source>
-    <media:content url="/img/pa-5649-26-23.jpg" medium="image" />
-    <enclosure url="/img/pa-5649-26-23.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Heritage watchdog urges keeping Richard England's modernist bank façade in St Paul's Bay redevelopment</title>
-    <link>https://www.independent.com.mt/articles/2026-12-12/local-news/Watchdog-urges-keeping-Richard-England-s-modernist-bank-facade-in-St-Paul-s-Bay-redevelopment-6736295439</link>
-    <description>The Superintendence of Cultural Heritage has recommended preserving the façade and key features of the former HSBC building in St Paul's Bay in any future redevelopment, in a 24 November submission responding to a renewal of a demolition permit that expires on 31 December 2026. Separately, application PA/00343/26 proposes demolishing the Richard England-designed building for a three-star La Mer hotel with 75 rooms and a rooftop pool. The St Paul's Bay local council has objected, citing traffic, parking and narrow basement ramp concerns, and has urged refusal unless major changes are made.</description>
-    <content:encoded><![CDATA[<p>The Superintendence of Cultural Heritage has recommended preserving the façade and key features of the former HSBC building in St Paul&#x27;s Bay in any future redevelopment, in a 24 November submission responding to a renewal of a demolition permit that expires on 31 December 2026. Separately, application PA/00343/26 proposes demolishing the Richard England-designed building for a three-star La Mer hotel with 75 rooms and a rooftop pool. The St Paul&#x27;s Bay local council has objected, citing traffic, parking and narrow basement ramp concerns, and has urged refusal unless major changes are made.</p><p><img src="/img/19ffcd0b1b73.jpg" alt="Cultural heritage watchdog urges keeping Richard England bank facade in St Paul&#x27;s Bay" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
-    <pubDate>Sat, 12 Dec 2026 08:03:00 +0100</pubDate>
-    <guid isPermaLink="false">67ef246ce19558c722b2b76a163af198</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-12</source>
-    <media:content url="/img/19ffcd0b1b73.jpg" medium="image" />
-    <enclosure url="/img/19ffcd0b1b73.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Appeals Court annuls Birzebbuga five-storey permit, ruling circulars cannot override local plan height limits</title>
-    <link>https://www.independent.com.mt/articles/2026-12-12/local-news/Appeals-Court-overturns-Birzebbuga-permit-rules-circulars-cannot-override-local-plan-height-limits-6736295438</link>
-    <description>The Court of Appeal has ruled that the Planning Authority cannot use an administrative circular to bypass statutory building height restrictions, annulling a tribunal decision that had approved a five-storey development in Birzebbuga. Delivered on 23 November in Aldo Brincat et al vs Planning Authority and Ruben Magro, the judgment overturned an Environment and Planning Review Tribunal ruling upholding permit PA/02177/22 for a building reaching 17.5 metres in an area where the 1995 Marsaxlokk Bay Local Plan caps development at three storeys.</description>
-    <content:encoded><![CDATA[<p>The Court of Appeal has ruled that the Planning Authority cannot use an administrative circular to bypass statutory building height restrictions, annulling a tribunal decision that had approved a five-storey development in Birzebbuga. Delivered on 23 November in Aldo Brincat et al vs Planning Authority and Ruben Magro, the judgment overturned an Environment and Planning Review Tribunal ruling upholding permit PA/02177/22 for a building reaching 17.5 metres in an area where the 1995 Marsaxlokk Bay Local Plan caps development at three storeys.</p><p><img src="/img/129b7ac50e6d.jpg" alt="Appeals Court annuls Birzebbuga five-storey permit" /></p><p><em>Sources: Malta Independent, Malta Today</em></p>]]></content:encoded>
-    <pubDate>Sat, 12 Dec 2026 07:59:00 +0100</pubDate>
-    <guid isPermaLink="false">508ee8f0e2ac75a8cef5e04f8f4365ff</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-12</source>
-    <media:content url="/img/129b7ac50e6d.jpg" medium="image" />
-    <enclosure url="/img/129b7ac50e6d.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>ERA rules no full EIA needed for Xemxija mega-project, demands traffic and emissions checks</title>
-    <link>https://www.independent.com.mt/articles/2026-12-12/local-news/ERA-rules-no-full-EIA-needed-for-Xemxija-mega-project-demands-traffic-noise-and-emissions-checks-6736295437</link>
-    <description>The Environment and Resources Authority has decided that a proposed 140-apartment mixed-use project in Xemxija does not require a full Environmental Impact Assessment, while requesting measures to protect Triq Is-Simar from added traffic noise and an investigation into vehicle emissions. The development, application PA/04199/24 by Polidano Brothers, involves demolishing dilapidated structures, excavating five basement levels, commercial and leisure facilities from levels 0 to 4 and a private rooftop pool, on a site next to the protected Is-Simar wetland.</description>
-    <content:encoded><![CDATA[<p>The Environment and Resources Authority has decided that a proposed 140-apartment mixed-use project in Xemxija does not require a full Environmental Impact Assessment, while requesting measures to protect Triq Is-Simar from added traffic noise and an investigation into vehicle emissions. The development, application PA/04199/24 by Polidano Brothers, involves demolishing dilapidated structures, excavating five basement levels, commercial and leisure facilities from levels 0 to 4 and a private rooftop pool, on a site next to the protected Is-Simar wetland.</p><p><img src="/img/61d2abdb91e1.jpg" alt="ERA rules no full EIA needed for Xemxija mega-project" /></p><p><em>Sources: Malta Independent, Malta Today</em></p>]]></content:encoded>
-    <pubDate>Sat, 12 Dec 2026 07:57:00 +0100</pubDate>
-    <guid isPermaLink="false">392312c2c653db68f372040eae4849dd</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-12</source>
-    <media:content url="/img/61d2abdb91e1.jpg" medium="image" />
-    <enclosure url="/img/61d2abdb91e1.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>EU cage farming ban could raise egg prices and threaten Malta's producers</title>
-    <link>https://timesofmalta.com/article/eu-ban-cage-farming-threaten-local-egg-producers.1138466</link>
-    <description>Egg prices in Malta could rise under a proposed EU ban on cage farming, with producers warning that the country's chronic shortage of agricultural land could threaten local egg production. Malta is more reliant on cage farming than any other EU state, with 99 per cent of laying hen capacity in enriched cages against an EU average of 34.5 per cent, according to EU figures. The European Commission unveiled long-term plans on Wednesday to phase out the practice across the bloc.</description>
-    <content:encoded><![CDATA[<p>Egg prices in Malta could rise under a proposed EU ban on cage farming, with producers warning that the country&#x27;s chronic shortage of agricultural land could threaten local egg production. Malta is more reliant on cage farming than any other EU state, with 99 per cent of laying hen capacity in enriched cages against an EU average of 34.5 per cent, according to EU figures. The European Commission unveiled long-term plans on Wednesday to phase out the practice across the bloc.</p><p><img src="/img/2e2cceac16ff2a4717e2ea5deff9c93dc8556cef-1797011055-e2823ddf-1200x630.jpg" alt="EU cage farming ban could raise egg prices and threaten Malta&#x27;s producers" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Sat, 12 Dec 2026 06:35:00 +0100</pubDate>
-    <guid isPermaLink="false">e2f58452d2779869d65f4e146b005f71</guid>
-    <category>General</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-12</source>
-    <media:content url="/img/2e2cceac16ff2a4717e2ea5deff9c93dc8556cef-1797011055-e2823ddf-1200x630.jpg" medium="image" />
-    <enclosure url="/img/2e2cceac16ff2a4717e2ea5deff9c93dc8556cef-1797011055-e2823ddf-1200x630.jpg" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-13</source>
+    <media:content url="/img/0694d50ceb1b73cc3dcba2aa6b3b834f6a1e20e2-1797068196-6bc0cce2-1200x630.jpg" medium="image" />
+    <enclosure url="/img/0694d50ceb1b73cc3dcba2aa6b3b834f6a1e20e2-1797068196-6bc0cce2-1200x630.jpg" length="0" type="image/jpeg" />
   </item>
 </channel>
 </rss>
