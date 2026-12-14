@@ -9,8 +9,8 @@
   <link>https://maltanews.pages.dev/</link>
   <description>Daily Malta news digest, automated. Curated from local Maltese news sources.</description>
   <language>en-mt</language>
-  <lastBuildDate>Mon, 14 Dec 2026 13:30:48 +0100</lastBuildDate>
-  <pubDate>Mon, 14 Dec 2026 12:58:00 +0100</pubDate>
+  <lastBuildDate>Mon, 14 Dec 2026 16:30:51 +0100</lastBuildDate>
+  <pubDate>Mon, 14 Dec 2026 16:03:00 +0100</pubDate>
   <generator>Hermes Malta News pipeline v3 + RSS</generator>
   <managingEditor>dejjem@gmail.com (Mark Micallef)</managingEditor>
   <atom:link href="https://maltanews.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
@@ -19,6 +19,102 @@
     <title>Malta News Today</title>
     <link>https://maltanews.pages.dev/</link>
   </image>
+  <item>
+    <title>63% of Maltese businesses held or raised sales during Black Friday 2026</title>
+    <link>https://www.independent.com.mt/articles/2026-12-14/local-news/63-of-Maltese-businesses-maintained-or-increased-sales-during-Black-Friday-2026-survey-finds-6736295498</link>
+    <description>A Malta Chamber of SMEs survey of 150 businesses found 63% recorded stable or higher sales during Black Friday 2026, with 23% reporting an increase. An effective online presence and social media promotion were cited by 58.8% of respondents as the main contributor to successful campaigns, and half of businesses extended promotions throughout November. The Chamber said early indications suggest a positive 2026 festive season for local trade.</description>
+    <content:encoded><![CDATA[<p>A Malta Chamber of SMEs survey of 150 businesses found 63% recorded stable or higher sales during Black Friday 2026, with 23% reporting an increase. An effective online presence and social media promotion were cited by 58.8% of respondents as the main contributor to successful campaigns, and half of businesses extended promotions throughout November. The Chamber said early indications suggest a positive 2026 festive season for local trade.</p><p><img src="/img/bf19f235710e.jpg" alt="Malta Chamber of SMEs Black Friday campaign" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Mon, 14 Dec 2026 16:03:00 +0100</pubDate>
+    <guid isPermaLink="false">014b567a4433b5ee6703ed0702f67de1</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
+    <media:content url="/img/bf19f235710e.jpg" medium="image" />
+    <enclosure url="/img/bf19f235710e.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Boy critically injured in Baħar iċ-Ċagħaq boat crash returns to school</title>
+    <link>https://timesofmalta.com/article/boy-victim-boating-accident-returns-school.1138574</link>
+    <description>Ben Caruana Rizzo, 14, returned to the Mediterranean College of Sport after being critically injured when a boat ran aground on the Is-Sikka s-Safra reef off Baħar iċ-Ċagħaq on 8 November, an accident that killed his father Keith Caruana, 48. Ben spent almost four weeks in hospital before going home earlier this month. His mother Yanika Rizzo said the school had given him the warmest welcome and that he had not left her side since 8 November.</description>
+    <content:encoded><![CDATA[<p>Ben Caruana Rizzo, 14, returned to the Mediterranean College of Sport after being critically injured when a boat ran aground on the Is-Sikka s-Safra reef off Baħar iċ-Ċagħaq on 8 November, an accident that killed his father Keith Caruana, 48. Ben spent almost four weeks in hospital before going home earlier this month. His mother Yanika Rizzo said the school had given him the warmest welcome and that he had not left her side since 8 November.</p><p><img src="/img/034a2ac7335885944999b8ee87b17a2f81388ff2-1797257954-e0b5d7a9-1200x630.jpg" alt="Boy returns to school after boating accident" /></p><p><em>Sources: Times of Malta, Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Mon, 14 Dec 2026 15:20:00 +0100</pubDate>
+    <guid isPermaLink="false">bf1160c49a4ce986f995536801a31ff9</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
+    <media:content url="/img/034a2ac7335885944999b8ee87b17a2f81388ff2-1797257954-e0b5d7a9-1200x630.jpg" medium="image" />
+    <enclosure url="/img/034a2ac7335885944999b8ee87b17a2f81388ff2-1797257954-e0b5d7a9-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Government votes down PN omnibus bill on Daphne inquiry recommendations</title>
+    <link>https://www.maltatoday.com.mt/news/national/146336/government_votes_against_pns_omnibus_bill_on_public_inquiry_reforms</link>
+    <description>The Nationalist Party’s omnibus bill, which proposed 10 measures to implement recommendations of the Daphne Caruana Galizia public inquiry, failed its second reading with 33 Opposition MPs in favour and 39 government MPs against. The bill will drop off the agenda when Parliament reconvenes on 11 January, while the government’s own media reform remains on the table. PN justice spokesperson Joe Giglio had argued the bill was broader than the government’s media reform, and Opposition leader Alex Borg said the PN would back the government’s version if it improved the situation; Prime Minister Robert Abela dismissed the Opposition bill as amateurish. The PN accused the government of acting out of partisan spite, while Labour said the Opposition had sought laws that would brand Malta a “Mafia State”.</description>
+    <content:encoded><![CDATA[<p>The Nationalist Party’s omnibus bill, which proposed 10 measures to implement recommendations of the Daphne Caruana Galizia public inquiry, failed its second reading with 33 Opposition MPs in favour and 39 government MPs against. The bill will drop off the agenda when Parliament reconvenes on 11 January, while the government’s own media reform remains on the table. PN justice spokesperson Joe Giglio had argued the bill was broader than the government’s media reform, and Opposition leader Alex Borg said the PN would back the government’s version if it improved the situation; Prime Minister Robert Abela dismissed the Opposition bill as amateurish. The PN accused the government of acting out of partisan spite, while Labour said the Opposition had sought laws that would brand Malta a “Mafia State”.</p><p><img src="/img/db8eaf3047c7.jpg" alt="Parliament chamber during the PN omnibus bill vote" /></p><p><em>Sources: Malta Today, Malta Independent, Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Mon, 14 Dec 2026 14:53:00 +0100</pubDate>
+    <guid isPermaLink="false">6b8e5bcc0c89d0d2697d4c307078f14d</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
+    <media:content url="/img/db8eaf3047c7.jpg" medium="image" />
+    <enclosure url="/img/db8eaf3047c7.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Parliament unanimously enacts planning appeals reform into law</title>
+    <link>https://www.independent.com.mt/articles/2026-12-14/local-news/Parliament-unanimously-enacts-planning-appeals-reform-into-law-6736295494</link>
+    <description>MPs unanimously approved the long-awaited reform of the planning appeals process in the final plenary of 2026, with planning permits now suspended automatically when an appeal against a project is lodged and all works prohibited until the appeal is decided. The reform also sets stricter deadlines for appeal decisions and follows the shelving of Bills 143 and 144 in 2025, which critics called a developers’ wish list and which triggered large protests in Valletta. Infrastructure Minister Jonathan Attard said the change addresses cases where works continued while appeals were still pending.</description>
+    <content:encoded><![CDATA[<p>MPs unanimously approved the long-awaited reform of the planning appeals process in the final plenary of 2026, with planning permits now suspended automatically when an appeal against a project is lodged and all works prohibited until the appeal is decided. The reform also sets stricter deadlines for appeal decisions and follows the shelving of Bills 143 and 144 in 2025, which critics called a developers’ wish list and which triggered large protests in Valletta. Infrastructure Minister Jonathan Attard said the change addresses cases where works continued while appeals were still pending.</p><p><img src="/img/17d702b8876e.jpg" alt="Planning and development in Malta" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Mon, 14 Dec 2026 14:32:00 +0100</pubDate>
+    <guid isPermaLink="false">c5de05e54080b1148af34232d341a5ff</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
+    <media:content url="/img/17d702b8876e.jpg" medium="image" />
+    <enclosure url="/img/17d702b8876e.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Parliament approves Budget 2027 by 39 votes to 33 and rises for Christmas recess</title>
+    <link>https://timesofmalta.com/article/parliament-approves-budget-2027.1138568</link>
+    <description>Parliament approved the €11 billion Budget 2027 on Monday afternoon with 39 government MPs voting in favour and 33 opposition MPs against, with all 22 Opposition amendments rejected by the same margin. Ministers’ individual expenditure resolutions were approved ministry by ministry over a vote lasting almost two hours, after which Parliament adjourned for a four-week Christmas recess until 11 January. The budget, presented by Finance Minister Clyde Caruana on 26 October, keeps the €1,000 super bonus, adds €400 million in energy and fuel subsidies, raises pensions by €520 a year, doubles the tax cut for working parents and cuts business tax from 35% to 25% for firms with turnover up to €1 million, while removing free transport and childcare for non-resident third-country nationals and raising permit and driving licence fees.</description>
+    <content:encoded><![CDATA[<p>Parliament approved the €11 billion Budget 2027 on Monday afternoon with 39 government MPs voting in favour and 33 opposition MPs against, with all 22 Opposition amendments rejected by the same margin. Ministers’ individual expenditure resolutions were approved ministry by ministry over a vote lasting almost two hours, after which Parliament adjourned for a four-week Christmas recess until 11 January. The budget, presented by Finance Minister Clyde Caruana on 26 October, keeps the €1,000 super bonus, adds €400 million in energy and fuel subsidies, raises pensions by €520 a year, doubles the tax cut for working parents and cuts business tax from 35% to 25% for firms with turnover up to €1 million, while removing free transport and childcare for non-resident third-country nationals and raising permit and driving licence fees.</p><p><img src="/img/96ac311df6de6f62afd882b9a4e30bec12e5abdf-1797254634-d0d2ab95-1200x630.png" alt="Parliament approves Budget 2027" /></p><p><em>Sources: Times of Malta, Malta Today, Malta Independent (PL)</em></p>]]></content:encoded>
+    <pubDate>Mon, 14 Dec 2026 14:30:00 +0100</pubDate>
+    <guid isPermaLink="false">b4e02a311b50363ad863514f93c0e2dd</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
+    <media:content url="/img/96ac311df6de6f62afd882b9a4e30bec12e5abdf-1797254634-d0d2ab95-1200x630.png" medium="image" />
+    <enclosure url="/img/96ac311df6de6f62afd882b9a4e30bec12e5abdf-1797254634-d0d2ab95-1200x630.png" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Auditor General: Ta’ Qali gravel works billed only after completion</title>
+    <link>https://timesofmalta.com/article/first-gravel-laid-ta-qali-government-asked-approve-cost.1138567</link>
+    <description>A National Audit Office report published on Monday found that the government was left to foot a €367,147 bill for the Ta’ Qali gravel works because spending approval was requested only after the job had been completed. The permanent secretary criticised the decision to bypass normal procurement, and the auditor general said the sequence raised doubts about the urgency rationale. The sand was imported from Greece and laid by Bonnici Bros Ltd through a direct order, without environmental permits or an impact assessment.</description>
+    <content:encoded><![CDATA[<p>A National Audit Office report published on Monday found that the government was left to foot a €367,147 bill for the Ta’ Qali gravel works because spending approval was requested only after the job had been completed. The permanent secretary criticised the decision to bypass normal procurement, and the auditor general said the sequence raised doubts about the urgency rationale. The sand was imported from Greece and laid by Bonnici Bros Ltd through a direct order, without environmental permits or an impact assessment.</p><p><img src="/img/40c64cb0c22ea9c72f7f75fadcbb63b3bc68c20f-1797253870-7c194ada-1200x630.jpg" alt="Ta&#x27; Qali picnic area covered in gravel" /></p><p><em>Sources: Times of Malta, Malta Today, Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Mon, 14 Dec 2026 14:15:00 +0100</pubDate>
+    <guid isPermaLink="false">e2aede4f2bab2ef8513b6010158c81ec</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
+    <media:content url="/img/40c64cb0c22ea9c72f7f75fadcbb63b3bc68c20f-1797253870-7c194ada-1200x630.jpg" medium="image" />
+    <enclosure url="/img/40c64cb0c22ea9c72f7f75fadcbb63b3bc68c20f-1797253870-7c194ada-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Constitutional Court rejects Mark Camilleri’s appeal over leaked Cutajar–Yorgen Fenech chats</title>
+    <link>https://timesofmalta.com/article/criminal-proceedings-journalist-breach-rights-court-confirms.1138566</link>
+    <description>In a 51-page judgment delivered on Monday, the Constitutional Court ruled that an order directing police to prosecute author and blogger Mark Camilleri over a breach of a court-imposed publication ban did not violate his fundamental rights to freedom of expression or a fair hearing. The court stressed that journalists cannot claim immunity from criminal law merely because they consider what they publish to be in the public interest. The case dates back to the leaked WhatsApp conversations that triggered a political storm in 2021.</description>
+    <content:encoded><![CDATA[<p>In a 51-page judgment delivered on Monday, the Constitutional Court ruled that an order directing police to prosecute author and blogger Mark Camilleri over a breach of a court-imposed publication ban did not violate his fundamental rights to freedom of expression or a fair hearing. The court stressed that journalists cannot claim immunity from criminal law merely because they consider what they publish to be in the public interest. The case dates back to the leaked WhatsApp conversations that triggered a political storm in 2021.</p><p><img src="/img/rosianne_and_mark_camilleri.jpg" alt="Mark Camilleri and Rosianne Cutajar case" /></p><p><em>Sources: Times of Malta, Malta Today</em></p>]]></content:encoded>
+    <pubDate>Mon, 14 Dec 2026 14:10:00 +0100</pubDate>
+    <guid isPermaLink="false">f498e88d45749a116160ff5e782a43d4</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
+    <media:content url="/img/rosianne_and_mark_camilleri.jpg" medium="image" />
+    <enclosure url="/img/rosianne_and_mark_camilleri.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Jonathan Ferris cleared of Egrant perjury charge after six-year battle</title>
+    <link>https://timesofmalta.com/article/ferris-muddled-facts-egrant-inquiry-commit-perjury-court.1138565</link>
+    <description>Former police inspector and FIAU investigator Jonathan Ferris was acquitted of perjury on Monday, more than six years after proceedings opened over his Egrant inquiry testimony. Magistrate Marse-Ann Farrugia ruled that although Ferris made several factually incorrect statements, the prosecution failed to prove he deliberately lied under oath, the inaccuracies being likely due to memory lapses.</description>
+    <content:encoded><![CDATA[<p>Former police inspector and FIAU investigator Jonathan Ferris was acquitted of perjury on Monday, more than six years after proceedings opened over his Egrant inquiry testimony. Magistrate Marse-Ann Farrugia ruled that although Ferris made several factually incorrect statements, the prosecution failed to prove he deliberately lied under oath, the inaccuracies being likely due to memory lapses.</p><p><img src="/img/2.1_jonathan_ferris.jpg" alt="Jonathan Ferris" /></p><p><em>Sources: Times of Malta, Malta Today</em></p>]]></content:encoded>
+    <pubDate>Mon, 14 Dec 2026 13:31:00 +0100</pubDate>
+    <guid isPermaLink="false">df601ce7422e5d341c8d816fba6c63ea</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
+    <media:content url="/img/2.1_jonathan_ferris.jpg" medium="image" />
+    <enclosure url="/img/2.1_jonathan_ferris.jpg" length="0" type="image/jpeg" />
+  </item>
   <item>
     <title>Constitutional Court rejects Mark Camilleri’s appeal over leaked Cutajar–Yorgen Fenech chats</title>
     <link>https://www.maltatoday.com.mt/news/court_and_police/146333/mark_camilleri_loses_constitutional_appeal_over_leaked_rosianne_cutajaryorgen_fenech_chats</link>
@@ -191,7 +287,7 @@
     <title>Guinea national arrested over suspected cocaine trafficking in St Julian’s</title>
     <link>https://timesofmalta.com/article/28yearold-held-suspected-drugtrafficking.1138559</link>
     <description>Police arrested a 28-year-old Guinea national at an establishment on St George Street in St Julian’s after he was found with three packets of a white substance suspected to be cocaine and two mobile phones. A station search found a further 20 packets, and a search of his Birkirkara home yielded a scale, empty packets and four more phones. He was due to be brought to court on Monday. Times of Malta reported the arrest as having taken place on Sunday in Paceville.</description>
-    <content:encoded><![CDATA[<p>Police arrested a 28-year-old Guinea national at an establishment on St George Street in St Julian’s after he was found with three packets of a white substance suspected to be cocaine and two mobile phones. A station search found a further 20 packets, and a search of his Birkirkara home yielded a scale, empty packets and four more phones. He was due to be brought to court on Monday. Times of Malta reported the arrest as having taken place on Sunday in Paceville.</p><p><img src="/img/a86932ebf625491da09647adba0c1f5a386c48b1-1797245169-8ab08580-1200x630.jpeg" alt="Police drug trafficking arrest" /></p><p><em>Sources: Times of Malta, Malta Today, Malta Independent</em></p>]]></content:encoded>
+    <content:encoded><![CDATA[<p>Police arrested a 28-year-old Guinea national at an establishment on St George Street in St Julian’s after he was found with three packets of a white substance suspected to be cocaine and two mobile phones. A station search found a further 20 packets, and a search of his Birkirkara home yielded a scale, empty packets and four more phones. He was due to be brought to court on Monday. Times of Malta reported the arrest as having taken place on Sunday in Paceville.</p><p><img src="/img/a86932ebf625491da09647adba0c1f5a386c48b1-1797245169-8ab08580-1200x630.jpeg" alt="Police drug trafficking arrest" /></p><p><em>Sources: Times of Malta, Malta Today</em></p>]]></content:encoded>
     <pubDate>Mon, 14 Dec 2026 11:36:00 +0100</pubDate>
     <guid isPermaLink="false">72a439f827b6640e9563921561dfdbb7</guid>
     <category>Courts &amp; Crime</category>
@@ -224,6 +320,18 @@
     <enclosure url="/img/50d1bb909c0e35de17e0c95c061a139b2be692ae-1797091830-fb65fdcb-1200x630.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
+    <title>NSO: 6,793 tertiary graduates in 2025, up 9.4% year on year</title>
+    <link>https://www.independent.com.mt/articles/2026-12-14/local-news/Tertiary-level-graduates-totalled-6-793-in-2025-9-4-more-than-previous-year-NSO-6736295484</link>
+    <description>The National Statistics Office reported that 6,793 people completed tertiary-level programmes in Malta during 2025, 9.4% more than the previous year. Women accounted for 56% of graduates, 70% were aged between 20 and 29, and foreign graduates made up 39.2% of the total. Business, administration and law was the most popular field of study at 38.1%, followed by health and welfare.</description>
+    <content:encoded><![CDATA[<p>The National Statistics Office reported that 6,793 people completed tertiary-level programmes in Malta during 2025, 9.4% more than the previous year. Women accounted for 56% of graduates, 70% were aged between 20 and 29, and foreign graduates made up 39.2% of the total. Business, administration and law was the most popular field of study at 38.1%, followed by health and welfare.</p><p><img src="/img/b70acbf5aaab.jpg" alt="Malta tertiary education graduates statistics" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Mon, 14 Dec 2026 11:06:00 +0100</pubDate>
+    <guid isPermaLink="false">bf6d5ae64a4443078a80ad26e1fb76aa</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
+    <media:content url="/img/b70acbf5aaab.jpg" medium="image" />
+    <enclosure url="/img/b70acbf5aaab.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
     <title>11 residents still homeless after Swatar blast despite €1,000 grant</title>
     <link>https://timesofmalta.com/article/residents-still-homeless-swatar-blast-despite-1000-government-grant.1138552</link>
     <description>Eleven residents displaced by the Swatar explosion remain without a home despite each receiving a €1,000 government grant for temporary accommodation. The Housing Authority said €29,000 was distributed among 29 applicants after the multi-storey building at Triq it-Torri and Triq Girgor Gatt was damaged in an explosion earlier this month. The building remains stabilised with jackstands, and Home Affairs Minister Glenn Bedingfield had said it is unstable and badly damaged.</description>
@@ -250,8 +358,8 @@
   <item>
     <title>Momentum calls for 3% national electoral quota after President’s Republic Day warning</title>
     <link>https://timesofmalta.com/article/president-call-electoral-system-reform-heeded-momentum.1138546</link>
-    <description>Momentum has urged the government and Opposition to introduce a 3% national electoral threshold, following President Myriam Spiteri Debono’s Republic Day address highlighting the lack of representation for smaller parties. The President noted that smaller parties collectively took 10,869 first-count votes in the May 2026 general election — up 1,561 on 2022 — without winning a single seat. Momentum described the situation as a “significant democratic deficit”, arguing that votes spread across thirteen electoral districts lock smaller parties out of Parliament.</description>
-    <content:encoded><![CDATA[<p>Momentum has urged the government and Opposition to introduce a 3% national electoral threshold, following President Myriam Spiteri Debono’s Republic Day address highlighting the lack of representation for smaller parties. The President noted that smaller parties collectively took 10,869 first-count votes in the May 2026 general election — up 1,561 on 2022 — without winning a single seat. Momentum described the situation as a “significant democratic deficit”, arguing that votes spread across thirteen electoral districts lock smaller parties out of Parliament.</p><p><img src="/img/08f1a56df5cb01495d9544cf9e5cd88f2999c5c2-1797235050-d11be18c-1200x630.png" alt="Maltese Parliament" /></p><p><em>Sources: Times of Malta, Malta Today</em></p>]]></content:encoded>
+    <description>Momentum has urged the government and Opposition to introduce a 3% national electoral threshold, following President Myriam Spiteri Debono’s Republic Day address highlighting the lack of representation for smaller parties. The President noted that smaller parties collectively took 10,869 first-count votes in the May 2026 general election — up 1,561 on 2022 — without winning a single seat. Momentum described the situation as a “significant democratic deficit”.</description>
+    <content:encoded><![CDATA[<p>Momentum has urged the government and Opposition to introduce a 3% national electoral threshold, following President Myriam Spiteri Debono’s Republic Day address highlighting the lack of representation for smaller parties. The President noted that smaller parties collectively took 10,869 first-count votes in the May 2026 general election — up 1,561 on 2022 — without winning a single seat. Momentum described the situation as a “significant democratic deficit”.</p><p><img src="/img/08f1a56df5cb01495d9544cf9e5cd88f2999c5c2-1797235050-d11be18c-1200x630.png" alt="Maltese Parliament" /></p><p><em>Sources: Times of Malta, Malta Today</em></p>]]></content:encoded>
     <pubDate>Mon, 14 Dec 2026 08:46:00 +0100</pubDate>
     <guid isPermaLink="false">b3af742016c9a4aea29897a58c8417f0</guid>
     <category>Politics</category>
