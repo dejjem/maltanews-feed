@@ -9,8 +9,8 @@
   <link>https://maltanews.pages.dev/</link>
   <description>Daily Malta news digest, automated. Curated from local Maltese news sources.</description>
   <language>en-mt</language>
-  <lastBuildDate>Mon, 14 Dec 2026 06:31:09 +0100</lastBuildDate>
-  <pubDate>Mon, 14 Dec 2026 12:00:00 +0100</pubDate>
+  <lastBuildDate>Mon, 14 Dec 2026 13:30:48 +0100</lastBuildDate>
+  <pubDate>Mon, 14 Dec 2026 12:58:00 +0100</pubDate>
   <generator>Hermes Malta News pipeline v3 + RSS</generator>
   <managingEditor>dejjem@gmail.com (Mark Micallef)</managingEditor>
   <atom:link href="https://maltanews.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
@@ -19,6 +19,66 @@
     <title>Malta News Today</title>
     <link>https://maltanews.pages.dev/</link>
   </image>
+  <item>
+    <title>Constitutional Court rejects Mark Camilleri’s appeal over leaked Cutajar–Yorgen Fenech chats</title>
+    <link>https://www.maltatoday.com.mt/news/court_and_police/146333/mark_camilleri_loses_constitutional_appeal_over_leaked_rosianne_cutajaryorgen_fenech_chats</link>
+    <description>In a 51-page judgment delivered on Monday, the Constitutional Court ruled that an order directing police to prosecute author and blogger Mark Camilleri over a breach of a court-imposed publication ban did not violate his fundamental rights to freedom of expression or a fair hearing. The court stressed that journalists cannot claim immunity from criminal law merely because they consider what they publish to be in the public interest. The case dates back to the leaked WhatsApp conversations that triggered a political storm in 2021.</description>
+    <content:encoded><![CDATA[<p>In a 51-page judgment delivered on Monday, the Constitutional Court ruled that an order directing police to prosecute author and blogger Mark Camilleri over a breach of a court-imposed publication ban did not violate his fundamental rights to freedom of expression or a fair hearing. The court stressed that journalists cannot claim immunity from criminal law merely because they consider what they publish to be in the public interest. The case dates back to the leaked WhatsApp conversations that triggered a political storm in 2021.</p><p><img src="/img/rosianne_and_mark_camilleri.jpg" alt="Mark Camilleri and Rosianne Cutajar case" /></p><p><em>Sources: Malta Today</em></p>]]></content:encoded>
+    <pubDate>Mon, 14 Dec 2026 12:58:00 +0100</pubDate>
+    <guid isPermaLink="false">603cd8677e006826faccdedae078c5dd</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
+    <media:content url="/img/rosianne_and_mark_camilleri.jpg" medium="image" />
+    <enclosure url="/img/rosianne_and_mark_camilleri.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Planning Authority approves six new billboards on ODZ land</title>
+    <link>https://timesofmalta.com/article/pa-approves-six-new-billboards-odz-land.1138563</link>
+    <description>The Planning Authority approved six new billboards on land outside the development zone on Monday, paving the way for their installation along several arterial roads. Five are earmarked for roads in Mġarr and St Paul’s Bay, with the sixth for Mdina Road in Qormi. The decisions suggest the proliferation of roadside billboards shows no sign of abating since the May election campaign.</description>
+    <content:encoded><![CDATA[<p>The Planning Authority approved six new billboards on land outside the development zone on Monday, paving the way for their installation along several arterial roads. Five are earmarked for roads in Mġarr and St Paul’s Bay, with the sixth for Mdina Road in Qormi. The decisions suggest the proliferation of roadside billboards shows no sign of abating since the May election campaign.</p><p><img src="/img/217bae536a6232cef990a5cedb05a581e154db04-1797247414-f8db1e45-1200x630.png" alt="Billboards along Malta roads" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Mon, 14 Dec 2026 12:34:00 +0100</pubDate>
+    <guid isPermaLink="false">a2975cf39a84597e0c5e9bd619e08d50</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
+    <media:content url="/img/217bae536a6232cef990a5cedb05a581e154db04-1797247414-f8db1e45-1200x630.png" medium="image" />
+    <enclosure url="/img/217bae536a6232cef990a5cedb05a581e154db04-1797247414-f8db1e45-1200x630.png" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>BOV chief: population decrease would not trigger a negative equity crisis</title>
+    <link>https://timesofmalta.com/article/no-risk-negative-equity-crisis-population-decreases-says-bov-chief.1138526</link>
+    <description>Bank of Valletta CEO Kenneth Farrugia said he does not see a risk of buy-to-let owners being pushed into negative equity if the population falls and rental values drop, pointing to the pandemic period when 95% of tourism and many foreign workers left with no impact on non-performing loans. His comments follow Budget 2027 measures raising fees and withdrawing some benefits for third-country nationals.</description>
+    <content:encoded><![CDATA[<p>Bank of Valletta CEO Kenneth Farrugia said he does not see a risk of buy-to-let owners being pushed into negative equity if the population falls and rental values drop, pointing to the pandemic period when 95% of tourism and many foreign workers left with no impact on non-performing loans. His comments follow Budget 2027 measures raising fees and withdrawing some benefits for third-country nationals.</p><p><img src="/img/0a5c714b21f95807205d66a5235195f4c9e1e12f-1797164102-9678f4b3-1200x630.jpg" alt="Bank of Valletta and housing" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Mon, 14 Dec 2026 12:31:00 +0100</pubDate>
+    <guid isPermaLink="false">184cb01c08b348db91a3afe3487c9952</guid>
+    <category>Economy</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
+    <media:content url="/img/0a5c714b21f95807205d66a5235195f4c9e1e12f-1797164102-9678f4b3-1200x630.jpg" medium="image" />
+    <enclosure url="/img/0a5c714b21f95807205d66a5235195f4c9e1e12f-1797164102-9678f4b3-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Public health experts urge stronger tobacco control after EU tax backing</title>
+    <link>https://lovinmalta.com/news/local/maltas-public-health-experts-call-for-tobacco-to-become-less-affordable/</link>
+    <description>The Malta Association of Public Health Medicine welcomed Malta’s backing for a revision of the EU Tobacco Taxation Directive but said European minimum requirements should be a baseline rather than a ceiling. MAPHM argued that making cigarettes less affordable is among the most effective ways to cut consumption and discourage young people from starting, and called for wider measures including stricter retail rules, smoke-free environments, advertising restrictions and better support for quitting.</description>
+    <content:encoded><![CDATA[<p>The Malta Association of Public Health Medicine welcomed Malta’s backing for a revision of the EU Tobacco Taxation Directive but said European minimum requirements should be a baseline rather than a ceiling. MAPHM argued that making cigarettes less affordable is among the most effective ways to cut consumption and discourage young people from starting, and called for wider measures including stricter retail rules, smoke-free environments, advertising restrictions and better support for quitting.</p><p><img src="/img/29ea3b1f3348.jpg" alt="Cigarette and tobacco taxation" /></p><p><em>Sources: Lovin Malta, Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Mon, 14 Dec 2026 12:08:00 +0100</pubDate>
+    <guid isPermaLink="false">395c109942e457a7a60a1ab9ce62f3fb</guid>
+    <category>Economy</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
+    <media:content url="/img/29ea3b1f3348.jpg" medium="image" />
+    <enclosure url="/img/29ea3b1f3348.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Jonathan Ferris cleared of Egrant perjury charge after six-year battle</title>
+    <link>https://www.maltatoday.com.mt/news/court_and_police/146332/jonathan_ferris_cleared_of_egrant_perjury_charge_after_sixyear_court_battle</link>
+    <description>Former police inspector and FIAU investigator Jonathan Ferris was acquitted of perjury on Monday, more than six years after proceedings opened over his Egrant inquiry testimony. Magistrate Marse-Ann Farrugia ruled that although Ferris made several factually incorrect statements, the prosecution failed to prove he deliberately lied under oath, the inaccuracies being likely due to memory lapses.</description>
+    <content:encoded><![CDATA[<p>Former police inspector and FIAU investigator Jonathan Ferris was acquitted of perjury on Monday, more than six years after proceedings opened over his Egrant inquiry testimony. Magistrate Marse-Ann Farrugia ruled that although Ferris made several factually incorrect statements, the prosecution failed to prove he deliberately lied under oath, the inaccuracies being likely due to memory lapses.</p><p><img src="/img/2.1_jonathan_ferris.jpg" alt="Jonathan Ferris" /></p><p><em>Sources: Malta Today, Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Mon, 14 Dec 2026 12:03:00 +0100</pubDate>
+    <guid isPermaLink="false">1b10c87bac745d43c561494524b3059c</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
+    <media:content url="/img/2.1_jonathan_ferris.jpg" medium="image" />
+    <enclosure url="/img/2.1_jonathan_ferris.jpg" length="0" type="image/jpeg" />
+  </item>
   <item>
     <title>Abela says Malta will push hard for a strong package in EU budget talks</title>
     <link>https://timesofmalta.com/article/abela-confident-strong-package-malta-eu-budget-talks.1138539</link>
@@ -126,6 +186,90 @@
     <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
     <media:content url="/img/GABE-FB-COVER-31-1-1024x536.jpg" medium="image" />
     <enclosure url="/img/GABE-FB-COVER-31-1-1024x536.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Guinea national arrested over suspected cocaine trafficking in St Julian’s</title>
+    <link>https://timesofmalta.com/article/28yearold-held-suspected-drugtrafficking.1138559</link>
+    <description>Police arrested a 28-year-old Guinea national at an establishment on St George Street in St Julian’s after he was found with three packets of a white substance suspected to be cocaine and two mobile phones. A station search found a further 20 packets, and a search of his Birkirkara home yielded a scale, empty packets and four more phones. He was due to be brought to court on Monday. Times of Malta reported the arrest as having taken place on Sunday in Paceville.</description>
+    <content:encoded><![CDATA[<p>Police arrested a 28-year-old Guinea national at an establishment on St George Street in St Julian’s after he was found with three packets of a white substance suspected to be cocaine and two mobile phones. A station search found a further 20 packets, and a search of his Birkirkara home yielded a scale, empty packets and four more phones. He was due to be brought to court on Monday. Times of Malta reported the arrest as having taken place on Sunday in Paceville.</p><p><img src="/img/a86932ebf625491da09647adba0c1f5a386c48b1-1797245169-8ab08580-1200x630.jpeg" alt="Police drug trafficking arrest" /></p><p><em>Sources: Times of Malta, Malta Today, Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Mon, 14 Dec 2026 11:36:00 +0100</pubDate>
+    <guid isPermaLink="false">72a439f827b6640e9563921561dfdbb7</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
+    <media:content url="/img/a86932ebf625491da09647adba0c1f5a386c48b1-1797245169-8ab08580-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/a86932ebf625491da09647adba0c1f5a386c48b1-1797245169-8ab08580-1200x630.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Marsalforn breakwater faces further delays as funding cut to €50,000</title>
+    <link>https://timesofmalta.com/article/marsalforn-breakwater-faces-delays-budget-halved-50000.1138465</link>
+    <description>The long-promised Marsalforn breakwater faces further delays after funding for the coastal village’s master plan was cut to €50,000 in the 2027 Budget, seven years after a public consultation began. A Gozo Regional Development Authority feasibility study estimates the breakwater and passenger landing point would cost more than €30 million, suggesting major construction is unlikely to start in 2027. The project has been a government pledge since 2013.</description>
+    <content:encoded><![CDATA[<p>The long-promised Marsalforn breakwater faces further delays after funding for the coastal village’s master plan was cut to €50,000 in the 2027 Budget, seven years after a public consultation began. A Gozo Regional Development Authority feasibility study estimates the breakwater and passenger landing point would cost more than €30 million, suggesting major construction is unlikely to start in 2027. The project has been a government pledge since 2013.</p><p><img src="/img/57c817efa30a48b526c14b1fd14ad38fc1caff16-1797009766-9e7b3934-1200x630.jpg" alt="Marsalforn seafront in Gozo" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Mon, 14 Dec 2026 11:33:00 +0100</pubDate>
+    <guid isPermaLink="false">b8b2a6174813cc5a3c5fc886b1e72405</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
+    <media:content url="/img/57c817efa30a48b526c14b1fd14ad38fc1caff16-1797009766-9e7b3934-1200x630.jpg" medium="image" />
+    <enclosure url="/img/57c817efa30a48b526c14b1fd14ad38fc1caff16-1797009766-9e7b3934-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Four days without water as supply disruptions hit several localities</title>
+    <link>https://timesofmalta.com/article/water-interruptions-across-malta-linked-thirdparty-faults.1138497</link>
+    <description>Around a dozen apartments in Mġarr were left without running water for four days amid supply disruptions across several localities. Residents on Triq il-Kbira said the Water Services Corporation blamed a pump failure, with roadworks ongoing on the street for two months. Other areas, including Sqaq iż-Żabra, were also affected after WSC messages attributed suspensions to “third party faults”.</description>
+    <content:encoded><![CDATA[<p>Around a dozen apartments in Mġarr were left without running water for four days amid supply disruptions across several localities. Residents on Triq il-Kbira said the Water Services Corporation blamed a pump failure, with roadworks ongoing on the street for two months. Other areas, including Sqaq iż-Żabra, were also affected after WSC messages attributed suspensions to “third party faults”.</p><p><img src="/img/50d1bb909c0e35de17e0c95c061a139b2be692ae-1797091830-fb65fdcb-1200x630.jpg" alt="Water supply disruption" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Mon, 14 Dec 2026 11:27:00 +0100</pubDate>
+    <guid isPermaLink="false">f86ac965b4426819abf1d189524e331c</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
+    <media:content url="/img/50d1bb909c0e35de17e0c95c061a139b2be692ae-1797091830-fb65fdcb-1200x630.jpg" medium="image" />
+    <enclosure url="/img/50d1bb909c0e35de17e0c95c061a139b2be692ae-1797091830-fb65fdcb-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>11 residents still homeless after Swatar blast despite €1,000 grant</title>
+    <link>https://timesofmalta.com/article/residents-still-homeless-swatar-blast-despite-1000-government-grant.1138552</link>
+    <description>Eleven residents displaced by the Swatar explosion remain without a home despite each receiving a €1,000 government grant for temporary accommodation. The Housing Authority said €29,000 was distributed among 29 applicants after the multi-storey building at Triq it-Torri and Triq Girgor Gatt was damaged in an explosion earlier this month. The building remains stabilised with jackstands, and Home Affairs Minister Glenn Bedingfield had said it is unstable and badly damaged.</description>
+    <content:encoded><![CDATA[<p>Eleven residents displaced by the Swatar explosion remain without a home despite each receiving a €1,000 government grant for temporary accommodation. The Housing Authority said €29,000 was distributed among 29 applicants after the multi-storey building at Triq it-Torri and Triq Girgor Gatt was damaged in an explosion earlier this month. The building remains stabilised with jackstands, and Home Affairs Minister Glenn Bedingfield had said it is unstable and badly damaged.</p><p><img src="/img/f07405a05b5dd96a7e404b696341eae2b3afbf14-1797240813-25743a8a-1200x630.jpeg" alt="Swatar explosion damaged building" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Mon, 14 Dec 2026 10:45:00 +0100</pubDate>
+    <guid isPermaLink="false">0630b57f3b6711e52eaf4c92688850ed</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
+    <media:content url="/img/f07405a05b5dd96a7e404b696341eae2b3afbf14-1797240813-25743a8a-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/f07405a05b5dd96a7e404b696341eae2b3afbf14-1797240813-25743a8a-1200x630.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Parliament votes on Budget 2027 as Labour calls it a test for the Opposition</title>
+    <link>https://www.independent.com.mt/articles/2026-12-14/local-news/PL-says-Parliament-vote-on-budget-a-test-for-PN-6736295480</link>
+    <description>Parliament was due to vote on the 2027 Budget on Monday, with the Labour Party stating its government would back a Budget that retains energy subsidies, doubles the tax cut for working parents, introduces a €1,000 Super Bonus, raises pensions, cuts business taxes and provides free therapies for children with disabilities. Labour said the vote would test whether the Opposition puts the national interest ahead of partisan politics, and said it would stand against an Opposition omnibus bill framed as seeking to label Malta a “Mafia State”. The Opposition’s position was not set out in Labour’s statement.</description>
+    <content:encoded><![CDATA[<p>Parliament was due to vote on the 2027 Budget on Monday, with the Labour Party stating its government would back a Budget that retains energy subsidies, doubles the tax cut for working parents, introduces a €1,000 Super Bonus, raises pensions, cuts business taxes and provides free therapies for children with disabilities. Labour said the vote would test whether the Opposition puts the national interest ahead of partisan politics, and said it would stand against an Opposition omnibus bill framed as seeking to label Malta a “Mafia State”. The Opposition’s position was not set out in Labour’s statement.</p><p><img src="/img/7a60faea9c9c.jpg" alt="Parliament chamber in Malta" /></p><p><em>Sources: Malta Independent, Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Mon, 14 Dec 2026 09:32:00 +0100</pubDate>
+    <guid isPermaLink="false">d2a088a6f29139180745958c622d80ec</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
+    <media:content url="/img/7a60faea9c9c.jpg" medium="image" />
+    <enclosure url="/img/7a60faea9c9c.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Momentum calls for 3% national electoral quota after President’s Republic Day warning</title>
+    <link>https://timesofmalta.com/article/president-call-electoral-system-reform-heeded-momentum.1138546</link>
+    <description>Momentum has urged the government and Opposition to introduce a 3% national electoral threshold, following President Myriam Spiteri Debono’s Republic Day address highlighting the lack of representation for smaller parties. The President noted that smaller parties collectively took 10,869 first-count votes in the May 2026 general election — up 1,561 on 2022 — without winning a single seat. Momentum described the situation as a “significant democratic deficit”, arguing that votes spread across thirteen electoral districts lock smaller parties out of Parliament.</description>
+    <content:encoded><![CDATA[<p>Momentum has urged the government and Opposition to introduce a 3% national electoral threshold, following President Myriam Spiteri Debono’s Republic Day address highlighting the lack of representation for smaller parties. The President noted that smaller parties collectively took 10,869 first-count votes in the May 2026 general election — up 1,561 on 2022 — without winning a single seat. Momentum described the situation as a “significant democratic deficit”, arguing that votes spread across thirteen electoral districts lock smaller parties out of Parliament.</p><p><img src="/img/08f1a56df5cb01495d9544cf9e5cd88f2999c5c2-1797235050-d11be18c-1200x630.png" alt="Maltese Parliament" /></p><p><em>Sources: Times of Malta, Malta Today</em></p>]]></content:encoded>
+    <pubDate>Mon, 14 Dec 2026 08:46:00 +0100</pubDate>
+    <guid isPermaLink="false">b3af742016c9a4aea29897a58c8417f0</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
+    <media:content url="/img/08f1a56df5cb01495d9544cf9e5cd88f2999c5c2-1797235050-d11be18c-1200x630.png" medium="image" />
+    <enclosure url="/img/08f1a56df5cb01495d9544cf9e5cd88f2999c5c2-1797235050-d11be18c-1200x630.png" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>17 people found in Malta illegally, repatriation processes launched</title>
+    <link>https://timesofmalta.com/article/17-found-malta-illegally.1138544</link>
+    <description>Home Affairs Minister Glenn Bedingfield said 17 people found staying in Malta illegally were held, with nine arrested at the airport attempting to enter from other European countries and eight found staying illegally in Paola over the weekend. Repatriation processes have been launched.</description>
+    <content:encoded><![CDATA[<p>Home Affairs Minister Glenn Bedingfield said 17 people found staying in Malta illegally were held, with nine arrested at the airport attempting to enter from other European countries and eight found staying illegally in Paola over the weekend. Repatriation processes have been launched.</p><p><img src="/img/214fb5941304c9e9a98fd7255a0fd2b3b5f93280-1797229596-25a80e13-1200x630.jpg" alt="Police immigration enforcement" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Mon, 14 Dec 2026 07:23:00 +0100</pubDate>
+    <guid isPermaLink="false">2ef3c61fcf9a7b12abb4ecec73779ca9</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
+    <media:content url="/img/214fb5941304c9e9a98fd7255a0fd2b3b5f93280-1797229596-25a80e13-1200x630.jpg" medium="image" />
+    <enclosure url="/img/214fb5941304c9e9a98fd7255a0fd2b3b5f93280-1797229596-25a80e13-1200x630.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
     <title>Central Bank study: inheritances make Maltese households 57% wealthier</title>
