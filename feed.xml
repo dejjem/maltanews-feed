@@ -9,8 +9,8 @@
   <link>https://maltanews.pages.dev/</link>
   <description>Daily Malta news digest, automated. Curated from local Maltese news sources.</description>
   <language>en-mt</language>
-  <lastBuildDate>Mon, 14 Dec 2026 16:30:51 +0100</lastBuildDate>
-  <pubDate>Mon, 14 Dec 2026 16:03:00 +0100</pubDate>
+  <lastBuildDate>Tue, 15 Dec 2026 06:35:06 +0100</lastBuildDate>
+  <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
   <generator>Hermes Malta News pipeline v3 + RSS</generator>
   <managingEditor>dejjem@gmail.com (Mark Micallef)</managingEditor>
   <atom:link href="https://maltanews.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
@@ -20,376 +20,112 @@
     <link>https://maltanews.pages.dev/</link>
   </image>
   <item>
-    <title>63% of Maltese businesses held or raised sales during Black Friday 2026</title>
-    <link>https://www.independent.com.mt/articles/2026-12-14/local-news/63-of-Maltese-businesses-maintained-or-increased-sales-during-Black-Friday-2026-survey-finds-6736295498</link>
-    <description>A Malta Chamber of SMEs survey of 150 businesses found 63% recorded stable or higher sales during Black Friday 2026, with 23% reporting an increase. An effective online presence and social media promotion were cited by 58.8% of respondents as the main contributor to successful campaigns, and half of businesses extended promotions throughout November. The Chamber said early indications suggest a positive 2026 festive season for local trade.</description>
-    <content:encoded><![CDATA[<p>A Malta Chamber of SMEs survey of 150 businesses found 63% recorded stable or higher sales during Black Friday 2026, with 23% reporting an increase. An effective online presence and social media promotion were cited by 58.8% of respondents as the main contributor to successful campaigns, and half of businesses extended promotions throughout November. The Chamber said early indications suggest a positive 2026 festive season for local trade.</p><p><img src="/img/bf19f235710e.jpg" alt="Malta Chamber of SMEs Black Friday campaign" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
-    <pubDate>Mon, 14 Dec 2026 16:03:00 +0100</pubDate>
-    <guid isPermaLink="false">014b567a4433b5ee6703ed0702f67de1</guid>
+    <title>GWU backs President’s warning that budget measures create a divide between Maltese and foreign workers</title>
+    <link>https://timesofmalta.com/article/gwu-shares-president-concern-divide-created-budget-measures.1138578</link>
+    <description>The General Workers’ Union on Monday backed President Myriam Spiteri Debono, who said Budget 2027 creates for the first time a formal distinction between Maltese and non-EU workers. The union said foreign workers should not be afraid to join a trade union and stressed that unity between Maltese and foreign workers is essential in the fight against exploitation and discrimination. Among the measures cited are the removal of free public transport and childcare for third-country nationals who are not long-term residents, together with higher work permit and driving licence fees.</description>
+    <content:encoded><![CDATA[<p>The General Workers’ Union on Monday backed President Myriam Spiteri Debono, who said Budget 2027 creates for the first time a formal distinction between Maltese and non-EU workers. The union said foreign workers should not be afraid to join a trade union and stressed that unity between Maltese and foreign workers is essential in the fight against exploitation and discrimination. Among the measures cited are the removal of free public transport and childcare for third-country nationals who are not long-term residents, together with higher work permit and driving licence fees.</p><p><img src="/img/34e7a2b504832d3857e2f30366b261e295d30c59-1797264413-df478ff1-1200x630.jpeg" alt="GWU backing the President over budget measures affecting foreign workers" /></p><p><em>Sources: Times of Malta, Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">042ff2e348764ce40e21f483b16133c9</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-15</source>
+    <media:content url="/img/34e7a2b504832d3857e2f30366b261e295d30c59-1797264413-df478ff1-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/34e7a2b504832d3857e2f30366b261e295d30c59-1797264413-df478ff1-1200x630.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Malta’s second interconnector cable sets sail from the United States</title>
+    <link>https://lovinmalta.com/news/local/maltas-second-interconnector-cable-sets-sail-from-the-united-states/</link>
+    <description>The 100km submarine cable that will give Malta a second electricity link to Sicily has been loaded onto the cable-laying vessel Electra at the Nexans plant in Charleston, South Carolina, and is expected to reach Malta by the end of December. Installation works will link Baħar iċ-Ċagħaq to Marina di Ragusa in Sicily as part of the €300 million project. Energy Minister Miriam Dalli said the investment will make the country’s electricity supply more resilient.</description>
+    <content:encoded><![CDATA[<p>The 100km submarine cable that will give Malta a second electricity link to Sicily has been loaded onto the cable-laying vessel Electra at the Nexans plant in Charleston, South Carolina, and is expected to reach Malta by the end of December. Installation works will link Baħar iċ-Ċagħaq to Marina di Ragusa in Sicily as part of the €300 million project. Energy Minister Miriam Dalli said the investment will make the country’s electricity supply more resilient.</p><p><img src="/img/GABE-FB-COVER-25-2-1024x536.jpg" alt="Submarine interconnector cable being loaded onto the cable-laying vessel Electra" /></p><p><em>Sources: Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">38b1754d680971f40713b129f7532fa1</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-15</source>
+    <media:content url="/img/GABE-FB-COVER-25-2-1024x536.jpg" medium="image" />
+    <enclosure url="/img/GABE-FB-COVER-25-2-1024x536.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Farmer wins appeal to stay on Żebbuġ land tilled by family for 130 years</title>
+    <link>https://timesofmalta.com/article/farmer-wins-appeal-stay-zebbug-land-tilled-family-130-years.1138579</link>
+    <description>The court overturned an eviction order against John Farrugia, whose family has worked a Żebbuġ plot for around 130 years, while confirming that the landowners’ fundamental property rights had been breached before the 2022 amendments to agricultural leasing law. The Constitutional Court noted the landowners had avenues to seek higher rent or evict tenants but had not pursued either.</description>
+    <content:encoded><![CDATA[<p>The court overturned an eviction order against John Farrugia, whose family has worked a Żebbuġ plot for around 130 years, while confirming that the landowners’ fundamental property rights had been breached before the 2022 amendments to agricultural leasing law. The Constitutional Court noted the landowners had avenues to seek higher rent or evict tenants but had not pursued either.</p><p><img src="/img/f7eb97f7f613c366ed80712ea61e8d37b92a9b08-1797265293-8a04bce4-1200x630.jpg" alt="Agricultural land in Zebbug" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">88c01a6986d11dd3df86d43ac935632f</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-15</source>
+    <media:content url="/img/f7eb97f7f613c366ed80712ea61e8d37b92a9b08-1797265293-8a04bce4-1200x630.jpg" medium="image" />
+    <enclosure url="/img/f7eb97f7f613c366ed80712ea61e8d37b92a9b08-1797265293-8a04bce4-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>More businesses saw Black Friday sales fall than rise, survey suggests</title>
+    <link>https://timesofmalta.com/article/black-friday-netted-less-sales-last-year-third-smes-survey.1138580</link>
+    <description>More than a third of the 150 businesses surveyed by the Malta Chamber of SMEs reported a drop in Black Friday sales compared with last year, despite extending promotions through November. Only 23 per cent reported higher sales and 40 per cent said sales were unchanged, with a third of those seeing declines reporting drops of over 30 per cent.</description>
+    <content:encoded><![CDATA[<p>More than a third of the 150 businesses surveyed by the Malta Chamber of SMEs reported a drop in Black Friday sales compared with last year, despite extending promotions through November. Only 23 per cent reported higher sales and 40 per cent said sales were unchanged, with a third of those seeing declines reporting drops of over 30 per cent.</p><p><img src="/img/b54a4fe211a150c14c86118d7a168de84bbd2caf-1797267134-d5e40824-1200x630.jpg" alt="Black Friday sales survey among Maltese SMEs" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">57ac8136a62807b25c262f2120bb81ae</guid>
     <category>Infrastructure &amp; Transport</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
-    <media:content url="/img/bf19f235710e.jpg" medium="image" />
-    <enclosure url="/img/bf19f235710e.jpg" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-15</source>
+    <media:content url="/img/b54a4fe211a150c14c86118d7a168de84bbd2caf-1797267134-d5e40824-1200x630.jpg" medium="image" />
+    <enclosure url="/img/b54a4fe211a150c14c86118d7a168de84bbd2caf-1797267134-d5e40824-1200x630.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>Boy critically injured in Baħar iċ-Ċagħaq boat crash returns to school</title>
-    <link>https://timesofmalta.com/article/boy-victim-boating-accident-returns-school.1138574</link>
-    <description>Ben Caruana Rizzo, 14, returned to the Mediterranean College of Sport after being critically injured when a boat ran aground on the Is-Sikka s-Safra reef off Baħar iċ-Ċagħaq on 8 November, an accident that killed his father Keith Caruana, 48. Ben spent almost four weeks in hospital before going home earlier this month. His mother Yanika Rizzo said the school had given him the warmest welcome and that he had not left her side since 8 November.</description>
-    <content:encoded><![CDATA[<p>Ben Caruana Rizzo, 14, returned to the Mediterranean College of Sport after being critically injured when a boat ran aground on the Is-Sikka s-Safra reef off Baħar iċ-Ċagħaq on 8 November, an accident that killed his father Keith Caruana, 48. Ben spent almost four weeks in hospital before going home earlier this month. His mother Yanika Rizzo said the school had given him the warmest welcome and that he had not left her side since 8 November.</p><p><img src="/img/034a2ac7335885944999b8ee87b17a2f81388ff2-1797257954-e0b5d7a9-1200x630.jpg" alt="Boy returns to school after boating accident" /></p><p><em>Sources: Times of Malta, Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Mon, 14 Dec 2026 15:20:00 +0100</pubDate>
-    <guid isPermaLink="false">bf1160c49a4ce986f995536801a31ff9</guid>
+    <title>‘Gozo overdevelopment leading to illegal dumping of waste’: DLĦ Għawdex</title>
+    <link>https://timesofmalta.com/article/gozo-overdevelopment-leading-illegal-dumping-waste-dlh-ghawdex.1138582</link>
+    <description>Environmental NGO Din l-Art Ħelwa Għawdex said overdevelopment in Gozo is driving the illegal dumping of construction waste across the island, warning that more than 15,000 dwellings have been approved in the past 15 years against a 2011 census total of 25,070. It called for enforcement to be consistent regardless of whether waste comes from a household or a construction site, as residents face €150 fines for taking out rubbish on the wrong days.</description>
+    <content:encoded><![CDATA[<p>Environmental NGO Din l-Art Ħelwa Għawdex said overdevelopment in Gozo is driving the illegal dumping of construction waste across the island, warning that more than 15,000 dwellings have been approved in the past 15 years against a 2011 census total of 25,070. It called for enforcement to be consistent regardless of whether waste comes from a household or a construction site, as residents face €150 fines for taking out rubbish on the wrong days.</p><p><img src="/img/1230654aa294f9327f734c3a9ed8ad8a988e033b-1797271191-fe6e19ef-1200x630.jpg" alt="Construction waste dumped in Gozo" /></p><p><em>Sources: Times of Malta, Malta Today</em></p>]]></content:encoded>
+    <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">bdbb5a2a0ea9984a72d4548a96339a85</guid>
     <category>Infrastructure &amp; Transport</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
-    <media:content url="/img/034a2ac7335885944999b8ee87b17a2f81388ff2-1797257954-e0b5d7a9-1200x630.jpg" medium="image" />
-    <enclosure url="/img/034a2ac7335885944999b8ee87b17a2f81388ff2-1797257954-e0b5d7a9-1200x630.jpg" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-15</source>
+    <media:content url="/img/1230654aa294f9327f734c3a9ed8ad8a988e033b-1797271191-fe6e19ef-1200x630.jpg" medium="image" />
+    <enclosure url="/img/1230654aa294f9327f734c3a9ed8ad8a988e033b-1797271191-fe6e19ef-1200x630.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>Government votes down PN omnibus bill on Daphne inquiry recommendations</title>
-    <link>https://www.maltatoday.com.mt/news/national/146336/government_votes_against_pns_omnibus_bill_on_public_inquiry_reforms</link>
-    <description>The Nationalist Party’s omnibus bill, which proposed 10 measures to implement recommendations of the Daphne Caruana Galizia public inquiry, failed its second reading with 33 Opposition MPs in favour and 39 government MPs against. The bill will drop off the agenda when Parliament reconvenes on 11 January, while the government’s own media reform remains on the table. PN justice spokesperson Joe Giglio had argued the bill was broader than the government’s media reform, and Opposition leader Alex Borg said the PN would back the government’s version if it improved the situation; Prime Minister Robert Abela dismissed the Opposition bill as amateurish. The PN accused the government of acting out of partisan spite, while Labour said the Opposition had sought laws that would brand Malta a “Mafia State”.</description>
-    <content:encoded><![CDATA[<p>The Nationalist Party’s omnibus bill, which proposed 10 measures to implement recommendations of the Daphne Caruana Galizia public inquiry, failed its second reading with 33 Opposition MPs in favour and 39 government MPs against. The bill will drop off the agenda when Parliament reconvenes on 11 January, while the government’s own media reform remains on the table. PN justice spokesperson Joe Giglio had argued the bill was broader than the government’s media reform, and Opposition leader Alex Borg said the PN would back the government’s version if it improved the situation; Prime Minister Robert Abela dismissed the Opposition bill as amateurish. The PN accused the government of acting out of partisan spite, while Labour said the Opposition had sought laws that would brand Malta a “Mafia State”.</p><p><img src="/img/db8eaf3047c7.jpg" alt="Parliament chamber during the PN omnibus bill vote" /></p><p><em>Sources: Malta Today, Malta Independent, Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Mon, 14 Dec 2026 14:53:00 +0100</pubDate>
-    <guid isPermaLink="false">6b8e5bcc0c89d0d2697d4c307078f14d</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
-    <media:content url="/img/db8eaf3047c7.jpg" medium="image" />
-    <enclosure url="/img/db8eaf3047c7.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Parliament unanimously enacts planning appeals reform into law</title>
-    <link>https://www.independent.com.mt/articles/2026-12-14/local-news/Parliament-unanimously-enacts-planning-appeals-reform-into-law-6736295494</link>
-    <description>MPs unanimously approved the long-awaited reform of the planning appeals process in the final plenary of 2026, with planning permits now suspended automatically when an appeal against a project is lodged and all works prohibited until the appeal is decided. The reform also sets stricter deadlines for appeal decisions and follows the shelving of Bills 143 and 144 in 2025, which critics called a developers’ wish list and which triggered large protests in Valletta. Infrastructure Minister Jonathan Attard said the change addresses cases where works continued while appeals were still pending.</description>
-    <content:encoded><![CDATA[<p>MPs unanimously approved the long-awaited reform of the planning appeals process in the final plenary of 2026, with planning permits now suspended automatically when an appeal against a project is lodged and all works prohibited until the appeal is decided. The reform also sets stricter deadlines for appeal decisions and follows the shelving of Bills 143 and 144 in 2025, which critics called a developers’ wish list and which triggered large protests in Valletta. Infrastructure Minister Jonathan Attard said the change addresses cases where works continued while appeals were still pending.</p><p><img src="/img/17d702b8876e.jpg" alt="Planning and development in Malta" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
-    <pubDate>Mon, 14 Dec 2026 14:32:00 +0100</pubDate>
-    <guid isPermaLink="false">c5de05e54080b1148af34232d341a5ff</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
-    <media:content url="/img/17d702b8876e.jpg" medium="image" />
-    <enclosure url="/img/17d702b8876e.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Parliament approves Budget 2027 by 39 votes to 33 and rises for Christmas recess</title>
-    <link>https://timesofmalta.com/article/parliament-approves-budget-2027.1138568</link>
-    <description>Parliament approved the €11 billion Budget 2027 on Monday afternoon with 39 government MPs voting in favour and 33 opposition MPs against, with all 22 Opposition amendments rejected by the same margin. Ministers’ individual expenditure resolutions were approved ministry by ministry over a vote lasting almost two hours, after which Parliament adjourned for a four-week Christmas recess until 11 January. The budget, presented by Finance Minister Clyde Caruana on 26 October, keeps the €1,000 super bonus, adds €400 million in energy and fuel subsidies, raises pensions by €520 a year, doubles the tax cut for working parents and cuts business tax from 35% to 25% for firms with turnover up to €1 million, while removing free transport and childcare for non-resident third-country nationals and raising permit and driving licence fees.</description>
-    <content:encoded><![CDATA[<p>Parliament approved the €11 billion Budget 2027 on Monday afternoon with 39 government MPs voting in favour and 33 opposition MPs against, with all 22 Opposition amendments rejected by the same margin. Ministers’ individual expenditure resolutions were approved ministry by ministry over a vote lasting almost two hours, after which Parliament adjourned for a four-week Christmas recess until 11 January. The budget, presented by Finance Minister Clyde Caruana on 26 October, keeps the €1,000 super bonus, adds €400 million in energy and fuel subsidies, raises pensions by €520 a year, doubles the tax cut for working parents and cuts business tax from 35% to 25% for firms with turnover up to €1 million, while removing free transport and childcare for non-resident third-country nationals and raising permit and driving licence fees.</p><p><img src="/img/96ac311df6de6f62afd882b9a4e30bec12e5abdf-1797254634-d0d2ab95-1200x630.png" alt="Parliament approves Budget 2027" /></p><p><em>Sources: Times of Malta, Malta Today, Malta Independent (PL)</em></p>]]></content:encoded>
-    <pubDate>Mon, 14 Dec 2026 14:30:00 +0100</pubDate>
-    <guid isPermaLink="false">b4e02a311b50363ad863514f93c0e2dd</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
-    <media:content url="/img/96ac311df6de6f62afd882b9a4e30bec12e5abdf-1797254634-d0d2ab95-1200x630.png" medium="image" />
-    <enclosure url="/img/96ac311df6de6f62afd882b9a4e30bec12e5abdf-1797254634-d0d2ab95-1200x630.png" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Auditor General: Ta’ Qali gravel works billed only after completion</title>
-    <link>https://timesofmalta.com/article/first-gravel-laid-ta-qali-government-asked-approve-cost.1138567</link>
-    <description>A National Audit Office report published on Monday found that the government was left to foot a €367,147 bill for the Ta’ Qali gravel works because spending approval was requested only after the job had been completed. The permanent secretary criticised the decision to bypass normal procurement, and the auditor general said the sequence raised doubts about the urgency rationale. The sand was imported from Greece and laid by Bonnici Bros Ltd through a direct order, without environmental permits or an impact assessment.</description>
-    <content:encoded><![CDATA[<p>A National Audit Office report published on Monday found that the government was left to foot a €367,147 bill for the Ta’ Qali gravel works because spending approval was requested only after the job had been completed. The permanent secretary criticised the decision to bypass normal procurement, and the auditor general said the sequence raised doubts about the urgency rationale. The sand was imported from Greece and laid by Bonnici Bros Ltd through a direct order, without environmental permits or an impact assessment.</p><p><img src="/img/40c64cb0c22ea9c72f7f75fadcbb63b3bc68c20f-1797253870-7c194ada-1200x630.jpg" alt="Ta&#x27; Qali picnic area covered in gravel" /></p><p><em>Sources: Times of Malta, Malta Today, Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Mon, 14 Dec 2026 14:15:00 +0100</pubDate>
-    <guid isPermaLink="false">e2aede4f2bab2ef8513b6010158c81ec</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
-    <media:content url="/img/40c64cb0c22ea9c72f7f75fadcbb63b3bc68c20f-1797253870-7c194ada-1200x630.jpg" medium="image" />
-    <enclosure url="/img/40c64cb0c22ea9c72f7f75fadcbb63b3bc68c20f-1797253870-7c194ada-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Constitutional Court rejects Mark Camilleri’s appeal over leaked Cutajar–Yorgen Fenech chats</title>
-    <link>https://timesofmalta.com/article/criminal-proceedings-journalist-breach-rights-court-confirms.1138566</link>
-    <description>In a 51-page judgment delivered on Monday, the Constitutional Court ruled that an order directing police to prosecute author and blogger Mark Camilleri over a breach of a court-imposed publication ban did not violate his fundamental rights to freedom of expression or a fair hearing. The court stressed that journalists cannot claim immunity from criminal law merely because they consider what they publish to be in the public interest. The case dates back to the leaked WhatsApp conversations that triggered a political storm in 2021.</description>
-    <content:encoded><![CDATA[<p>In a 51-page judgment delivered on Monday, the Constitutional Court ruled that an order directing police to prosecute author and blogger Mark Camilleri over a breach of a court-imposed publication ban did not violate his fundamental rights to freedom of expression or a fair hearing. The court stressed that journalists cannot claim immunity from criminal law merely because they consider what they publish to be in the public interest. The case dates back to the leaked WhatsApp conversations that triggered a political storm in 2021.</p><p><img src="/img/rosianne_and_mark_camilleri.jpg" alt="Mark Camilleri and Rosianne Cutajar case" /></p><p><em>Sources: Times of Malta, Malta Today</em></p>]]></content:encoded>
-    <pubDate>Mon, 14 Dec 2026 14:10:00 +0100</pubDate>
-    <guid isPermaLink="false">f498e88d45749a116160ff5e782a43d4</guid>
+    <title>Court sends €474 million Pixkerija tender back to square one</title>
+    <link>https://www.maltatoday.com.mt/news/national/146340/court_sends_474_million_pixkerija_tender_back_to_square_one_says_procurement_watchdog_overstepped_the_mark</link>
+    <description>The Court of Appeal found the Public Contracts Review Board “went too far” when it ordered parts of Carmelo Stivala Group’s bid for Valletta’s Old Fish Market to be disclosed to rival Bonnici Brothers, which had not asked for it. More than two years after Stivala was picked, the 65-year concession returns to a newly appointed evaluation committee.</description>
+    <content:encoded><![CDATA[<p>The Court of Appeal found the Public Contracts Review Board “went too far” when it ordered parts of Carmelo Stivala Group’s bid for Valletta’s Old Fish Market to be disclosed to rival Bonnici Brothers, which had not asked for it. More than two years after Stivala was picked, the 65-year concession returns to a newly appointed evaluation committee.</p><p><img src="/img/pixkerija_project_-_old_fish_market_building.jpeg" alt="Pixkerija old fish market redevelopment project" /></p><p><em>Sources: Malta Today</em></p>]]></content:encoded>
+    <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">662329b697c6c1781bd7ded893a29485</guid>
     <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
-    <media:content url="/img/rosianne_and_mark_camilleri.jpg" medium="image" />
-    <enclosure url="/img/rosianne_and_mark_camilleri.jpg" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-15</source>
+    <media:content url="/img/pixkerija_project_-_old_fish_market_building.jpeg" medium="image" />
+    <enclosure url="/img/pixkerija_project_-_old_fish_market_building.jpeg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>Jonathan Ferris cleared of Egrant perjury charge after six-year battle</title>
-    <link>https://timesofmalta.com/article/ferris-muddled-facts-egrant-inquiry-commit-perjury-court.1138565</link>
-    <description>Former police inspector and FIAU investigator Jonathan Ferris was acquitted of perjury on Monday, more than six years after proceedings opened over his Egrant inquiry testimony. Magistrate Marse-Ann Farrugia ruled that although Ferris made several factually incorrect statements, the prosecution failed to prove he deliberately lied under oath, the inaccuracies being likely due to memory lapses.</description>
-    <content:encoded><![CDATA[<p>Former police inspector and FIAU investigator Jonathan Ferris was acquitted of perjury on Monday, more than six years after proceedings opened over his Egrant inquiry testimony. Magistrate Marse-Ann Farrugia ruled that although Ferris made several factually incorrect statements, the prosecution failed to prove he deliberately lied under oath, the inaccuracies being likely due to memory lapses.</p><p><img src="/img/2.1_jonathan_ferris.jpg" alt="Jonathan Ferris" /></p><p><em>Sources: Times of Malta, Malta Today</em></p>]]></content:encoded>
-    <pubDate>Mon, 14 Dec 2026 13:31:00 +0100</pubDate>
-    <guid isPermaLink="false">df601ce7422e5d341c8d816fba6c63ea</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
-    <media:content url="/img/2.1_jonathan_ferris.jpg" medium="image" />
-    <enclosure url="/img/2.1_jonathan_ferris.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Constitutional Court rejects Mark Camilleri’s appeal over leaked Cutajar–Yorgen Fenech chats</title>
-    <link>https://www.maltatoday.com.mt/news/court_and_police/146333/mark_camilleri_loses_constitutional_appeal_over_leaked_rosianne_cutajaryorgen_fenech_chats</link>
-    <description>In a 51-page judgment delivered on Monday, the Constitutional Court ruled that an order directing police to prosecute author and blogger Mark Camilleri over a breach of a court-imposed publication ban did not violate his fundamental rights to freedom of expression or a fair hearing. The court stressed that journalists cannot claim immunity from criminal law merely because they consider what they publish to be in the public interest. The case dates back to the leaked WhatsApp conversations that triggered a political storm in 2021.</description>
-    <content:encoded><![CDATA[<p>In a 51-page judgment delivered on Monday, the Constitutional Court ruled that an order directing police to prosecute author and blogger Mark Camilleri over a breach of a court-imposed publication ban did not violate his fundamental rights to freedom of expression or a fair hearing. The court stressed that journalists cannot claim immunity from criminal law merely because they consider what they publish to be in the public interest. The case dates back to the leaked WhatsApp conversations that triggered a political storm in 2021.</p><p><img src="/img/rosianne_and_mark_camilleri.jpg" alt="Mark Camilleri and Rosianne Cutajar case" /></p><p><em>Sources: Malta Today</em></p>]]></content:encoded>
-    <pubDate>Mon, 14 Dec 2026 12:58:00 +0100</pubDate>
-    <guid isPermaLink="false">603cd8677e006826faccdedae078c5dd</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
-    <media:content url="/img/rosianne_and_mark_camilleri.jpg" medium="image" />
-    <enclosure url="/img/rosianne_and_mark_camilleri.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Planning Authority approves six new billboards on ODZ land</title>
-    <link>https://timesofmalta.com/article/pa-approves-six-new-billboards-odz-land.1138563</link>
-    <description>The Planning Authority approved six new billboards on land outside the development zone on Monday, paving the way for their installation along several arterial roads. Five are earmarked for roads in Mġarr and St Paul’s Bay, with the sixth for Mdina Road in Qormi. The decisions suggest the proliferation of roadside billboards shows no sign of abating since the May election campaign.</description>
-    <content:encoded><![CDATA[<p>The Planning Authority approved six new billboards on land outside the development zone on Monday, paving the way for their installation along several arterial roads. Five are earmarked for roads in Mġarr and St Paul’s Bay, with the sixth for Mdina Road in Qormi. The decisions suggest the proliferation of roadside billboards shows no sign of abating since the May election campaign.</p><p><img src="/img/217bae536a6232cef990a5cedb05a581e154db04-1797247414-f8db1e45-1200x630.png" alt="Billboards along Malta roads" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Mon, 14 Dec 2026 12:34:00 +0100</pubDate>
-    <guid isPermaLink="false">a2975cf39a84597e0c5e9bd619e08d50</guid>
+    <title>Former middlemen denied compensation over loss of Pitkalija licences</title>
+    <link>https://www.maltatoday.com.mt/news/court_and_police/146341/former_middlemen_denied_compensation_over_loss_of_pitkalija_licences</link>
+    <description>The Court of Appeal rejected compensation claims by former pitkala who said they were forced out of business by a 2015 rule requiring bank guarantees of 10 per cent of sales. The operators said the short notice of the 2021 licence renewals affected the livelihoods of around 80 workers, but the court upheld the earlier ruling that the government is not liable for the alleged financial losses.</description>
+    <content:encoded><![CDATA[<p>The Court of Appeal rejected compensation claims by former pitkala who said they were forced out of business by a 2015 rule requiring bank guarantees of 10 per cent of sales. The operators said the short notice of the 2021 licence renewals affected the livelihoods of around 80 workers, but the court upheld the earlier ruling that the government is not liable for the alleged financial losses.</p><p><img src="/img/8_pc_pitkali.jpeg" alt="Pitkalija market at Ta Qali" /></p><p><em>Sources: Malta Today</em></p>]]></content:encoded>
+    <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">6310916bade941e38cdadc5a0fd191aa</guid>
     <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
-    <media:content url="/img/217bae536a6232cef990a5cedb05a581e154db04-1797247414-f8db1e45-1200x630.png" medium="image" />
-    <enclosure url="/img/217bae536a6232cef990a5cedb05a581e154db04-1797247414-f8db1e45-1200x630.png" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-15</source>
+    <media:content url="/img/8_pc_pitkali.jpeg" medium="image" />
+    <enclosure url="/img/8_pc_pitkali.jpeg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>BOV chief: population decrease would not trigger a negative equity crisis</title>
-    <link>https://timesofmalta.com/article/no-risk-negative-equity-crisis-population-decreases-says-bov-chief.1138526</link>
-    <description>Bank of Valletta CEO Kenneth Farrugia said he does not see a risk of buy-to-let owners being pushed into negative equity if the population falls and rental values drop, pointing to the pandemic period when 95% of tourism and many foreign workers left with no impact on non-performing loans. His comments follow Budget 2027 measures raising fees and withdrawing some benefits for third-country nationals.</description>
-    <content:encoded><![CDATA[<p>Bank of Valletta CEO Kenneth Farrugia said he does not see a risk of buy-to-let owners being pushed into negative equity if the population falls and rental values drop, pointing to the pandemic period when 95% of tourism and many foreign workers left with no impact on non-performing loans. His comments follow Budget 2027 measures raising fees and withdrawing some benefits for third-country nationals.</p><p><img src="/img/0a5c714b21f95807205d66a5235195f4c9e1e12f-1797164102-9678f4b3-1200x630.jpg" alt="Bank of Valletta and housing" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Mon, 14 Dec 2026 12:31:00 +0100</pubDate>
-    <guid isPermaLink="false">184cb01c08b348db91a3afe3487c9952</guid>
-    <category>Economy</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
-    <media:content url="/img/0a5c714b21f95807205d66a5235195f4c9e1e12f-1797164102-9678f4b3-1200x630.jpg" medium="image" />
-    <enclosure url="/img/0a5c714b21f95807205d66a5235195f4c9e1e12f-1797164102-9678f4b3-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Public health experts urge stronger tobacco control after EU tax backing</title>
-    <link>https://lovinmalta.com/news/local/maltas-public-health-experts-call-for-tobacco-to-become-less-affordable/</link>
-    <description>The Malta Association of Public Health Medicine welcomed Malta’s backing for a revision of the EU Tobacco Taxation Directive but said European minimum requirements should be a baseline rather than a ceiling. MAPHM argued that making cigarettes less affordable is among the most effective ways to cut consumption and discourage young people from starting, and called for wider measures including stricter retail rules, smoke-free environments, advertising restrictions and better support for quitting.</description>
-    <content:encoded><![CDATA[<p>The Malta Association of Public Health Medicine welcomed Malta’s backing for a revision of the EU Tobacco Taxation Directive but said European minimum requirements should be a baseline rather than a ceiling. MAPHM argued that making cigarettes less affordable is among the most effective ways to cut consumption and discourage young people from starting, and called for wider measures including stricter retail rules, smoke-free environments, advertising restrictions and better support for quitting.</p><p><img src="/img/29ea3b1f3348.jpg" alt="Cigarette and tobacco taxation" /></p><p><em>Sources: Lovin Malta, Malta Independent</em></p>]]></content:encoded>
-    <pubDate>Mon, 14 Dec 2026 12:08:00 +0100</pubDate>
-    <guid isPermaLink="false">395c109942e457a7a60a1ab9ce62f3fb</guid>
-    <category>Economy</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
-    <media:content url="/img/29ea3b1f3348.jpg" medium="image" />
-    <enclosure url="/img/29ea3b1f3348.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Jonathan Ferris cleared of Egrant perjury charge after six-year battle</title>
-    <link>https://www.maltatoday.com.mt/news/court_and_police/146332/jonathan_ferris_cleared_of_egrant_perjury_charge_after_sixyear_court_battle</link>
-    <description>Former police inspector and FIAU investigator Jonathan Ferris was acquitted of perjury on Monday, more than six years after proceedings opened over his Egrant inquiry testimony. Magistrate Marse-Ann Farrugia ruled that although Ferris made several factually incorrect statements, the prosecution failed to prove he deliberately lied under oath, the inaccuracies being likely due to memory lapses.</description>
-    <content:encoded><![CDATA[<p>Former police inspector and FIAU investigator Jonathan Ferris was acquitted of perjury on Monday, more than six years after proceedings opened over his Egrant inquiry testimony. Magistrate Marse-Ann Farrugia ruled that although Ferris made several factually incorrect statements, the prosecution failed to prove he deliberately lied under oath, the inaccuracies being likely due to memory lapses.</p><p><img src="/img/2.1_jonathan_ferris.jpg" alt="Jonathan Ferris" /></p><p><em>Sources: Malta Today, Malta Independent</em></p>]]></content:encoded>
-    <pubDate>Mon, 14 Dec 2026 12:03:00 +0100</pubDate>
-    <guid isPermaLink="false">1b10c87bac745d43c561494524b3059c</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
-    <media:content url="/img/2.1_jonathan_ferris.jpg" medium="image" />
-    <enclosure url="/img/2.1_jonathan_ferris.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Abela says Malta will push hard for a strong package in EU budget talks</title>
-    <link>https://timesofmalta.com/article/abela-confident-strong-package-malta-eu-budget-talks.1138539</link>
-    <description>Prime Minister Robert Abela said on Sunday that he is confident Malta will secure a strong package in the EU's seven-year budget negotiations, even though talks have been postponed to January following the change of government in Spain. He described the negotiations as among the most difficult the EU has held, with the budget being reduced, but said Malta would keep pressing for access to cohesion funds, particularly for agriculture and fisheries. Abela argued the island is making strong cases on insularity and the particularities of its economy, backed by an experienced negotiating team and warm contacts with EU leaders. Speaking at a Labour telethon, he also said the party's future was bright, and that comparisons should be made with 2035 targets rather than 2013.</description>
-    <content:encoded><![CDATA[<p>Prime Minister Robert Abela said on Sunday that he is confident Malta will secure a strong package in the EU&#x27;s seven-year budget negotiations, even though talks have been postponed to January following the change of government in Spain. He described the negotiations as among the most difficult the EU has held, with the budget being reduced, but said Malta would keep pressing for access to cohesion funds, particularly for agriculture and fisheries. Abela argued the island is making strong cases on insularity and the particularities of its economy, backed by an experienced negotiating team and warm contacts with EU leaders. Speaking at a Labour telethon, he also said the party&#x27;s future was bright, and that comparisons should be made with 2035 targets rather than 2013.</p><p><img src="/img/2b47b173cdc1036b5d2c40312150c1663109e6a2-1797194469-755c1bb6-1200x630.jpeg" alt="Prime Minister Robert Abela speaking during a Labour Party telethon" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Mon, 14 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">d9f8b4322645415bdd3115f123281fc1</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
-    <media:content url="/img/2b47b173cdc1036b5d2c40312150c1663109e6a2-1797194469-755c1bb6-1200x630.jpeg" medium="image" />
-    <enclosure url="/img/2b47b173cdc1036b5d2c40312150c1663109e6a2-1797194469-755c1bb6-1200x630.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Borg: 2027 will be an important year for PN restructuring</title>
-    <link>https://timesofmalta.com/article/2027-important-year-pn-restructuring-borg.1138540</link>
-    <description>Nationalist Party leader Alex Borg said on Sunday that 2027 will be an important year in which the party continues to restructure and reach out to more people. Speaking in a Net TV telethon interview, Borg said the PN plans to give itself a "new dimension" and make better commercial use of its assets without selling them, noting that some remain dormant. He also said he wants the party to be "on the map" in EU and international relations, and criticised the government's decision eight years ago to shelve a €90,000 population growth report commissioned while Clyde Caruana worked at Jobs Plus. Among the PN's Sunday donations were €119,000 raised by MP Adrian Delia.</description>
-    <content:encoded><![CDATA[<p>Nationalist Party leader Alex Borg said on Sunday that 2027 will be an important year in which the party continues to restructure and reach out to more people. Speaking in a Net TV telethon interview, Borg said the PN plans to give itself a &quot;new dimension&quot; and make better commercial use of its assets without selling them, noting that some remain dormant. He also said he wants the party to be &quot;on the map&quot; in EU and international relations, and criticised the government&#x27;s decision eight years ago to shelve a €90,000 population growth report commissioned while Clyde Caruana worked at Jobs Plus. Among the PN&#x27;s Sunday donations were €119,000 raised by MP Adrian Delia.</p><p><img src="/img/95942597adebfe781d51d8a603d8fdc98c83f9da-1797194135-255a516a-1200x630.jpeg" alt="Nationalist Party leader Alex Borg during an interview" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Mon, 14 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">27e0bc9cbae667f0110cb8cbc92fd6c6</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
-    <media:content url="/img/95942597adebfe781d51d8a603d8fdc98c83f9da-1797194135-255a516a-1200x630.jpeg" medium="image" />
-    <enclosure url="/img/95942597adebfe781d51d8a603d8fdc98c83f9da-1797194135-255a516a-1200x630.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Woman asks court to drop domestic violence proceedings against partner</title>
-    <link>https://newsbook.com.mt/mara-titlob-lill-qorti-twaqqaf-il-proceduri-kontra-s-sieheb-taghha-mixli-bi-vjolenza-d/</link>
-    <description>A woman asked the court on Sunday to drop criminal proceedings against her 37-year-old partner, whom she had reported to police after an alleged argument in a boathouse in Qawra. She said she had wanted a custody arrangement for their nine-month-old child and for the man to see the baby. The man, who was arrested on Saturday, alleged the woman hits him and had threatened to kill a family member; he spoke of her addiction and her thinking about him. The magistrate told the woman that if proceedings are stopped she cannot be given protection, and she replied that she understood.</description>
-    <content:encoded><![CDATA[<p>A woman asked the court on Sunday to drop criminal proceedings against her 37-year-old partner, whom she had reported to police after an alleged argument in a boathouse in Qawra. She said she had wanted a custody arrangement for their nine-month-old child and for the man to see the baby. The man, who was arrested on Saturday, alleged the woman hits him and had threatened to kill a family member; he spoke of her addiction and her thinking about him. The magistrate told the woman that if proceedings are stopped she cannot be given protection, and she replied that she understood.</p><p><img src="/img/qorti-courts-of-justice-gustizzja-2-scaled.jpg" alt="Courts of Justice in Valletta" /></p><p><em>Sources: Newsbook, Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Mon, 14 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">37c331e4510c8e7aba6186b2b65fa9a6</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
-    <media:content url="/img/qorti-courts-of-justice-gustizzja-2-scaled.jpg" medium="image" />
-    <enclosure url="/img/qorti-courts-of-justice-gustizzja-2-scaled.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Chamber of Commerce and MALA sign agreement to strengthen aviation law</title>
-    <link>https://newsbook.com.mt/il-kamra-tal-kummerc-u-l-mala-jiffirmaw-ftehim-biex-isahhu-s-settur-tal-avjazzjoni/</link>
-    <description>The Chamber of Commerce, Enterprise and Industry of Malta and the Malta Airline Association signed a memorandum of understanding on Sunday aimed at strengthening cooperation in the field of aviation law and supporting the sector's development. Chamber CEO Dr Marthese Portelli said the agreement reflects the Chamber's commitment to strategic partners that contribute to Malta's economic growth. MALA's Nicholas Valenzia described the association's establishment as an important step for the industry, noting the sector has become fully embedded in the Maltese economy. The memorandum establishes a framework covering regulation, professional development and joint initiatives to promote best practice and greater expertise in the regulatory framework.</description>
-    <content:encoded><![CDATA[<p>The Chamber of Commerce, Enterprise and Industry of Malta and the Malta Airline Association signed a memorandum of understanding on Sunday aimed at strengthening cooperation in the field of aviation law and supporting the sector&#x27;s development. Chamber CEO Dr Marthese Portelli said the agreement reflects the Chamber&#x27;s commitment to strategic partners that contribute to Malta&#x27;s economic growth. MALA&#x27;s Nicholas Valenzia described the association&#x27;s establishment as an important step for the industry, noting the sector has become fully embedded in the Maltese economy. The memorandum establishes a framework covering regulation, professional development and joint initiatives to promote best practice and greater expertise in the regulatory framework.</p><p><img src="/img/Chamber_MALA.jpg" alt="Chamber of Commerce and the Malta Airline Association" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
-    <pubDate>Mon, 14 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">65bdc6343455d2c3d986401e60f13745</guid>
-    <category>Economy</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
-    <media:content url="/img/Chamber_MALA.jpg" medium="image" />
-    <enclosure url="/img/Chamber_MALA.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Momentum calls for population capacity study and transport overhaul on Republic Day</title>
-    <link>https://newsbook.com.mt/fjum-ir-repubblika-momentum-tappella-ghal-studju-dwar-il-popolazzjoni/</link>
-    <description>Momentum used Republic Day to call for an independent study of how many people Malta can sustainably support, a national infrastructure plan and a constitutional convention leading to a binding referendum. The party said population growth and traffic are among the most pressing concerns of almost six people in every ten, and cited the Consultative Council for Financial Research finding that per-capita public infrastructure investment rose by only 0.3% a year between 2019 and 2025. On transport, it proposed 300 additional bus routes, more reserved bus lanes, 2,000 improved bus stops, shared-transport services and a fixed €2 fare for young people and those over 65.</description>
-    <content:encoded><![CDATA[<p>Momentum used Republic Day to call for an independent study of how many people Malta can sustainably support, a national infrastructure plan and a constitutional convention leading to a binding referendum. The party said population growth and traffic are among the most pressing concerns of almost six people in every ten, and cited the Consultative Council for Financial Research finding that per-capita public infrastructure investment rose by only 0.3% a year between 2019 and 2025. On transport, it proposed 300 additional bus routes, more reserved bus lanes, 2,000 improved bus stops, shared-transport services and a fixed €2 fare for young people and those over 65.</p><p><img src="/img/budget-2027-republic-street-people-nies-tourists-turisti-valletta-scaled.jpg" alt="People in Valletta street" /></p><p><em>Sources: Newsbook, Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Mon, 14 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">ab38a8c85469e52457979feddd745ca0</guid>
-    <category>Economy</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
-    <media:content url="/img/budget-2027-republic-street-people-nies-tourists-turisti-valletta-scaled.jpg" medium="image" />
-    <enclosure url="/img/budget-2027-republic-street-people-nies-tourists-turisti-valletta-scaled.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Puttinu Cares leaders Angele Cuschieri and Rennie Zerafa among Republic Day award recipients</title>
-    <link>https://newsbook.com.mt/dan-l-unur-hu-taghkom-angele-u-rennie/</link>
-    <description>Puttinu Cares president Angele Cuschieri and chief executive Rennie Zerafa were among those awarded a distinction under the Ġieħ ir-Repubblika Act at the investiture ceremony held on Sunday at the Presidential Palace in Valletta. In a message on the charity's Facebook page they dedicated the award to the Maltese people and to those who "remain in our dreams", thanking families, volunteers, patients and supporters. Cuschieri has worked for 18 years in the Rainbow Ward, while Zerafa co-founded Puttinu Cares in 2002 alongside the late Dr Victor Calvagna. The charity now has 49 apartments available to Maltese families needing care in the United Kingdom.</description>
-    <content:encoded><![CDATA[<p>Puttinu Cares president Angele Cuschieri and chief executive Rennie Zerafa were among those awarded a distinction under the Ġieħ ir-Repubblika Act at the investiture ceremony held on Sunday at the Presidential Palace in Valletta. In a message on the charity&#x27;s Facebook page they dedicated the award to the Maltese people and to those who &quot;remain in our dreams&quot;, thanking families, volunteers, patients and supporters. Cuschieri has worked for 18 years in the Rainbow Ward, while Zerafa co-founded Puttinu Cares in 2002 alongside the late Dr Victor Calvagna. The charity now has 49 apartments available to Maltese families needing care in the United Kingdom.</p><p><img src="/img/Angele_Rennie_Puttinu.jpg" alt="Angele Cuschieri and Rennie Zerafa of Puttinu Cares" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
-    <pubDate>Mon, 14 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">1992e012bd36d525b839c836df219bff</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
-    <media:content url="/img/Angele_Rennie_Puttinu.jpg" medium="image" />
-    <enclosure url="/img/Angele_Rennie_Puttinu.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Caritas Malta receives €31,250 in dividends from PG Group</title>
-    <link>https://newsbook.com.mt/caritas-malta-tircievi-e31250-fdividendi-minghand-pg-group/</link>
-    <description>Caritas Malta said it had received €31,250 in dividends for July 2026 from PG Group, expressing appreciation for the company's long-standing support for the charity's mission towards people and families in difficult and vulnerable circumstances. The support traces back to a generosity initiative begun seven years ago when the late Paul Gauci, founder of PG Group, chose to allocate the company's shares to Caritas Malta, allowing the charity to receive dividends twice a year as a regular income source. Caritas said the funding helps secure the sustainability of its services and its longer-term work on poverty, social exclusion, homelessness and other vulnerable circumstances.</description>
-    <content:encoded><![CDATA[<p>Caritas Malta said it had received €31,250 in dividends for July 2026 from PG Group, expressing appreciation for the company&#x27;s long-standing support for the charity&#x27;s mission towards people and families in difficult and vulnerable circumstances. The support traces back to a generosity initiative begun seven years ago when the late Paul Gauci, founder of PG Group, chose to allocate the company&#x27;s shares to Caritas Malta, allowing the charity to receive dividends twice a year as a regular income source. Caritas said the funding helps secure the sustainability of its services and its longer-term work on poverty, social exclusion, homelessness and other vulnerable circumstances.</p><p><img src="/img/Caritas_PG-Group.jpg" alt="Caritas Malta and PG Group" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
-    <pubDate>Mon, 14 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">7e528aad9499d8979ce21cf20b5fca91</guid>
+    <title>€20,000 programme to help people with disabilities gain skills and independence</title>
+    <link>https://lovinmalta.com/news/local/e20000-investment-to-help-people-with-disabilities-develop-skills-and-gain-independence/</link>
+    <description>A two-year Ability Through Skills programme was launched through a €20,000 agreement between Aġenzija Sapport, the Malta Council for the Voluntary Sector and STAND, which will deliver the training. Participants will develop skills in communication, teamwork, leadership, digital literacy, money management and independent living, with the initiative also exploring entrepreneurship and social enterprises.</description>
+    <content:encoded><![CDATA[<p>A two-year Ability Through Skills programme was launched through a €20,000 agreement between Aġenzija Sapport, the Malta Council for the Voluntary Sector and STAND, which will deliver the training. Participants will develop skills in communication, teamwork, leadership, digital literacy, money management and independent living, with the initiative also exploring entrepreneurship and social enterprises.</p><p><img src="/img/GABE-FB-COVER-26-2-1024x536.jpg" alt="Ability Through Skills programme for people with disabilities" /></p><p><em>Sources: Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">4d38347f3d7077e3c0efc70cb415361c</guid>
     <category>Infrastructure &amp; Transport</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
-    <media:content url="/img/Caritas_PG-Group.jpg" medium="image" />
-    <enclosure url="/img/Caritas_PG-Group.jpg" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-15</source>
+    <media:content url="/img/GABE-FB-COVER-26-2-1024x536.jpg" medium="image" />
+    <enclosure url="/img/GABE-FB-COVER-26-2-1024x536.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>Painting attributed to Caravaggio to be exhibited at St John's Co-Cathedral from February</title>
-    <link>https://newsbook.com.mt/pittura-attribwita-lil-caravaggio-se-tingieb-ghal-wirja-fil-konkatidral-ta-san-gwann/</link>
-    <description>"The Arrest of Christ" from the Ruffo collection, attributed to Caravaggio by Francesco Petrucci, is coming to Malta for an exhibition with other paintings by the same artist. From 16 February to 30 April 2027 the St John's Co-Cathedral Foundation will host three paintings in Valletta: the Beheading of St John the Baptist from the Oratory, also by Caravaggio, and San Girolamo, on loan from the private collection of Fra Ippolito Malaspina. The exhibition also includes Mattia Preti's Passion cycle in the Oratory. Technical studies of both Caravaggio canvases will be presented in the "Face to Face" space, alongside archival research and stylistic analysis of the ongoing attribution debate.</description>
-    <content:encoded><![CDATA[<p>&quot;The Arrest of Christ&quot; from the Ruffo collection, attributed to Caravaggio by Francesco Petrucci, is coming to Malta for an exhibition with other paintings by the same artist. From 16 February to 30 April 2027 the St John&#x27;s Co-Cathedral Foundation will host three paintings in Valletta: the Beheading of St John the Baptist from the Oratory, also by Caravaggio, and San Girolamo, on loan from the private collection of Fra Ippolito Malaspina. The exhibition also includes Mattia Preti&#x27;s Passion cycle in the Oratory. Technical studies of both Caravaggio canvases will be presented in the &quot;Face to Face&quot; space, alongside archival research and stylistic analysis of the ongoing attribution debate.</p><p><img src="/img/Pittura-Caravaggio.jpg" alt="Painting attributed to Caravaggio" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
-    <pubDate>Mon, 14 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">4141d696fa4fbfcda377fbc5eb4f89bc</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
-    <media:content url="/img/Pittura-Caravaggio.jpg" medium="image" />
-    <enclosure url="/img/Pittura-Caravaggio.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Coast Road briefly closed after emu found wandering near the road</title>
-    <link>https://lovinmalta.com/news/local/watch-emu-spotted-wandering-along-maltas-coast-road-prompts-temporary-road-closure/</link>
-    <description>Motorists on Malta's Coast Road on Sunday afternoon were met with an unusual sight when an emu was found wandering alongside the busy road. Authorities temporarily closed the road as police and Animal Welfare Department officials rushed to the scene to safely capture the protected bird. The emu was eventually caught in a nearby field after officials administered a tranquilliser, and the Coast Road was subsequently reopened to traffic. It remains unclear where the large flightless bird came from or how it ended up along one of Malta's busiest roads.</description>
-    <content:encoded><![CDATA[<p>Motorists on Malta&#x27;s Coast Road on Sunday afternoon were met with an unusual sight when an emu was found wandering alongside the busy road. Authorities temporarily closed the road as police and Animal Welfare Department officials rushed to the scene to safely capture the protected bird. The emu was eventually caught in a nearby field after officials administered a tranquilliser, and the Coast Road was subsequently reopened to traffic. It remains unclear where the large flightless bird came from or how it ended up along one of Malta&#x27;s busiest roads.</p><p><img src="/img/GABE-FB-COVER-31-1-1024x536.jpg" alt="Emu spotted along Malta&#x27;s Coast Road" /></p><p><em>Sources: Lovin Malta, Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Mon, 14 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">0b57775a1914c12ca4a0edb36b1faa88</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
-    <media:content url="/img/GABE-FB-COVER-31-1-1024x536.jpg" medium="image" />
-    <enclosure url="/img/GABE-FB-COVER-31-1-1024x536.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Guinea national arrested over suspected cocaine trafficking in St Julian’s</title>
-    <link>https://timesofmalta.com/article/28yearold-held-suspected-drugtrafficking.1138559</link>
-    <description>Police arrested a 28-year-old Guinea national at an establishment on St George Street in St Julian’s after he was found with three packets of a white substance suspected to be cocaine and two mobile phones. A station search found a further 20 packets, and a search of his Birkirkara home yielded a scale, empty packets and four more phones. He was due to be brought to court on Monday. Times of Malta reported the arrest as having taken place on Sunday in Paceville.</description>
-    <content:encoded><![CDATA[<p>Police arrested a 28-year-old Guinea national at an establishment on St George Street in St Julian’s after he was found with three packets of a white substance suspected to be cocaine and two mobile phones. A station search found a further 20 packets, and a search of his Birkirkara home yielded a scale, empty packets and four more phones. He was due to be brought to court on Monday. Times of Malta reported the arrest as having taken place on Sunday in Paceville.</p><p><img src="/img/a86932ebf625491da09647adba0c1f5a386c48b1-1797245169-8ab08580-1200x630.jpeg" alt="Police drug trafficking arrest" /></p><p><em>Sources: Times of Malta, Malta Today</em></p>]]></content:encoded>
-    <pubDate>Mon, 14 Dec 2026 11:36:00 +0100</pubDate>
-    <guid isPermaLink="false">72a439f827b6640e9563921561dfdbb7</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
-    <media:content url="/img/a86932ebf625491da09647adba0c1f5a386c48b1-1797245169-8ab08580-1200x630.jpeg" medium="image" />
-    <enclosure url="/img/a86932ebf625491da09647adba0c1f5a386c48b1-1797245169-8ab08580-1200x630.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Marsalforn breakwater faces further delays as funding cut to €50,000</title>
-    <link>https://timesofmalta.com/article/marsalforn-breakwater-faces-delays-budget-halved-50000.1138465</link>
-    <description>The long-promised Marsalforn breakwater faces further delays after funding for the coastal village’s master plan was cut to €50,000 in the 2027 Budget, seven years after a public consultation began. A Gozo Regional Development Authority feasibility study estimates the breakwater and passenger landing point would cost more than €30 million, suggesting major construction is unlikely to start in 2027. The project has been a government pledge since 2013.</description>
-    <content:encoded><![CDATA[<p>The long-promised Marsalforn breakwater faces further delays after funding for the coastal village’s master plan was cut to €50,000 in the 2027 Budget, seven years after a public consultation began. A Gozo Regional Development Authority feasibility study estimates the breakwater and passenger landing point would cost more than €30 million, suggesting major construction is unlikely to start in 2027. The project has been a government pledge since 2013.</p><p><img src="/img/57c817efa30a48b526c14b1fd14ad38fc1caff16-1797009766-9e7b3934-1200x630.jpg" alt="Marsalforn seafront in Gozo" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Mon, 14 Dec 2026 11:33:00 +0100</pubDate>
-    <guid isPermaLink="false">b8b2a6174813cc5a3c5fc886b1e72405</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
-    <media:content url="/img/57c817efa30a48b526c14b1fd14ad38fc1caff16-1797009766-9e7b3934-1200x630.jpg" medium="image" />
-    <enclosure url="/img/57c817efa30a48b526c14b1fd14ad38fc1caff16-1797009766-9e7b3934-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Four days without water as supply disruptions hit several localities</title>
-    <link>https://timesofmalta.com/article/water-interruptions-across-malta-linked-thirdparty-faults.1138497</link>
-    <description>Around a dozen apartments in Mġarr were left without running water for four days amid supply disruptions across several localities. Residents on Triq il-Kbira said the Water Services Corporation blamed a pump failure, with roadworks ongoing on the street for two months. Other areas, including Sqaq iż-Żabra, were also affected after WSC messages attributed suspensions to “third party faults”.</description>
-    <content:encoded><![CDATA[<p>Around a dozen apartments in Mġarr were left without running water for four days amid supply disruptions across several localities. Residents on Triq il-Kbira said the Water Services Corporation blamed a pump failure, with roadworks ongoing on the street for two months. Other areas, including Sqaq iż-Żabra, were also affected after WSC messages attributed suspensions to “third party faults”.</p><p><img src="/img/50d1bb909c0e35de17e0c95c061a139b2be692ae-1797091830-fb65fdcb-1200x630.jpg" alt="Water supply disruption" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Mon, 14 Dec 2026 11:27:00 +0100</pubDate>
-    <guid isPermaLink="false">f86ac965b4426819abf1d189524e331c</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
-    <media:content url="/img/50d1bb909c0e35de17e0c95c061a139b2be692ae-1797091830-fb65fdcb-1200x630.jpg" medium="image" />
-    <enclosure url="/img/50d1bb909c0e35de17e0c95c061a139b2be692ae-1797091830-fb65fdcb-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>NSO: 6,793 tertiary graduates in 2025, up 9.4% year on year</title>
-    <link>https://www.independent.com.mt/articles/2026-12-14/local-news/Tertiary-level-graduates-totalled-6-793-in-2025-9-4-more-than-previous-year-NSO-6736295484</link>
-    <description>The National Statistics Office reported that 6,793 people completed tertiary-level programmes in Malta during 2025, 9.4% more than the previous year. Women accounted for 56% of graduates, 70% were aged between 20 and 29, and foreign graduates made up 39.2% of the total. Business, administration and law was the most popular field of study at 38.1%, followed by health and welfare.</description>
-    <content:encoded><![CDATA[<p>The National Statistics Office reported that 6,793 people completed tertiary-level programmes in Malta during 2025, 9.4% more than the previous year. Women accounted for 56% of graduates, 70% were aged between 20 and 29, and foreign graduates made up 39.2% of the total. Business, administration and law was the most popular field of study at 38.1%, followed by health and welfare.</p><p><img src="/img/b70acbf5aaab.jpg" alt="Malta tertiary education graduates statistics" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
-    <pubDate>Mon, 14 Dec 2026 11:06:00 +0100</pubDate>
-    <guid isPermaLink="false">bf6d5ae64a4443078a80ad26e1fb76aa</guid>
+    <title>Marsalforn breakwater could render millions if it includes a ferry terminal</title>
+    <link>https://www.maltatoday.com.mt/news/national/146299/marsalforn_breakwater_could_render_millions_if_it_includes_a_ferry_terminal</link>
+    <description>A passenger terminal at Marsalforn could generate €12.6 million in annual economic benefits, more than five times its estimated yearly public costs, according to a feasibility study by the Gozo Regional Development Authority. A project combining the breakwater with dedicated passenger berthing facilities is estimated to cost more than €30 million.</description>
+    <content:encoded><![CDATA[<p>A passenger terminal at Marsalforn could generate €12.6 million in annual economic benefits, more than five times its estimated yearly public costs, according to a feasibility study by the Gozo Regional Development Authority. A project combining the breakwater with dedicated passenger berthing facilities is estimated to cost more than €30 million.</p><p><img src="/img/marsalforn_photomontage.png" alt="Marsalforn breakwater and proposed ferry terminal" /></p><p><em>Sources: Malta Today</em></p>]]></content:encoded>
+    <pubDate>Tue, 15 Dec 2026 06:00:00 +0100</pubDate>
+    <guid isPermaLink="false">6a57204fbc762738cf4e790c9301036e</guid>
     <category>Infrastructure &amp; Transport</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
-    <media:content url="/img/b70acbf5aaab.jpg" medium="image" />
-    <enclosure url="/img/b70acbf5aaab.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>11 residents still homeless after Swatar blast despite €1,000 grant</title>
-    <link>https://timesofmalta.com/article/residents-still-homeless-swatar-blast-despite-1000-government-grant.1138552</link>
-    <description>Eleven residents displaced by the Swatar explosion remain without a home despite each receiving a €1,000 government grant for temporary accommodation. The Housing Authority said €29,000 was distributed among 29 applicants after the multi-storey building at Triq it-Torri and Triq Girgor Gatt was damaged in an explosion earlier this month. The building remains stabilised with jackstands, and Home Affairs Minister Glenn Bedingfield had said it is unstable and badly damaged.</description>
-    <content:encoded><![CDATA[<p>Eleven residents displaced by the Swatar explosion remain without a home despite each receiving a €1,000 government grant for temporary accommodation. The Housing Authority said €29,000 was distributed among 29 applicants after the multi-storey building at Triq it-Torri and Triq Girgor Gatt was damaged in an explosion earlier this month. The building remains stabilised with jackstands, and Home Affairs Minister Glenn Bedingfield had said it is unstable and badly damaged.</p><p><img src="/img/f07405a05b5dd96a7e404b696341eae2b3afbf14-1797240813-25743a8a-1200x630.jpeg" alt="Swatar explosion damaged building" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Mon, 14 Dec 2026 10:45:00 +0100</pubDate>
-    <guid isPermaLink="false">0630b57f3b6711e52eaf4c92688850ed</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
-    <media:content url="/img/f07405a05b5dd96a7e404b696341eae2b3afbf14-1797240813-25743a8a-1200x630.jpeg" medium="image" />
-    <enclosure url="/img/f07405a05b5dd96a7e404b696341eae2b3afbf14-1797240813-25743a8a-1200x630.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Parliament votes on Budget 2027 as Labour calls it a test for the Opposition</title>
-    <link>https://www.independent.com.mt/articles/2026-12-14/local-news/PL-says-Parliament-vote-on-budget-a-test-for-PN-6736295480</link>
-    <description>Parliament was due to vote on the 2027 Budget on Monday, with the Labour Party stating its government would back a Budget that retains energy subsidies, doubles the tax cut for working parents, introduces a €1,000 Super Bonus, raises pensions, cuts business taxes and provides free therapies for children with disabilities. Labour said the vote would test whether the Opposition puts the national interest ahead of partisan politics, and said it would stand against an Opposition omnibus bill framed as seeking to label Malta a “Mafia State”. The Opposition’s position was not set out in Labour’s statement.</description>
-    <content:encoded><![CDATA[<p>Parliament was due to vote on the 2027 Budget on Monday, with the Labour Party stating its government would back a Budget that retains energy subsidies, doubles the tax cut for working parents, introduces a €1,000 Super Bonus, raises pensions, cuts business taxes and provides free therapies for children with disabilities. Labour said the vote would test whether the Opposition puts the national interest ahead of partisan politics, and said it would stand against an Opposition omnibus bill framed as seeking to label Malta a “Mafia State”. The Opposition’s position was not set out in Labour’s statement.</p><p><img src="/img/7a60faea9c9c.jpg" alt="Parliament chamber in Malta" /></p><p><em>Sources: Malta Independent, Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Mon, 14 Dec 2026 09:32:00 +0100</pubDate>
-    <guid isPermaLink="false">d2a088a6f29139180745958c622d80ec</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
-    <media:content url="/img/7a60faea9c9c.jpg" medium="image" />
-    <enclosure url="/img/7a60faea9c9c.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Momentum calls for 3% national electoral quota after President’s Republic Day warning</title>
-    <link>https://timesofmalta.com/article/president-call-electoral-system-reform-heeded-momentum.1138546</link>
-    <description>Momentum has urged the government and Opposition to introduce a 3% national electoral threshold, following President Myriam Spiteri Debono’s Republic Day address highlighting the lack of representation for smaller parties. The President noted that smaller parties collectively took 10,869 first-count votes in the May 2026 general election — up 1,561 on 2022 — without winning a single seat. Momentum described the situation as a “significant democratic deficit”.</description>
-    <content:encoded><![CDATA[<p>Momentum has urged the government and Opposition to introduce a 3% national electoral threshold, following President Myriam Spiteri Debono’s Republic Day address highlighting the lack of representation for smaller parties. The President noted that smaller parties collectively took 10,869 first-count votes in the May 2026 general election — up 1,561 on 2022 — without winning a single seat. Momentum described the situation as a “significant democratic deficit”.</p><p><img src="/img/08f1a56df5cb01495d9544cf9e5cd88f2999c5c2-1797235050-d11be18c-1200x630.png" alt="Maltese Parliament" /></p><p><em>Sources: Times of Malta, Malta Today</em></p>]]></content:encoded>
-    <pubDate>Mon, 14 Dec 2026 08:46:00 +0100</pubDate>
-    <guid isPermaLink="false">b3af742016c9a4aea29897a58c8417f0</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
-    <media:content url="/img/08f1a56df5cb01495d9544cf9e5cd88f2999c5c2-1797235050-d11be18c-1200x630.png" medium="image" />
-    <enclosure url="/img/08f1a56df5cb01495d9544cf9e5cd88f2999c5c2-1797235050-d11be18c-1200x630.png" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>17 people found in Malta illegally, repatriation processes launched</title>
-    <link>https://timesofmalta.com/article/17-found-malta-illegally.1138544</link>
-    <description>Home Affairs Minister Glenn Bedingfield said 17 people found staying in Malta illegally were held, with nine arrested at the airport attempting to enter from other European countries and eight found staying illegally in Paola over the weekend. Repatriation processes have been launched.</description>
-    <content:encoded><![CDATA[<p>Home Affairs Minister Glenn Bedingfield said 17 people found staying in Malta illegally were held, with nine arrested at the airport attempting to enter from other European countries and eight found staying illegally in Paola over the weekend. Repatriation processes have been launched.</p><p><img src="/img/214fb5941304c9e9a98fd7255a0fd2b3b5f93280-1797229596-25a80e13-1200x630.jpg" alt="Police immigration enforcement" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Mon, 14 Dec 2026 07:23:00 +0100</pubDate>
-    <guid isPermaLink="false">2ef3c61fcf9a7b12abb4ecec73779ca9</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
-    <media:content url="/img/214fb5941304c9e9a98fd7255a0fd2b3b5f93280-1797229596-25a80e13-1200x630.jpg" medium="image" />
-    <enclosure url="/img/214fb5941304c9e9a98fd7255a0fd2b3b5f93280-1797229596-25a80e13-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Central Bank study: inheritances make Maltese households 57% wealthier</title>
-    <link>https://www.maltatoday.com.mt/news/national/146295/inheritances_make_maltese_households_57_wealthier</link>
-    <description>Households receiving gifts and inheritances hold an average net wealth of €349,516, compared with €221,987 for those receiving no family transfers, according to a Central Bank of Malta study — a gap of 57.4%. The research, part of the bank's Research Bulletin 2026, finds that intergenerational transfers account for between 24.5% and 27.2% of wealth inequality in Malta. Some 37.1% of Maltese households have received an intergenerational transfer, with an average value of €84,456 among recipients. The likelihood of receiving a transfer varies sharply with existing wealth: 15.9% in the bottom fifth of the wealth distribution versus 55.7% in the wealthiest fifth.</description>
-    <content:encoded><![CDATA[<p>Households receiving gifts and inheritances hold an average net wealth of €349,516, compared with €221,987 for those receiving no family transfers, according to a Central Bank of Malta study — a gap of 57.4%. The research, part of the bank&#x27;s Research Bulletin 2026, finds that intergenerational transfers account for between 24.5% and 27.2% of wealth inequality in Malta. Some 37.1% of Maltese households have received an intergenerational transfer, with an average value of €84,456 among recipients. The likelihood of receiving a transfer varies sharply with existing wealth: 15.9% in the bottom fifth of the wealth distribution versus 55.7% in the wealthiest fifth.</p><p><img src="/img/4_money__property_and_loan__conceptual_bus_original_3403461.jpg" alt="Money, property and inheritance" /></p><p><em>Sources: Malta Today</em></p>]]></content:encoded>
-    <pubDate>Mon, 14 Dec 2026 06:00:00 +0100</pubDate>
-    <guid isPermaLink="false">36a55eb8d1571332e051c6d18d2785f3</guid>
-    <category>Economy</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-14</source>
-    <media:content url="/img/4_money__property_and_loan__conceptual_bus_original_3403461.jpg" medium="image" />
-    <enclosure url="/img/4_money__property_and_loan__conceptual_bus_original_3403461.jpg" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-15</source>
+    <media:content url="/img/marsalforn_photomontage.png" medium="image" />
+    <enclosure url="/img/marsalforn_photomontage.png" length="0" type="image/jpeg" />
   </item>
 </channel>
 </rss>
