@@ -9,8 +9,8 @@
   <link>https://maltanews.pages.dev/</link>
   <description>Daily Malta news digest, automated. Curated from local Maltese news sources.</description>
   <language>en-mt</language>
-  <lastBuildDate>Wed, 16 Dec 2026 06:33:41 +0100</lastBuildDate>
-  <pubDate>Wed, 16 Dec 2026 12:00:00 +0100</pubDate>
+  <lastBuildDate>Wed, 16 Dec 2026 13:30:27 +0100</lastBuildDate>
+  <pubDate>Wed, 16 Dec 2026 12:35:00 +0100</pubDate>
   <generator>Hermes Malta News pipeline v3 + RSS</generator>
   <managingEditor>dejjem@gmail.com (Mark Micallef)</managingEditor>
   <atom:link href="https://maltanews.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
@@ -19,6 +19,54 @@
     <title>Malta News Today</title>
     <link>https://maltanews.pages.dev/</link>
   </image>
+  <item>
+    <title>Historic auction of police firearms to be held at Police HQ in Floriana</title>
+    <link>https://timesofmalta.com/article/historic-auction-police-firearms-police-hq-floriana.1138661</link>
+    <description>Obelisk Auctions will hold a sale of firearms this weekend at the Vilhena Hall at the Malta Police Force General Headquarters in Floriana. The auction is being conducted as instructed by the Commissioner of Police, with auctioneer Pierre Grech Pillow, and most of the arms on sale belonged to the Malta Police Force.</description>
+    <content:encoded><![CDATA[<p>Obelisk Auctions will hold a sale of firearms this weekend at the Vilhena Hall at the Malta Police Force General Headquarters in Floriana. The auction is being conducted as instructed by the Commissioner of Police, with auctioneer Pierre Grech Pillow, and most of the arms on sale belonged to the Malta Police Force.</p><p><img src="/img/b55709b55e763a4da5d78d56e928a5c76aa192c4-1797421100-9601bb8f-1200x630.jpg" alt="Police General Headquarters in Floriana" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Wed, 16 Dec 2026 12:35:00 +0100</pubDate>
+    <guid isPermaLink="false">7dd5aee7de2d41678547ad3d07fae098</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-16</source>
+    <media:content url="/img/b55709b55e763a4da5d78d56e928a5c76aa192c4-1797421100-9601bb8f-1200x630.jpg" medium="image" />
+    <enclosure url="/img/b55709b55e763a4da5d78d56e928a5c76aa192c4-1797421100-9601bb8f-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Malta records 10,913 job vacancies, demand for workers up 7.7%</title>
+    <link>https://lovinmalta.com/news/local/malta-records-nearly-11000-job-vacancies-as-demand-for-workers-rises-by-7-7/</link>
+    <description>Malta recorded 10,913 job vacancies in the third quarter of 2026, a 7.7 percent increase on the same quarter a year earlier, according to the National Statistics Office. The private sector accounted for 92 percent of the total, with wholesale and retail trade, transport and accommodation and food services making up almost 30 percent of all vacancies. Construction saw the largest year-on-year increase, with 509 additional vacant posts, while small businesses with fewer than 50 employees accounted for 58.1 percent of all vacancies.</description>
+    <content:encoded><![CDATA[<p>Malta recorded 10,913 job vacancies in the third quarter of 2026, a 7.7 percent increase on the same quarter a year earlier, according to the National Statistics Office. The private sector accounted for 92 percent of the total, with wholesale and retail trade, transport and accommodation and food services making up almost 30 percent of all vacancies. Construction saw the largest year-on-year increase, with 509 additional vacant posts, while small businesses with fewer than 50 employees accounted for 58.1 percent of all vacancies.</p><p><img src="/img/GABE-FB-COVER-40-1-1024x536.jpg" alt="Job vacancies" /></p><p><em>Sources: Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Wed, 16 Dec 2026 12:30:00 +0100</pubDate>
+    <guid isPermaLink="false">78c8a7be4016568580eede44b1f7ca84</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-16</source>
+    <media:content url="/img/GABE-FB-COVER-40-1-1024x536.jpg" medium="image" />
+    <enclosure url="/img/GABE-FB-COVER-40-1-1024x536.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>GWU warns EU Quality Jobs Act fails to protect workers</title>
+    <link>https://lovinmalta.com/news/local/gwu-warns-eus-proposed-quality-jobs-act-fails-to-adequately-protect-workers/</link>
+    <description>The General Workers' Union has said the European Commission's proposed Quality Jobs Act falls short of protecting workers, backing the European Trade Union Confederation's position that the proposal would not turn a single job into a quality job. The GWU singled out the exclusion of hospitality workers from subcontracting protections, leaving seasonal and third-country workers exposed to exploitation, and criticised weak heat safeguards, automated decisions on contracts and salaries, and a Right to Disconnect that employers could defeat by continuing to contact staff outside working hours.</description>
+    <content:encoded><![CDATA[<p>The General Workers&#x27; Union has said the European Commission&#x27;s proposed Quality Jobs Act falls short of protecting workers, backing the European Trade Union Confederation&#x27;s position that the proposal would not turn a single job into a quality job. The GWU singled out the exclusion of hospitality workers from subcontracting protections, leaving seasonal and third-country workers exposed to exploitation, and criticised weak heat safeguards, automated decisions on contracts and salaries, and a Right to Disconnect that employers could defeat by continuing to contact staff outside working hours.</p><p><img src="/img/GABE-FB-COVER-39-1-1024x536.jpg" alt="General Workers Union" /></p><p><em>Sources: Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Wed, 16 Dec 2026 12:15:00 +0100</pubDate>
+    <guid isPermaLink="false">5e03bb03b0cf05995dc4d203d5880550</guid>
+    <category>Health &amp; Education</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-16</source>
+    <media:content url="/img/GABE-FB-COVER-39-1-1024x536.jpg" medium="image" />
+    <enclosure url="/img/GABE-FB-COVER-39-1-1024x536.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Harbinson begins long-delayed testimony in the Vitals inquiry from a UK court</title>
+    <link>https://timesofmalta.com/article/harbinson-starts-giving-longdelayed-testimony-vitals-case.1138659</link>
+    <description>Court-appointed forensic accountant Jeremy Harbinson began giving evidence on Wednesday by videoconference from an English courtroom, after months of attempts by the Maltese authorities to secure his testimony. He is testifying in proceedings against Pakistani businessman Shaukat Ali Chaudry, his wife Aasia Parveen Shaukat and their son Wajid Shaukat Ali, who face money laundering, fraud, bribery, corruption and trading in influence charges over the hospitals concession and have pleaded not guilty. Placed under oath, Harbinson said it was impossible for one person to speak to the entirety of the magisterial inquiry report he led, and that it would take one individual decades to write such a document. The defence objected to the remote arrangement, arguing it had not been able to observe the witness in person; the court rejected the objection and ordered him to testify in a single sitting.</description>
+    <content:encoded><![CDATA[<p>Court-appointed forensic accountant Jeremy Harbinson began giving evidence on Wednesday by videoconference from an English courtroom, after months of attempts by the Maltese authorities to secure his testimony. He is testifying in proceedings against Pakistani businessman Shaukat Ali Chaudry, his wife Aasia Parveen Shaukat and their son Wajid Shaukat Ali, who face money laundering, fraud, bribery, corruption and trading in influence charges over the hospitals concession and have pleaded not guilty. Placed under oath, Harbinson said it was impossible for one person to speak to the entirety of the magisterial inquiry report he led, and that it would take one individual decades to write such a document. The defence objected to the remote arrangement, arguing it had not been able to observe the witness in person; the court rejected the objection and ordered him to testify in a single sitting.</p><p><img src="/img/3f889962c5838a234daf17bc5f0da2d8bcbda9c6-1797421615-543e34be-1200x630.png" alt="Forensic accountant Jeremy Harbinson giving evidence via video link from a UK courtroom" /></p><p><em>Sources: Times of Malta, Malta Independent, Lovin Malta, Newsbook, Malta Today</em></p>]]></content:encoded>
+    <pubDate>Wed, 16 Dec 2026 12:14:00 +0100</pubDate>
+    <guid isPermaLink="false">df74306c17ec8955ea6405d8b08c823c</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-16</source>
+    <media:content url="/img/3f889962c5838a234daf17bc5f0da2d8bcbda9c6-1797421615-543e34be-1200x630.png" medium="image" />
+    <enclosure url="/img/3f889962c5838a234daf17bc5f0da2d8bcbda9c6-1797421615-543e34be-1200x630.png" length="0" type="image/jpeg" />
+  </item>
   <item>
     <title>Nationalist Party approves new statute, two deputy leaders to be elected</title>
     <link>https://timesofmalta.com/article/pn-approves-new-statute-deputy-leaders-election-coming-weeks.1138642</link>
@@ -126,6 +174,114 @@
     <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-16</source>
     <media:content url="/img/2c2069083c32b43e3ad766900cdc97fafd6ba1a7-1797354159-7a2c7f63-1200x630.jpg" medium="image" />
     <enclosure url="/img/2c2069083c32b43e3ad766900cdc97fafd6ba1a7-1797354159-7a2c7f63-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>PACE rapporteur urges cross-party action on Daphne inquiry reforms</title>
+    <link>https://www.independent.com.mt/articles/2026-12-16/local-news/PACE-rapporteur-urges-cross-party-action-on-Daphne-reforms-following-Malta-visit-6736295534</link>
+    <description>Baroness Shami Chakrabarti, the Parliamentary Assembly of the Council of Europe's rapporteur on the unfinished implementation of the Daphne Caruana Galizia case, called on Malta's government and opposition to collaborate on the legislative reforms arising from the public inquiry. She said after a fact-finding mission to Malta last week that she would follow the measures into the new year, and hoped a government representative would join the Committee on Legal Affairs and Human Rights in Paris next spring, with the report due ahead of the inquiry's tenth anniversary in October.</description>
+    <content:encoded><![CDATA[<p>Baroness Shami Chakrabarti, the Parliamentary Assembly of the Council of Europe&#x27;s rapporteur on the unfinished implementation of the Daphne Caruana Galizia case, called on Malta&#x27;s government and opposition to collaborate on the legislative reforms arising from the public inquiry. She said after a fact-finding mission to Malta last week that she would follow the measures into the new year, and hoped a government representative would join the Committee on Legal Affairs and Human Rights in Paris next spring, with the report due ahead of the inquiry&#x27;s tenth anniversary in October.</p><p><img src="/img/699e5c82935a.jpg" alt="Council of Europe PACE rapporteur Baroness Shami Chakrabarti" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Wed, 16 Dec 2026 11:59:00 +0100</pubDate>
+    <guid isPermaLink="false">66c1dba8c814a43f7175b0165d363f1f</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-16</source>
+    <media:content url="/img/699e5c82935a.jpg" medium="image" />
+    <enclosure url="/img/699e5c82935a.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>47 local councils apply for €100,000 scheme supporting stray cat feeders</title>
+    <link>https://timesofmalta.com/article/47-local-councils-apply-100000-scheme-support-cat-feeders.1138656</link>
+    <description>Forty-seven local councils have applied for a €100,000 government scheme to support around 2,000 registered volunteers who feed stray cats across Malta. Parliamentary Secretary for Animal Welfare Alicia Bugeja Said said the funds will be used to distribute dry cat food through the councils, with distribution expected to start in the second week of January 2027. The initiative complements the Cat Feeders Regulations introduced through Legal Notice 168 of 2024.</description>
+    <content:encoded><![CDATA[<p>Forty-seven local councils have applied for a €100,000 government scheme to support around 2,000 registered volunteers who feed stray cats across Malta. Parliamentary Secretary for Animal Welfare Alicia Bugeja Said said the funds will be used to distribute dry cat food through the councils, with distribution expected to start in the second week of January 2027. The initiative complements the Cat Feeders Regulations introduced through Legal Notice 168 of 2024.</p><p><img src="/img/8b55e7999cbd48d1a38b5e3cebf6ee132836e2e2-1797418936-a965de97-1200x630.jpg" alt="Stray cats" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Wed, 16 Dec 2026 11:58:00 +0100</pubDate>
+    <guid isPermaLink="false">43b8cc55641507d7ba8cf33f7a6a4068</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-16</source>
+    <media:content url="/img/8b55e7999cbd48d1a38b5e3cebf6ee132836e2e2-1797418936-a965de97-1200x630.jpg" medium="image" />
+    <enclosure url="/img/8b55e7999cbd48d1a38b5e3cebf6ee132836e2e2-1797418936-a965de97-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Cocaine drives Malta's growing drug-related health burden, report shows</title>
+    <link>https://timesofmalta.com/article/cocaine-fuels-malta-growing-drugrelated-health-burden.1138655</link>
+    <description>The 2026 National Drug Report says cocaine accounted for 48 percent of drug-related emergency cases at Mater Dei Hospital in 2025, and was identified in 88.2 percent of drug-induced deaths. Drug-related emergency attendances reached a record 1,841, more than six times the 2016 figure, while 17 people died from drug use, up from 15 in 2024. Cocaine has overtaken heroin as the most common primary drug among those seeking addiction treatment, with 44 percent of the 2,233 people treated last year citing it, against 4 percent in 2004.</description>
+    <content:encoded><![CDATA[<p>The 2026 National Drug Report says cocaine accounted for 48 percent of drug-related emergency cases at Mater Dei Hospital in 2025, and was identified in 88.2 percent of drug-induced deaths. Drug-related emergency attendances reached a record 1,841, more than six times the 2016 figure, while 17 people died from drug use, up from 15 in 2024. Cocaine has overtaken heroin as the most common primary drug among those seeking addiction treatment, with 44 percent of the 2,233 people treated last year citing it, against 4 percent in 2004.</p><p><img src="/img/3f00fe14739e284d87071debca393a7e76bfd0e0-1797417021-d45b339c-1200x630.jpg" alt="Cocaine powder" /></p><p><em>Sources: Times of Malta, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Wed, 16 Dec 2026 11:17:00 +0100</pubDate>
+    <guid isPermaLink="false">7776579eff3e6cfe33c80073f3ced067</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-16</source>
+    <media:content url="/img/3f00fe14739e284d87071debca393a7e76bfd0e0-1797417021-d45b339c-1200x630.jpg" medium="image" />
+    <enclosure url="/img/3f00fe14739e284d87071debca393a7e76bfd0e0-1797417021-d45b339c-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Etihad to start daily Malta flights to Abu Dhabi from 18 June</title>
+    <link>https://timesofmalta.com/article/etihad-start-daily-malta-flights-june.1138653</link>
+    <description>Etihad Airways will operate a seasonal daily service between Abu Dhabi and Malta from 18 June until 30 October 2027, seven flights a week on an A320neo with eight business and 150 economy seats. Flights will depart Malta International Airport at 11:05am and return the following day at 7:05am. Malta International Airport CEO Alan Borg and Malta Tourism Authority CEO Carlo Micallef welcomed the route, which links Malta to the airline's 120 destinations in more than 60 countries, including Melbourne and Sydney.</description>
+    <content:encoded><![CDATA[<p>Etihad Airways will operate a seasonal daily service between Abu Dhabi and Malta from 18 June until 30 October 2027, seven flights a week on an A320neo with eight business and 150 economy seats. Flights will depart Malta International Airport at 11:05am and return the following day at 7:05am. Malta International Airport CEO Alan Borg and Malta Tourism Authority CEO Carlo Micallef welcomed the route, which links Malta to the airline&#x27;s 120 destinations in more than 60 countries, including Melbourne and Sydney.</p><p><img src="/img/9d7c1e666f02d115392888bf7dcaf8aa22ccc53e-1797411394-a2fadf7d-1200x630.jpeg" alt="Malta International Airport terminal" /></p><p><em>Sources: Times of Malta, Lovin Malta, Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Wed, 16 Dec 2026 09:52:00 +0100</pubDate>
+    <guid isPermaLink="false">bff91dcb4426213b3da139e981133213</guid>
+    <category>Economy</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-16</source>
+    <media:content url="/img/9d7c1e666f02d115392888bf7dcaf8aa22ccc53e-1797411394-a2fadf7d-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/9d7c1e666f02d115392888bf7dcaf8aa22ccc53e-1797411394-a2fadf7d-1200x630.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Auditor General flags €6m Hal Far drag track direct order and €1m Project Green tax arrears</title>
+    <link>https://lovinmalta.com/news/local/e6-million-hal-far-drag-racing-track-contract-bypassed-competitive-tendering-nao-finds/</link>
+    <description>The National Audit Office found that the €6 million restoration of the Hal Far drag racing track was awarded through a direct order with no documentary evidence to justify bypassing competitive tendering, and that a mandatory 10-day standstill period was not observed. The report also notes that Infrastructure Malta spent more than €52 million on direct orders in 2025, that four direct orders worth a combined €6.7 million were never published in the Government Gazette, and that projects were approved without formal agreements. A separate section of the audit says Project Green accumulated losses of more than €3 million, spent almost €685,000 on advertising and €201,000 on sponsorships, and ended 2025 owing more than €1 million in payroll taxes and social security contributions. The Nationalist Party said the government had lost control over how public money is spent.</description>
+    <content:encoded><![CDATA[<p>The National Audit Office found that the €6 million restoration of the Hal Far drag racing track was awarded through a direct order with no documentary evidence to justify bypassing competitive tendering, and that a mandatory 10-day standstill period was not observed. The report also notes that Infrastructure Malta spent more than €52 million on direct orders in 2025, that four direct orders worth a combined €6.7 million were never published in the Government Gazette, and that projects were approved without formal agreements. A separate section of the audit says Project Green accumulated losses of more than €3 million, spent almost €685,000 on advertising and €201,000 on sponsorships, and ended 2025 owing more than €1 million in payroll taxes and social security contributions. The Nationalist Party said the government had lost control over how public money is spent.</p><p><img src="/img/GABE-FB-COVER-37-1-1024x536.jpg" alt="Drag racing track at Hal Far" /></p><p><em>Sources: Lovin Malta, Times of Malta, Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Wed, 16 Dec 2026 09:51:00 +0100</pubDate>
+    <guid isPermaLink="false">a5d87049cf4d46d77316e7876e5059fe</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-16</source>
+    <media:content url="/img/GABE-FB-COVER-37-1-1024x536.jpg" medium="image" />
+    <enclosure url="/img/GABE-FB-COVER-37-1-1024x536.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>PN MP Sammut challenges government over Ta' Qali gravel spending</title>
+    <link>https://lovinmalta.com/news/local/watch-stop-calling-it-a-park-mark-anthony-sammut-slams-ta-qali-gravel-controversy-in-parliament/</link>
+    <description>Nationalist Party MP Mark Anthony Sammut told parliament that the Auditor General's findings showed the gravel works at Ta' Qali were paid through a direct order that had not even been approved, and questioned who will take responsibility. Recalling the prime minister's admission that the €300,000 expenditure was a mistake after the grass failed to grow, Sammut said the site should no longer be called a park, questioning the €16 million concert zone built there.</description>
+    <content:encoded><![CDATA[<p>Nationalist Party MP Mark Anthony Sammut told parliament that the Auditor General&#x27;s findings showed the gravel works at Ta&#x27; Qali were paid through a direct order that had not even been approved, and questioned who will take responsibility. Recalling the prime minister&#x27;s admission that the €300,000 expenditure was a mistake after the grass failed to grow, Sammut said the site should no longer be called a park, questioning the €16 million concert zone built there.</p><p><img src="/img/GABE-FB-COVER-36-1-1024x536.jpg" alt="Ta&#x27; Qali" /></p><p><em>Sources: Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Wed, 16 Dec 2026 09:30:00 +0100</pubDate>
+    <guid isPermaLink="false">0ee32d8f70afc6f552146bdbf15835f7</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-16</source>
+    <media:content url="/img/GABE-FB-COVER-36-1-1024x536.jpg" medium="image" />
+    <enclosure url="/img/GABE-FB-COVER-36-1-1024x536.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Heritage superintendent objects to four townhouses replacing a Zebbug garden</title>
+    <link>https://www.independent.com.mt/articles/2026-12-16/local-news/Superintendence-of-Cultural-Heritage-objects-to-townhouses-replacing-giardina-in-Zebbug-UCA-6736295530</link>
+    <description>The Superintendence of Cultural Heritage has objected to a planning application for four townhouses on Triq Campis in Zebbug, within the town's Urban Conservation Area, to demolish an existing garage and garden wall. The applicant, Keith Attard Portughes, wants to build four townhouses in a traditional vernacular style across two full storeys and a third receded level, replacing a 235 square metre garden holding 18 trees, most of them citrus varieties.</description>
+    <content:encoded><![CDATA[<p>The Superintendence of Cultural Heritage has objected to a planning application for four townhouses on Triq Campis in Zebbug, within the town&#x27;s Urban Conservation Area, to demolish an existing garage and garden wall. The applicant, Keith Attard Portughes, wants to build four townhouses in a traditional vernacular style across two full storeys and a third receded level, replacing a 235 square metre garden holding 18 trees, most of them citrus varieties.</p><p><img src="/img/d8899d139ea5.jpg" alt="Zebbug garden with citrus trees" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Wed, 16 Dec 2026 09:27:00 +0100</pubDate>
+    <guid isPermaLink="false">63b5fc75e1c5dd33b96604f15a55ec8b</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-16</source>
+    <media:content url="/img/d8899d139ea5.jpg" medium="image" />
+    <enclosure url="/img/d8899d139ea5.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>NGOs hail planning appeals reform that suspends works during appeals</title>
+    <link>https://timesofmalta.com/article/ngos-hail-planning-appeals-system-reform-struggle.1138647</link>
+    <description>The Justizzja ghal Artna campaign has welcomed the unanimous passage of the planning appeals reform in parliament on Monday, under which works covered by Planning Authority permits are automatically suspended for the duration of an appeal. The group said the change came after more than three years of protest and direct action by NGOs and residents, and that developers will no longer be able to start construction while an appeal is pending. BirdLife Malta, Din l-Art Helwa, Flimkien ghal Ambjent Ahtar, Friends of the Earth Malta, Moviment Graffitti, Nature Trust and Malta Ramblers Association were among those signing the statement.</description>
+    <content:encoded><![CDATA[<p>The Justizzja ghal Artna campaign has welcomed the unanimous passage of the planning appeals reform in parliament on Monday, under which works covered by Planning Authority permits are automatically suspended for the duration of an appeal. The group said the change came after more than three years of protest and direct action by NGOs and residents, and that developers will no longer be able to start construction while an appeal is pending. BirdLife Malta, Din l-Art Helwa, Flimkien ghal Ambjent Ahtar, Friends of the Earth Malta, Moviment Graffitti, Nature Trust and Malta Ramblers Association were among those signing the statement.</p><p><img src="/img/fb27f6f491988ffb9b7b4c41966578f7ea919c57-1797407400-a5183f14-1200x630.png" alt="Planning Authority offices" /></p><p><em>Sources: Times of Malta, Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Wed, 16 Dec 2026 08:37:00 +0100</pubDate>
+    <guid isPermaLink="false">6f5e0aee89b7be3a6cf0a3f4d720e163</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-16</source>
+    <media:content url="/img/fb27f6f491988ffb9b7b4c41966578f7ea919c57-1797407400-a5183f14-1200x630.png" medium="image" />
+    <enclosure url="/img/fb27f6f491988ffb9b7b4c41966578f7ea919c57-1797407400-a5183f14-1200x630.png" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>13-storey Paceville hotel approved despite exceeding height limit by 4.5 metres</title>
+    <link>https://timesofmalta.com/article/paceville-answer-ny-flatiron-approved-despite-height-limit.1138644</link>
+    <description>Planning officials approved a 33.5-metre, 13-storey hotel on Triq Santu Wistin in Paceville that will replace the Mayfair Business Centre, despite exceeding the applicable height limit by 4.5 metres. The case officer justified the additional height by the site's architectural quality and corner location, describing the design as a contemporary version of New York's Flatiron Building and a landmark for the area. The four-star hotel by architect Malcolm Xuereb will include a rooftop pool, restaurants, a gym and spa and three underground parking levels.</description>
+    <content:encoded><![CDATA[<p>Planning officials approved a 33.5-metre, 13-storey hotel on Triq Santu Wistin in Paceville that will replace the Mayfair Business Centre, despite exceeding the applicable height limit by 4.5 metres. The case officer justified the additional height by the site&#x27;s architectural quality and corner location, describing the design as a contemporary version of New York&#x27;s Flatiron Building and a landmark for the area. The four-star hotel by architect Malcolm Xuereb will include a rooftop pool, restaurants, a gym and spa and three underground parking levels.</p><p><img src="/img/0d5f8f19f38e7bf6d5072adf7d330beba0699745-1797399252-70c3aa16-1200x630.jpg" alt="Paceville street" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Wed, 16 Dec 2026 06:30:00 +0100</pubDate>
+    <guid isPermaLink="false">5ea5068d3abfb476c3e987cf5d66382e</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-16</source>
+    <media:content url="/img/0d5f8f19f38e7bf6d5072adf7d330beba0699745-1797399252-70c3aa16-1200x630.jpg" medium="image" />
+    <enclosure url="/img/0d5f8f19f38e7bf6d5072adf7d330beba0699745-1797399252-70c3aa16-1200x630.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
     <title>Property lending drives almost 60% of growth in business credit</title>
