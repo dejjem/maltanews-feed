@@ -9,8 +9,8 @@
   <link>https://maltanews.pages.dev/</link>
   <description>Daily Malta news digest, automated. Curated from local Maltese news sources.</description>
   <language>en-mt</language>
-  <lastBuildDate>Thu, 17 Dec 2026 06:30:30 +0100</lastBuildDate>
-  <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+  <lastBuildDate>Thu, 17 Dec 2026 13:29:49 +0100</lastBuildDate>
+  <pubDate>Thu, 17 Dec 2026 13:00:00 +0100</pubDate>
   <generator>Hermes Malta News pipeline v3 + RSS</generator>
   <managingEditor>dejjem@gmail.com (Mark Micallef)</managingEditor>
   <atom:link href="https://maltanews.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
@@ -19,6 +19,78 @@
     <title>Malta News Today</title>
     <link>https://maltanews.pages.dev/</link>
   </image>
+  <item>
+    <title>Pair in usury case ordered to partially forfeit bail guarantees</title>
+    <link>https://timesofmalta.com/article/pair-accused-usury-money-laundering-forfeit-part-bail-guarantees.1138726</link>
+    <description>The court ordered the partial forfeiture of bail guarantees for Lawrence and Emanuela Pace, aged 73, after finding they had repeatedly failed to sign the bail book at the police station without justification, breaching the conditions imposed when they were granted bail on 11 February 2026 in the wider usury and money laundering case involving their family. Bail was not revoked, but €1,000 was confiscated from Emanuela Pace’s guarantee and €500 from Lawrence Pace’s.</description>
+    <content:encoded><![CDATA[<p>The court ordered the partial forfeiture of bail guarantees for Lawrence and Emanuela Pace, aged 73, after finding they had repeatedly failed to sign the bail book at the police station without justification, breaching the conditions imposed when they were granted bail on 11 February 2026 in the wider usury and money laundering case involving their family. Bail was not revoked, but €1,000 was confiscated from Emanuela Pace’s guarantee and €500 from Lawrence Pace’s.</p><p><img src="/img/d9da28eb28c6d830c1d672302fc2b3d38814c762-1797509005-34a48ad8-1200x630.png" alt="Court bail hearing" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Thu, 17 Dec 2026 13:00:00 +0100</pubDate>
+    <guid isPermaLink="false">2eac518fe263aef07d84e1ddcddb5fcb</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-17</source>
+    <media:content url="/img/d9da28eb28c6d830c1d672302fc2b3d38814c762-1797509005-34a48ad8-1200x630.png" medium="image" />
+    <enclosure url="/img/d9da28eb28c6d830c1d672302fc2b3d38814c762-1797509005-34a48ad8-1200x630.png" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Malta records EU’s highest rise in agricultural milk prices in 2026</title>
+    <link>https://lovinmalta.com/news/local/malta-records-highest-increase-in-milk-prices-across-eu-as-prices-fall-in-23-countries/</link>
+    <description>Malta recorded the largest increase in agricultural milk prices across the EU in 2026, at 4.1% compared with 2025, while the EU average fell 14.3%, according to early Eurostat estimates. Malta was one of only four member states to see an increase, alongside Greece, Cyprus and Romania, with the other 23 recording decreases. EU agricultural prices overall fell by an average of 3% despite a 5% rise in the cost of production inputs.</description>
+    <content:encoded><![CDATA[<p>Malta recorded the largest increase in agricultural milk prices across the EU in 2026, at 4.1% compared with 2025, while the EU average fell 14.3%, according to early Eurostat estimates. Malta was one of only four member states to see an increase, alongside Greece, Cyprus and Romania, with the other 23 recording decreases. EU agricultural prices overall fell by an average of 3% despite a 5% rise in the cost of production inputs.</p><p><img src="/img/GABE-FB-COVER-59-1-1024x536.jpg" alt="Dairy products and milk prices" /></p><p><em>Sources: Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Thu, 17 Dec 2026 12:56:00 +0100</pubDate>
+    <guid isPermaLink="false">f16c18f7a4c20be0fc22998591a5dda0</guid>
+    <category>General</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-17</source>
+    <media:content url="/img/GABE-FB-COVER-59-1-1024x536.jpg" medium="image" />
+    <enclosure url="/img/GABE-FB-COVER-59-1-1024x536.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Dismantling of 31 March fuel tanks in Birżebbuġa gets underway</title>
+    <link>https://www.independent.com.mt/articles/2026-12-17/local-news/Dismantling-of-fuel-tanks-at-the-31-March-plant-in-Birzebbuga-gets-underway-6736295571</link>
+    <description>Enemalta has begun dismantling the fuel tanks at the 31 March 1979 plant in Birżebbuġa, five years after the last fuel bowser left the site. The tanks have been certified free of fuel gases and the site is no longer classified as a major accident hazard site, with the land returned to Enemalta. Energy Minister Miriam Dalli said the closure followed a €70 million Enemed investment in new facilities at Ħas-Saptan, which removed 44 daily bowser journeys from Birżebbuġa streets.</description>
+    <content:encoded><![CDATA[<p>Enemalta has begun dismantling the fuel tanks at the 31 March 1979 plant in Birżebbuġa, five years after the last fuel bowser left the site. The tanks have been certified free of fuel gases and the site is no longer classified as a major accident hazard site, with the land returned to Enemalta. Energy Minister Miriam Dalli said the closure followed a €70 million Enemed investment in new facilities at Ħas-Saptan, which removed 44 daily bowser journeys from Birżebbuġa streets.</p><p><img src="/img/Tankijiet-fjuwil-birzebbuga.jpeg" alt="Dismantling of fuel tanks at the 31 March plant in Birzebbuga" /></p><p><em>Sources: Malta Independent, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Thu, 17 Dec 2026 12:34:00 +0100</pubDate>
+    <guid isPermaLink="false">0ed72c0d25a2576957ce6fe7079f98b4</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-17</source>
+    <media:content url="/img/Tankijiet-fjuwil-birzebbuga.jpeg" medium="image" />
+    <enclosure url="/img/Tankijiet-fjuwil-birzebbuga.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Woman grievously injured after being hit by car in Xewkija</title>
+    <link>https://www.independent.com.mt/articles/2026-12-17/local-news/Woman-grievously-injured-after-being-hit-by-car-in-Gozo-6736295576</link>
+    <description>A 36-year-old Nepalese woman was grievously injured when she was hit by a car in Triq tal-Ħamrija, Xewkija, Gozo at around 6am on Thursday. Police said the vehicle was a Honda Accord driven by a 35-year-old man resident in Sannat. A medical team attended and an ambulance took the victim to Gozo General Hospital, where she was certified as having sustained grievous injuries. Police investigations are ongoing.</description>
+    <content:encoded><![CDATA[<p>A 36-year-old Nepalese woman was grievously injured when she was hit by a car in Triq tal-Ħamrija, Xewkija, Gozo at around 6am on Thursday. Police said the vehicle was a Honda Accord driven by a 35-year-old man resident in Sannat. A medical team attended and an ambulance took the victim to Gozo General Hospital, where she was certified as having sustained grievous injuries. Police investigations are ongoing.</p><p><img src="/img/WhatsApp-Image-2025-07-22-at-15.21.40_bc50e300-scaled.jpg" alt="Road traffic in Gozo" /></p><p><em>Sources: Malta Independent, Malta Today, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Thu, 17 Dec 2026 12:23:00 +0100</pubDate>
+    <guid isPermaLink="false">8227e379ada4030b1a915e5b5645966f</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-17</source>
+    <media:content url="/img/WhatsApp-Image-2025-07-22-at-15.21.40_bc50e300-scaled.jpg" medium="image" />
+    <enclosure url="/img/WhatsApp-Image-2025-07-22-at-15.21.40_bc50e300-scaled.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>98,000 beneficiaries to receive €26.2 million in extra COLA payments this weekend</title>
+    <link>https://www.independent.com.mt/articles/2026-12-17/local-news/Over-98-000-beneficiaries-to-receive-26-2-million-in-additional-COLA-payments-this-weekend-6736295575</link>
+    <description>Around 98,109 beneficiaries are to receive the first of two 2027 additional Cost of Living Benefit payments this weekend, amounting to €26.2 million, with the second tranche due in June. The annual benefit ranges from €200 to €1,500 depending on household income, with thresholds set by number of household members up to a maximum net income of €50,000. Social Policy Minister Michael Falzon said beneficiaries would have received around €184 million in additional assistance over four years.</description>
+    <content:encoded><![CDATA[<p>Around 98,109 beneficiaries are to receive the first of two 2027 additional Cost of Living Benefit payments this weekend, amounting to €26.2 million, with the second tranche due in June. The annual benefit ranges from €200 to €1,500 depending on household income, with thresholds set by number of household members up to a maximum net income of €50,000. Social Policy Minister Michael Falzon said beneficiaries would have received around €184 million in additional assistance over four years.</p><p><img src="/img/a0ec3b87d6a7.jpg" alt="Cost of living allowance payment to beneficiaries" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Thu, 17 Dec 2026 12:20:00 +0100</pubDate>
+    <guid isPermaLink="false">64ac57315a706880cc1ef3f3cd7489d2</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-17</source>
+    <media:content url="/img/a0ec3b87d6a7.jpg" medium="image" />
+    <enclosure url="/img/a0ec3b87d6a7.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>New walkway linking Ħaġar Qim and Mnajdra temples completed</title>
+    <link>https://timesofmalta.com/article/new-walkway-linking-hagar-qim-mnajdra-temples-completed.1138717</link>
+    <description>A roughly 400-metre walkway between the Ħaġar Qim and Mnajdra prehistoric temples has been completed, replacing a 1960s path whose limestone slabs had deteriorated. The new path is 60 centimetres wider to allow ambulances and maintenance vehicles, and makes provision for firefighting infrastructure. Heritage Malta CEO Noel Zammit said the works took longer than anticipated, while Culture Minister Malcolm Paul Agius Galea said protecting heritage must go hand in hand with making it accessible.</description>
+    <content:encoded><![CDATA[<p>A roughly 400-metre walkway between the Ħaġar Qim and Mnajdra prehistoric temples has been completed, replacing a 1960s path whose limestone slabs had deteriorated. The new path is 60 centimetres wider to allow ambulances and maintenance vehicles, and makes provision for firefighting infrastructure. Heritage Malta CEO Noel Zammit said the works took longer than anticipated, while Culture Minister Malcolm Paul Agius Galea said protecting heritage must go hand in hand with making it accessible.</p><p><img src="/img/bb6876bcca8264b8675bd5edabd190a6d2ff0da8-1797505743-e5b5b053-1200x630.jpg" alt="New walkway between the Hagar Qim and Mnajdra temples" /></p><p><em>Sources: Times of Malta, Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Thu, 17 Dec 2026 12:03:00 +0100</pubDate>
+    <guid isPermaLink="false">406adae6efcc084dcbb18c3a8ca7c29f</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-17</source>
+    <media:content url="/img/bb6876bcca8264b8675bd5edabd190a6d2ff0da8-1797505743-e5b5b053-1200x630.jpg" medium="image" />
+    <enclosure url="/img/bb6876bcca8264b8675bd5edabd190a6d2ff0da8-1797505743-e5b5b053-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
   <item>
     <title>Taxi driver assaulted after cancelling ride; Home Affairs Minister urges suspect to surrender</title>
     <link>https://timesofmalta.com/article/watch-man-caught-camera-assaulting-cab-driver.1138671</link>
@@ -174,6 +246,138 @@
     <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-17</source>
     <media:content url="/img/Image-42-e1797435136314.jpeg" medium="image" />
     <enclosure url="/img/Image-42-e1797435136314.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Three youths granted bail over assault on man at Howard Gardens</title>
+    <link>https://www.independent.com.mt/articles/2026-12-17/local-news/Three-youths-granted-bail-over-assault-on-man-at-Howard-Gardens-6736295573</link>
+    <description>Three young men, aged 20, 18 and 17, accused of beating and kicking a 45-year-old man at Howard Gardens in Rabat were granted bail after the alleged victim testified in court. They face charges of assault, causing grievous bodily harm, and threatening and insulting the man. Bail was secured against an €800 deposit and a €3,000 personal guarantee each, with a daily signing-in condition, a curfew, and an order not to visit the gardens.</description>
+    <content:encoded><![CDATA[<p>Three young men, aged 20, 18 and 17, accused of beating and kicking a 45-year-old man at Howard Gardens in Rabat were granted bail after the alleged victim testified in court. They face charges of assault, causing grievous bodily harm, and threatening and insulting the man. Bail was secured against an €800 deposit and a €3,000 personal guarantee each, with a daily signing-in condition, a curfew, and an order not to visit the gardens.</p><p><img src="/img/jjb00132.jpg" alt="Howard Gardens in Rabat" /></p><p><em>Sources: Malta Independent, Malta Today</em></p>]]></content:encoded>
+    <pubDate>Thu, 17 Dec 2026 11:51:00 +0100</pubDate>
+    <guid isPermaLink="false">9dfffcd193bc43c47d44f8cb5f503b3b</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-17</source>
+    <media:content url="/img/jjb00132.jpg" medium="image" />
+    <enclosure url="/img/jjb00132.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Man jailed for two years over Birkirkara knife robbery</title>
+    <link>https://timesofmalta.com/article/man-jailed-two-years-birkirkara-knife-robbery.1138714</link>
+    <description>A 31-year-old Macedonian national was sentenced to two years’ effective imprisonment after pleading guilty to an armed robbery at a shop in Triq l-Imsida, Birkirkara on 8 December. He stole €409 while holding a person against his will, and was identified from CCTV footage. The court also fined him €116.47, ordered him to repay the stolen amount over three months, and issued a treatment order to address a drug addiction.</description>
+    <content:encoded><![CDATA[<p>A 31-year-old Macedonian national was sentenced to two years’ effective imprisonment after pleading guilty to an armed robbery at a shop in Triq l-Imsida, Birkirkara on 8 December. He stole €409 while holding a person against his will, and was identified from CCTV footage. The court also fined him €116.47, ordered him to repay the stolen amount over three months, and issued a treatment order to address a drug addiction.</p><p><img src="/img/394b25030f813910e74f2790795bb03f65b4cbc2-1797504558-87faa8e4-1200x630.jpg" alt="Birkirkara shop where the knife robbery took place" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Thu, 17 Dec 2026 11:47:00 +0100</pubDate>
+    <guid isPermaLink="false">b24441da0568eca53fc8f3477a2988cb</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-17</source>
+    <media:content url="/img/394b25030f813910e74f2790795bb03f65b4cbc2-1797504558-87faa8e4-1200x630.jpg" medium="image" />
+    <enclosure url="/img/394b25030f813910e74f2790795bb03f65b4cbc2-1797504558-87faa8e4-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Developers seek permission to raze Paceville apartments for 11-storey hotel</title>
+    <link>https://timesofmalta.com/article/paceville-triq-ball-hotel-development.1138494</link>
+    <description>An application to the Planning Authority proposes demolishing a three-storey apartment block in Paceville and replacing it with an 11-storey, 34-room hotel with two restaurants and a rooftop pool on Triq Ball. The Environmental Health Directorate has objected to the rooftop pool, citing a lack of sanitary facilities, and raised concerns over drainage and ventilation. The proposal comes amid opposition to hotel development in St Julian’s, where the local council has said it will appeal a separate approved hotel scheme.</description>
+    <content:encoded><![CDATA[<p>An application to the Planning Authority proposes demolishing a three-storey apartment block in Paceville and replacing it with an 11-storey, 34-room hotel with two restaurants and a rooftop pool on Triq Ball. The Environmental Health Directorate has objected to the rooftop pool, citing a lack of sanitary facilities, and raised concerns over drainage and ventilation. The proposal comes amid opposition to hotel development in St Julian’s, where the local council has said it will appeal a separate approved hotel scheme.</p><p><img src="/img/5f2d7af131bb35e675e5941fea6154bc8bd85bd6-1797086114-3e505241-1200x630.jpg" alt="Planning Authority image of the proposed Paceville hotel development" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Thu, 17 Dec 2026 11:43:00 +0100</pubDate>
+    <guid isPermaLink="false">b95436cb4f2c7d2e45653920b2550776</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-17</source>
+    <media:content url="/img/5f2d7af131bb35e675e5941fea6154bc8bd85bd6-1797086114-3e505241-1200x630.jpg" medium="image" />
+    <enclosure url="/img/5f2d7af131bb35e675e5941fea6154bc8bd85bd6-1797086114-3e505241-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Around 500 children and adolescents with ADHD to get new free medication</title>
+    <link>https://www.independent.com.mt/articles/2026-12-17/local-news/Around-500-children-and-adolescents-with-ADHD-to-benefit-from-new-free-medication-6736295572</link>
+    <description>Around 500 children and adolescents with ADHD are to benefit from the addition of guanfacine prolonged-release tablets to the Government Formulary, at an estimated annual cost of €723,247. The non-stimulant medication offers an alternative for patients for whom existing medicines are unsuitable or ineffective. Professor Anton Grech, clinical chairman of the National Mental Health Services, said the condition is far more common than many people realise.</description>
+    <content:encoded><![CDATA[<p>Around 500 children and adolescents with ADHD are to benefit from the addition of guanfacine prolonged-release tablets to the Government Formulary, at an estimated annual cost of €723,247. The non-stimulant medication offers an alternative for patients for whom existing medicines are unsuitable or ineffective. Professor Anton Grech, clinical chairman of the National Mental Health Services, said the condition is far more common than many people realise.</p><p><img src="/img/children_playing_tfal.jpeg" alt="Children and adolescents receiving ADHD medication" /></p><p><em>Sources: Malta Independent, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Thu, 17 Dec 2026 11:38:00 +0100</pubDate>
+    <guid isPermaLink="false">369fee9c89269c0443189a0f06ed58d4</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-17</source>
+    <media:content url="/img/children_playing_tfal.jpeg" medium="image" />
+    <enclosure url="/img/children_playing_tfal.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Inflation edges up to 2.4% in November</title>
+    <link>https://timesofmalta.com/article/inflation-edges-24-november.1138709</link>
+    <description>Malta’s annual inflation rate rose to 2.4% in November from 2.3% in October, according to National Statistics Office figures published on Thursday. Restaurants and accommodation added the largest contribution at 0.49 percentage points, followed by food and non-alcoholic beverages at 0.47 points. Transport inflation slowed to 2.4% from 3.3%, and Malta’s rate sat one percentage point below the euro area’s 3.4%.</description>
+    <content:encoded><![CDATA[<p>Malta’s annual inflation rate rose to 2.4% in November from 2.3% in October, according to National Statistics Office figures published on Thursday. Restaurants and accommodation added the largest contribution at 0.49 percentage points, followed by food and non-alcoholic beverages at 0.47 points. Transport inflation slowed to 2.4% from 3.3%, and Malta’s rate sat one percentage point below the euro area’s 3.4%.</p><p><img src="/img/302bd73ce31d2ab75cb8cea7e6a91de1c9e6f25e-1797502725-8f886056-1200x630.jpg" alt="Consumer prices and inflation" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Thu, 17 Dec 2026 11:15:00 +0100</pubDate>
+    <guid isPermaLink="false">9aedb2f23a19ae48d535fe8155fcdd24</guid>
+    <category>Economy</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-17</source>
+    <media:content url="/img/302bd73ce31d2ab75cb8cea7e6a91de1c9e6f25e-1797502725-8f886056-1200x630.jpg" medium="image" />
+    <enclosure url="/img/302bd73ce31d2ab75cb8cea7e6a91de1c9e6f25e-1797502725-8f886056-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Coast Road closed after fatality: hours-long gridlock, missed flight in St Paul’s Bay</title>
+    <link>https://timesofmalta.com/article/coast-road-closure-leaves-motorists-gridlock-st-paul-bay.1138695</link>
+    <description>Both carriageways of the Coast Road were closed after the interconnector accident, and traffic backed up for up to two hours through residential streets in St Paul’s Bay and Xemxija. Transport Malta said the closure would remain in place for some time and urged motorists to plan journeys and use alternative routes. At least one traveller, a nurse who was due to fly to Spain, said she missed her flight after being stuck in traffic for an hour and a half, while another motorist abandoned plans to take his mother-in-law to Gozo.</description>
+    <content:encoded><![CDATA[<p>Both carriageways of the Coast Road were closed after the interconnector accident, and traffic backed up for up to two hours through residential streets in St Paul’s Bay and Xemxija. Transport Malta said the closure would remain in place for some time and urged motorists to plan journeys and use alternative routes. At least one traveller, a nurse who was due to fly to Spain, said she missed her flight after being stuck in traffic for an hour and a half, while another motorist abandoned plans to take his mother-in-law to Gozo.</p><p><img src="/img/43405f8c864d485ff2ae9d19e7d5bced6038a580-1797501873-33e091bb-1200x630.jpeg" alt="Traffic congestion on the Coast Road near St Paul&#x27;s Bay" /></p><p><em>Sources: Times of Malta, Malta Today</em></p>]]></content:encoded>
+    <pubDate>Thu, 17 Dec 2026 10:41:00 +0100</pubDate>
+    <guid isPermaLink="false">f1524f422d19b05f2063f9e59d6cd50d</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-17</source>
+    <media:content url="/img/43405f8c864d485ff2ae9d19e7d5bced6038a580-1797501873-33e091bb-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/43405f8c864d485ff2ae9d19e7d5bced6038a580-1797501873-33e091bb-1200x630.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Metsola promises swift vote on EU–India trade deal; Abela urges small-business benefits</title>
+    <link>https://timesofmalta.com/article/metsola-promises-swift-vote-euindia-trade-deal.1138696</link>
+    <description>European Parliament President Roberta Metsola said MEPs would move quickly to take a position on the new EU–India free trade agreement, aiming for May, with the deal expected to enter into force in the first half of 2027. It eliminates or reduces tariffs on 96.6% of EU goods exports to India. Prime Minister Robert Abela welcomed the signing and said its success should also be measured by the opportunities it creates for small businesses, and identified maritime security, research and artificial intelligence as areas for closer cooperation.</description>
+    <content:encoded><![CDATA[<p>European Parliament President Roberta Metsola said MEPs would move quickly to take a position on the new EU–India free trade agreement, aiming for May, with the deal expected to enter into force in the first half of 2027. It eliminates or reduces tariffs on 96.6% of EU goods exports to India. Prime Minister Robert Abela welcomed the signing and said its success should also be measured by the opportunities it creates for small businesses, and identified maritime security, research and artificial intelligence as areas for closer cooperation.</p><p><img src="/img/2338ff9039faa879447a397c43567891153c4450-1797500684-d4dce5e1-1200x630.jpeg" alt="European Parliament President Roberta Metsola with Indian Prime Minister Narendra Modi" /></p><p><em>Sources: Times of Malta, Malta Independent, Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Thu, 17 Dec 2026 10:41:00 +0100</pubDate>
+    <guid isPermaLink="false">32808a1c070a1975bbd57007b94f350b</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-17</source>
+    <media:content url="/img/2338ff9039faa879447a397c43567891153c4450-1797500684-d4dce5e1-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/2338ff9039faa879447a397c43567891153c4450-1797500684-d4dce5e1-1200x630.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Abela warns against Ukraine war spilling further into the Mediterranean</title>
+    <link>https://timesofmalta.com/article/abela-warns-ukraine-war-spilling-mediterranean.1138686</link>
+    <description>Prime Minister Robert Abela told the European Council in Brussels that any further escalation of the Ukraine war in the Mediterranean, particularly near Libya, would expose Malta and maritime transport to greater risks. He welcomed the temporary Christmas ceasefire, called for financial aid to Kyiv to be sustainable and shared fairly, and said Malta was confident of obtaining a strong result in the next EU budget negotiations, with a summit expected in January.</description>
+    <content:encoded><![CDATA[<p>Prime Minister Robert Abela told the European Council in Brussels that any further escalation of the Ukraine war in the Mediterranean, particularly near Libya, would expose Malta and maritime transport to greater risks. He welcomed the temporary Christmas ceasefire, called for financial aid to Kyiv to be sustainable and shared fairly, and said Malta was confident of obtaining a strong result in the next EU budget negotiations, with a summit expected in January.</p><p><img src="/img/2ffb8bb015a6dd859a25aed6145cc0ad116692ba-1797498847-8d36810b-1200x630.jpg" alt="European Council summit in Brussels" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Thu, 17 Dec 2026 10:12:00 +0100</pubDate>
+    <guid isPermaLink="false">eb8448f4aca452cebbd4f002d4847aa3</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-17</source>
+    <media:content url="/img/2ffb8bb015a6dd859a25aed6145cc0ad116692ba-1797498847-8d36810b-1200x630.jpg" medium="image" />
+    <enclosure url="/img/2ffb8bb015a6dd859a25aed6145cc0ad116692ba-1797498847-8d36810b-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Worker dies and second seriously injured in Baħar iċ-Ċagħaq interconnector cable accident</title>
+    <link>https://timesofmalta.com/article/worker-dies-incident-interconnector-works-bahar-iccaghaq.1138680</link>
+    <description>A 31-year-old Indian worker, identified as Praneesh Reddy, died and a 55-year-old Italian colleague was seriously injured at about 5am on the Coast Road within Naxxar. The men were working on electricity cables linked to Malta’s second interconnector with Sicily; Reddy was standing on rocks as tugboats pulled a heavy cable out to sea when the securing straps gave way and the cable recoiled onto him. Police were informed around 5am, a medical team attended, and the Italian worker was taken to Mater Dei Hospital. Magistrate Joe Mifsud is leading a magisterial inquiry, police investigations are ongoing, and Energy Minister Miriam Dalli said the works were being carried out by a contractor of an international company.</description>
+    <content:encoded><![CDATA[<p>A 31-year-old Indian worker, identified as Praneesh Reddy, died and a 55-year-old Italian colleague was seriously injured at about 5am on the Coast Road within Naxxar. The men were working on electricity cables linked to Malta’s second interconnector with Sicily; Reddy was standing on rocks as tugboats pulled a heavy cable out to sea when the securing straps gave way and the cable recoiled onto him. Police were informed around 5am, a medical team attended, and the Italian worker was taken to Mater Dei Hospital. Magistrate Joe Mifsud is leading a magisterial inquiry, police investigations are ongoing, and Energy Minister Miriam Dalli said the works were being carried out by a contractor of an international company.</p><p><img src="/img/ce195f2586467a21de9e1cb5141eeb1d5c2f07a1-1797493546-50fdae06-1200x630.jpeg" alt="Police briefing after the fatal interconnector works accident at Bahar ic-Caghac" /></p><p><em>Sources: Times of Malta, Malta Today, Malta Independent, Newsbook, Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Thu, 17 Dec 2026 07:52:00 +0100</pubDate>
+    <guid isPermaLink="false">4475d778db9f0abb353f230ce1242ed8</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-17</source>
+    <media:content url="/img/ce195f2586467a21de9e1cb5141eeb1d5c2f07a1-1797493546-50fdae06-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/ce195f2586467a21de9e1cb5141eeb1d5c2f07a1-1797493546-50fdae06-1200x630.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>European Commission escalates three infringement proceedings against Malta</title>
+    <link>https://newsbook.com.mt/il-kummissjoni-ewropea-teskala-tliet-proceduri-ta-ksur-kontra-malta/</link>
+    <description>The European Commission issued three reasoned opinions against Malta over incomplete transposition of EU law, escalating the cases to the formal infringement stage. One of the opinions concerns the Energy Performance of Buildings Directive, under which new public buildings must reach zero-emission standards from 2028 and all new buildings by 2030 — a directive that Maltese MEPs opposed over cost concerns. Malta now faces a two-month deadline to respond and explain the measures taken.</description>
+    <content:encoded><![CDATA[<p>The European Commission issued three reasoned opinions against Malta over incomplete transposition of EU law, escalating the cases to the formal infringement stage. One of the opinions concerns the Energy Performance of Buildings Directive, under which new public buildings must reach zero-emission standards from 2028 and all new buildings by 2030 — a directive that Maltese MEPs opposed over cost concerns. Malta now faces a two-month deadline to respond and explain the measures taken.</p><p><img src="/img/COMMISSION.jpg" alt="European Commission" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
+    <pubDate>Thu, 17 Dec 2026 07:33:00 +0100</pubDate>
+    <guid isPermaLink="false">d101d9e99bce96ebf33ece165bcff2f2</guid>
+    <category>Environment</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-17</source>
+    <media:content url="/img/COMMISSION.jpg" medium="image" />
+    <enclosure url="/img/COMMISSION.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Police identify and speak to man over cab driver assault</title>
+    <link>https://timesofmalta.com/article/police-identify-speak-person-assault-cab-driver.1138678</link>
+    <description>Home Affairs Minister Glenn Bedingfield said police had identified and spoken to the man alleged to have slapped a taxi driver after cancelling a ride, adding that the case is being investigated but disclosing whether charges will follow. The 29-year-old driver recounted that he felt “very unsafe and scared” when the passengers began shouting before being hit in the face, and that a doctor noted swelling and redness around his eye.</description>
+    <content:encoded><![CDATA[<p>Home Affairs Minister Glenn Bedingfield said police had identified and spoken to the man alleged to have slapped a taxi driver after cancelling a ride, adding that the case is being investigated but disclosing whether charges will follow. The 29-year-old driver recounted that he felt “very unsafe and scared” when the passengers began shouting before being hit in the face, and that a doctor noted swelling and redness around his eye.</p><p><img src="/img/0bbecc735576e17a84ca0baad5b4d7bb5227b93e-1797485172-c593014d-1200x630.jpg" alt="Dashcam footage of the cab driver assault" /></p><p><em>Sources: Times of Malta, Times of Malta, Malta Today, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Thu, 17 Dec 2026 06:23:00 +0100</pubDate>
+    <guid isPermaLink="false">8145af9a41ae5ad0ad838a80f64592e3</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-17</source>
+    <media:content url="/img/0bbecc735576e17a84ca0baad5b4d7bb5227b93e-1797485172-c593014d-1200x630.jpg" medium="image" />
+    <enclosure url="/img/0bbecc735576e17a84ca0baad5b4d7bb5227b93e-1797485172-c593014d-1200x630.jpg" length="0" type="image/jpeg" />
   </item>
 </channel>
 </rss>
