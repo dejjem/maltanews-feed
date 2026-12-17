@@ -9,8 +9,8 @@
   <link>https://maltanews.pages.dev/</link>
   <description>Daily Malta news digest, automated. Curated from local Maltese news sources.</description>
   <language>en-mt</language>
-  <lastBuildDate>Thu, 17 Dec 2026 13:29:49 +0100</lastBuildDate>
-  <pubDate>Thu, 17 Dec 2026 13:00:00 +0100</pubDate>
+  <lastBuildDate>Thu, 17 Dec 2026 16:31:12 +0100</lastBuildDate>
+  <pubDate>Thu, 17 Dec 2026 15:31:00 +0100</pubDate>
   <generator>Hermes Malta News pipeline v3 + RSS</generator>
   <managingEditor>dejjem@gmail.com (Mark Micallef)</managingEditor>
   <atom:link href="https://maltanews.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
@@ -20,10 +20,94 @@
     <link>https://maltanews.pages.dev/</link>
   </image>
   <item>
+    <title>PN says new Malta in Motion agency lacks a clear financial plan</title>
+    <link>https://www.independent.com.mt/articles/2026-12-17/local-news/Malta-in-Motion-is-a-new-agency-without-a-clear-financial-plan-PN-says-6736295589</link>
+    <description>The Nationalist Party says the new Malta in Motion agency announced by Transport Minister Chris Bonett has no clear financial plan. Bonett says the agency will be funded through Transport Malta’s administrative expenses allocation with the Finance Minister’s approval, but the PN points out that the 2026 Supplementary Financial Estimates already show almost four times that allocation was needed for Transport Malta’s operations and other expenses, while the 2027 allocation is less than half the projected 2026 figure. The Opposition wants the government to state exactly how Transport Malta expenses, Malta in Motion funding and staffing will be covered.</description>
+    <content:encoded><![CDATA[<p>The Nationalist Party says the new Malta in Motion agency announced by Transport Minister Chris Bonett has no clear financial plan. Bonett says the agency will be funded through Transport Malta’s administrative expenses allocation with the Finance Minister’s approval, but the PN points out that the 2026 Supplementary Financial Estimates already show almost four times that allocation was needed for Transport Malta’s operations and other expenses, while the 2027 allocation is less than half the projected 2026 figure. The Opposition wants the government to state exactly how Transport Malta expenses, Malta in Motion funding and staffing will be covered.</p><p><img src="/img/0f1a79103eb7.jpg" alt="Malta in Motion transport agency" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Thu, 17 Dec 2026 15:31:00 +0100</pubDate>
+    <guid isPermaLink="false">e947cb2f687351c1224afaa20b08a328</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-17</source>
+    <media:content url="/img/0f1a79103eb7.jpg" medium="image" />
+    <enclosure url="/img/0f1a79103eb7.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>MTA revamps restaurant quality seal to reward use of local produce</title>
+    <link>https://timesofmalta.com/article/revamped-restaurant-quality-scheme-put-local-produce-menu.1138743</link>
+    <description>The Malta Tourism Authority has revamped its Quality Assured Seal for Restaurants, splitting the scheme between casual and fine dining and setting a three-tier system based on local produce making up 20%, 50% or 70% of total food purchases. Quality will be verified through a documented process and an independent assessment of the customer experience. Tourism Minister Jo Etienne Abela said the link between tourism and the productive economy gives farmers, fishermen and producers more opportunities, while MTA CEO Carlo Micallef said prioritising local ingredients supports a more sustainable offering. Applications open between April and June 2027.</description>
+    <content:encoded><![CDATA[<p>The Malta Tourism Authority has revamped its Quality Assured Seal for Restaurants, splitting the scheme between casual and fine dining and setting a three-tier system based on local produce making up 20%, 50% or 70% of total food purchases. Quality will be verified through a documented process and an independent assessment of the customer experience. Tourism Minister Jo Etienne Abela said the link between tourism and the productive economy gives farmers, fishermen and producers more opportunities, while MTA CEO Carlo Micallef said prioritising local ingredients supports a more sustainable offering. Applications open between April and June 2027.</p><p><img src="/img/64262a651d37783191fbd54643b4c20416fb10e9-1797517254-930930fc-1200x630.jpg" alt="Restaurant food using local produce" /></p><p><em>Sources: Times of Malta, Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Thu, 17 Dec 2026 15:19:00 +0100</pubDate>
+    <guid isPermaLink="false">a8cfa2d37ccafdd1943a600e347a45be</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-17</source>
+    <media:content url="/img/64262a651d37783191fbd54643b4c20416fb10e9-1797517254-930930fc-1200x630.jpg" medium="image" />
+    <enclosure url="/img/64262a651d37783191fbd54643b4c20416fb10e9-1797517254-930930fc-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Amanda Spiteri Grech appointed Jobsplus CEO, Jonathan Spiteri named chairman</title>
+    <link>https://www.independent.com.mt/articles/2026-12-17/local-news/Amanda-Spiteri-Grech-appointed-Jobsplus-CEO-Jonathan-Spiteri-named-chairman-6736295586</link>
+    <description>Amanda Spiteri Grech has been appointed Chief Executive Officer of Jobsplus, with economist Jonathan Spiteri as chairman and former GWU secretary general Josef Bugeja as deputy chairman, in a leadership change announced by the Ministry for Infrastructure, Planning and Employment. The ministry said the appointments combine professional expertise directly related to the labour market and should let the agency take a more central role in formulating active employment policies. Infrastructure Minister Jonathan Attard said Malta’s economic success must continue to translate into concrete opportunities for people.</description>
+    <content:encoded><![CDATA[<p>Amanda Spiteri Grech has been appointed Chief Executive Officer of Jobsplus, with economist Jonathan Spiteri as chairman and former GWU secretary general Josef Bugeja as deputy chairman, in a leadership change announced by the Ministry for Infrastructure, Planning and Employment. The ministry said the appointments combine professional expertise directly related to the labour market and should let the agency take a more central role in formulating active employment policies. Infrastructure Minister Jonathan Attard said Malta’s economic success must continue to translate into concrete opportunities for people.</p><p><img src="/img/bed8ebde5c65.png" alt="Jobsplus leadership appointments" /></p><p><em>Sources: Malta Independent, Malta Today</em></p>]]></content:encoded>
+    <pubDate>Thu, 17 Dec 2026 15:04:00 +0100</pubDate>
+    <guid isPermaLink="false">b3c2cd9c44bfc0d0f0ab478d2ace75c6</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-17</source>
+    <media:content url="/img/bed8ebde5c65.png" medium="image" />
+    <enclosure url="/img/bed8ebde5c65.png" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>PN leader calls for stronger rehabilitation of prisoners before release</title>
+    <link>https://timesofmalta.com/article/prisoners-given-tools-rebuild-lives-borg.1138741</link>
+    <description>Opposition leader Alex Borg said prisoners must be given the training they need to reintegrate into society without falling back into a cycle of crime, during a visit to the RISe Foundation’s residential home in Valletta, where seven residents are serving the final part of their sentences. Borg said anyone who has made a mistake and paid for it deserves another chance to rebuild their life with dignity, pointing to the programme’s academic classes, cognitive and family therapy, budgeting skills and support for addiction issues.</description>
+    <content:encoded><![CDATA[<p>Opposition leader Alex Borg said prisoners must be given the training they need to reintegrate into society without falling back into a cycle of crime, during a visit to the RISe Foundation’s residential home in Valletta, where seven residents are serving the final part of their sentences. Borg said anyone who has made a mistake and paid for it deserves another chance to rebuild their life with dignity, pointing to the programme’s academic classes, cognitive and family therapy, budgeting skills and support for addiction issues.</p><p><img src="/img/71505ad806d475c39fe40c207cc62dd6d7ee1b43-1797514979-c20bef8c-1200x630.jpg" alt="PN leader Alex Borg at a rehabilitation home" /></p><p><em>Sources: Times of Malta, Malta Independent, Lovin Malta, Malta Today</em></p>]]></content:encoded>
+    <pubDate>Thu, 17 Dec 2026 14:42:00 +0100</pubDate>
+    <guid isPermaLink="false">80f134f9c1b3c76b2563c5406f94a5f5</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-17</source>
+    <media:content url="/img/71505ad806d475c39fe40c207cc62dd6d7ee1b43-1797514979-c20bef8c-1200x630.jpg" medium="image" />
+    <enclosure url="/img/71505ad806d475c39fe40c207cc62dd6d7ee1b43-1797514979-c20bef8c-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Man acquitted of grievously injuring rambler in Imtaħleb land dispute</title>
+    <link>https://timesofmalta.com/article/man-cleared-grievously-injuring-rambler-imtahleb-dispute.1138736</link>
+    <description>A 39-year-old Rabat man was acquitted of grievously injuring a rambler in a 2019 dispute over access to private land in Imtaħleb, after the court found inconsistencies in the prosecution evidence and that video footage taken by the victim showed no physical altercation. The court nevertheless found him guilty of breaching the public peace and fined him €50. The victim had fractured his left hand and was treated at Mater Dei Hospital, where the injuries were certified as grievous.</description>
+    <content:encoded><![CDATA[<p>A 39-year-old Rabat man was acquitted of grievously injuring a rambler in a 2019 dispute over access to private land in Imtaħleb, after the court found inconsistencies in the prosecution evidence and that video footage taken by the victim showed no physical altercation. The court nevertheless found him guilty of breaching the public peace and fined him €50. The victim had fractured his left hand and was treated at Mater Dei Hospital, where the injuries were certified as grievous.</p><p><img src="/img/0434107f6b211e82b98dc0d2dea3e0b759db5214-1797513682-5faa1f80-1200x630.jpeg" alt="Court acquittal over ImtaĦleb land dispute" /></p><p><em>Sources: Times of Malta, Malta Today, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Thu, 17 Dec 2026 14:20:00 +0100</pubDate>
+    <guid isPermaLink="false">5b981b631121c133ce64c87a6fecdd57</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-17</source>
+    <media:content url="/img/0434107f6b211e82b98dc0d2dea3e0b759db5214-1797513682-5faa1f80-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/0434107f6b211e82b98dc0d2dea3e0b759db5214-1797513682-5faa1f80-1200x630.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Job vacancies and filled posts at four-year highs, NSO data suggests</title>
+    <link>https://thebusinesspicture.com/2026/12/17/job-market-expands-as-vacancies-and-filled-positions-reach-four-year-high/</link>
+    <description>Malta’s job market continued to expand, with just under 11,000 job vacancies and almost 305,000 filled posts by the end of August, the highest levels since the start of 2022, according to National Statistics Office data. Vacancies rose by almost eight per cent year on year, with retail, transport and hospitality making up close to a third of the total and construction more than doubling to over 1,100 vacancies. Small and medium enterprises accounted for 85% of vacancies, the public sector for a fifth of all employment, and 92% of vacancies were in the private sector.</description>
+    <content:encoded><![CDATA[<p>Malta’s job market continued to expand, with just under 11,000 job vacancies and almost 305,000 filled posts by the end of August, the highest levels since the start of 2022, according to National Statistics Office data. Vacancies rose by almost eight per cent year on year, with retail, transport and hospitality making up close to a third of the total and construction more than doubling to over 1,100 vacancies. Small and medium enterprises accounted for 85% of vacancies, the public sector for a fifth of all employment, and 92% of vacancies were in the private sector.</p><p><img src="/img/vqxGQ5zzJwQ3CmQ4-e1797509146415.jpg" alt="Job vacancies and filled posts in Malta" /></p><p><em>Sources: Times of Malta Business</em></p>]]></content:encoded>
+    <pubDate>Thu, 17 Dec 2026 13:26:00 +0100</pubDate>
+    <guid isPermaLink="false">95ccef241a58a49984f3a55d9dfda7bf</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-17</source>
+    <media:content url="/img/vqxGQ5zzJwQ3CmQ4-e1797509146415.jpg" medium="image" />
+    <enclosure url="/img/vqxGQ5zzJwQ3CmQ4-e1797509146415.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Police auctioneer facing money laundering charges to lead firearms sale</title>
+    <link>https://timesofmalta.com/article/police-choose-auctioneer-facing-money-laundering-charges.1138724</link>
+    <description>An auctioneer who faces money laundering charges and an asset-freezing order capped at around €38 million has been chosen to lead a police firearms auction at police headquarters this weekend. The event, organised by Obelisk auctioneers “instructed by the Commissioner of Police”, features almost 700 items including shotguns, rifles and pistols, some impounded during the 20th century. Pierre Grech Pillow was charged in 2020 with laundering “millions of euro” on behalf of Ukrainian oil magnate Mykola Zlochevsky; he and a co-accused pleaded not guilty and were released on a €100,000 bail bond, with the court later limiting the asset freeze to just over €38 million.</description>
+    <content:encoded><![CDATA[<p>An auctioneer who faces money laundering charges and an asset-freezing order capped at around €38 million has been chosen to lead a police firearms auction at police headquarters this weekend. The event, organised by Obelisk auctioneers “instructed by the Commissioner of Police”, features almost 700 items including shotguns, rifles and pistols, some impounded during the 20th century. Pierre Grech Pillow was charged in 2020 with laundering “millions of euro” on behalf of Ukrainian oil magnate Mykola Zlochevsky; he and a co-accused pleaded not guilty and were released on a €100,000 bail bond, with the court later limiting the asset freeze to just over €38 million.</p><p><img src="/img/1b0dc6f1ce0e1eeee2577a1dd069f5e6f38b380c-1797508984-418f2c79-1200x630.png" alt="Firearms to be auctioned at police headquarters" /></p><p><em>Sources: Times of Malta, Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Thu, 17 Dec 2026 13:05:00 +0100</pubDate>
+    <guid isPermaLink="false">293c2eb7499dc535b468b5680833abc6</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-17</source>
+    <media:content url="/img/1b0dc6f1ce0e1eeee2577a1dd069f5e6f38b380c-1797508984-418f2c79-1200x630.png" medium="image" />
+    <enclosure url="/img/1b0dc6f1ce0e1eeee2577a1dd069f5e6f38b380c-1797508984-418f2c79-1200x630.png" length="0" type="image/jpeg" />
+  </item>
+  <item>
     <title>Pair in usury case ordered to partially forfeit bail guarantees</title>
     <link>https://timesofmalta.com/article/pair-accused-usury-money-laundering-forfeit-part-bail-guarantees.1138726</link>
     <description>The court ordered the partial forfeiture of bail guarantees for Lawrence and Emanuela Pace, aged 73, after finding they had repeatedly failed to sign the bail book at the police station without justification, breaching the conditions imposed when they were granted bail on 11 February 2026 in the wider usury and money laundering case involving their family. Bail was not revoked, but €1,000 was confiscated from Emanuela Pace’s guarantee and €500 from Lawrence Pace’s.</description>
-    <content:encoded><![CDATA[<p>The court ordered the partial forfeiture of bail guarantees for Lawrence and Emanuela Pace, aged 73, after finding they had repeatedly failed to sign the bail book at the police station without justification, breaching the conditions imposed when they were granted bail on 11 February 2026 in the wider usury and money laundering case involving their family. Bail was not revoked, but €1,000 was confiscated from Emanuela Pace’s guarantee and €500 from Lawrence Pace’s.</p><p><img src="/img/d9da28eb28c6d830c1d672302fc2b3d38814c762-1797509005-34a48ad8-1200x630.png" alt="Court bail hearing" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <content:encoded><![CDATA[<p>The court ordered the partial forfeiture of bail guarantees for Lawrence and Emanuela Pace, aged 73, after finding they had repeatedly failed to sign the bail book at the police station without justification, breaching the conditions imposed when they were granted bail on 11 February 2026 in the wider usury and money laundering case involving their family. Bail was not revoked, but €1,000 was confiscated from Emanuela Pace’s guarantee and €500 from Lawrence Pace’s.</p><p><img src="/img/d9da28eb28c6d830c1d672302fc2b3d38814c762-1797509005-34a48ad8-1200x630.png" alt="Court bail hearing" /></p><p><em>Sources: Times of Malta, Malta Today, Newsbook</em></p>]]></content:encoded>
     <pubDate>Thu, 17 Dec 2026 13:00:00 +0100</pubDate>
     <guid isPermaLink="false">2eac518fe263aef07d84e1ddcddb5fcb</guid>
     <category>Courts &amp; Crime</category>
@@ -47,7 +131,7 @@
     <title>Dismantling of 31 March fuel tanks in Birżebbuġa gets underway</title>
     <link>https://www.independent.com.mt/articles/2026-12-17/local-news/Dismantling-of-fuel-tanks-at-the-31-March-plant-in-Birzebbuga-gets-underway-6736295571</link>
     <description>Enemalta has begun dismantling the fuel tanks at the 31 March 1979 plant in Birżebbuġa, five years after the last fuel bowser left the site. The tanks have been certified free of fuel gases and the site is no longer classified as a major accident hazard site, with the land returned to Enemalta. Energy Minister Miriam Dalli said the closure followed a €70 million Enemed investment in new facilities at Ħas-Saptan, which removed 44 daily bowser journeys from Birżebbuġa streets.</description>
-    <content:encoded><![CDATA[<p>Enemalta has begun dismantling the fuel tanks at the 31 March 1979 plant in Birżebbuġa, five years after the last fuel bowser left the site. The tanks have been certified free of fuel gases and the site is no longer classified as a major accident hazard site, with the land returned to Enemalta. Energy Minister Miriam Dalli said the closure followed a €70 million Enemed investment in new facilities at Ħas-Saptan, which removed 44 daily bowser journeys from Birżebbuġa streets.</p><p><img src="/img/Tankijiet-fjuwil-birzebbuga.jpeg" alt="Dismantling of fuel tanks at the 31 March plant in Birzebbuga" /></p><p><em>Sources: Malta Independent, Newsbook</em></p>]]></content:encoded>
+    <content:encoded><![CDATA[<p>Enemalta has begun dismantling the fuel tanks at the 31 March 1979 plant in Birżebbuġa, five years after the last fuel bowser left the site. The tanks have been certified free of fuel gases and the site is no longer classified as a major accident hazard site, with the land returned to Enemalta. Energy Minister Miriam Dalli said the closure followed a €70 million Enemed investment in new facilities at Ħas-Saptan, which removed 44 daily bowser journeys from Birżebbuġa streets.</p><p><img src="/img/Tankijiet-fjuwil-birzebbuga.jpeg" alt="Dismantling of fuel tanks at the 31 March plant in Birzebbuga" /></p><p><em>Sources: Malta Independent, Newsbook, Times of Malta</em></p>]]></content:encoded>
     <pubDate>Thu, 17 Dec 2026 12:34:00 +0100</pubDate>
     <guid isPermaLink="false">0ed72c0d25a2576957ce6fe7079f98b4</guid>
     <category>Politics</category>
@@ -263,13 +347,25 @@
     <title>Man jailed for two years over Birkirkara knife robbery</title>
     <link>https://timesofmalta.com/article/man-jailed-two-years-birkirkara-knife-robbery.1138714</link>
     <description>A 31-year-old Macedonian national was sentenced to two years’ effective imprisonment after pleading guilty to an armed robbery at a shop in Triq l-Imsida, Birkirkara on 8 December. He stole €409 while holding a person against his will, and was identified from CCTV footage. The court also fined him €116.47, ordered him to repay the stolen amount over three months, and issued a treatment order to address a drug addiction.</description>
-    <content:encoded><![CDATA[<p>A 31-year-old Macedonian national was sentenced to two years’ effective imprisonment after pleading guilty to an armed robbery at a shop in Triq l-Imsida, Birkirkara on 8 December. He stole €409 while holding a person against his will, and was identified from CCTV footage. The court also fined him €116.47, ordered him to repay the stolen amount over three months, and issued a treatment order to address a drug addiction.</p><p><img src="/img/394b25030f813910e74f2790795bb03f65b4cbc2-1797504558-87faa8e4-1200x630.jpg" alt="Birkirkara shop where the knife robbery took place" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <content:encoded><![CDATA[<p>A 31-year-old Macedonian national was sentenced to two years’ effective imprisonment after pleading guilty to an armed robbery at a shop in Triq l-Imsida, Birkirkara on 8 December. He stole €409 while holding a person against his will, and was identified from CCTV footage. The court also fined him €116.47, ordered him to repay the stolen amount over three months, and issued a treatment order to address a drug addiction.</p><p><img src="/img/394b25030f813910e74f2790795bb03f65b4cbc2-1797504558-87faa8e4-1200x630.jpg" alt="Birkirkara shop where the knife robbery took place" /></p><p><em>Sources: Times of Malta, Malta Today, Newsbook</em></p>]]></content:encoded>
     <pubDate>Thu, 17 Dec 2026 11:47:00 +0100</pubDate>
     <guid isPermaLink="false">b24441da0568eca53fc8f3477a2988cb</guid>
     <category>Courts &amp; Crime</category>
     <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-17</source>
     <media:content url="/img/394b25030f813910e74f2790795bb03f65b4cbc2-1797504558-87faa8e4-1200x630.jpg" medium="image" />
     <enclosure url="/img/394b25030f813910e74f2790795bb03f65b4cbc2-1797504558-87faa8e4-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Foreign minister proposes trans-Mediterranean economic corridor for Malta as Africa hub</title>
+    <link>https://thebusinesspicture.com/2026/12/17/minister-proposes-new-trans-mediterranean-trade-corridor/</link>
+    <description>Foreign Minister Chris Fearne proposed developing a new “trans-Mediterranean economic corridor” that would see Malta emerge as a hub for trade and investment links with Africa, launching Malta’s Sub-Saharan Africa Framework Policy 2026-2030. The corridor would be modelled on the India-Middle East-Europe Economic Corridor (IMEC), aiming at connectivity via trade, communications and energy networks, and Fearne also referred to the Trans-Mediterranean Renewable Energy and Clean-Tech Cooperation Initiative (T-MED). The framework rests on five pillars including multilateral cooperation, trade, research and innovation, skills and mobility, and a stronger diplomatic presence.</description>
+    <content:encoded><![CDATA[<p>Foreign Minister Chris Fearne proposed developing a new “trans-Mediterranean economic corridor” that would see Malta emerge as a hub for trade and investment links with Africa, launching Malta’s Sub-Saharan Africa Framework Policy 2026-2030. The corridor would be modelled on the India-Middle East-Europe Economic Corridor (IMEC), aiming at connectivity via trade, communications and energy networks, and Fearne also referred to the Trans-Mediterranean Renewable Energy and Clean-Tech Cooperation Initiative (T-MED). The framework rests on five pillars including multilateral cooperation, trade, research and innovation, skills and mobility, and a stronger diplomatic presence.</p><p><img src="/img/0UiMaWVxC5ejcvUm.jpeg" alt="Trans-Mediterranean economic corridor proposal" /></p><p><em>Sources: Times of Malta Business</em></p>]]></content:encoded>
+    <pubDate>Thu, 17 Dec 2026 11:46:00 +0100</pubDate>
+    <guid isPermaLink="false">4f39bb22a23770acd675007c222afd2b</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-17</source>
+    <media:content url="/img/0UiMaWVxC5ejcvUm.jpeg" medium="image" />
+    <enclosure url="/img/0UiMaWVxC5ejcvUm.jpeg" length="0" type="image/jpeg" />
   </item>
   <item>
     <title>Developers seek permission to raze Paceville apartments for 11-storey hotel</title>
@@ -347,7 +443,7 @@
     <title>Worker dies and second seriously injured in Baħar iċ-Ċagħaq interconnector cable accident</title>
     <link>https://timesofmalta.com/article/worker-dies-incident-interconnector-works-bahar-iccaghaq.1138680</link>
     <description>A 31-year-old Indian worker, identified as Praneesh Reddy, died and a 55-year-old Italian colleague was seriously injured at about 5am on the Coast Road within Naxxar. The men were working on electricity cables linked to Malta’s second interconnector with Sicily; Reddy was standing on rocks as tugboats pulled a heavy cable out to sea when the securing straps gave way and the cable recoiled onto him. Police were informed around 5am, a medical team attended, and the Italian worker was taken to Mater Dei Hospital. Magistrate Joe Mifsud is leading a magisterial inquiry, police investigations are ongoing, and Energy Minister Miriam Dalli said the works were being carried out by a contractor of an international company.</description>
-    <content:encoded><![CDATA[<p>A 31-year-old Indian worker, identified as Praneesh Reddy, died and a 55-year-old Italian colleague was seriously injured at about 5am on the Coast Road within Naxxar. The men were working on electricity cables linked to Malta’s second interconnector with Sicily; Reddy was standing on rocks as tugboats pulled a heavy cable out to sea when the securing straps gave way and the cable recoiled onto him. Police were informed around 5am, a medical team attended, and the Italian worker was taken to Mater Dei Hospital. Magistrate Joe Mifsud is leading a magisterial inquiry, police investigations are ongoing, and Energy Minister Miriam Dalli said the works were being carried out by a contractor of an international company.</p><p><img src="/img/ce195f2586467a21de9e1cb5141eeb1d5c2f07a1-1797493546-50fdae06-1200x630.jpeg" alt="Police briefing after the fatal interconnector works accident at Bahar ic-Caghac" /></p><p><em>Sources: Times of Malta, Malta Today, Malta Independent, Newsbook, Lovin Malta</em></p>]]></content:encoded>
+    <content:encoded><![CDATA[<p>A 31-year-old Indian worker, identified as Praneesh Reddy, died and a 55-year-old Italian colleague was seriously injured at about 5am on the Coast Road within Naxxar. The men were working on electricity cables linked to Malta’s second interconnector with Sicily; Reddy was standing on rocks as tugboats pulled a heavy cable out to sea when the securing straps gave way and the cable recoiled onto him. Police were informed around 5am, a medical team attended, and the Italian worker was taken to Mater Dei Hospital. Magistrate Joe Mifsud is leading a magisterial inquiry, police investigations are ongoing, and Energy Minister Miriam Dalli said the works were being carried out by a contractor of an international company.</p><p><img src="/img/ce195f2586467a21de9e1cb5141eeb1d5c2f07a1-1797493546-50fdae06-1200x630.jpeg" alt="Police briefing after the fatal interconnector works accident at Bahar ic-Caghac" /></p><p><em>Sources: Times of Malta, Malta Today, Malta Independent, Newsbook, Lovin Malta, Times of Malta</em></p>]]></content:encoded>
     <pubDate>Thu, 17 Dec 2026 07:52:00 +0100</pubDate>
     <guid isPermaLink="false">4475d778db9f0abb353f230ce1242ed8</guid>
     <category>Politics</category>
