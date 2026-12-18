@@ -9,8 +9,8 @@
   <link>https://maltanews.pages.dev/</link>
   <description>Daily Malta news digest, automated. Curated from local Maltese news sources.</description>
   <language>en-mt</language>
-  <lastBuildDate>Fri, 18 Dec 2026 06:30:37 +0100</lastBuildDate>
-  <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
+  <lastBuildDate>Fri, 18 Dec 2026 13:31:15 +0100</lastBuildDate>
+  <pubDate>Fri, 18 Dec 2026 12:11:00 +0100</pubDate>
   <generator>Hermes Malta News pipeline v3 + RSS</generator>
   <managingEditor>dejjem@gmail.com (Mark Micallef)</managingEditor>
   <atom:link href="https://maltanews.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
@@ -19,6 +19,18 @@
     <title>Malta News Today</title>
     <link>https://maltanews.pages.dev/</link>
   </image>
+  <item>
+    <title>Government draws up pet-friendly business rules and official list</title>
+    <link>https://www.maltatoday.com.mt/news/national/146401/more_businesses_could_open_their_doors_to_pets_under_new_government_initiative</link>
+    <description>The government is drafting criteria and guidelines to encourage more commercial and tourist establishments to welcome pets, following a first consultation with tourism, hospitality and commercial representatives. The initiative, led by Parliamentary Secretary for Animal Protection Alicia Bugeja, will include an official list of pet-friendly establishments and a proposed classification system for the levels of facilities and services offered to domestic animals.</description>
+    <content:encoded><![CDATA[<p>The government is drafting criteria and guidelines to encourage more commercial and tourist establishments to welcome pets, following a first consultation with tourism, hospitality and commercial representatives. The initiative, led by Parliamentary Secretary for Animal Protection Alicia Bugeja, will include an official list of pet-friendly establishments and a proposed classification system for the levels of facilities and services offered to domestic animals.</p><p><img src="/img/9_copy_of__article_covers_-_new_(4).png" alt="Pet-friendly business initiative" /></p><p><em>Sources: Malta Today, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Fri, 18 Dec 2026 12:11:00 +0100</pubDate>
+    <guid isPermaLink="false">8a7c1afd497bcc7dd614ab22cbec2da7</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-18</source>
+    <media:content url="/img/9_copy_of__article_covers_-_new_(4).png" medium="image" />
+    <enclosure url="/img/9_copy_of__article_covers_-_new_(4).png" length="0" type="image/jpeg" />
+  </item>
   <item>
     <title>Coast Road reopens after 17-hour closure following fatal interconnector accident</title>
     <link>https://timesofmalta.com/article/coast-road-remains-closed-12-hours-fatal-accident.1138750</link>
@@ -114,6 +126,66 @@
     <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-18</source>
     <media:content url="/img/attwalita-president-myriam-spiteri-debono-6.jpg" medium="image" />
     <enclosure url="/img/attwalita-president-myriam-spiteri-debono-6.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Climate activist's 12,000km Malta-to-India walk threatened by sub-zero temperatures</title>
+    <link>https://timesofmalta.com/article/activist-walking-malta-india.1138765</link>
+    <description>Jaydip Lakhankiya, 25, has walked through 15 countries and carried out over 40 cleanups in 300 days since setting out from Valletta in February for a 12,000km climate awareness trek to India. Sub-zero temperatures on his current route are making the journey increasingly dangerous, and the walker has appealed for help.</description>
+    <content:encoded><![CDATA[<p>Jaydip Lakhankiya, 25, has walked through 15 countries and carried out over 40 cleanups in 300 days since setting out from Valletta in February for a 12,000km climate awareness trek to India. Sub-zero temperatures on his current route are making the journey increasingly dangerous, and the walker has appealed for help.</p><p><img src="/img/d24faf9c55bc33442117033f1780e1362560b482-1797583351-837cae88-1200x630.jpg" alt="Climate walker&#x27;s journey from Malta to India" /></p><p><em>Sources: Times of Malta, Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Fri, 18 Dec 2026 11:55:00 +0100</pubDate>
+    <guid isPermaLink="false">c548c9a2a92e69dc40e3fcb59052c1af</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-18</source>
+    <media:content url="/img/d24faf9c55bc33442117033f1780e1362560b482-1797583351-837cae88-1200x630.jpg" medium="image" />
+    <enclosure url="/img/d24faf9c55bc33442117033f1780e1362560b482-1797583351-837cae88-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Siġġiewi factory explosion victim shows signs of recovery</title>
+    <link>https://newsbook.com.mt/spluzjoni-kamra-tan-nar-ian-muscat-qed-juri-sinjali-ta-progress/</link>
+    <description>Ian Muscat, who suffered severe burns including to his face in the San Nikola fireworks factory explosion in Siġġiewi on 2 December, is showing signs of progress while still under intensive care. Doctors continue skin grafting procedures and other treatment linked to the burns he sustained.</description>
+    <content:encoded><![CDATA[<p>Ian Muscat, who suffered severe burns including to his face in the San Nikola fireworks factory explosion in Siġġiewi on 2 December, is showing signs of progress while still under intensive care. Doctors continue skin grafting procedures and other treatment linked to the burns he sustained.</p><p><img src="/img/Ian-Muscat-siggiewi.jpg" alt="Ian Muscat recovering in hospital" /></p><p><em>Sources: Newsbook, Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Fri, 18 Dec 2026 11:19:00 +0100</pubDate>
+    <guid isPermaLink="false">c91593b530bf090eb2c3441cc4e01983</guid>
+    <category>Health &amp; Education</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-18</source>
+    <media:content url="/img/Ian-Muscat-siggiewi.jpg" medium="image" />
+    <enclosure url="/img/Ian-Muscat-siggiewi.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Transport Malta's suspension of major cab operator temporarily overturned</title>
+    <link>https://lovinmalta.com/news/local/over-100-cabs-given-green-light-to-return-to-maltas-roads-following-tribunal-ruling/</link>
+    <description>The Administrative Review Tribunal has ordered Transport Malta to temporarily lift the suspension of My Planet Cab Ride Limited, which operates more than 100 cars on Bolt, Uber and eCabs. The licence had been suspended after inspections found several of the company's garages did not meet regulatory requirements. The operator appealed and will be able to continue operating pending the appeal.</description>
+    <content:encoded><![CDATA[<p>The Administrative Review Tribunal has ordered Transport Malta to temporarily lift the suspension of My Planet Cab Ride Limited, which operates more than 100 cars on Bolt, Uber and eCabs. The licence had been suspended after inspections found several of the company&#x27;s garages did not meet regulatory requirements. The operator appealed and will be able to continue operating pending the appeal.</p><p><img src="/img/GABE-FB-COVER-67-1-1024x536.jpg" alt="Cab operator My Planet vehicles" /></p><p><em>Sources: Lovin Malta, Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Fri, 18 Dec 2026 10:45:00 +0100</pubDate>
+    <guid isPermaLink="false">2c43accbf7a259b8bf274e52b2a9ffd1</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-18</source>
+    <media:content url="/img/GABE-FB-COVER-67-1-1024x536.jpg" medium="image" />
+    <enclosure url="/img/GABE-FB-COVER-67-1-1024x536.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Central Bank sees steady growth, with 2026 forecast trimmed to 4.3%</title>
+    <link>https://newsbook.com.mt/it-tkabbir-ekonomiku-mistenni-jibqa-stabbli-fit-3-snin-li-gejjin-il-bank-centrali/</link>
+    <description>The Central Bank's latest forecasts see Malta's real GDP growth moderating from 4.7% in 2025 to 4.3% in 2026, then holding at 3.9% in both 2027 and 2028 before rising slightly to 4.0% in 2029. The projections were revised up by 0.5 percentage points for 2026, 0.3 for 2027 and 0.1 for 2028 compared with the Bank's previous forecast. Growth over the forecast period is expected to be driven by private consumption.</description>
+    <content:encoded><![CDATA[<p>The Central Bank&#x27;s latest forecasts see Malta&#x27;s real GDP growth moderating from 4.7% in 2025 to 4.3% in 2026, then holding at 3.9% in both 2027 and 2028 before rising slightly to 4.0% in 2029. The projections were revised up by 0.5 percentage points for 2026, 0.3 for 2027 and 0.1 for 2028 compared with the Bank&#x27;s previous forecast. Growth over the forecast period is expected to be driven by private consumption.</p><p><img src="/img/b455b7395a9c.jpg" alt="Central Bank of Malta" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
+    <pubDate>Fri, 18 Dec 2026 10:30:00 +0100</pubDate>
+    <guid isPermaLink="false">4f33d9df7c2613a5d3ffb6c698b322d3</guid>
+    <category>Economy</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-18</source>
+    <media:content url="/img/b455b7395a9c.jpg" medium="image" />
+    <enclosure url="/img/b455b7395a9c.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Repubblika files police complaint over €8.9m in Ħal Far motorsport direct orders</title>
+    <link>https://timesofmalta.com/article/repubblika-urges-investigation-89m-hal-far-motorsport-direct-orders.1138772</link>
+    <description>The rule-of-law NGO Repubblika said on Friday it had filed a criminal complaint with the Commissioner of Police seeking an investigation into the award and administration of public contracts for the development of motorsport facilities at Ħal Far. The complaint, filed by lawyer Jason Azzopardi, is based mainly on the Auditor General's findings in the 2025 public accounts report presented to parliament on 14 December, which said Infrastructure Malta awarded a €6 million drag-racing track rebuild without a public call for tenders, without a signed contract and without an itemised list of works. Repubblika asked police to investigate 11 direct orders with a combined approved value exceeding €8.9 million, and whether a single project was artificially split to circumvent procurement rules.</description>
+    <content:encoded><![CDATA[<p>The rule-of-law NGO Repubblika said on Friday it had filed a criminal complaint with the Commissioner of Police seeking an investigation into the award and administration of public contracts for the development of motorsport facilities at Ħal Far. The complaint, filed by lawyer Jason Azzopardi, is based mainly on the Auditor General&#x27;s findings in the 2025 public accounts report presented to parliament on 14 December, which said Infrastructure Malta awarded a €6 million drag-racing track rebuild without a public call for tenders, without a signed contract and without an itemised list of works. Repubblika asked police to investigate 11 direct orders with a combined approved value exceeding €8.9 million, and whether a single project was artificially split to circumvent procurement rules.</p><p><img src="/img/0ed6c067c4385e3ea7a6785d6ccc59dea9f8a293-1797590133-bd4d2e6b-1200x630.jpg" alt="Motorsport facilities at Hal Far" /></p><p><em>Sources: Times of Malta, Malta Independent, Malta Today, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Fri, 18 Dec 2026 10:00:00 +0100</pubDate>
+    <guid isPermaLink="false">7c0bf7be88f65e0a9ae4321f0a5fc5a6</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-18</source>
+    <media:content url="/img/0ed6c067c4385e3ea7a6785d6ccc59dea9f8a293-1797590133-bd4d2e6b-1200x630.jpg" medium="image" />
+    <enclosure url="/img/0ed6c067c4385e3ea7a6785d6ccc59dea9f8a293-1797590133-bd4d2e6b-1200x630.jpg" length="0" type="image/jpeg" />
   </item>
 </channel>
 </rss>
