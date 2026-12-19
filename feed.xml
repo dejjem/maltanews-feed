@@ -9,8 +9,8 @@
   <link>https://maltanews.pages.dev/</link>
   <description>Daily Malta news digest, automated. Curated from local Maltese news sources.</description>
   <language>en-mt</language>
-  <lastBuildDate>Fri, 18 Dec 2026 16:30:42 +0100</lastBuildDate>
-  <pubDate>Fri, 18 Dec 2026 16:04:00 +0100</pubDate>
+  <lastBuildDate>Sat, 19 Dec 2026 06:29:34 +0100</lastBuildDate>
+  <pubDate>Sat, 19 Dec 2026 12:00:00 +0100</pubDate>
   <generator>Hermes Malta News pipeline v3 + RSS</generator>
   <managingEditor>dejjem@gmail.com (Mark Micallef)</managingEditor>
   <atom:link href="https://maltanews.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
@@ -20,292 +20,76 @@
     <link>https://maltanews.pages.dev/</link>
   </image>
   <item>
-    <title>Over 31,000 people registered as organ donors in the past ten years</title>
-    <link>https://www.independent.com.mt/articles/2026-12-18/local-news/Over-31-000-people-registered-as-organ-donors-over-the-past-ten-years-6736295630</link>
-    <description>Youth Minister Omar Farrugia said 31,000 people have registered their intention to donate their organs after death since the National Organ Donor Register was set up, with registrations up by more than 2,400 over the past two and a half years. The government estimates around 260 lives have been saved through the register, and that one donor can save up to eight people.</description>
-    <content:encoded><![CDATA[<p>Youth Minister Omar Farrugia said 31,000 people have registered their intention to donate their organs after death since the National Organ Donor Register was set up, with registrations up by more than 2,400 over the past two and a half years. The government estimates around 260 lives have been saved through the register, and that one donor can save up to eight people.</p><p><img src="/img/4ddbc5c929be.jpg" alt="National organ donor register anniversary event" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
-    <pubDate>Fri, 18 Dec 2026 16:04:00 +0100</pubDate>
-    <guid isPermaLink="false">bcafc81d718a23c37e697102d5738c0c</guid>
+    <title>Estate agent ordered to repay Gozitan couple €900,000 over Bulgarian land fraud</title>
+    <link>https://timesofmalta.com/article/developer-ordered-repay-gozitan-widow-900000-bulgarian-land-fraud.1138809</link>
+    <description>A Maltese court has found estate agent Norbert Camilleri, of the Naxxar firm Rightlands, behind the 2007 scheme that led a Gozitan couple to invest an inheritance in plots of Bulgarian farmland. Judge Henri Mizzi ordered him to repay €362,533, with interest on payments due since 2008 pushing the total past €900,000. Two agents who worked with Camilleri, including former Shoreline at SmartCity frontman Stephen Carter, were cleared of fraud, and the court declined to deduct the value of the land, which remains agricultural and cannot obtain a building permit. The couple's husband died in 2024, before the judgment was handed down.</description>
+    <content:encoded><![CDATA[<p>A Maltese court has found estate agent Norbert Camilleri, of the Naxxar firm Rightlands, behind the 2007 scheme that led a Gozitan couple to invest an inheritance in plots of Bulgarian farmland. Judge Henri Mizzi ordered him to repay €362,533, with interest on payments due since 2008 pushing the total past €900,000. Two agents who worked with Camilleri, including former Shoreline at SmartCity frontman Stephen Carter, were cleared of fraud, and the court declined to deduct the value of the land, which remains agricultural and cannot obtain a building permit. The couple&#x27;s husband died in 2024, before the judgment was handed down.</p><p><img src="/img/4c6fa3f628c9268f9f7d15fd16ff2e1a2b2e6cf0-1797610117-190b8273-1200x630.jpg" alt="Court file on the Bulgarian land fraud case" /></p><p><em>Sources: Times of Malta, Malta Today</em></p>]]></content:encoded>
+    <pubDate>Sat, 19 Dec 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">4b131bc1ea96f12f589747e743b91fb2</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-19</source>
+    <media:content url="/img/4c6fa3f628c9268f9f7d15fd16ff2e1a2b2e6cf0-1797610117-190b8273-1200x630.jpg" medium="image" />
+    <enclosure url="/img/4c6fa3f628c9268f9f7d15fd16ff2e1a2b2e6cf0-1797610117-190b8273-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Fearne warns EU emissions rules could push trade away from European ports</title>
+    <link>https://timesofmalta.com/article/eu-emissions-rules-put-european-ports-disadvantage-fearne.1138808</link>
+    <description>Foreign Affairs Minister Chris Fearne said the EU's Emissions Trading System could divert maritime operations and investment to non-EU ports, with serious repercussions for an island nation dependent on maritime connectivity. Speaking at the General Assembly of Trade Promotion Europe, hosted in Malta by TradeMalta with the Malta Food Agency, he warned that the current framework creates an uneven playing field and that shifting operations would not cut emissions. Malta has proposed measures covering nearby competing ports and urged trade promotion bodies to press EU institutions for fairer rules.</description>
+    <content:encoded><![CDATA[<p>Foreign Affairs Minister Chris Fearne said the EU&#x27;s Emissions Trading System could divert maritime operations and investment to non-EU ports, with serious repercussions for an island nation dependent on maritime connectivity. Speaking at the General Assembly of Trade Promotion Europe, hosted in Malta by TradeMalta with the Malta Food Agency, he warned that the current framework creates an uneven playing field and that shifting operations would not cut emissions. Malta has proposed measures covering nearby competing ports and urged trade promotion bodies to press EU institutions for fairer rules.</p><p><img src="/img/857a856849416cbabc65e17863eeb62a88f73c7d-1797608937-47b15855-1200x630.jpeg" alt="Container ship at a European port" /></p><p><em>Sources: Times of Malta, Malta Today</em></p>]]></content:encoded>
+    <pubDate>Sat, 19 Dec 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">25fdbc5b48a039987d9e216e193cf586</guid>
     <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-18</source>
-    <media:content url="/img/4ddbc5c929be.jpg" medium="image" />
-    <enclosure url="/img/4ddbc5c929be.jpg" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-19</source>
+    <media:content url="/img/857a856849416cbabc65e17863eeb62a88f73c7d-1797608937-47b15855-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/857a856849416cbabc65e17863eeb62a88f73c7d-1797608937-47b15855-1200x630.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>ARMS energy subsidy letters spark panic among elderly households</title>
+    <link>https://newsbook.com.mt/ittri-dwar-sussidju-tal-energija-joholqu-konfuzjoni/</link>
+    <description>Letters sent by the Agency for the Regulation of Energy Sources (ARMS) informing families of accumulated government energy subsidy savings since June 2021 have caused widespread confusion, particularly among elderly recipients who mistook the total for a large outstanding bill. Several users described an illustrative electricity and water account shown in the letter, prompting staff and elderly people to seek clarification over sums such as €2,009. Others questioned the choice of a single cumulative figure over several years, and the cost of sending updates by email and SMS.</description>
+    <content:encoded><![CDATA[<p>Letters sent by the Agency for the Regulation of Energy Sources (ARMS) informing families of accumulated government energy subsidy savings since June 2021 have caused widespread confusion, particularly among elderly recipients who mistook the total for a large outstanding bill. Several users described an illustrative electricity and water account shown in the letter, prompting staff and elderly people to seek clarification over sums such as €2,009. Others questioned the choice of a single cumulative figure over several years, and the cost of sending updates by email and SMS.</p><p><img src="/img/ARMS-subsidy-letter.jpeg" alt="ARMS letter informing households of energy subsidy savings" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
+    <pubDate>Sat, 19 Dec 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">76181727c6a739a6c6457547dab8751e</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-19</source>
+    <media:content url="/img/ARMS-subsidy-letter.jpeg" medium="image" />
+    <enclosure url="/img/ARMS-subsidy-letter.jpeg" length="0" type="image/jpeg" />
   </item>
   <item>
     <title>PN questions how 73,500 fish portions were served to 2,300 students</title>
-    <link>https://timesofmalta.com/article/pn-questions-73500-fish-portions-served-2300-students.1138805</link>
-    <description>The Nationalist Party has called on the government to account for the Fish Fridays pilot, which it says distributed 73,500 tasting portions to around 2,300 students — about 32 portions each. The opposition wants published dates, attendance and portion figures, the tender status, funding allocated, and a schedule of which schools in Malta and Gozo will be reached next.</description>
-    <content:encoded><![CDATA[<p>The Nationalist Party has called on the government to account for the Fish Fridays pilot, which it says distributed 73,500 tasting portions to around 2,300 students — about 32 portions each. The opposition wants published dates, attendance and portion figures, the tender status, funding allocated, and a schedule of which schools in Malta and Gozo will be reached next.</p><p><img src="/img/02b1a2291226566a841b2b7c4009c582beb7a10d-1797605883-0074ecb3-1200x630.jpg" alt="Fish Fridays school initiative" /></p><p><em>Sources: Times of Malta, Malta Independent, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Fri, 18 Dec 2026 15:57:00 +0100</pubDate>
-    <guid isPermaLink="false">a3504e1fe007eb4226a6d96ff5e88c5d</guid>
+    <link>https://newsbook.com.mt/jitqajmu-dubji-dwar-fish-fridays/</link>
+    <description>The National Party has questioned the Fish Fridays pilot, asking how a four-month scheme covering four schools reached an average of 32 portions per student. The 73,500 portions figure cited in the 2026 Budget Implementation Report is not backed by figures on the number of participating schools, the number of portions offered per student or the dates of each activity, according to opposition deputies Toni Bezzina and Jerome Caruana Cilia. The party wants confirmation of how often the initiative ran, whether funds are allocated and when the programme will be repeated.</description>
+    <content:encoded><![CDATA[<p>The National Party has questioned the Fish Fridays pilot, asking how a four-month scheme covering four schools reached an average of 32 portions per student. The 73,500 portions figure cited in the 2026 Budget Implementation Report is not backed by figures on the number of participating schools, the number of portions offered per student or the dates of each activity, according to opposition deputies Toni Bezzina and Jerome Caruana Cilia. The party wants confirmation of how often the initiative ran, whether funds are allocated and when the programme will be repeated.</p><p><img src="/img/sajjieda-luzzu-marsaxlokk-scaled.jpg" alt="Fish served for the school Fish Fridays initiative" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
+    <pubDate>Sat, 19 Dec 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">80368989bba79af55a3a148f1ae9fdd2</guid>
     <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-18</source>
-    <media:content url="/img/02b1a2291226566a841b2b7c4009c582beb7a10d-1797605883-0074ecb3-1200x630.jpg" medium="image" />
-    <enclosure url="/img/02b1a2291226566a841b2b7c4009c582beb7a10d-1797605883-0074ecb3-1200x630.jpg" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-19</source>
+    <media:content url="/img/sajjieda-luzzu-marsaxlokk-scaled.jpg" medium="image" />
+    <enclosure url="/img/sajjieda-luzzu-marsaxlokk-scaled.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>Gozo Channel down to two vessels as ferry officers limit working hours</title>
-    <link>https://timesofmalta.com/article/gozo-ferry-crew-go-strike-leaving-long-queues-cirkewwa-thursday-night.1138800</link>
-    <description>Several Gozo Channel senior officers, known locally as the 'chiefs' and represented by the Malta Tug Crew Union, decided unanimously on Thursday evening to limit their weekly working hours with immediate effect and without prior notice. Gozo Minister Clint Camilleri said some officers also reported sick and others refused to cover absent shifts, so that one vessel may not sail at all. From Thursday the company operates a shuttle service between Ċirkewwa and Mġarr instead of the published timetable, with passengers reporting waits of up to two and a half hours at Ċirkewwa. The dispute comes days before the Christmas festivities, the busiest period of the year, and the government said it will do everything needed to restore normal service.</description>
-    <content:encoded><![CDATA[<p>Several Gozo Channel senior officers, known locally as the &#x27;chiefs&#x27; and represented by the Malta Tug Crew Union, decided unanimously on Thursday evening to limit their weekly working hours with immediate effect and without prior notice. Gozo Minister Clint Camilleri said some officers also reported sick and others refused to cover absent shifts, so that one vessel may not sail at all. From Thursday the company operates a shuttle service between Ċirkewwa and Mġarr instead of the published timetable, with passengers reporting waits of up to two and a half hours at Ċirkewwa. The dispute comes days before the Christmas festivities, the busiest period of the year, and the government said it will do everything needed to restore normal service.</p><p><img src="/img/d3333c52a4e287d3127f0f8a15ddff37cb7f3bf2-1797603151-f974a788-1200x630.png" alt="Gozo Channel ferry service disruption" /></p><p><em>Sources: Times of Malta, Malta Today, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Fri, 18 Dec 2026 15:18:00 +0100</pubDate>
-    <guid isPermaLink="false">c7789783c1572d96840a3643c702f7ba</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-18</source>
-    <media:content url="/img/d3333c52a4e287d3127f0f8a15ddff37cb7f3bf2-1797603151-f974a788-1200x630.png" medium="image" />
-    <enclosure url="/img/d3333c52a4e287d3127f0f8a15ddff37cb7f3bf2-1797603151-f974a788-1200x630.png" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Embryo Protection Authority warns on fraudulent egg donation recruitment messages</title>
-    <link>https://www.maltatoday.com.mt/news/national/146405/authorities_warn_of_fraudulent_egg_donor_recruitment_messages</link>
-    <description>The Embryo Protection Authority confirmed that social media messages recruiting women to sell egg donations in exchange for payment are fraudulent and unauthorised in Malta, with investigations already launched into a Spanish-language advert. The authority stressed that paying egg donors is not permitted locally and urged the public not to respond.</description>
-    <content:encoded><![CDATA[<p>The Embryo Protection Authority confirmed that social media messages recruiting women to sell egg donations in exchange for payment are fraudulent and unauthorised in Malta, with investigations already launched into a Spanish-language advert. The authority stressed that paying egg donors is not permitted locally and urged the public not to respond.</p><p><img src="/img/99_copy_of_copy_of_article_covers_-_new.png" alt="Embryo Protection Authority warning" /></p><p><em>Sources: Malta Today</em></p>]]></content:encoded>
-    <pubDate>Fri, 18 Dec 2026 14:29:00 +0100</pubDate>
-    <guid isPermaLink="false">06b3690c31802d02dc5e8bd6b487705d</guid>
+    <title>Man jailed two years for €20,000 credit card fraud spree</title>
+    <link>https://newsbook.com.mt/jammetti-li-ffroda-l-eluf-ta-ewro-minn-credit-cards-ta-numru-ta-vittmi/</link>
+    <description>A 25-year-old man was handed a two-year prison sentence after admitting to using stolen credit card details to buy electronics worth some €20,000. Police traced nine payments exceeding €4,000 to his card, with the pair arrested as they collected goods from a shop; six people and the shop were victims. The accused's 27-year-old flatmate pleaded not guilty and was not released on bail. Prosecutors sought €20,240 in restitution, reduced to €6,280.50 because several orders were never collected.</description>
+    <content:encoded><![CDATA[<p>A 25-year-old man was handed a two-year prison sentence after admitting to using stolen credit card details to buy electronics worth some €20,000. Police traced nine payments exceeding €4,000 to his card, with the pair arrested as they collected goods from a shop; six people and the shop were victims. The accused&#x27;s 27-year-old flatmate pleaded not guilty and was not released on bail. Prosecutors sought €20,240 in restitution, reduced to €6,280.50 because several orders were never collected.</p><p><img src="/img/504431164_690330573627775_3702444772962771671_n.jpg" alt="Police investigation into card fraud" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
+    <pubDate>Sat, 19 Dec 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">f0c1c71bc4ba749f222fa7a6b34ef630</guid>
     <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-18</source>
-    <media:content url="/img/99_copy_of_copy_of_article_covers_-_new.png" medium="image" />
-    <enclosure url="/img/99_copy_of_copy_of_article_covers_-_new.png" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-19</source>
+    <media:content url="/img/504431164_690330573627775_3702444772962771671_n.jpg" medium="image" />
+    <enclosure url="/img/504431164_690330573627775_3702444772962771671_n.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>Two charged over €20,000 fraud involving purchases from electronics retailer</title>
-    <link>https://timesofmalta.com/article/two-charged-20000-fraud-involving-purchases-klikk.1138795</link>
-    <description>Two Swedish men living in Malta were charged with scamming six people, fraud and receiving stolen goods after using card details taken from Swedish victims to buy over €20,000 of electronics from Klikk, including AirPods, iPhones and MacBooks. One man pleaded guilty and was sentenced to two years' imprisonment, ordered to pay the retailer €6,280.50; the other pleaded not guilty and was remanded in custody.</description>
-    <content:encoded><![CDATA[<p>Two Swedish men living in Malta were charged with scamming six people, fraud and receiving stolen goods after using card details taken from Swedish victims to buy over €20,000 of electronics from Klikk, including AirPods, iPhones and MacBooks. One man pleaded guilty and was sentenced to two years&#x27; imprisonment, ordered to pay the retailer €6,280.50; the other pleaded not guilty and was remanded in custody.</p><p><img src="/img/558e820b8bc5a5ec50cc51714b9d6d12d01f8eb0-1797600549-66097fda-1200x630.jpg" alt="Court case over fraudulent card purchases" /></p><p><em>Sources: Times of Malta, Malta Today</em></p>]]></content:encoded>
-    <pubDate>Fri, 18 Dec 2026 14:28:00 +0100</pubDate>
-    <guid isPermaLink="false">4982f4f1db082b555eb892075e4c9ae9</guid>
+    <title>Qrendi gardener given suspended sentence for firing shotgun to scare neighbour</title>
+    <link>https://www.maltatoday.com.mt/news/court_and_police/146413/qrendi_gardener_who_fired_shotgun_to_scare_off_neighbour_given_suspended_sentence</link>
+    <description>A 49-year-old Qrendi gardener admitted firing a shot into the air from his shotgun to frighten a neighbour during a long-running land dispute. The court handed him a one-year prison sentence suspended for two years, a €300 fine, a stay-away order from the neighbour, and ordered the shotgun confiscated. He admitted causing the neighbour to fear for his safety and property, insulting him, disturbing the peace and breaching his gun licence conditions.</description>
+    <content:encoded><![CDATA[<p>A 49-year-old Qrendi gardener admitted firing a shot into the air from his shotgun to frighten a neighbour during a long-running land dispute. The court handed him a one-year prison sentence suspended for two years, a €300 fine, a stay-away order from the neighbour, and ordered the shotgun confiscated. He admitted causing the neighbour to fear for his safety and property, insulting him, disturbing the peace and breaching his gun licence conditions.</p><p><img src="/img/Shotgun.jpg" alt="Shotgun used in the Qrendi incident" /></p><p><em>Sources: Malta Today, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Sat, 19 Dec 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">941cc9c7c91152f01f96a3f7080796b5</guid>
     <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-18</source>
-    <media:content url="/img/558e820b8bc5a5ec50cc51714b9d6d12d01f8eb0-1797600549-66097fda-1200x630.jpg" medium="image" />
-    <enclosure url="/img/558e820b8bc5a5ec50cc51714b9d6d12d01f8eb0-1797600549-66097fda-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Central Bank raises growth forecast to 4.3% but warns on inflation</title>
-    <link>https://timesofmalta.com/article/central-bank-raises-growth-inflation-forecasts.1138792</link>
-    <description>The Central Bank of Malta's latest projections see the economy growing 4.3% in 2026, up from a previous forecast of 3.8%, then slowing to 3.9% in 2027 and 2028 before picking up to 4% in 2029. Private consumption is expected to drive growth, helped by income tax cuts and the promised 'super bonus'. The Bank also cautioned that inflation could increase, with consumer spending carrying the forecast.</description>
-    <content:encoded><![CDATA[<p>The Central Bank of Malta&#x27;s latest projections see the economy growing 4.3% in 2026, up from a previous forecast of 3.8%, then slowing to 3.9% in 2027 and 2028 before picking up to 4% in 2029. Private consumption is expected to drive growth, helped by income tax cuts and the promised &#x27;super bonus&#x27;. The Bank also cautioned that inflation could increase, with consumer spending carrying the forecast.</p><p><img src="/img/09066097d469260ec46b176edf6df57f1c6ea4f6-1797598369-8368cb89-1200x630.jpg" alt="Central Bank of Malta economic forecasts" /></p><p><em>Sources: Times of Malta, The Business Picture, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Fri, 18 Dec 2026 13:54:00 +0100</pubDate>
-    <guid isPermaLink="false">920a3436795fbf3e28425406db6e03ea</guid>
-    <category>Economy</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-18</source>
-    <media:content url="/img/09066097d469260ec46b176edf6df57f1c6ea4f6-1797598369-8368cb89-1200x630.jpg" medium="image" />
-    <enclosure url="/img/09066097d469260ec46b176edf6df57f1c6ea4f6-1797598369-8368cb89-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Four arrested in Gozo drug trafficking operation</title>
-    <link>https://timesofmalta.com/article/four-arrested-drug-bust-gozo.1138789</link>
-    <description>Police arrested three men and a woman in five residences in Xewkija on Thursday as part of an investigation into an organised crime network linked to drug trafficking. Officers seized cocaine packed and ready for trafficking, scales, small sachets, cash, mobile phones, jewellery and an unlicensed firearm. The four were expected to be arraigned on Friday.</description>
-    <content:encoded><![CDATA[<p>Police arrested three men and a woman in five residences in Xewkija on Thursday as part of an investigation into an organised crime network linked to drug trafficking. Officers seized cocaine packed and ready for trafficking, scales, small sachets, cash, mobile phones, jewellery and an unlicensed firearm. The four were expected to be arraigned on Friday.</p><p><img src="/img/4bba945693736ee11c527a6850a5d8b24ce452aa-1797598361-5ce0ec38-1200x630.jpg" alt="Police drug trafficking operation in Gozo" /></p><p><em>Sources: Times of Malta, Malta Today, Malta Independent, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Fri, 18 Dec 2026 13:50:00 +0100</pubDate>
-    <guid isPermaLink="false">e403284b96774981ccdfedf9cfbce3c3</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-18</source>
-    <media:content url="/img/4bba945693736ee11c527a6850a5d8b24ce452aa-1797598361-5ce0ec38-1200x630.jpg" medium="image" />
-    <enclosure url="/img/4bba945693736ee11c527a6850a5d8b24ce452aa-1797598361-5ce0ec38-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>PN says Gozitan councils excluded from government cat feeder scheme</title>
-    <link>https://timesofmalta.com/article/gozitan-councils-excluded-again-government-scheme-pn.1138785</link>
-    <description>The Nationalist Party said none of Gozo's 15 local councils will benefit from a €100,000 scheme split across 47 Maltese local councils to assist around 2,000 people who feed stray cats. Shadow ministers said the exclusion followed instructions from the Animal Welfare Department to circulate scheme information only among local councils, and questioned whether equivalent funds were allocated to Gozo.</description>
-    <content:encoded><![CDATA[<p>The Nationalist Party said none of Gozo&#x27;s 15 local councils will benefit from a €100,000 scheme split across 47 Maltese local councils to assist around 2,000 people who feed stray cats. Shadow ministers said the exclusion followed instructions from the Animal Welfare Department to circulate scheme information only among local councils, and questioned whether equivalent funds were allocated to Gozo.</p><p><img src="/img/233ad3aaa1736896edb61998d6efa59c1891933a-1797597540-a5b9ff98-1200x630.jpg" alt="Gozitan local councils" /></p><p><em>Sources: Times of Malta, Malta Independent</em></p>]]></content:encoded>
-    <pubDate>Fri, 18 Dec 2026 13:35:00 +0100</pubDate>
-    <guid isPermaLink="false">c36c25145d0b9a0d9d7e3f32d5dc24dd</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-18</source>
-    <media:content url="/img/233ad3aaa1736896edb61998d6efa59c1891933a-1797597540-a5b9ff98-1200x630.jpg" medium="image" />
-    <enclosure url="/img/233ad3aaa1736896edb61998d6efa59c1891933a-1797597540-a5b9ff98-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Government draws up pet-friendly business rules and official list</title>
-    <link>https://www.maltatoday.com.mt/news/national/146401/more_businesses_could_open_their_doors_to_pets_under_new_government_initiative</link>
-    <description>The government is drafting criteria and guidelines to encourage more commercial and tourist establishments to welcome pets, following a first consultation with tourism, hospitality and commercial representatives. The initiative, led by Parliamentary Secretary for Animal Protection Alicia Bugeja, will include an official list of pet-friendly establishments and a proposed classification system for the levels of facilities and services offered to domestic animals.</description>
-    <content:encoded><![CDATA[<p>The government is drafting criteria and guidelines to encourage more commercial and tourist establishments to welcome pets, following a first consultation with tourism, hospitality and commercial representatives. The initiative, led by Parliamentary Secretary for Animal Protection Alicia Bugeja, will include an official list of pet-friendly establishments and a proposed classification system for the levels of facilities and services offered to domestic animals.</p><p><img src="/img/9_copy_of__article_covers_-_new_(4).png" alt="Pet-friendly business initiative" /></p><p><em>Sources: Malta Today, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Fri, 18 Dec 2026 12:11:00 +0100</pubDate>
-    <guid isPermaLink="false">8a7c1afd497bcc7dd614ab22cbec2da7</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-18</source>
-    <media:content url="/img/9_copy_of__article_covers_-_new_(4).png" medium="image" />
-    <enclosure url="/img/9_copy_of__article_covers_-_new_(4).png" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Coast Road reopens after 17-hour closure following fatal interconnector accident</title>
-    <link>https://timesofmalta.com/article/coast-road-remains-closed-12-hours-fatal-accident.1138750</link>
-    <description>The Coast Road in Baħar iċ-Ċagħaq reopened to traffic on Thursday evening, 17 hours after it was closed in both directions following a fatal accident during works on Malta's second electricity interconnector. Transport Malta said it worked with the relevant authorities to carry out health and safety checks before reopening. The lengthy closure caused severe congestion in surrounding areas, with the St Paul's Bay mayor criticising the lack of a contingency plan and describing the gridlock as a "disaster".</description>
-    <content:encoded><![CDATA[<p>The Coast Road in Baħar iċ-Ċagħaq reopened to traffic on Thursday evening, 17 hours after it was closed in both directions following a fatal accident during works on Malta&#x27;s second electricity interconnector. Transport Malta said it worked with the relevant authorities to carry out health and safety checks before reopening. The lengthy closure caused severe congestion in surrounding areas, with the St Paul&#x27;s Bay mayor criticising the lack of a contingency plan and describing the gridlock as a &quot;disaster&quot;.</p><p><img src="/img/a4baa35dc01ee9f654531e0f5cd9f395227d49c6-1797526477-3ebdb8cd-1200x630.jpeg" alt="Coast Road at Baħar iċ-Ċagħaq" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">3efc6e550fb012490028443a6b3ccf72</guid>
-    <category>Infrastructure &amp; Transport</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-18</source>
-    <media:content url="/img/a4baa35dc01ee9f654531e0f5cd9f395227d49c6-1797526477-3ebdb8cd-1200x630.jpeg" medium="image" />
-    <enclosure url="/img/a4baa35dc01ee9f654531e0f5cd9f395227d49c6-1797526477-3ebdb8cd-1200x630.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>PN demands clarity over funding of new mass transport agency</title>
-    <link>https://timesofmalta.com/article/pn-demands-clarity-funding-new-mass-transport-agency.1138756</link>
-    <description>The Nationalist Party has asked the government to publish the financial plan for the new Malta in Motion mass transport agency and to clarify whether Cabinet approved the agency and its funding. Transport Minister Chris Bonett said the agency can be funded through the budget allocation for Transport Malta's administrative expenses, but the PN said the 2026 supplementary estimates already allocated almost four times that sum, and that the 2027 allocation is less than half of the 2026 total under the same heading.</description>
-    <content:encoded><![CDATA[<p>The Nationalist Party has asked the government to publish the financial plan for the new Malta in Motion mass transport agency and to clarify whether Cabinet approved the agency and its funding. Transport Minister Chris Bonett said the agency can be funded through the budget allocation for Transport Malta&#x27;s administrative expenses, but the PN said the 2026 supplementary estimates already allocated almost four times that sum, and that the 2027 allocation is less than half of the 2026 total under the same heading.</p><p><img src="/img/52d377febe69bc9e2d155ae580a37dfd28c6d989-1797528883-cd16396d-1200x630.jpg" alt="Malta in Motion transport agency" /></p><p><em>Sources: Times of Malta, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">c6c84e1e05a6ab6f637960ea6a9f86c4</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-18</source>
-    <media:content url="/img/52d377febe69bc9e2d155ae580a37dfd28c6d989-1797528883-cd16396d-1200x630.jpg" medium="image" />
-    <enclosure url="/img/52d377febe69bc9e2d155ae580a37dfd28c6d989-1797528883-cd16396d-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Motorcyclist grievously injured in Ta' Qali collision</title>
-    <link>https://timesofmalta.com/article/motorcyclist-grievously-injured-ta-qali-collision.1138754</link>
-    <description>A 53-year-old man, a Swede resident in Naxxar, suffered grievous injuries when his Sunra Robos motorbike collided with a Mazda Demio driven by a 29-year-old man from Victoria at about 9.30am on Thursday. He was treated at the scene and taken to Mater Dei Hospital. Police are investigating.</description>
-    <content:encoded><![CDATA[<p>A 53-year-old man, a Swede resident in Naxxar, suffered grievous injuries when his Sunra Robos motorbike collided with a Mazda Demio driven by a 29-year-old man from Victoria at about 9.30am on Thursday. He was treated at the scene and taken to Mater Dei Hospital. Police are investigating.</p><p><img src="/img/7ca402bd044c282937d2f0df8fd7af7f3506e261-1797527942-3e2459ce-1200x630.jpg" alt="Motorcycle accident at Ta&#x27; Qali" /></p><p><em>Sources: Times of Malta, Malta Today</em></p>]]></content:encoded>
-    <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">eda387fb4d2e2477e64c051d280b4434</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-18</source>
-    <media:content url="/img/7ca402bd044c282937d2f0df8fd7af7f3506e261-1797527942-3e2459ce-1200x630.jpg" medium="image" />
-    <enclosure url="/img/7ca402bd044c282937d2f0df8fd7af7f3506e261-1797527942-3e2459ce-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Former Labour MP to head Jobsplus in leadership overhaul</title>
-    <link>https://timesofmalta.com/article/former-labour-mp-head-jobsplus-leadership-overhaul.1138749</link>
-    <description>Former Labour MP Amanda Spiteri Grech has been appointed CEO of Jobsplus, replacing Celia Falzon, as part of a leadership overhaul at the agency. Economist Prof. Jonathan Spiteri becomes chairman and former General Workers' Union general secretary Josef Bugeja takes the role of deputy chairman. Infrastructure, Planning and Employment Minister Jonathan Attard said the appointments would give Jobsplus a more central role in employment policy.</description>
-    <content:encoded><![CDATA[<p>Former Labour MP Amanda Spiteri Grech has been appointed CEO of Jobsplus, replacing Celia Falzon, as part of a leadership overhaul at the agency. Economist Prof. Jonathan Spiteri becomes chairman and former General Workers&#x27; Union general secretary Josef Bugeja takes the role of deputy chairman. Infrastructure, Planning and Employment Minister Jonathan Attard said the appointments would give Jobsplus a more central role in employment policy.</p><p><img src="/img/40ee928fb0304a8270495ec716cb2ce78927232e-1797523377-6e467a71-1200x630.jpg" alt="Jobsplus leadership" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">29354c116888c45d057da528ce74412d</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-18</source>
-    <media:content url="/img/40ee928fb0304a8270495ec716cb2ce78927232e-1797523377-6e467a71-1200x630.jpg" medium="image" />
-    <enclosure url="/img/40ee928fb0304a8270495ec716cb2ce78927232e-1797523377-6e467a71-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Pitkala lose appeal over compensation for loss of business</title>
-    <link>https://timesofmalta.com/article/pitkala-lose-appeal-compensation-loss-business.1138758</link>
-    <description>A group of fruit and vegetable middlemen lost their Court of Appeal case over compensation after they ceased operating at the Pitkalija Centre in Ta' Qali in 2021. The court upheld the earlier judgment rejecting their damages claim, as they had chosen not to renew their operating licences amid government discussions on reforms to the sector.</description>
-    <content:encoded><![CDATA[<p>A group of fruit and vegetable middlemen lost their Court of Appeal case over compensation after they ceased operating at the Pitkalija Centre in Ta&#x27; Qali in 2021. The court upheld the earlier judgment rejecting their damages claim, as they had chosen not to renew their operating licences amid government discussions on reforms to the sector.</p><p><img src="/img/8a331b3aa60e6f0f72cfbf753424434b16da0ac6-1797536661-1e299ee9-1200x630.jpg" alt="Pitkalija market in Ta&#x27; Qali" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">a6f073647b0281fa497cf94ab210a468</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-18</source>
-    <media:content url="/img/8a331b3aa60e6f0f72cfbf753424434b16da0ac6-1797536661-1e299ee9-1200x630.jpg" medium="image" />
-    <enclosure url="/img/8a331b3aa60e6f0f72cfbf753424434b16da0ac6-1797536661-1e299ee9-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Maltaticket ordered to pay Heritage Malta €100,214 after losing appeal</title>
-    <link>https://www.maltatoday.com.mt/news/court_and_police/146395/maltaticket_ordered_to_pay_heritage_malta_100214_after_losing_appeal</link>
-    <description>The Court of Appeal upheld a 14 December judgment ordering Maltaticket.com Limited to pay Heritage Malta €100,214.34 over the ticketing agreement dating back to 2007. The court held that Heritage Malta had validly exercised its right not to renew the contract, while rejecting Maltaticket's bad-faith and copyright infringement claims.</description>
-    <content:encoded><![CDATA[<p>The Court of Appeal upheld a 14 December judgment ordering Maltaticket.com Limited to pay Heritage Malta €100,214.34 over the ticketing agreement dating back to 2007. The court held that Heritage Malta had validly exercised its right not to renew the contract, while rejecting Maltaticket&#x27;s bad-faith and copyright infringement claims.</p><p><img src="/img/2_heritage_malta.png" alt="Heritage Malta" /></p><p><em>Sources: Malta Today</em></p>]]></content:encoded>
-    <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">321db1c06176a1096149d9127471c426</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-18</source>
-    <media:content url="/img/2_heritage_malta.png" medium="image" />
-    <enclosure url="/img/2_heritage_malta.png" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Woman charged with harbouring man on the run from police gets bail</title>
-    <link>https://www.maltatoday.com.mt/news/court_and_police/146396/woman_charged_with_harbouring_man_on_the_run_from_police_gets_bail_</link>
-    <description>A 47-year-old woman accused of knowingly harbouring a man wanted by police was granted bail, the prosecution confirming that all civilian witnesses have testified. Karen Grech is charged with harbouring a person subject to an arrest warrant, making false declarations and breaching bail conditions, in a case concerning the alleged robbery of an elderly woman in San Ġwann.</description>
-    <content:encoded><![CDATA[<p>A 47-year-old woman accused of knowingly harbouring a man wanted by police was granted bail, the prosecution confirming that all civilian witnesses have testified. Karen Grech is charged with harbouring a person subject to an arrest warrant, making false declarations and breaching bail conditions, in a case concerning the alleged robbery of an elderly woman in San Ġwann.</p><p><img src="/img/3_dsc00709.jpg" alt="Court file" /></p><p><em>Sources: Malta Today</em></p>]]></content:encoded>
-    <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">72c049132bcf043fc92b90f517f5b024</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-18</source>
-    <media:content url="/img/3_dsc00709.jpg" medium="image" />
-    <enclosure url="/img/3_dsc00709.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>President calls out racism and xenophobia, says residency backlog unresolved</title>
-    <link>https://newsbook.com.mt/kif-jista-jkun-li-jkollok-dawn-il-vucijiet-bton-ta-razzizmu-u-ksenofobija-il-president/</link>
-    <description>President Myriam Spiteri Debono questioned Malta's own record on generosity, asking how citizens could demand others avoid racist and xenophobic tones. She said Malta is a voice for peace but that peace also means access to basic needs such as education and health, and said delays in processing permanent residence applications remain unresolved with no clarity on how many applicants are still waiting.</description>
-    <content:encoded><![CDATA[<p>President Myriam Spiteri Debono questioned Malta&#x27;s own record on generosity, asking how citizens could demand others avoid racist and xenophobic tones. She said Malta is a voice for peace but that peace also means access to basic needs such as education and health, and said delays in processing permanent residence applications remain unresolved with no clarity on how many applicants are still waiting.</p><p><img src="/img/attwalita-president-myriam-spiteri-debono-6.jpg" alt="President Myriam Spiteri Debono" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
-    <pubDate>Fri, 18 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">844997f241eb83765b121ab446f2dce2</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-18</source>
-    <media:content url="/img/attwalita-president-myriam-spiteri-debono-6.jpg" medium="image" />
-    <enclosure url="/img/attwalita-president-myriam-spiteri-debono-6.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Climate activist's 12,000km Malta-to-India walk threatened by sub-zero temperatures</title>
-    <link>https://timesofmalta.com/article/activist-walking-malta-india.1138765</link>
-    <description>Jaydip Lakhankiya, 25, has walked through 15 countries and carried out over 40 cleanups in 300 days since setting out from Valletta in February for a 12,000km climate awareness trek to India. Sub-zero temperatures on his current route are making the journey increasingly dangerous, and the walker has appealed for help.</description>
-    <content:encoded><![CDATA[<p>Jaydip Lakhankiya, 25, has walked through 15 countries and carried out over 40 cleanups in 300 days since setting out from Valletta in February for a 12,000km climate awareness trek to India. Sub-zero temperatures on his current route are making the journey increasingly dangerous, and the walker has appealed for help.</p><p><img src="/img/d24faf9c55bc33442117033f1780e1362560b482-1797583351-837cae88-1200x630.jpg" alt="Climate walker&#x27;s journey from Malta to India" /></p><p><em>Sources: Times of Malta, Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Fri, 18 Dec 2026 11:55:00 +0100</pubDate>
-    <guid isPermaLink="false">c548c9a2a92e69dc40e3fcb59052c1af</guid>
-    <category>Infrastructure &amp; Transport</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-18</source>
-    <media:content url="/img/d24faf9c55bc33442117033f1780e1362560b482-1797583351-837cae88-1200x630.jpg" medium="image" />
-    <enclosure url="/img/d24faf9c55bc33442117033f1780e1362560b482-1797583351-837cae88-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Siġġiewi factory explosion victim shows signs of recovery</title>
-    <link>https://newsbook.com.mt/spluzjoni-kamra-tan-nar-ian-muscat-qed-juri-sinjali-ta-progress/</link>
-    <description>Ian Muscat, who suffered severe burns including to his face in the San Nikola fireworks factory explosion in Siġġiewi on 2 December, is showing signs of progress while still under intensive care. Doctors continue skin grafting procedures and other treatment linked to the burns he sustained.</description>
-    <content:encoded><![CDATA[<p>Ian Muscat, who suffered severe burns including to his face in the San Nikola fireworks factory explosion in Siġġiewi on 2 December, is showing signs of progress while still under intensive care. Doctors continue skin grafting procedures and other treatment linked to the burns he sustained.</p><p><img src="/img/Ian-Muscat-siggiewi.jpg" alt="Ian Muscat recovering in hospital" /></p><p><em>Sources: Newsbook, Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Fri, 18 Dec 2026 11:19:00 +0100</pubDate>
-    <guid isPermaLink="false">c91593b530bf090eb2c3441cc4e01983</guid>
-    <category>Health &amp; Education</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-18</source>
-    <media:content url="/img/Ian-Muscat-siggiewi.jpg" medium="image" />
-    <enclosure url="/img/Ian-Muscat-siggiewi.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Social protection accounts for over a quarter of government expenditure: NSO</title>
-    <link>https://www.independent.com.mt/articles/2026-12-18/local-news/Social-protection-accounts-for-more-than-one-fourth-of-government-expenditure-NSO-6736295615</link>
-    <description>Social protection remained the largest function of general government expenditure in 2025 at 27.3 per cent, or €2,494.4 million, an increase of €214.2 million on 2024 driven mainly by social benefits. Total government expenditure reached €9,152.8 million, up €522.6 million, while economic affairs fell by €149.8 million to €1,594.3 million.</description>
-    <content:encoded><![CDATA[<p>Social protection remained the largest function of general government expenditure in 2025 at 27.3 per cent, or €2,494.4 million, an increase of €214.2 million on 2024 driven mainly by social benefits. Total government expenditure reached €9,152.8 million, up €522.6 million, while economic affairs fell by €149.8 million to €1,594.3 million.</p><p><img src="/img/f0ef30565cfa.jpg" alt="National Statistics Office expenditure data" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
-    <pubDate>Fri, 18 Dec 2026 11:04:00 +0100</pubDate>
-    <guid isPermaLink="false">510d8a87ce2ec3a16dda59161010291d</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-18</source>
-    <media:content url="/img/f0ef30565cfa.jpg" medium="image" />
-    <enclosure url="/img/f0ef30565cfa.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Transport Malta's suspension of major cab operator temporarily overturned</title>
-    <link>https://lovinmalta.com/news/local/over-100-cabs-given-green-light-to-return-to-maltas-roads-following-tribunal-ruling/</link>
-    <description>The Administrative Review Tribunal ordered Transport Malta to temporarily lift the suspension of My Planet Cab Ride Limited, which operates more than 100 cars on Bolt, Uber and eCabs. The licence had been suspended after inspections found several of the company's garages did not meet regulatory requirements. The operator appealed and will be able to continue operating pending the appeal.</description>
-    <content:encoded><![CDATA[<p>The Administrative Review Tribunal ordered Transport Malta to temporarily lift the suspension of My Planet Cab Ride Limited, which operates more than 100 cars on Bolt, Uber and eCabs. The licence had been suspended after inspections found several of the company&#x27;s garages did not meet regulatory requirements. The operator appealed and will be able to continue operating pending the appeal.</p><p><img src="/img/GABE-FB-COVER-67-1-1024x536.jpg" alt="Cab operator My Planet vehicles" /></p><p><em>Sources: Lovin Malta, Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Fri, 18 Dec 2026 10:45:00 +0100</pubDate>
-    <guid isPermaLink="false">2c43accbf7a259b8bf274e52b2a9ffd1</guid>
-    <category>Infrastructure &amp; Transport</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-18</source>
-    <media:content url="/img/GABE-FB-COVER-67-1-1024x536.jpg" medium="image" />
-    <enclosure url="/img/GABE-FB-COVER-67-1-1024x536.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Central Bank sees steady growth, with 2026 forecast trimmed to 4.3%</title>
-    <link>https://newsbook.com.mt/it-tkabbir-ekonomiku-mistenni-jibqa-stabbli-fit-3-snin-li-gejjin-il-bank-centrali/</link>
-    <description>The Central Bank's latest forecasts see Malta's real GDP growth moderating from 4.7% in 2025 to 4.3% in 2026, then holding at 3.9% in both 2027 and 2028 before rising slightly to 4.0% in 2029. The projections were revised up by 0.5 percentage points for 2026, 0.3 for 2027 and 0.1 for 2028 compared with the Bank's previous forecast. Growth over the forecast period is expected to be driven by private consumption.</description>
-    <content:encoded><![CDATA[<p>The Central Bank&#x27;s latest forecasts see Malta&#x27;s real GDP growth moderating from 4.7% in 2025 to 4.3% in 2026, then holding at 3.9% in both 2027 and 2028 before rising slightly to 4.0% in 2029. The projections were revised up by 0.5 percentage points for 2026, 0.3 for 2027 and 0.1 for 2028 compared with the Bank&#x27;s previous forecast. Growth over the forecast period is expected to be driven by private consumption.</p><p><img src="/img/b455b7395a9c.jpg" alt="Central Bank of Malta" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
-    <pubDate>Fri, 18 Dec 2026 10:30:00 +0100</pubDate>
-    <guid isPermaLink="false">4f33d9df7c2613a5d3ffb6c698b322d3</guid>
-    <category>Economy</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-18</source>
-    <media:content url="/img/b455b7395a9c.jpg" medium="image" />
-    <enclosure url="/img/b455b7395a9c.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Repubblika files police complaint over €8.9m in Ħal Far motorsport direct orders</title>
-    <link>https://timesofmalta.com/article/repubblika-urges-investigation-89m-hal-far-motorsport-direct-orders.1138772</link>
-    <description>The rule-of-law NGO Repubblika said it filed a criminal complaint with the Commissioner of Police over the award and administration of public contracts for motorsport facilities at Ħal Far. The complaint, filed by lawyer Jason Azzopardi, rests on the Auditor General's 2025 public accounts report, which said Infrastructure Malta awarded a €6 million drag-racing track rebuild without a public call for tenders, without a signed contract and without an itemised list of works. Repubblika asked police to investigate 11 direct orders worth over €8.9 million and whether a project was split to circumvent procurement rules.</description>
-    <content:encoded><![CDATA[<p>The rule-of-law NGO Repubblika said it filed a criminal complaint with the Commissioner of Police over the award and administration of public contracts for motorsport facilities at Ħal Far. The complaint, filed by lawyer Jason Azzopardi, rests on the Auditor General&#x27;s 2025 public accounts report, which said Infrastructure Malta awarded a €6 million drag-racing track rebuild without a public call for tenders, without a signed contract and without an itemised list of works. Repubblika asked police to investigate 11 direct orders worth over €8.9 million and whether a project was split to circumvent procurement rules.</p><p><img src="/img/0ed6c067c4385e3ea7a6785d6ccc59dea9f8a293-1797590133-bd4d2e6b-1200x630.jpg" alt="Motorsport facilities at Hal Far" /></p><p><em>Sources: Times of Malta, Malta Independent, Malta Today, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Fri, 18 Dec 2026 10:00:00 +0100</pubDate>
-    <guid isPermaLink="false">7c0bf7be88f65e0a9ae4321f0a5fc5a6</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-18</source>
-    <media:content url="/img/0ed6c067c4385e3ea7a6785d6ccc59dea9f8a293-1797590133-bd4d2e6b-1200x630.jpg" medium="image" />
-    <enclosure url="/img/0ed6c067c4385e3ea7a6785d6ccc59dea9f8a293-1797590133-bd4d2e6b-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Road closures announced for Sunday's Mdina 2 Spinola race and HopeXchange runs</title>
-    <link>https://lovinmalta.com/news/local/heads-up-drivers-major-road-closures-across-malta-this-sunday-due-to-two-races/</link>
-    <description>Transport Malta announced traffic restrictions for Sunday 20 December linked to the Mdina 2 Spinola race and the HopeXchange 5K and 10K, with management measures kicking in from around 5.30am. The race starts at Mdina at 7am and passes through Floriana, Msida, Ta' Xbiex, Gżira and Sliema before finishing in Spinola at 9.45am.</description>
-    <content:encoded><![CDATA[<p>Transport Malta announced traffic restrictions for Sunday 20 December linked to the Mdina 2 Spinola race and the HopeXchange 5K and 10K, with management measures kicking in from around 5.30am. The race starts at Mdina at 7am and passes through Floriana, Msida, Ta&#x27; Xbiex, Gżira and Sliema before finishing in Spinola at 9.45am.</p><p><img src="/img/GABE-FB-COVER-63-1-1024x536.jpg" alt="Road closures in Malta this Sunday" /></p><p><em>Sources: Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Fri, 18 Dec 2026 09:26:00 +0100</pubDate>
-    <guid isPermaLink="false">f99f80bbb1f27a04c17ff0ec88135ff7</guid>
-    <category>Infrastructure &amp; Transport</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-18</source>
-    <media:content url="/img/GABE-FB-COVER-63-1-1024x536.jpg" medium="image" />
-    <enclosure url="/img/GABE-FB-COVER-63-1-1024x536.jpg" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-19</source>
+    <media:content url="/img/Shotgun.jpg" medium="image" />
+    <enclosure url="/img/Shotgun.jpg" length="0" type="image/jpeg" />
   </item>
 </channel>
 </rss>
