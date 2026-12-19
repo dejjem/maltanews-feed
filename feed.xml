@@ -9,8 +9,8 @@
   <link>https://maltanews.pages.dev/</link>
   <description>Daily Malta news digest, automated. Curated from local Maltese news sources.</description>
   <language>en-mt</language>
-  <lastBuildDate>Sat, 19 Dec 2026 06:29:34 +0100</lastBuildDate>
-  <pubDate>Sat, 19 Dec 2026 12:00:00 +0100</pubDate>
+  <lastBuildDate>Sat, 19 Dec 2026 13:30:18 +0100</lastBuildDate>
+  <pubDate>Sat, 19 Dec 2026 12:59:00 +0100</pubDate>
   <generator>Hermes Malta News pipeline v3 + RSS</generator>
   <managingEditor>dejjem@gmail.com (Mark Micallef)</managingEditor>
   <atom:link href="https://maltanews.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
@@ -19,6 +19,30 @@
     <title>Malta News Today</title>
     <link>https://maltanews.pages.dev/</link>
   </image>
+  <item>
+    <title>PN leader calls for a dedicated economic policy for Gozo</title>
+    <link>https://www.maltatoday.com.mt/news/national/146418/gozo_needs_its_own_economic_policy_pn_says</link>
+    <description>Nationalist Party leader Alex Borg said during visits to businesses in Victoria that Gozo needs its own economic policy rather than measures that raise costs. He argued Gozitan firms face different challenges from mainland businesses, including transport links between the islands, higher operating costs and reliance on tourism. Borg called for an economy that gives firms certainty to invest and create jobs year-round, and for measures encouraging young Gozitans to start businesses and build careers on the island.</description>
+    <content:encoded><![CDATA[<p>Nationalist Party leader Alex Borg said during visits to businesses in Victoria that Gozo needs its own economic policy rather than measures that raise costs. He argued Gozitan firms face different challenges from mainland businesses, including transport links between the islands, higher operating costs and reliance on tourism. Borg called for an economy that gives firms certainty to invest and create jobs year-round, and for measures encouraging young Gozitans to start businesses and build careers on the island.</p><p><img src="/img/gozo_harbour.jpg" alt="Gozo harbour" /></p><p><em>Sources: Malta Today</em></p>]]></content:encoded>
+    <pubDate>Sat, 19 Dec 2026 12:59:00 +0100</pubDate>
+    <guid isPermaLink="false">f232629ea885e93df665c408fc24de3d</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-19</source>
+    <media:content url="/img/gozo_harbour.jpg" medium="image" />
+    <enclosure url="/img/gozo_harbour.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Archbishop Charles Scicluna appointed to Vatican's Dicastery for Legislative Texts</title>
+    <link>https://newsbook.com.mt/l-arcisqof-charles-scicluna-mahtur-membru-tad-dikasteru-ghat-testi-legizlattivi-tal-vatikan/</link>
+    <description>Pope Leo XIV has appointed Archbishop Charles Scicluna a member of the Dicastery for Legislative Texts, the Maltese Church said on Saturday. The dicastery, headed by Prefect Archbishop Anthony Randazzo, interprets the laws of the Catholic Church and assists in their correct application worldwide. Scicluna remains Adjunct Secretary of the Dicastery for the Doctrine of the Faith and President of the College of Recourses, the appeals body that reviews administrative decisions in cases involving serious Church law offences, including the sexual abuse of minors by clergy.</description>
+    <content:encoded><![CDATA[<p>Pope Leo XIV has appointed Archbishop Charles Scicluna a member of the Dicastery for Legislative Texts, the Maltese Church said on Saturday. The dicastery, headed by Prefect Archbishop Anthony Randazzo, interprets the laws of the Catholic Church and assists in their correct application worldwide. Scicluna remains Adjunct Secretary of the Dicastery for the Doctrine of the Faith and President of the College of Recourses, the appeals body that reviews administrative decisions in cases involving serious Church law offences, including the sexual abuse of minors by clergy.</p><p><img src="/img/charles-scicluna.jpeg" alt="Archbishop Charles Scicluna" /></p><p><em>Sources: Newsbook, Malta Independent, Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Sat, 19 Dec 2026 12:34:00 +0100</pubDate>
+    <guid isPermaLink="false">1e9572d376e5040fdf384f365a788883</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-19</source>
+    <media:content url="/img/charles-scicluna.jpeg" medium="image" />
+    <enclosure url="/img/charles-scicluna.jpeg" length="0" type="image/jpeg" />
+  </item>
   <item>
     <title>Estate agent ordered to repay Gozitan couple €900,000 over Bulgarian land fraud</title>
     <link>https://timesofmalta.com/article/developer-ordered-repay-gozitan-widow-900000-bulgarian-land-fraud.1138809</link>
@@ -90,6 +114,126 @@
     <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-19</source>
     <media:content url="/img/Shotgun.jpg" medium="image" />
     <enclosure url="/img/Shotgun.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Enemalta plans Valletta power network overhaul after summer blackouts</title>
+    <link>https://timesofmalta.com/article/valletta-get-new-electricity-cables-improve-power-supply.1138824</link>
+    <description>Enemalta chair Ryan Fava said on Saturday that work to replace Valletta's ageing voltage cables is planned to start in January, after the capital suffered repeated outages this summer, one of which lasted around 30 hours and halted the Yorgen Fenech trial and kept MUZA closed. Peak demand rose from 650 MW last summer to 741 MW this summer, he said, and the plan is to add a main feeder cable to diversify supply, using both underground tunnels and roads to avoid unnecessary excavation in the heritage city. A 4.5 km 11 kV cable for Gżira and Sliema is also being installed, with those works postponed because of Black Friday and the Christmas period.</description>
+    <content:encoded><![CDATA[<p>Enemalta chair Ryan Fava said on Saturday that work to replace Valletta&#x27;s ageing voltage cables is planned to start in January, after the capital suffered repeated outages this summer, one of which lasted around 30 hours and halted the Yorgen Fenech trial and kept MUZA closed. Peak demand rose from 650 MW last summer to 741 MW this summer, he said, and the plan is to add a main feeder cable to diversify supply, using both underground tunnels and roads to avoid unnecessary excavation in the heritage city. A 4.5 km 11 kV cable for Gżira and Sliema is also being installed, with those works postponed because of Black Friday and the Christmas period.</p><p><img src="/img/7703d9939d9a93e213ee94b1c655a24dfebc9875-1797677911-a1bc5d20-1200x630.jpg" alt="Electricity cables in Valletta" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Sat, 19 Dec 2026 11:57:00 +0100</pubDate>
+    <guid isPermaLink="false">cdacd05a835d78834f7523cbf00f8104</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-19</source>
+    <media:content url="/img/7703d9939d9a93e213ee94b1c655a24dfebc9875-1797677911-a1bc5d20-1200x630.jpg" medium="image" />
+    <enclosure url="/img/7703d9939d9a93e213ee94b1c655a24dfebc9875-1797677911-a1bc5d20-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>ADPD chairperson says she may resign unless internal progress is shown by January</title>
+    <link>https://www.maltatoday.com.mt/news/national/146417/adpd_chairperson_says_she_might_resign_if_she_doesnt_see_internal_progress_by_end_of_january</link>
+    <description>ADPD chairperson Sandra Gauci said she might resign if she does not see confirmations from certain people by the end of January. Speaking on Andrew Azzopardi's Campus 103.7, Gauci said she is far from happy with the party's results after the 2026 general election and set herself a deadline of end January to decide whether to continue leading it. She said the party is undergoing internal changes with a new generation stepping up, and referred to systemic problems holding parties back.</description>
+    <content:encoded><![CDATA[<p>ADPD chairperson Sandra Gauci said she might resign if she does not see confirmations from certain people by the end of January. Speaking on Andrew Azzopardi&#x27;s Campus 103.7, Gauci said she is far from happy with the party&#x27;s results after the 2026 general election and set herself a deadline of end January to decide whether to continue leading it. She said the party is undergoing internal changes with a new generation stepping up, and referred to systemic problems holding parties back.</p><p><img src="/img/sandra_gauci_interview.jpg" alt="ADPD chairperson Sandra Gauci" /></p><p><em>Sources: Malta Today</em></p>]]></content:encoded>
+    <pubDate>Sat, 19 Dec 2026 11:45:00 +0100</pubDate>
+    <guid isPermaLink="false">e602ace96be6b806f22a1d2a08f18705</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-19</source>
+    <media:content url="/img/sandra_gauci_interview.jpg" medium="image" />
+    <enclosure url="/img/sandra_gauci_interview.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Infrastructure Malta opens revamped Triq Monsinjur Mikiel Azzopardi in Siġġiewi</title>
+    <link>https://www.independent.com.mt/articles/2026-12-19/local-news/Infrastructure-Malta-revamps-Triq-Monsinjur-Mikiel-Azzopardi-in-Siggiewi-6736295638</link>
+    <description>The Vjal Kulħadd project was inaugurated by Infrastructure Minister Jonathan Attard, Infrastructure Malta CEO Steve Ellul and Siġġiewi mayor Ryan Cachia. The works added a 600-metre pedestrian and cycling path, 50 trees and 5,000 shrubs with a new irrigation reservoir, 74 extra parking spaces, new pavements and asphalt, and underground upgrades for potable water, sewage, stormwater and telecommunications, electricity and irrigation ducts.</description>
+    <content:encoded><![CDATA[<p>The Vjal Kulħadd project was inaugurated by Infrastructure Minister Jonathan Attard, Infrastructure Malta CEO Steve Ellul and Siġġiewi mayor Ryan Cachia. The works added a 600-metre pedestrian and cycling path, 50 trees and 5,000 shrubs with a new irrigation reservoir, 74 extra parking spaces, new pavements and asphalt, and underground upgrades for potable water, sewage, stormwater and telecommunications, electricity and irrigation ducts.</p><p><img src="/img/51a4229bbae1.jpg" alt="Revamped Triq Monsinjur Mikiel Azzopardi in Siġġiewi" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Sat, 19 Dec 2026 11:04:00 +0100</pubDate>
+    <guid isPermaLink="false">61d74aa8a5d2e5341e7a26f94d860890</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-19</source>
+    <media:content url="/img/51a4229bbae1.jpg" medium="image" />
+    <enclosure url="/img/51a4229bbae1.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Malta to host Commonwealth foreign ministers' meeting in June 2027</title>
+    <link>https://timesofmalta.com/article/malta-host-commonwealth-foreign-ministers-meeting-june-2027.1138821</link>
+    <description>Malta will host the Commonwealth Foreign Affairs Ministers Meeting in June 2027, bringing ministers and representatives from the organisation's 56 member countries together, according to Foreign and European Affairs Minister Chris Fearne. It will be the first time the meeting is held outside its customary venues of London and New York. Malta, a Commonwealth member since independence in 1964, has previously hosted the Commonwealth Heads of Government Meeting.</description>
+    <content:encoded><![CDATA[<p>Malta will host the Commonwealth Foreign Affairs Ministers Meeting in June 2027, bringing ministers and representatives from the organisation&#x27;s 56 member countries together, according to Foreign and European Affairs Minister Chris Fearne. It will be the first time the meeting is held outside its customary venues of London and New York. Malta, a Commonwealth member since independence in 1964, has previously hosted the Commonwealth Heads of Government Meeting.</p><p><img src="/img/73a9eb29e7f576e52d16a9bd83fcb1420fdded9f-1797673509-b2369f4d-1200x630.png" alt="Commonwealth foreign ministers meeting host announcement" /></p><p><em>Sources: Times of Malta, Malta Today, Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Sat, 19 Dec 2026 10:40:00 +0100</pubDate>
+    <guid isPermaLink="false">3e98b2d66dca554199fac58bbd5f025a</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-19</source>
+    <media:content url="/img/73a9eb29e7f576e52d16a9bd83fcb1420fdded9f-1797673509-b2369f4d-1200x630.png" medium="image" />
+    <enclosure url="/img/73a9eb29e7f576e52d16a9bd83fcb1420fdded9f-1797673509-b2369f4d-1200x630.png" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Driver found more than eight times over the legal alcohol limit in Naxxar</title>
+    <link>https://lovinmalta.com/news/driver-found-over-eight-times-the-legal-alcohol-limit-during-naxxar-police-inspections/</link>
+    <description>Police stopped around 30 vehicles during overnight roadside inspections in Naxxar, with two drivers found over the legal alcohol limit and one reading 187 micrograms, compared with the 22 microgram limit for ordinary passenger car drivers. A drug test returned a negative result. Superintendent Nicholas Vella said those exceeding the limit face court charges and are prevented from continuing to drive. Fourteen officers from four units took part, along with two police dogs, Mia and Robbie, who assisted with vehicle searches.</description>
+    <content:encoded><![CDATA[<p>Police stopped around 30 vehicles during overnight roadside inspections in Naxxar, with two drivers found over the legal alcohol limit and one reading 187 micrograms, compared with the 22 microgram limit for ordinary passenger car drivers. A drug test returned a negative result. Superintendent Nicholas Vella said those exceeding the limit face court charges and are prevented from continuing to drive. Fourteen officers from four units took part, along with two police dogs, Mia and Robbie, who assisted with vehicle searches.</p><p><img src="/img/FB-COVER-CHAR-2-4-7-1024x536.jpg" alt="Police roadside inspection in Naxxar" /></p><p><em>Sources: Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Sat, 19 Dec 2026 10:32:00 +0100</pubDate>
+    <guid isPermaLink="false">4a16f5c9c797fefa16210cda3d859299</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-19</source>
+    <media:content url="/img/FB-COVER-CHAR-2-4-7-1024x536.jpg" medium="image" />
+    <enclosure url="/img/FB-COVER-CHAR-2-4-7-1024x536.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Over 31,000 registered organ donors; 260 lives saved in a decade</title>
+    <link>https://lovinmalta.com/news/over-31000-people-have-registered-as-organ-donors-in-malta-over-the-past-decade/</link>
+    <description>More than 31,000 people have registered their intention to donate their organs after death since Malta's National Organ Donor Register was set up ten years ago, according to Minister for Youth and Wellbeing Omar Farrugia. Some 2,400 additional people signed up in the past two and a half years following awareness campaigns, and an estimated 260 lives have been saved through donations from registered deceased donors. A single donor can potentially save up to eight lives, with kidneys, lungs, liver, heart, pancreas and small intestine among the organs that can be donated.</description>
+    <content:encoded><![CDATA[<p>More than 31,000 people have registered their intention to donate their organs after death since Malta&#x27;s National Organ Donor Register was set up ten years ago, according to Minister for Youth and Wellbeing Omar Farrugia. Some 2,400 additional people signed up in the past two and a half years following awareness campaigns, and an estimated 260 lives have been saved through donations from registered deceased donors. A single donor can potentially save up to eight lives, with kidneys, lungs, liver, heart, pancreas and small intestine among the organs that can be donated.</p><p><img src="/img/hand-holding-heart-resized.jpg" alt="Organ donation registry anniversary" /></p><p><em>Sources: Lovin Malta, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Sat, 19 Dec 2026 08:47:00 +0100</pubDate>
+    <guid isPermaLink="false">327f9ed5b64c18a89749687a25807f46</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-19</source>
+    <media:content url="/img/hand-holding-heart-resized.jpg" medium="image" />
+    <enclosure url="/img/hand-holding-heart-resized.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Unlicensed driver given suspended sentence after conviction for recidivism</title>
+    <link>https://newsbook.com.mt/zaghzugh-mhux-meqjus-recidiv-ghal-sewqan-bla-licenzja/</link>
+    <description>A 24-year-old man was convicted of driving without a licence while a suspended sentence was upheld on appeal, with the court holding that he had benefited from a previous suspended term for the same offence. He was first caught in October 2024 driving a car without a licence or insurance on Triq is-Salini, Naxxar, and fined €2,400 with a one-year driving ban, a sentence confirmed in January 2026. The magistrate found the recidivism warranted a further conviction even though the earlier fine remained unpaid.</description>
+    <content:encoded><![CDATA[<p>A 24-year-old man was convicted of driving without a licence while a suspended sentence was upheld on appeal, with the court holding that he had benefited from a previous suspended term for the same offence. He was first caught in October 2024 driving a car without a licence or insurance on Triq is-Salini, Naxxar, and fined €2,400 with a one-year driving ban, a sentence confirmed in January 2026. The magistrate found the recidivism warranted a further conviction even though the earlier fine remained unpaid.</p><p><img src="/img/Court-Qorti-.jpeg" alt="Maltese court" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
+    <pubDate>Sat, 19 Dec 2026 08:36:00 +0100</pubDate>
+    <guid isPermaLink="false">5b6b78be0a9056ba7e31157a3165764f</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-19</source>
+    <media:content url="/img/Court-Qorti-.jpeg" medium="image" />
+    <enclosure url="/img/Court-Qorti-.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Auditor finds MTA official clocked 874 hours of overtime in one year</title>
+    <link>https://timesofmalta.com/article/busy-year-one-mta-official-clocked-874-hours-overtime-auditor-finds.1138811</link>
+    <description>One Malta Tourism Authority official recorded 874 hours of overtime in 2025 for what the auditor general described as mainly routine tasks, equivalent to roughly 109 extra working days, according to a National Audit Office report. The auditor flagged critical control weaknesses, including two unreconciled systems for logging extra hours, claims approved up to six months late, and one instance of overtime paid twice. The MTA paid just over €416,000 in overtime to 128 employees, with 37% of the money going to 12 staff members.</description>
+    <content:encoded><![CDATA[<p>One Malta Tourism Authority official recorded 874 hours of overtime in 2025 for what the auditor general described as mainly routine tasks, equivalent to roughly 109 extra working days, according to a National Audit Office report. The auditor flagged critical control weaknesses, including two unreconciled systems for logging extra hours, claims approved up to six months late, and one instance of overtime paid twice. The MTA paid just over €416,000 in overtime to 128 employees, with 37% of the money going to 12 staff members.</p><p><img src="/img/1a4946ad7d2fd5a54a17c06e0d2ca51eb80e0616-1797614565-fafe41e2-1200x630.jpg" alt="Malta Tourism Authority offices" /></p><p><em>Sources: Times of Malta, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Sat, 19 Dec 2026 06:30:00 +0100</pubDate>
+    <guid isPermaLink="false">78640576e010449d34b9751e2ed6b97f</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-19</source>
+    <media:content url="/img/1a4946ad7d2fd5a54a17c06e0d2ca51eb80e0616-1797614565-fafe41e2-1200x630.jpg" medium="image" />
+    <enclosure url="/img/1a4946ad7d2fd5a54a17c06e0d2ca51eb80e0616-1797614565-fafe41e2-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Malta records the highest share of firms hit by major cyber incidents</title>
+    <link>https://www.maltatoday.com.mt/news/national/146297/malta_with_highest_share_of_businesses_experiencing_major_cybersecurity_incidents</link>
+    <description>A European Investment Bank survey shows Malta had the highest share of businesses recording major cybersecurity incidents, at 15% of firms. Malta ranked second in investment to prevent cybercrime, with 96% of firms boosting protection, behind Slovenia at 97%. The survey also found Malta has the highest share of firms using generative AI for cost reduction and efficiency, with 87% expecting savings, and the state's IT security watchdog MITA has warned that AI is changing the security landscape as malicious actors grow more capable.</description>
+    <content:encoded><![CDATA[<p>A European Investment Bank survey shows Malta had the highest share of businesses recording major cybersecurity incidents, at 15% of firms. Malta ranked second in investment to prevent cybercrime, with 96% of firms boosting protection, behind Slovenia at 97%. The survey also found Malta has the highest share of firms using generative AI for cost reduction and efficiency, with 87% expecting savings, and the state&#x27;s IT security watchdog MITA has warned that AI is changing the security landscape as malicious actors grow more capable.</p><p><img src="/img/12_data_center_operator_using_laptop_to_evaluate_infrastructure_diagnostic_reports_original_4107144.jpg" alt="Cybersecurity protection investment" /></p><p><em>Sources: Malta Today</em></p>]]></content:encoded>
+    <pubDate>Sat, 19 Dec 2026 06:30:00 +0100</pubDate>
+    <guid isPermaLink="false">90aaf160d122d098ae4770c767bc9b1d</guid>
+    <category>Economy</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-19</source>
+    <media:content url="/img/12_data_center_operator_using_laptop_to_evaluate_infrastructure_diagnostic_reports_original_4107144.jpg" medium="image" />
+    <enclosure url="/img/12_data_center_operator_using_laptop_to_evaluate_infrastructure_diagnostic_reports_original_4107144.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Breakfast Club registrations up 44% since the 2019-2020 school year</title>
+    <link>https://newsbook.com.mt/jizdiedu-b44-f7-snin-l-istudenti-li-jibbenefikaw-mill-breakfast-club/</link>
+    <description>More than 10,500 students registered for the Breakfast Club service during the 2025-2026 school year, a 44% rise from 7,311 in 2019-2020, education minister Byron Camilleri told Parliament in reply to a question by Labour deputy Romilda Zarb. Enrolments rose to 8,328 by 2 October 2026 for the current school year. The service distributes nearly 5,900 breakfasts a year across 71 state schools.</description>
+    <content:encoded><![CDATA[<p>More than 10,500 students registered for the Breakfast Club service during the 2025-2026 school year, a 44% rise from 7,311 in 2019-2020, education minister Byron Camilleri told Parliament in reply to a question by Labour deputy Romilda Zarb. Enrolments rose to 8,328 by 2 October 2026 for the current school year. The service distributes nearly 5,900 breakfasts a year across 71 state schools.</p><p><img src="/img/breakfast-club.jpg" alt="Students benefiting from the Breakfast Club" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
+    <pubDate>Sat, 19 Dec 2026 06:30:00 +0100</pubDate>
+    <guid isPermaLink="false">dca62cd799b7261abad302ee01e30f23</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-19</source>
+    <media:content url="/img/breakfast-club.jpg" medium="image" />
+    <enclosure url="/img/breakfast-club.jpg" length="0" type="image/jpeg" />
   </item>
 </channel>
 </rss>
