@@ -9,8 +9,8 @@
   <link>https://maltanews.pages.dev/</link>
   <description>Daily Malta news digest, automated. Curated from local Maltese news sources.</description>
   <language>en-mt</language>
-  <lastBuildDate>Sun, 20 Dec 2026 07:03:07 +0100</lastBuildDate>
-  <pubDate>Sun, 20 Dec 2026 12:00:00 +0100</pubDate>
+  <lastBuildDate>Sun, 20 Dec 2026 13:30:30 +0100</lastBuildDate>
+  <pubDate>Sun, 20 Dec 2026 13:06:00 +0100</pubDate>
   <generator>Hermes Malta News pipeline v3 + RSS</generator>
   <managingEditor>dejjem@gmail.com (Mark Micallef)</managingEditor>
   <atom:link href="https://maltanews.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
@@ -19,6 +19,30 @@
     <title>Malta News Today</title>
     <link>https://maltanews.pages.dev/</link>
   </image>
+  <item>
+    <title>Man hospitalised after car overturns in Naxxar</title>
+    <link>https://newsbook.com.mt/ragel-l-isptar-wara-li-nqalbet-karozza-fin-naxxar/</link>
+    <description>A man was taken to hospital with urgency after the car he was driving overturned onto its side in Naxxar on Saturday evening. Police confirmed the accident took place in Triq il-21 ta' Diċembru and involved a 44-year-old man from Mosta and a 54-year-old man from Naxxar. Newsbook reported the hospitalisation, while Lovin Malta said the 44-year-old was taken to hospital following the traffic accident.</description>
+    <content:encoded><![CDATA[<p>A man was taken to hospital with urgency after the car he was driving overturned onto its side in Naxxar on Saturday evening. Police confirmed the accident took place in Triq il-21 ta&#x27; Diċembru and involved a 44-year-old man from Mosta and a 54-year-old man from Naxxar. Newsbook reported the hospitalisation, while Lovin Malta said the 44-year-old was taken to hospital following the traffic accident.</p><p><img src="/img/Incident-Naxxar.jpeg" alt="Scene of the overturned car in Naxxar" /></p><p><em>Sources: Newsbook, Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Sun, 20 Dec 2026 13:06:00 +0100</pubDate>
+    <guid isPermaLink="false">de368d1e1c94efad861edbb8c096d220</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-20</source>
+    <media:content url="/img/Incident-Naxxar.jpeg" medium="image" />
+    <enclosure url="/img/Incident-Naxxar.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Family offices, digital assets and payments draw UK interest in Malta</title>
+    <link>https://thebusinesspicture.com/2026/12/20/family-offices-digital-assets-and-payments-emerge-as-key-areas-of-uk-interest-in-malta/</link>
+    <description>Family offices, digital assets, payments and investment funds are among the areas generating interest from UK businesses considering Malta as a base for European operations, according to discussions at the annual Guildhall gathering in London hosted by FinanceMalta. Industry figures said UK firms are shifting focus from passporting rights towards regulatory maturity and long-term certainty, with Malta's MiCA-aligned crypto regime and e-money regime cited as strengths.</description>
+    <content:encoded><![CDATA[<p>Family offices, digital assets, payments and investment funds are among the areas generating interest from UK businesses considering Malta as a base for European operations, according to discussions at the annual Guildhall gathering in London hosted by FinanceMalta. Industry figures said UK firms are shifting focus from passporting rights towards regulatory maturity and long-term certainty, with Malta&#x27;s MiCA-aligned crypto regime and e-money regime cited as strengths.</p><p><img src="/img/ueKE4NOsy1n0xCjH.jpg" alt="FinanceMalta event in London on UK business interest in Malta" /></p><p><em>Sources: The Business Picture</em></p>]]></content:encoded>
+    <pubDate>Sun, 20 Dec 2026 12:02:00 +0100</pubDate>
+    <guid isPermaLink="false">461cea8dac5fa0e028093885952faabb</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-20</source>
+    <media:content url="/img/ueKE4NOsy1n0xCjH.jpg" medium="image" />
+    <enclosure url="/img/ueKE4NOsy1n0xCjH.jpg" length="0" type="image/jpeg" />
+  </item>
   <item>
     <title>Girl, 11, hit by bus in Sliema and taken to hospital</title>
     <link>https://timesofmalta.com/article/girl-11-hit-bus-sliema.1138851</link>
@@ -42,6 +66,90 @@
     <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-20</source>
     <media:content url="/img/de7537ee6f10e22666111970a3333d389809112c-1797696164-f9eda680-1200x630.jpg" medium="image" />
     <enclosure url="/img/de7537ee6f10e22666111970a3333d389809112c-1797696164-f9eda680-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Momentum backs legal challenge against Montekristo zoo licence</title>
+    <link>https://www.maltatoday.com.mt/news/national/146443/momentum_backs_legal_challenge_against_montekristo_zoo_licence</link>
+    <description>Momentum has backed animal rights NGO Vuċi għall-Annimali in its court challenge against the Director of Animal Welfare's decision to grant a zoo licence to Montekristo Estates. The party argues the licence breached the Keeping of Animals in Zoos Regulations, noting the operator was fined €22,000 in 2021 for offences including operating an unlicensed zoo. The Planning Authority sanctioned the zoo in July 2025 and the licence followed in October 2026.</description>
+    <content:encoded><![CDATA[<p>Momentum has backed animal rights NGO Vuċi għall-Annimali in its court challenge against the Director of Animal Welfare&#x27;s decision to grant a zoo licence to Montekristo Estates. The party argues the licence breached the Keeping of Animals in Zoos Regulations, noting the operator was fined €22,000 in 2021 for offences including operating an unlicensed zoo. The Planning Authority sanctioned the zoo in July 2025 and the licence followed in October 2026.</p><p><img src="/img/indochinese_tiger_roaring_original_592897.jpg" alt="Tiger at the Montekristo zoo" /></p><p><em>Sources: Malta Today</em></p>]]></content:encoded>
+    <pubDate>Sun, 20 Dec 2026 09:49:00 +0100</pubDate>
+    <guid isPermaLink="false">bfe8f761c6b7b236154be944aabe6515</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-20</source>
+    <media:content url="/img/indochinese_tiger_roaring_original_592897.jpg" medium="image" />
+    <enclosure url="/img/indochinese_tiger_roaring_original_592897.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Mother and daughter rescued from overnight fire in Msida apartment</title>
+    <link>https://timesofmalta.com/article/mother-daughter-rescued-fire-msida-apartment.1138859</link>
+    <description>Civil Protection Department firefighters from Stations 2 and 4 responded to a fire in a first-floor Msida apartment shortly before 1am on Sunday and safely evacuated two residents. The fire was brought under control and ventilation procedures were carried out to clear the premises of smoke; both residents were assessed by the Mater Dei emergency department team and discharged on site. Maltese singer Gaia Cauchi launched an appeal for accommodation and donations for the mother and daughter, who lost their home, and the Housing Authority subsequently offered assistance through the accommodation minister.</description>
+    <content:encoded><![CDATA[<p>Civil Protection Department firefighters from Stations 2 and 4 responded to a fire in a first-floor Msida apartment shortly before 1am on Sunday and safely evacuated two residents. The fire was brought under control and ventilation procedures were carried out to clear the premises of smoke; both residents were assessed by the Mater Dei emergency department team and discharged on site. Maltese singer Gaia Cauchi launched an appeal for accommodation and donations for the mother and daughter, who lost their home, and the Housing Authority subsequently offered assistance through the accommodation minister.</p><p><img src="/img/52d5991edaa6200cd36ff6f2ded29f7ca4e587ee-1797756675-10e1d909-1200x630.jpeg" alt="Civil Protection Department crews at the scene of the Msida apartment fire" /></p><p><em>Sources: Times of Malta, Malta Today, Malta Independent, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Sun, 20 Dec 2026 09:45:00 +0100</pubDate>
+    <guid isPermaLink="false">8f482d405d5e6f75c2d95c99dd3b869d</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-20</source>
+    <media:content url="/img/52d5991edaa6200cd36ff6f2ded29f7ca4e587ee-1797756675-10e1d909-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/52d5991edaa6200cd36ff6f2ded29f7ca4e587ee-1797756675-10e1d909-1200x630.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Health Promotion urges annual influenza vaccination as winter begins</title>
+    <link>https://www.independent.com.mt/articles/2026-12-20/local-news/Health-Promotion-urges-people-to-take-annual-influenza-vaccination-as-winter-begins-6736295628</link>
+    <description>The Health Promotion and Disease Prevention Directorate is urging people to take the influenza vaccine every year as winter begins. The directorate said vaccination helps protect individuals and the wider community during the seasonal peak, with the flu season set to start in earnest from Sunday.</description>
+    <content:encoded><![CDATA[<p>The Health Promotion and Disease Prevention Directorate is urging people to take the influenza vaccine every year as winter begins. The directorate said vaccination helps protect individuals and the wider community during the seasonal peak, with the flu season set to start in earnest from Sunday.</p><p><img src="/img/cd53f0e88f64.jpg" alt="Health Promotion and Disease Prevention Directorate campaign" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Sun, 20 Dec 2026 07:30:00 +0100</pubDate>
+    <guid isPermaLink="false">8110558e42b71bd2f6b411f0415826f1</guid>
+    <category>Health &amp; Education</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-20</source>
+    <media:content url="/img/cd53f0e88f64.jpg" medium="image" />
+    <enclosure url="/img/cd53f0e88f64.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>'My first Christmas behind bars': young offenders at Mtaħleb</title>
+    <link>https://timesofmalta.com/article/my-first-christmas-behind-bars-hope-god-last.1138826</link>
+    <description>Twenty-five young men aged between 17 and 21 are spending the festive season at the Young Offenders Unit Rehabilitation Services in Mtaħleb, with inmates transferred to Corradino Correctional Facility at 22. Times of Malta joined Home Affairs Minister Glenn Bedingfield for lunch with inmates and staff, hearing their hopes for work and family life once they regain their freedom.</description>
+    <content:encoded><![CDATA[<p>Twenty-five young men aged between 17 and 21 are spending the festive season at the Young Offenders Unit Rehabilitation Services in Mtaħleb, with inmates transferred to Corradino Correctional Facility at 22. Times of Malta joined Home Affairs Minister Glenn Bedingfield for lunch with inmates and staff, hearing their hopes for work and family life once they regain their freedom.</p><p><img src="/img/b0899aaf9b3d4d253f9fc3342c6d20c39c04c3d4-1797680734-3232cdc1-1200x630.jpg" alt="Young offenders at the Mtaħleb young offenders unit" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Sun, 20 Dec 2026 07:00:00 +0100</pubDate>
+    <guid isPermaLink="false">b753d77e78125556ff7cfaa6000396ab</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-20</source>
+    <media:content url="/img/b0899aaf9b3d4d253f9fc3342c6d20c39c04c3d4-1797680734-3232cdc1-1200x630.jpg" medium="image" />
+    <enclosure url="/img/b0899aaf9b3d4d253f9fc3342c6d20c39c04c3d4-1797680734-3232cdc1-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Darren Carabott to contest PN deputy leadership race</title>
+    <link>https://timesofmalta.com/article/darren-carabott-contest-pn-deputy-leadership-race.1138846</link>
+    <description>Nationalist MP Darren Carabott has decided to contest the post of deputy leader for parliamentary affairs, Times of Malta is informed. The move comes days after the party approved statute changes paving the way for the return of two deputy leaders. Carabott did not confirm the candidature, saying only that he was seriously considering it, while fellow MP Rebekah Borg has also been touted as a potential contender.</description>
+    <content:encoded><![CDATA[<p>Nationalist MP Darren Carabott has decided to contest the post of deputy leader for parliamentary affairs, Times of Malta is informed. The move comes days after the party approved statute changes paving the way for the return of two deputy leaders. Carabott did not confirm the candidature, saying only that he was seriously considering it, while fellow MP Rebekah Borg has also been touted as a potential contender.</p><p><img src="/img/339218d916a6ebd678c8b8ae166b57efef15d8b6-1797692527-f1a13be4-1200x630.jpg" alt="Nationalist MP Darren Carabott" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Sun, 20 Dec 2026 06:40:00 +0100</pubDate>
+    <guid isPermaLink="false">3bc6c32658a507f840be430e9c7e9a8e</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-20</source>
+    <media:content url="/img/339218d916a6ebd678c8b8ae166b57efef15d8b6-1797692527-f1a13be4-1200x630.jpg" medium="image" />
+    <enclosure url="/img/339218d916a6ebd678c8b8ae166b57efef15d8b6-1797692527-f1a13be4-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Jeremy Harbinson testifies by video link in the Vitals hospitals inquiry</title>
+    <link>https://www.maltatoday.com.mt/news/court_and_police/146440/the_elusive_jeremy_harbinson_</link>
+    <description>Jeremy Harbinson, the forensic accountant whose report helped shape the magisterial inquiry into the Vitals hospitals concession, testified by videoconference from a UK court on 16 December after nearly two years of refusing to return to Malta. He clarified that his report was never intended for direct use in criminal prosecutions but as a starting point for police investigations. His evidence relates to proceedings against former Prime Minister Joseph Muscat, former minister Konrad Mizzi, former OPM Chief of Staff Keith Schembri and others.</description>
+    <content:encoded><![CDATA[<p>Jeremy Harbinson, the forensic accountant whose report helped shape the magisterial inquiry into the Vitals hospitals concession, testified by videoconference from a UK court on 16 December after nearly two years of refusing to return to Malta. He clarified that his report was never intended for direct use in criminal prosecutions but as a starting point for police investigations. His evidence relates to proceedings against former Prime Minister Joseph Muscat, former minister Konrad Mizzi, former OPM Chief of Staff Keith Schembri and others.</p><p><img src="/img/harbinson_graphic_(1).png" alt="Graphic on the Jeremy Harbinson Vitals inquiry testimony" /></p><p><em>Sources: Malta Today</em></p>]]></content:encoded>
+    <pubDate>Sun, 20 Dec 2026 06:31:00 +0100</pubDate>
+    <guid isPermaLink="false">ce51ece6061a1588382fd84bebf6f424</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-20</source>
+    <media:content url="/img/harbinson_graphic_(1).png" medium="image" />
+    <enclosure url="/img/harbinson_graphic_(1).png" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Peppi Azzopardi: 'I was two days away from death' after kidney failure</title>
+    <link>https://timesofmalta.com/article/i-two-days-away-death-peppi-azzopardi-breaks-silence.1138842</link>
+    <description>Labour MP Peppi Azzopardi revealed from his hospital bed that he came within two days of death after failing to seek medical attention for what turned out to be kidney failure. The former minister said a lifelong fear of doctors delayed treatment for a health problem that developed over several months. Newsbook reported the same interview in Maltese, describing him as having been close to death because he did not go to a doctor for months.</description>
+    <content:encoded><![CDATA[<p>Labour MP Peppi Azzopardi revealed from his hospital bed that he came within two days of death after failing to seek medical attention for what turned out to be kidney failure. The former minister said a lifelong fear of doctors delayed treatment for a health problem that developed over several months. Newsbook reported the same interview in Maltese, describing him as having been close to death because he did not go to a doctor for months.</p><p><img src="/img/ff7bcda5d47fa14455c85949964ca5b7a3b5844b-1797690658-614816b1-1200x630.jpeg" alt="Peppi Azzopardi in hospital" /></p><p><em>Sources: Times of Malta, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Sun, 20 Dec 2026 06:30:00 +0100</pubDate>
+    <guid isPermaLink="false">475886b6807e277e038f152caf06b0f6</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-20</source>
+    <media:content url="/img/ff7bcda5d47fa14455c85949964ca5b7a3b5844b-1797690658-614816b1-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/ff7bcda5d47fa14455c85949964ca5b7a3b5844b-1797690658-614816b1-1200x630.jpeg" length="0" type="image/jpeg" />
   </item>
   <item>
     <title>MEP Attard: defence of the hospitals inquiry is about fair process, not party loyalty</title>
