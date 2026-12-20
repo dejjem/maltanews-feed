@@ -9,8 +9,8 @@
   <link>https://maltanews.pages.dev/</link>
   <description>Daily Malta news digest, automated. Curated from local Maltese news sources.</description>
   <language>en-mt</language>
-  <lastBuildDate>Sun, 20 Dec 2026 13:30:30 +0100</lastBuildDate>
-  <pubDate>Sun, 20 Dec 2026 13:06:00 +0100</pubDate>
+  <lastBuildDate>Sun, 20 Dec 2026 16:30:04 +0100</lastBuildDate>
+  <pubDate>Sun, 20 Dec 2026 14:48:00 +0100</pubDate>
   <generator>Hermes Malta News pipeline v3 + RSS</generator>
   <managingEditor>dejjem@gmail.com (Mark Micallef)</managingEditor>
   <atom:link href="https://maltanews.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
@@ -19,6 +19,30 @@
     <title>Malta News Today</title>
     <link>https://maltanews.pages.dev/</link>
   </image>
+  <item>
+    <title>Abela visits Mater Dei ambulance service and children's cancer wards, urges against drink-driving</title>
+    <link>https://timesofmalta.com/article/ambulance-service-handles-150-calls-day-pm-appeals-drinkdriving.1138867</link>
+    <description>Prime Minister Robert Abela visited the emergency ambulance service at Mater Dei Hospital, where figures released show the service handles around 150 calls a day with 82 emergency responders and 12 team leaders across four shifts. Accompanied by Health Minister Ian Borg, he toured the control room and thanked healthcare workers working through the festive season, while noting that the planned expansion of Mater Dei's emergency department will double treatment cubicles from 35 to 70. He also visited children in the Rainbow and Fairyland wards at the Sir Anthony Mamo Oncology Centre and appealed to motorists to avoid driving under the influence of alcohol, warning that one wrong decision can change a family's life forever.</description>
+    <content:encoded><![CDATA[<p>Prime Minister Robert Abela visited the emergency ambulance service at Mater Dei Hospital, where figures released show the service handles around 150 calls a day with 82 emergency responders and 12 team leaders across four shifts. Accompanied by Health Minister Ian Borg, he toured the control room and thanked healthcare workers working through the festive season, while noting that the planned expansion of Mater Dei&#x27;s emergency department will double treatment cubicles from 35 to 70. He also visited children in the Rainbow and Fairyland wards at the Sir Anthony Mamo Oncology Centre and appealed to motorists to avoid driving under the influence of alcohol, warning that one wrong decision can change a family&#x27;s life forever.</p><p><img src="/img/9f584905fb4fc4a5f1edfec505cbd097d184ccbd-1797774666-adc29e41-1200x630.jpg" alt="Emergency ambulance service control room at Mater Dei Hospital" /></p><p><em>Sources: Times of Malta, Malta Today, Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Sun, 20 Dec 2026 14:48:00 +0100</pubDate>
+    <guid isPermaLink="false">a8606a9cd8aaefba379d85a2e5abed94</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-20</source>
+    <media:content url="/img/9f584905fb4fc4a5f1edfec505cbd097d184ccbd-1797774666-adc29e41-1200x630.jpg" medium="image" />
+    <enclosure url="/img/9f584905fb4fc4a5f1edfec505cbd097d184ccbd-1797774666-adc29e41-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Non-EU workers join blood donation drive at Christmas</title>
+    <link>https://newsbook.com.mt/haddiema-mhux-mill-ue-jiccelebraw-il-milied-fmalta-billi-jaghtu-d-demm/</link>
+    <description>Around 50 workers from countries outside the European Union gathered at the National Blood Transfusion Centre in Pieta on Sunday to donate blood as part of a community initiative organised by the Indian community. The National Blood Transfusion Centre said the response was exceptional and expressed the hope that such drives become regular, noting they help maintain adequate blood stock and reduce urgent calls. The initiative was first launched in October with the support of the Community Police.</description>
+    <content:encoded><![CDATA[<p>Around 50 workers from countries outside the European Union gathered at the National Blood Transfusion Centre in Pieta on Sunday to donate blood as part of a community initiative organised by the Indian community. The National Blood Transfusion Centre said the response was exceptional and expressed the hope that such drives become regular, noting they help maintain adequate blood stock and reduce urgent calls. The initiative was first launched in October with the support of the Community Police.</p><p><img src="/img/TCNs-blood-donation-13.jpeg" alt="Third country nationals donating blood at the National Blood Transfusion Centre" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
+    <pubDate>Sun, 20 Dec 2026 13:39:00 +0100</pubDate>
+    <guid isPermaLink="false">1bf927a926b55f35edcbf5a200684dd9</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-20</source>
+    <media:content url="/img/TCNs-blood-donation-13.jpeg" medium="image" />
+    <enclosure url="/img/TCNs-blood-donation-13.jpeg" length="0" type="image/jpeg" />
+  </item>
   <item>
     <title>Man hospitalised after car overturns in Naxxar</title>
     <link>https://newsbook.com.mt/ragel-l-isptar-wara-li-nqalbet-karozza-fin-naxxar/</link>
@@ -90,6 +114,18 @@
     <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-20</source>
     <media:content url="/img/52d5991edaa6200cd36ff6f2ded29f7ca4e587ee-1797756675-10e1d909-1200x630.jpeg" medium="image" />
     <enclosure url="/img/52d5991edaa6200cd36ff6f2ded29f7ca4e587ee-1797756675-10e1d909-1200x630.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Abuse survivor describes treatment inside Mount Carmel Hospital as dehumanising</title>
+    <link>https://www.independent.com.mt/articles/2026-12-20/local-news/It-felt-like-I-was-the-one-serving-time-abuse-survivor-on-life-inside-Mount-Carmel-Hospital-6736295627</link>
+    <description>A woman who was sexually abused as a child described her experience at Mount Carmel Hospital as "the absolute pits of hell", saying patients were stripped of privacy and given little say over their care. Speaking to The Malta Independent, she recounted spending around three months in the psychiatric hospital across more than one admission, including bathroom doors being opened while she was inside, weeks of inadequate sleep and insufficient meals. She rejected the notion that admission is an easy way out, saying people she knew who had served time in prison had told her the hospital was worse, and argued that patients' dignity is too often overlooked in how they are treated.</description>
+    <content:encoded><![CDATA[<p>A woman who was sexually abused as a child described her experience at Mount Carmel Hospital as &quot;the absolute pits of hell&quot;, saying patients were stripped of privacy and given little say over their care. Speaking to The Malta Independent, she recounted spending around three months in the psychiatric hospital across more than one admission, including bathroom doors being opened while she was inside, weeks of inadequate sleep and insufficient meals. She rejected the notion that admission is an easy way out, saying people she knew who had served time in prison had told her the hospital was worse, and argued that patients&#x27; dignity is too often overlooked in how they are treated.</p><p><img src="/img/4ca218fd0921.jpg" alt="Mount Carmel Hospital" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Sun, 20 Dec 2026 08:00:00 +0100</pubDate>
+    <guid isPermaLink="false">a2e4d27c6eaa442ff0990eabb098cd28</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-20</source>
+    <media:content url="/img/4ca218fd0921.jpg" medium="image" />
+    <enclosure url="/img/4ca218fd0921.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
     <title>Health Promotion urges annual influenza vaccination as winter begins</title>
