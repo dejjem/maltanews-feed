@@ -9,8 +9,8 @@
   <link>https://maltanews.pages.dev/</link>
   <description>Daily Malta news digest, automated. Curated from local Maltese news sources.</description>
   <language>en-mt</language>
-  <lastBuildDate>Mon, 21 Dec 2026 06:30:01 +0100</lastBuildDate>
-  <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
+  <lastBuildDate>Mon, 21 Dec 2026 13:32:14 +0100</lastBuildDate>
+  <pubDate>Mon, 21 Dec 2026 12:55:00 +0100</pubDate>
   <generator>Hermes Malta News pipeline v3 + RSS</generator>
   <managingEditor>dejjem@gmail.com (Mark Micallef)</managingEditor>
   <atom:link href="https://maltanews.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
@@ -19,6 +19,30 @@
     <title>Malta News Today</title>
     <link>https://maltanews.pages.dev/</link>
   </image>
+  <item>
+    <title>Malta International Airport welcomes its 11 millionth passenger of 2026</title>
+    <link>https://timesofmalta.com/article/airport-marks-milestone-11-millionth-passenger.1138896</link>
+    <description>Malta International Airport marked a new traffic milestone on Monday when its 11 millionth passenger of 2026 landed on a morning flight from Rome Fiumicino. The airport said Eljmedin arrived at 9.40am on Ryanair flight FR 1120 for a three-day break and was presented with a commemorative gift by MIA staff. The airport had passed the 10-million-passenger mark for the first time in 2025, with Italy and the UK remaining neck and neck as the largest markets, together accounting for just over 39% of passenger traffic to and from the islands between January and November.</description>
+    <content:encoded><![CDATA[<p>Malta International Airport marked a new traffic milestone on Monday when its 11 millionth passenger of 2026 landed on a morning flight from Rome Fiumicino. The airport said Eljmedin arrived at 9.40am on Ryanair flight FR 1120 for a three-day break and was presented with a commemorative gift by MIA staff. The airport had passed the 10-million-passenger mark for the first time in 2025, with Italy and the UK remaining neck and neck as the largest markets, together accounting for just over 39% of passenger traffic to and from the islands between January and November.</p><p><img src="/img/b322f23e988f99b6b44d4c85e3c81cccd54528d4-1797854320-098d0c66-1200x630.jpg" alt="Malta International Airport terminal" /></p><p><em>Sources: Times of Malta, Malta Independent, Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Mon, 21 Dec 2026 12:55:00 +0100</pubDate>
+    <guid isPermaLink="false">e94de05311830f466053fdaab5690dcb</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-21</source>
+    <media:content url="/img/b322f23e988f99b6b44d4c85e3c81cccd54528d4-1797854320-098d0c66-1200x630.jpg" medium="image" />
+    <enclosure url="/img/b322f23e988f99b6b44d4c85e3c81cccd54528d4-1797854320-098d0c66-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Tourist who jumped from balcony onto car previously convicted of domestic abuse</title>
+    <link>https://timesofmalta.com/article/tourist-jumped-off-balcony-onto-car-previously-convicted.1138894</link>
+    <description>Jon Helgi Linduson, 33, from Iceland, was remanded in custody on Monday after being charged with violently resisting three police officers and damaging a car. He was arrested in St Paul's Bay after jumping from a balcony onto a parked car on Saturday. The court was told that on 14 December he had already been found guilty of attacking his partner by attempting to strangle her and punching her.</description>
+    <content:encoded><![CDATA[<p>Jon Helgi Linduson, 33, from Iceland, was remanded in custody on Monday after being charged with violently resisting three police officers and damaging a car. He was arrested in St Paul&#x27;s Bay after jumping from a balcony onto a parked car on Saturday. The court was told that on 14 December he had already been found guilty of attacking his partner by attempting to strangle her and punching her.</p><p><img src="/img/658d7c4792dc5fdf824de692cd5937241273739d-1797851553-1c034e9f-1200x630.jpg" alt="Police arrest in St Paul&#x27;s Bay" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Mon, 21 Dec 2026 12:10:00 +0100</pubDate>
+    <guid isPermaLink="false">468a95cee1b859199ce9994604f7a638</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-21</source>
+    <media:content url="/img/658d7c4792dc5fdf824de692cd5937241273739d-1797851553-1c034e9f-1200x630.jpg" medium="image" />
+    <enclosure url="/img/658d7c4792dc5fdf824de692cd5937241273739d-1797851553-1c034e9f-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
   <item>
     <title>Msida family left without a home after apartment fire launches public appeal</title>
     <link>https://newsbook.com.mt/xfadal-mill-kamra-tas-sodda-ta-zaghzugha-wara-nirien-li-qerdu-appartament/</link>
@@ -54,6 +78,126 @@
     <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-21</source>
     <media:content url="/img/Dylan-Covers-3-2026-12-20T164933.017-1024x536.jpg" medium="image" />
     <enclosure url="/img/Dylan-Covers-3-2026-12-20T164933.017-1024x536.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Man, 29, reported missing to the police</title>
+    <link>https://timesofmalta.com/article/man-29-reported-missing.1138893</link>
+    <description>The Malta Police Force appealed for information on Monday about Omar Emara, a 29-year-old man reported missing. Anyone with information about him can call 2122 4001 or 119, or go to the nearest police station, with reports also accepted anonymously. The appeal was issued alongside a public appeal from the police for witnesses to help trace him.</description>
+    <content:encoded><![CDATA[<p>The Malta Police Force appealed for information on Monday about Omar Emara, a 29-year-old man reported missing. Anyone with information about him can call 2122 4001 or 119, or go to the nearest police station, with reports also accepted anonymously. The appeal was issued alongside a public appeal from the police for witnesses to help trace him.</p><p><img src="/img/nieqes.jpg" alt="Missing person appeal" /></p><p><em>Sources: Times of Malta, Lovin Malta, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Mon, 21 Dec 2026 11:55:00 +0100</pubDate>
+    <guid isPermaLink="false">441ee5ca32c38f4156e2d29b390f4d68</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-21</source>
+    <media:content url="/img/nieqes.jpg" medium="image" />
+    <enclosure url="/img/nieqes.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Repubblika rates government media bill 3.6 out of 10 and calls for independent scrutiny</title>
+    <link>https://lovinmalta.com/news/repubblika-raises-concerns-over-proposed-media-reforms-and-calls-for-independent-review/</link>
+    <description>The NGO Repubblika gave Bill No. 16 of 2026 a score of 3.6 out of 10 and called for independent international review before Parliament's final vote. In its preliminary report, "Protecting Journalism in Malta", the bill was assessed against 45 recommendations on media freedom, journalists' safety and rule of law. Repubblika welcomed stronger protection against abusive lawsuits but said the reforms still fall short more than five years after the Daphne Caruana Galizia public inquiry findings.</description>
+    <content:encoded><![CDATA[<p>The NGO Repubblika gave Bill No. 16 of 2026 a score of 3.6 out of 10 and called for independent international review before Parliament&#x27;s final vote. In its preliminary report, &quot;Protecting Journalism in Malta&quot;, the bill was assessed against 45 recommendations on media freedom, journalists&#x27; safety and rule of law. Repubblika welcomed stronger protection against abusive lawsuits but said the reforms still fall short more than five years after the Daphne Caruana Galizia public inquiry findings.</p><p><img src="/img/FB-COVER-CHAR-2-1-6-1024x536.jpg" alt="Repubblika press conference on media reforms" /></p><p><em>Sources: Lovin Malta, Malta Today, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Mon, 21 Dec 2026 11:43:00 +0100</pubDate>
+    <guid isPermaLink="false">5d0d972de0b99dda149747923aa2a772</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-21</source>
+    <media:content url="/img/FB-COVER-CHAR-2-1-6-1024x536.jpg" medium="image" />
+    <enclosure url="/img/FB-COVER-CHAR-2-1-6-1024x536.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Project Green says overtime was justified and paid, amid NAO findings</title>
+    <link>https://www.maltatoday.com.mt/news/national/146456/project_green_says_it_has_no_evidence_of_overtime_abuse_has_reservations_on_some_nao_findings</link>
+    <description>Project Green said it has "no evidence of any overtime abuse" in a statement addressing concerns flagged by the National Audit Office. The agency said all overtime is approved and signed off by management before payment and is used diligently. The NAO had reported that one Project Green officer worked about 1,000 hours of overtime in 2025, and could not validate that officer's overtime payments. Project Green said it has reservations on some of the NAO's findings and that taxes were paid.</description>
+    <content:encoded><![CDATA[<p>Project Green said it has &quot;no evidence of any overtime abuse&quot; in a statement addressing concerns flagged by the National Audit Office. The agency said all overtime is approved and signed off by management before payment and is used diligently. The NAO had reported that one Project Green officer worked about 1,000 hours of overtime in 2025, and could not validate that officer&#x27;s overtime payments. Project Green said it has reservations on some of the NAO&#x27;s findings and that taxes were paid.</p><p><img src="/img/project-green-fb-1200x800-1.jpg" alt="Project Green" /></p><p><em>Sources: Malta Today, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Mon, 21 Dec 2026 11:31:00 +0100</pubDate>
+    <guid isPermaLink="false">9a880f3e27b61df44e8b86f2692eef7e</guid>
+    <category>Economy</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-21</source>
+    <media:content url="/img/project-green-fb-1200x800-1.jpg" medium="image" />
+    <enclosure url="/img/project-green-fb-1200x800-1.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Gozo Channel suspends ferries between noon and 3pm on Christmas and New Year's Day</title>
+    <link>https://timesofmalta.com/article/gozo-ferry-service-pause-lunchtime-christmas-new-year-day.1138892</link>
+    <description>Gozo Channel will suspend its ferry service between noon and 3pm on 25 December and 1 January so that staff on duty can have lunch with their families. The last trip from Mġarr before the pause will depart at 11.30am and the last from Ċirkewwa at noon, with services resuming at 3pm from Mġarr and 3.15pm from Ċirkewwa. The company said the pause is unrelated to service disruptions announced last week, which it said have since been resolved.</description>
+    <content:encoded><![CDATA[<p>Gozo Channel will suspend its ferry service between noon and 3pm on 25 December and 1 January so that staff on duty can have lunch with their families. The last trip from Mġarr before the pause will depart at 11.30am and the last from Ċirkewwa at noon, with services resuming at 3pm from Mġarr and 3.15pm from Ċirkewwa. The company said the pause is unrelated to service disruptions announced last week, which it said have since been resolved.</p><p><img src="/img/gozo-channel-ferry-7.jpg" alt="Gozo Channel ferry" /></p><p><em>Sources: Times of Malta, Malta Independent, Malta Today</em></p>]]></content:encoded>
+    <pubDate>Mon, 21 Dec 2026 10:54:00 +0100</pubDate>
+    <guid isPermaLink="false">325f9aea7e090e5f6b93a49c8d3cb912</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-21</source>
+    <media:content url="/img/gozo-channel-ferry-7.jpg" medium="image" />
+    <enclosure url="/img/gozo-channel-ferry-7.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Rain and wind forecast for Christmas Eve and Christmas Day</title>
+    <link>https://newsbook.com.mt/lejlet-il-milied-bix-xita-u-jum-il-milied-bir-rih/</link>
+    <description>Malta's weather service forecast a week of rain followed by wind for the public holiday period, with forecasters indicating what conditions to expect on Christmas Eve and Christmas Day. The outlook covers the festive week, with residents advised to expect unsettled conditions over the holidays, including stronger winds on the day itself.</description>
+    <content:encoded><![CDATA[<p>Malta&#x27;s weather service forecast a week of rain followed by wind for the public holiday period, with forecasters indicating what conditions to expect on Christmas Eve and Christmas Day. The outlook covers the festive week, with residents advised to expect unsettled conditions over the holidays, including stronger winds on the day itself.</p><p><img src="/img/WhatsApp-Image-2026-01-19-at-16.24.46.jpeg" alt="Weather forecast for Christmas" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
+    <pubDate>Mon, 21 Dec 2026 10:42:00 +0100</pubDate>
+    <guid isPermaLink="false">548262ed335730f87f3cb771de06295c</guid>
+    <category>General</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-21</source>
+    <media:content url="/img/WhatsApp-Image-2026-01-19-at-16.24.46.jpeg" medium="image" />
+    <enclosure url="/img/WhatsApp-Image-2026-01-19-at-16.24.46.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Rome-bound flight returns to Malta following medical emergency on board</title>
+    <link>https://timesofmalta.com/article/romebound-flight-returns-malta-following-medical-emergency.1138886</link>
+    <description>A Rome-bound KM612 flight from Malta was diverted and landed back at Malta International Airport just after 7.15am on Monday after a passenger fell ill. The airport said an ambulance was dispatched and the passenger was transferred to hospital, while remaining passengers were escorted back to the terminal and the airline arranged a crew change. The rescheduled flight, KM612A, departed at 9am for Rome Fiumicino.</description>
+    <content:encoded><![CDATA[<p>A Rome-bound KM612 flight from Malta was diverted and landed back at Malta International Airport just after 7.15am on Monday after a passenger fell ill. The airport said an ambulance was dispatched and the passenger was transferred to hospital, while remaining passengers were escorted back to the terminal and the airline arranged a crew change. The rescheduled flight, KM612A, departed at 9am for Rome Fiumicino.</p><p><img src="/img/e306d9d83a3ac642a76a1b311a98e71f5e4378ec-1797845688-11307519-1200x630.jpg" alt="Flight returning to Malta International Airport" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Mon, 21 Dec 2026 10:00:00 +0100</pubDate>
+    <guid isPermaLink="false">180b1fcddd99fdfbbae2b5bd3baefd78</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-21</source>
+    <media:content url="/img/e306d9d83a3ac642a76a1b311a98e71f5e4378ec-1797845688-11307519-1200x630.jpg" medium="image" />
+    <enclosure url="/img/e306d9d83a3ac642a76a1b311a98e71f5e4378ec-1797845688-11307519-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Special free late-night bus services to Valletta for New Year's Eve</title>
+    <link>https://timesofmalta.com/article/special-bus-services-valletta-nye.1138890</link>
+    <description>Malta Public Transport will run additional daytime trips and special late-night services on Thursday 31 December for travel to and from Valletta during the national New Year's Eve celebrations. Special late-night departures and extra trips will operate from the Valletta Terminus between midnight and 2.35am, serving hubs including Sliema, St Julian's, Mosta, Birkirkara, Qawra and Ċirkewwa, with southern services reaching Paola, Marsaskala, Żejtun and Birżebbuġa. All special New Year's Eve services will be free of charge.</description>
+    <content:encoded><![CDATA[<p>Malta Public Transport will run additional daytime trips and special late-night services on Thursday 31 December for travel to and from Valletta during the national New Year&#x27;s Eve celebrations. Special late-night departures and extra trips will operate from the Valletta Terminus between midnight and 2.35am, serving hubs including Sliema, St Julian&#x27;s, Mosta, Birkirkara, Qawra and Ċirkewwa, with southern services reaching Paola, Marsaskala, Żejtun and Birżebbuġa. All special New Year&#x27;s Eve services will be free of charge.</p><p><img src="/img/f82514580a68e9c3de3d45264b549015c1bc45ed-1797847101-c753566b-1200x630.jpg" alt="Malta Public Transport bus" /></p><p><em>Sources: Times of Malta, Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Mon, 21 Dec 2026 09:54:00 +0100</pubDate>
+    <guid isPermaLink="false">d4634c84c3f0f2571c15fb157bf736d4</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-21</source>
+    <media:content url="/img/f82514580a68e9c3de3d45264b549015c1bc45ed-1797847101-c753566b-1200x630.jpg" medium="image" />
+    <enclosure url="/img/f82514580a68e9c3de3d45264b549015c1bc45ed-1797847101-c753566b-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Urgent appeal for blood donations across all blood groups ahead of Christmas</title>
+    <link>https://www.independent.com.mt/articles/2026-12-21/local-news/Urgent-appeal-All-blood-groups-needed-in-Malta-ahead-of-Christmas-6736295659</link>
+    <description>Health authorities issued an urgent appeal on Monday for blood donations across every blood group, warning that dwindling reserves risk postponing scheduled surgeries and oncology treatments over the festive period. The National Blood Transfusion Service said stocks must be replenished before emergencies and accidents occur, and urged healthy residents to donate as soon as possible. Donors are reminded to bring their ID card, and transport to Guardamangia can be booked by calling 2206 6201.</description>
+    <content:encoded><![CDATA[<p>Health authorities issued an urgent appeal on Monday for blood donations across every blood group, warning that dwindling reserves risk postponing scheduled surgeries and oncology treatments over the festive period. The National Blood Transfusion Service said stocks must be replenished before emergencies and accidents occur, and urged healthy residents to donate as soon as possible. Donors are reminded to bring their ID card, and transport to Guardamangia can be booked by calling 2206 6201.</p><p><img src="/img/Demm-9.jpg" alt="Blood donation bags" /></p><p><em>Sources: Malta Independent, Malta Today, Lovin Malta, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Mon, 21 Dec 2026 08:55:00 +0100</pubDate>
+    <guid isPermaLink="false">6dd3598605f4c0f65e9cd2020a8085bc</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-21</source>
+    <media:content url="/img/Demm-9.jpg" medium="image" />
+    <enclosure url="/img/Demm-9.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Ferry chosen for Gozo service hit harbour structures in Italy twice</title>
+    <link>https://timesofmalta.com/article/ferry-chosen-gozo-service-hit-harbour-structures-italy-twice.1138871</link>
+    <description>The MV Telepass, selected to replace the Nikolaos on the Malta-Gozo route, hit harbour structures at Italian ports in 2017 and 2024 according to media reports. The Italian-flagged vessel, which can carry 586 passengers and 165 vehicles and currently runs between Sicily and mainland Italy, was announced by Gozo Minister Clint Camilleri earlier this month. The Gozo ministry did not answer questions on the incidents, instead stressing that the tender process followed the correct procedures.</description>
+    <content:encoded><![CDATA[<p>The MV Telepass, selected to replace the Nikolaos on the Malta-Gozo route, hit harbour structures at Italian ports in 2017 and 2024 according to media reports. The Italian-flagged vessel, which can carry 586 passengers and 165 vehicles and currently runs between Sicily and mainland Italy, was announced by Gozo Minister Clint Camilleri earlier this month. The Gozo ministry did not answer questions on the incidents, instead stressing that the tender process followed the correct procedures.</p><p><img src="/img/7c6a3cfb7b8342db3dd7a7021b088e9cf13dd450-1797778913-2b053463-1200x630.jpg" alt="Ferry vessel" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Mon, 21 Dec 2026 07:05:00 +0100</pubDate>
+    <guid isPermaLink="false">508192370ba767479adbbc74db8648ad</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-21</source>
+    <media:content url="/img/7c6a3cfb7b8342db3dd7a7021b088e9cf13dd450-1797778913-2b053463-1200x630.jpg" medium="image" />
+    <enclosure url="/img/7c6a3cfb7b8342db3dd7a7021b088e9cf13dd450-1797778913-2b053463-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Free childcare talks stall as nurses' union warns of cancelled operations</title>
+    <link>https://timesofmalta.com/article/free-childcare-talks-stall-nurses-union-warns-cancelled-operations.1138877</link>
+    <description>Talks on retaining free childcare for foreign nurses have stalled, with the Malta Union of Midwives and Nurses warning that the measure risks driving away workers the healthcare system cannot afford to lose. MUMN president Paul Pace blamed resistance from the finance minister and the prime minister's office, saying Health Minister Ian Borg appeared sympathetic but was prevented from acting. "Without the support of third-country nationals today, the healthcare system would collapse," Pace said.</description>
+    <content:encoded><![CDATA[<p>Talks on retaining free childcare for foreign nurses have stalled, with the Malta Union of Midwives and Nurses warning that the measure risks driving away workers the healthcare system cannot afford to lose. MUMN president Paul Pace blamed resistance from the finance minister and the prime minister&#x27;s office, saying Health Minister Ian Borg appeared sympathetic but was prevented from acting. &quot;Without the support of third-country nationals today, the healthcare system would collapse,&quot; Pace said.</p><p><img src="/img/fbebc0bb84d175ec9222ff4ad8dd9b10cf171af2-1797786894-06853dfb-1200x630.jpg" alt="Nurses union and free childcare talks" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Mon, 21 Dec 2026 06:20:00 +0100</pubDate>
+    <guid isPermaLink="false">fe4ac7f99ac0732c6ec57ea893bb7f5f</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-21</source>
+    <media:content url="/img/fbebc0bb84d175ec9222ff4ad8dd9b10cf171af2-1797786894-06853dfb-1200x630.jpg" medium="image" />
+    <enclosure url="/img/fbebc0bb84d175ec9222ff4ad8dd9b10cf171af2-1797786894-06853dfb-1200x630.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
     <title>Mater Dei study finds gaps in infant health records, with foreign children more affected</title>
