@@ -9,7 +9,7 @@
   <link>https://maltanews.pages.dev/</link>
   <description>Daily Malta news digest, automated. Curated from local Maltese news sources.</description>
   <language>en-mt</language>
-  <lastBuildDate>Mon, 21 Dec 2026 16:31:15 +0100</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 16:34:54 +0100</lastBuildDate>
   <pubDate>Mon, 21 Dec 2026 15:51:00 +0100</pubDate>
   <generator>Hermes Malta News pipeline v3 + RSS</generator>
   <managingEditor>dejjem@gmail.com (Mark Micallef)</managingEditor>
@@ -242,6 +242,18 @@
     <content:encoded><![CDATA[<p>Health authorities issued an urgent appeal on Monday for blood donations across every blood group, warning that dwindling reserves risk postponing scheduled surgeries and oncology treatments over the festive period. The National Blood Transfusion Service said stocks must be replenished before emergencies and accidents occur, and urged healthy residents to donate as soon as possible. Donors are reminded to bring their ID card, and transport to Guardamangia can be booked by calling 2206 6201. Non-EU workers also joined a Christmas blood donation drive organised locally.</p><p><img src="/img/Demm-9.jpg" alt="Blood donation bags" /></p><p><em>Sources: Malta Independent, Malta Today, Lovin Malta, Newsbook, Malta Today</em></p>]]></content:encoded>
     <pubDate>Mon, 21 Dec 2026 08:55:00 +0100</pubDate>
     <guid isPermaLink="false">6dd3598605f4c0f65e9cd2020a8085bc</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-21</source>
+    <media:content url="/img/Demm-9.jpg" medium="image" />
+    <enclosure url="/img/Demm-9.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Urgent appeal for blood donations across all blood groups ahead of Christmas</title>
+    <link>https://www.maltatoday.com.mt/news/national/146452/blood_stocks_running_low_across_all_blood_groups_ahead_of_christmas</link>
+    <description>Health authorities issued an urgent appeal on Monday for blood donations across every blood group, warning that dwindling reserves risk postponing scheduled surgeries and oncology treatments over the festive period. The National Blood Transfusion Service said stocks must be replenished before emergencies and accidents occur, and urged healthy residents to donate as soon as possible. Donors are reminded to bring their ID card, and transport to Guardamangia can be booked by calling 2206 6201. Non-EU workers also joined a Christmas blood donation drive organised locally.</description>
+    <content:encoded><![CDATA[<p>Health authorities issued an urgent appeal on Monday for blood donations across every blood group, warning that dwindling reserves risk postponing scheduled surgeries and oncology treatments over the festive period. The National Blood Transfusion Service said stocks must be replenished before emergencies and accidents occur, and urged healthy residents to donate as soon as possible. Donors are reminded to bring their ID card, and transport to Guardamangia can be booked by calling 2206 6201. Non-EU workers also joined a Christmas blood donation drive organised locally.</p><p><img src="/img/Demm-9.jpg" alt="Blood donation bags" /></p><p><em>Sources: Malta Today, Lovin Malta, Newsbook, Malta Today</em></p>]]></content:encoded>
+    <pubDate>Mon, 21 Dec 2026 08:55:00 +0100</pubDate>
+    <guid isPermaLink="false">890d19a82fcfe55bc382c1250e35c929</guid>
     <category>Infrastructure &amp; Transport</category>
     <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-21</source>
     <media:content url="/img/Demm-9.jpg" medium="image" />
