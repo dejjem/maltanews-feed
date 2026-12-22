@@ -9,8 +9,8 @@
   <link>https://maltanews.pages.dev/</link>
   <description>Daily Malta news digest, automated. Curated from local Maltese news sources.</description>
   <language>en-mt</language>
-  <lastBuildDate>Mon, 21 Dec 2026 16:34:54 +0100</lastBuildDate>
-  <pubDate>Mon, 21 Dec 2026 15:51:00 +0100</pubDate>
+  <lastBuildDate>Tue, 22 Dec 2026 09:39:55 +0100</lastBuildDate>
+  <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
   <generator>Hermes Malta News pipeline v3 + RSS</generator>
   <managingEditor>dejjem@gmail.com (Mark Micallef)</managingEditor>
   <atom:link href="https://maltanews.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
@@ -20,280 +20,124 @@
     <link>https://maltanews.pages.dev/</link>
   </image>
   <item>
-    <title>WasteServ invests in centralised maintenance to improve operational efficiency</title>
-    <link>https://www.independent.com.mt/articles/2026-12-21/local-news/WasteServ-invests-in-centralised-maintenance-to-improve-operational-efficiency-6736295671</link>
-    <description>WasteServ is developing a new maintenance workshop at its ECOHIVE Complex and establishing a Centralised Maintenance Department, saying the aim is to improve efficiency, reduce equipment downtime and raise reliability across its facilities. The company has issued a tender for the design and construction of the workshop, which will accommodate welding, grinding, spraying and bodywork activities and is to be built above an existing reservoir that remains a firefighting water source. CEO Richard Bilocca said centralising maintenance would allow better planning and resource allocation, while standardised procedures are intended to improve workplace safety and maintenance costs.</description>
-    <content:encoded><![CDATA[<p>WasteServ is developing a new maintenance workshop at its ECOHIVE Complex and establishing a Centralised Maintenance Department, saying the aim is to improve efficiency, reduce equipment downtime and raise reliability across its facilities. The company has issued a tender for the design and construction of the workshop, which will accommodate welding, grinding, spraying and bodywork activities and is to be built above an existing reservoir that remains a firefighting water source. CEO Richard Bilocca said centralising maintenance would allow better planning and resource allocation, while standardised procedures are intended to improve workplace safety and maintenance costs.</p><p><img src="/img/fd4f760f3b24.jpg" alt="WasteServ operations" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
-    <pubDate>Mon, 21 Dec 2026 15:51:00 +0100</pubDate>
-    <guid isPermaLink="false">c84cc82d0ed1202698e33deb3f647e17</guid>
-    <category>Infrastructure &amp; Transport</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-21</source>
-    <media:content url="/img/fd4f760f3b24.jpg" medium="image" />
-    <enclosure url="/img/fd4f760f3b24.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Woman given three years' probation for stealing €2,500 casino winnings</title>
-    <link>https://timesofmalta.com/article/woman-steals-2500-man-gave-lift.1138908</link>
-    <description>A woman was placed on three years' probation after admitting to stealing nearly €2,500 in cash from a man who had given her a lift on Manoel Island on 13 December. The victim noticed money missing from his wallet and followed her when she got into another car, receiving €500 back twice and still being €1,500 short; he could substantiate the claim with casino receipts. The court also placed her under a three-year treatment order and a restraining order, and ordered her to reimburse the outstanding €1,500. The prosecution had sought a treatment order rather than a prison term.</description>
-    <content:encoded><![CDATA[<p>A woman was placed on three years&#x27; probation after admitting to stealing nearly €2,500 in cash from a man who had given her a lift on Manoel Island on 13 December. The victim noticed money missing from his wallet and followed her when she got into another car, receiving €500 back twice and still being €1,500 short; he could substantiate the claim with casino receipts. The court also placed her under a three-year treatment order and a restraining order, and ordered her to reimburse the outstanding €1,500. The prosecution had sought a treatment order rather than a prison term.</p><p><img src="/img/e566d83cd4730dcbe3552170f3d4ceea7369c876-1797860768-5f1b3caf-1200x630.jpg" alt="Court case" /></p><p><em>Sources: Times of Malta, Malta Today</em></p>]]></content:encoded>
-    <pubDate>Mon, 21 Dec 2026 14:46:00 +0100</pubDate>
-    <guid isPermaLink="false">458c7a49ab403b6df118489a74345f38</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-21</source>
-    <media:content url="/img/e566d83cd4730dcbe3552170f3d4ceea7369c876-1797860768-5f1b3caf-1200x630.jpg" medium="image" />
-    <enclosure url="/img/e566d83cd4730dcbe3552170f3d4ceea7369c876-1797860768-5f1b3caf-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Project Green denies owing €1m in taxes, says overtime was justified</title>
-    <link>https://timesofmalta.com/article/project-green-denies-red-says-settled-tax-payments.1138906</link>
-    <description>Project Green denied owing €1m in taxes, saying the delay in paying employer taxes was due to short-term cash flow management ahead of significant contractual disbursements, and that its position has since been regularised. The agency also said it had "no evidence of any overtime abuse", adding that all overtime is approved before payment. The National Audit Office had reported that one officer worked about 1,000 hours of overtime in 2025 and that it could not validate those payments. Project Green said it has reservations on some of the NAO findings and that it ended 2025 with a cash balance of €25.3 million.</description>
-    <content:encoded><![CDATA[<p>Project Green denied owing €1m in taxes, saying the delay in paying employer taxes was due to short-term cash flow management ahead of significant contractual disbursements, and that its position has since been regularised. The agency also said it had &quot;no evidence of any overtime abuse&quot;, adding that all overtime is approved before payment. The National Audit Office had reported that one officer worked about 1,000 hours of overtime in 2025 and that it could not validate those payments. Project Green said it has reservations on some of the NAO findings and that it ended 2025 with a cash balance of €25.3 million.</p><p><img src="/img/9a779b1a8efcf7b5a7c0fa061a2e9c081aef20a3-1797861145-98440a10-1200x630.jpg" alt="Project Green" /></p><p><em>Sources: Times of Malta, Malta Today, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Mon, 21 Dec 2026 14:21:00 +0100</pubDate>
-    <guid isPermaLink="false">a64f74cd105195d01282c5942d54e9e4</guid>
+    <title>ECB clears CrediaBank’s acquisition of HSBC Malta</title>
+    <link>https://timesofmalta.com/article/ecb-green-lights-credia-bank-acquisition-hsbc-malta.1138924</link>
+    <description>The European Central Bank has given regulatory approval for CrediaBank’s takeover of HSBC Bank Malta. The Greek bank is to acquire the 70.03% shareholding held by HSBC Continental Europe for €200 million and will launch a mandatory tender offer for minority shareholders at a reported €1.44 per share. Current HSBC Malta staff and management are to remain on materially the same terms for at least two years, the bank stays listed on the Malta Stock Exchange and the deal, announced in September 2025, is now moving towards completion.</description>
+    <content:encoded><![CDATA[<p>The European Central Bank has given regulatory approval for CrediaBank’s takeover of HSBC Bank Malta. The Greek bank is to acquire the 70.03% shareholding held by HSBC Continental Europe for €200 million and will launch a mandatory tender offer for minority shareholders at a reported €1.44 per share. Current HSBC Malta staff and management are to remain on materially the same terms for at least two years, the bank stays listed on the Malta Stock Exchange and the deal, announced in September 2025, is now moving towards completion.</p><p><img src="https://cdn-attachments.timesofmalta.com/3421ce228ec10d98612c4996ec9bfc990759e83c-1797883029-8011303d-1200x630.jpg" alt="CrediaBank and HSBC Malta" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">c3be919ed61597f2d721455104db96ed</guid>
     <category>Economy</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-21</source>
-    <media:content url="/img/9a779b1a8efcf7b5a7c0fa061a2e9c081aef20a3-1797861145-98440a10-1200x630.jpg" medium="image" />
-    <enclosure url="/img/9a779b1a8efcf7b5a7c0fa061a2e9c081aef20a3-1797861145-98440a10-1200x630.jpg" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-22</source>
+    <media:content url="https://cdn-attachments.timesofmalta.com/3421ce228ec10d98612c4996ec9bfc990759e83c-1797883029-8011303d-1200x630.jpg" medium="image" />
+    <enclosure url="https://cdn-attachments.timesofmalta.com/3421ce228ec10d98612c4996ec9bfc990759e83c-1797883029-8011303d-1200x630.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>Woman given suspended sentence for attempted misappropriation at National Lotteries</title>
-    <link>https://timesofmalta.com/article/woman-admits-attempted-misappropriation.1138904</link>
-    <description>A woman who admitted to attempting to misappropriate more than €5,000 from National Lotteries was handed a two-year prison sentence suspended for four years. The offence, dating back to 6 May 2025, was committed while she was employed by the company and failed due to circumstances beyond her control. The court noted that she and National Lotteries had signed an agreement in October 2026 concerning compensation for the damages suffered, and warned her of the consequences of committing another imprisonable offence during the suspended term. Reports differ slightly on her age, given as 58 by one outlet and 59 by another.</description>
-    <content:encoded><![CDATA[<p>A woman who admitted to attempting to misappropriate more than €5,000 from National Lotteries was handed a two-year prison sentence suspended for four years. The offence, dating back to 6 May 2025, was committed while she was employed by the company and failed due to circumstances beyond her control. The court noted that she and National Lotteries had signed an agreement in October 2026 concerning compensation for the damages suffered, and warned her of the consequences of committing another imprisonable offence during the suspended term. Reports differ slightly on her age, given as 58 by one outlet and 59 by another.</p><p><img src="/img/c75fffe131712a8bbe1867c5b2af7e95147ebaa4-1797859049-65c37851-1200x630.jpg" alt="Court case" /></p><p><em>Sources: Times of Malta, Malta Today</em></p>]]></content:encoded>
-    <pubDate>Mon, 21 Dec 2026 14:05:00 +0100</pubDate>
-    <guid isPermaLink="false">8127ea4d4291395ff50baece85694128</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-21</source>
-    <media:content url="/img/c75fffe131712a8bbe1867c5b2af7e95147ebaa4-1797859049-65c37851-1200x630.jpg" medium="image" />
-    <enclosure url="/img/c75fffe131712a8bbe1867c5b2af7e95147ebaa4-1797859049-65c37851-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Man remanded after allegedly trying to sell drugs to undercover officer in Paceville</title>
-    <link>https://timesofmalta.com/article/man-arraigned-allegedly-trying-sell-drugs-undercover-policeman.1138902</link>
-    <description>A 33-year-old Somali national was remanded in custody after police alleged they caught him attempting to sell drugs to an undercover officer near St Rita Steps in Paceville on Saturday night. Officers said he approached several people and that a search found four sachets of cannabis, a sachet of cocaine, a pink pill, two empty sachets with drug traces, a €50 note and a mobile phone. On arrest he refused to enter the lock-up and threatened to kill the officers, and was later taken to Mater Dei Hospital for observation. He pleaded not guilty.</description>
-    <content:encoded><![CDATA[<p>A 33-year-old Somali national was remanded in custody after police alleged they caught him attempting to sell drugs to an undercover officer near St Rita Steps in Paceville on Saturday night. Officers said he approached several people and that a search found four sachets of cannabis, a sachet of cocaine, a pink pill, two empty sachets with drug traces, a €50 note and a mobile phone. On arrest he refused to enter the lock-up and threatened to kill the officers, and was later taken to Mater Dei Hospital for observation. He pleaded not guilty.</p><p><img src="/img/d6a088a2f47acf227d2c49522507b017d8795fbc-1797857841-7bc18738-1200x630.jpg" alt="Police arrest in Paceville" /></p><p><em>Sources: Times of Malta, Malta Today, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Mon, 21 Dec 2026 13:51:00 +0100</pubDate>
-    <guid isPermaLink="false">d33732c094ac57cf298b93ccc8f8c83d</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-21</source>
-    <media:content url="/img/d6a088a2f47acf227d2c49522507b017d8795fbc-1797857841-7bc18738-1200x630.jpg" medium="image" />
-    <enclosure url="/img/d6a088a2f47acf227d2c49522507b017d8795fbc-1797857841-7bc18738-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Malta International Airport welcomes its 11 millionth passenger of 2026</title>
-    <link>https://timesofmalta.com/article/airport-marks-milestone-11-millionth-passenger.1138896</link>
-    <description>Malta International Airport marked a new traffic milestone on Monday when its 11 millionth passenger of 2026 landed on a morning flight from Rome Fiumicino. The airport said Eljmedin arrived at 9.40am on Ryanair flight FR 1120 for a three-day break and was presented with a commemorative gift by MIA staff. The airport had passed the 10-million-passenger mark for the first time in 2025, with Italy and the UK remaining neck and neck as the largest markets, together accounting for just over 39% of passenger traffic to and from the islands between January and November.</description>
-    <content:encoded><![CDATA[<p>Malta International Airport marked a new traffic milestone on Monday when its 11 millionth passenger of 2026 landed on a morning flight from Rome Fiumicino. The airport said Eljmedin arrived at 9.40am on Ryanair flight FR 1120 for a three-day break and was presented with a commemorative gift by MIA staff. The airport had passed the 10-million-passenger mark for the first time in 2025, with Italy and the UK remaining neck and neck as the largest markets, together accounting for just over 39% of passenger traffic to and from the islands between January and November.</p><p><img src="/img/b322f23e988f99b6b44d4c85e3c81cccd54528d4-1797854320-098d0c66-1200x630.jpg" alt="Malta International Airport terminal" /></p><p><em>Sources: Times of Malta, Malta Independent, Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Mon, 21 Dec 2026 12:55:00 +0100</pubDate>
-    <guid isPermaLink="false">e94de05311830f466053fdaab5690dcb</guid>
-    <category>Infrastructure &amp; Transport</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-21</source>
-    <media:content url="/img/b322f23e988f99b6b44d4c85e3c81cccd54528d4-1797854320-098d0c66-1200x630.jpg" medium="image" />
-    <enclosure url="/img/b322f23e988f99b6b44d4c85e3c81cccd54528d4-1797854320-098d0c66-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Shopping mall plan for Gutenberg printing press set for refusal over traffic fears</title>
-    <link>https://www.independent.com.mt/articles/2026-12-21/local-news/Plans-for-shopping-mall-instead-of-Gutenberg-printing-press-set-for-refusal-over-traffic-concerns-6736295667</link>
-    <description>A planning application to turn the Gutenberg printing press in Santa Lucija into a shopping complex has been recommended for refusal because of concerns that surrounding roads cannot cope with the extra traffic. The proposal sought to demolish the factory, built in 1996 for Gutenberg Press Ltd, and replace it with a three-level mall with 290 parking spaces, a supermarket and retail and catering outlets. The Planning Authority's case officer had no issues with the fit with existing planning policy, but raised concerns over road infrastructure.</description>
-    <content:encoded><![CDATA[<p>A planning application to turn the Gutenberg printing press in Santa Lucija into a shopping complex has been recommended for refusal because of concerns that surrounding roads cannot cope with the extra traffic. The proposal sought to demolish the factory, built in 1996 for Gutenberg Press Ltd, and replace it with a three-level mall with 290 parking spaces, a supermarket and retail and catering outlets. The Planning Authority&#x27;s case officer had no issues with the fit with existing planning policy, but raised concerns over road infrastructure.</p><p><img src="/img/178835d14405.jpg" alt="Gutenberg printing press site" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
-    <pubDate>Mon, 21 Dec 2026 12:38:00 +0100</pubDate>
-    <guid isPermaLink="false">c399c572f6f4f1a3cd08962aea7501ad</guid>
-    <category>Infrastructure &amp; Transport</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-21</source>
-    <media:content url="/img/178835d14405.jpg" medium="image" />
-    <enclosure url="/img/178835d14405.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Tourist who jumped from balcony onto car previously convicted of domestic abuse</title>
-    <link>https://timesofmalta.com/article/tourist-jumped-off-balcony-onto-car-previously-convicted.1138894</link>
-    <description>Jon Helgi Linduson, 33, from Iceland, was remanded in custody on Monday after being charged with violently resisting three police officers and damaging a car. He was arrested in St Paul's Bay after jumping from a balcony onto a parked car on Saturday. The court was told that on 14 December he had already been found guilty of attacking his partner by attempting to strangle her and punching her.</description>
-    <content:encoded><![CDATA[<p>Jon Helgi Linduson, 33, from Iceland, was remanded in custody on Monday after being charged with violently resisting three police officers and damaging a car. He was arrested in St Paul&#x27;s Bay after jumping from a balcony onto a parked car on Saturday. The court was told that on 14 December he had already been found guilty of attacking his partner by attempting to strangle her and punching her.</p><p><img src="/img/658d7c4792dc5fdf824de692cd5937241273739d-1797851553-1c034e9f-1200x630.jpg" alt="Police arrest in St Paul&#x27;s Bay" /></p><p><em>Sources: Times of Malta, Malta Today</em></p>]]></content:encoded>
-    <pubDate>Mon, 21 Dec 2026 12:10:00 +0100</pubDate>
-    <guid isPermaLink="false">468a95cee1b859199ce9994604f7a638</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-21</source>
-    <media:content url="/img/658d7c4792dc5fdf824de692cd5937241273739d-1797851553-1c034e9f-1200x630.jpg" medium="image" />
-    <enclosure url="/img/658d7c4792dc5fdf824de692cd5937241273739d-1797851553-1c034e9f-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Missing man Omar Emara found safe and sound after police appeal</title>
-    <link>https://timesofmalta.com/article/man-29-reported-missing.1138893</link>
-    <description>The Malta Police Force appealed for information on Monday about Omar Emara, a 29-year-old man reported missing, asking anyone with information to call 2122 4001 or 119. Later the same day, police confirmed in an updated statement that Emara had been found safe and sound and is no longer missing, thanking the public for its assistance. The appeal had been issued alongside a separate public appeal for witnesses to help trace him.</description>
-    <content:encoded><![CDATA[<p>The Malta Police Force appealed for information on Monday about Omar Emara, a 29-year-old man reported missing, asking anyone with information to call 2122 4001 or 119. Later the same day, police confirmed in an updated statement that Emara had been found safe and sound and is no longer missing, thanking the public for its assistance. The appeal had been issued alongside a separate public appeal for witnesses to help trace him.</p><p><img src="/img/nieqes.jpg" alt="Missing person appeal" /></p><p><em>Sources: Times of Malta, Lovin Malta, Newsbook, Malta Today</em></p>]]></content:encoded>
-    <pubDate>Mon, 21 Dec 2026 12:03:00 +0100</pubDate>
-    <guid isPermaLink="false">cf8a7e2c2f0b97c63f59c37327a173cd</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-21</source>
-    <media:content url="/img/nieqes.jpg" medium="image" />
-    <enclosure url="/img/nieqes.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Msida family left without a home after apartment fire launches public appeal</title>
-    <link>https://newsbook.com.mt/xfadal-mill-kamra-tas-sodda-ta-zaghzugha-wara-nirien-li-qerdu-appartament/</link>
-    <description>A mother and her 19-year-old daughter lost their home and everything in it when fire tore through an apartment on the first floor of a block in Msida in the early hours of Sunday. Both residents were evacuated shortly before 1am and were examined by a medical team, with neither requiring hospital admission. The family, identified as Yanika and Kaya Gouder Curmi, is now appealing for donations to cover temporary housing, adult clothing and furniture, with a BOV and Revolut account opened for contributions.</description>
-    <content:encoded><![CDATA[<p>A mother and her 19-year-old daughter lost their home and everything in it when fire tore through an apartment on the first floor of a block in Msida in the early hours of Sunday. Both residents were evacuated shortly before 1am and were examined by a medical team, with neither requiring hospital admission. The family, identified as Yanika and Kaya Gouder Curmi, is now appealing for donations to cover temporary housing, adult clothing and furniture, with a BOV and Revolut account opened for contributions.</p><p><img src="/img/Nar-Msida-Kamra-tas-Sodda-Appartament-1.jpeg" alt="Damaged bedroom in the Msida apartment after the fire" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
-    <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">0909d702790ca5c974ec5613d0c27247</guid>
-    <category>Health &amp; Education</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-21</source>
-    <media:content url="/img/Nar-Msida-Kamra-tas-Sodda-Appartament-1.jpeg" medium="image" />
-    <enclosure url="/img/Nar-Msida-Kamra-tas-Sodda-Appartament-1.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>PN leader Alex Borg welcomes the public for Christmas greetings</title>
-    <link>https://timesofmalta.com/article/pn-leader-welcomes-public-christmas-greetings.1138872</link>
-    <description>Nationalist Party leader Alex Borg and his partner Sarah Bajada welcomed members of the public to the party's headquarters in Pietà on Sunday to exchange Christmas greetings, wishing everyone a festive season of joy and good health. Malta's political and church leaders traditionally open their doors to the public in the run-up to Christmas.</description>
-    <content:encoded><![CDATA[<p>Nationalist Party leader Alex Borg and his partner Sarah Bajada welcomed members of the public to the party&#x27;s headquarters in Pietà on Sunday to exchange Christmas greetings, wishing everyone a festive season of joy and good health. Malta&#x27;s political and church leaders traditionally open their doors to the public in the run-up to Christmas.</p><p><img src="/img/f9762b531c4837cb02bdbb13cf4bd3946349140b-1797781956-6b3ed5cf-1200x630.jpeg" alt="PN leader Alex Borg at the party headquarters in Pietà" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">e0fadac9ecb87cee6c02e0970142adc8</guid>
+    <title>Malta to test offshore floating solar project within two years</title>
+    <link>https://timesofmalta.com/article/offshore-floating-solar-energy-project-tested-two-years.1138917</link>
+    <description>Malta could have its first offshore floating solar pilot within two years under the SOLAQUA project run by the University of Malta’s Institute for Sustainable Energy, with government funding through an agreement signed with entities under the Energy Ministry. The team is working to overcome the depth and sea conditions around the Maltese islands before building and testing a full-scale prototype at sea.</description>
+    <content:encoded><![CDATA[<p>Malta could have its first offshore floating solar pilot within two years under the SOLAQUA project run by the University of Malta’s Institute for Sustainable Energy, with government funding through an agreement signed with entities under the Energy Ministry. The team is working to overcome the depth and sea conditions around the Maltese islands before building and testing a full-scale prototype at sea.</p><p><img src="https://cdn-attachments.timesofmalta.com/af77d6f3cfba225e0ff496df5c0d2c9865273c62-1797869569-88913075-1200x630.jpeg" alt="Offshore floating solar panels" /></p><p><em>Sources: Times of Malta, Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">b44af97e22d1c2912385b096671e8f8d</guid>
     <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-21</source>
-    <media:content url="/img/f9762b531c4837cb02bdbb13cf4bd3946349140b-1797781956-6b3ed5cf-1200x630.jpeg" medium="image" />
-    <enclosure url="/img/f9762b531c4837cb02bdbb13cf4bd3946349140b-1797781956-6b3ed5cf-1200x630.jpeg" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-22</source>
+    <media:content url="https://cdn-attachments.timesofmalta.com/af77d6f3cfba225e0ff496df5c0d2c9865273c62-1797869569-88913075-1200x630.jpeg" medium="image" />
+    <enclosure url="https://cdn-attachments.timesofmalta.com/af77d6f3cfba225e0ff496df5c0d2c9865273c62-1797869569-88913075-1200x630.jpeg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>KM Malta Airlines ranked 19th best airline in the world</title>
-    <link>https://lovinmalta.com/news/local/km-malta-airlines-ranked-19th-best-airline-in-the-world-in-2026/</link>
-    <description>Malta's national carrier placed 19th out of 118 airlines in the AirHelp Score 2026, published on 2 December, on on-time performance, customer opinion and processing of compensation claims. Executive Chairman David Curmi said the ranking reflected the airline's focus on operational excellence and service quality, and thanked staff for the achievement.</description>
-    <content:encoded><![CDATA[<p>Malta&#x27;s national carrier placed 19th out of 118 airlines in the AirHelp Score 2026, published on 2 December, on on-time performance, customer opinion and processing of compensation claims. Executive Chairman David Curmi said the ranking reflected the airline&#x27;s focus on operational excellence and service quality, and thanked staff for the achievement.</p><p><img src="/img/Dylan-Covers-3-2026-12-20T164933.017-1024x536.jpg" alt="KM Malta Airlines aircraft" /></p><p><em>Sources: Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Mon, 21 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">b555917f4c7c957504774e03603e280a</guid>
+    <title>Thunderstorms, hail and falling temperatures in run-up to Christmas</title>
+    <link>https://www.maltatoday.com.mt/news/national/146468/thunderstorms_and_hail_possible_in_the_runup_to_christmas</link>
+    <description>The Met Office forecasts a wet and windy start to Christmas week, with isolated showers that may be locally thundery, gusty and occasionally accompanied by hail, plus a slight drop in temperatures. An area of low pressure over southern France is intensifying as it moves towards Tunisia, bringing cloudy conditions and showers to the Maltese Islands, with partly cloudy skies expected on Christmas Day.</description>
+    <content:encoded><![CDATA[<p>The Met Office forecasts a wet and windy start to Christmas week, with isolated showers that may be locally thundery, gusty and occasionally accompanied by hail, plus a slight drop in temperatures. An area of low pressure over southern France is intensifying as it moves towards Tunisia, bringing cloudy conditions and showers to the Maltese Islands, with partly cloudy skies expected on Christmas Day.</p><p><img src="https://content.maltatoday.com.mt/ui/images/photos/3_2_jpb_2619.jpg" alt="Storm clouds over Malta" /></p><p><em>Sources: Malta Today</em></p>]]></content:encoded>
+    <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">4ed00e9cb2351474150351a9e4d0e945</guid>
     <category>General</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-21</source>
-    <media:content url="/img/Dylan-Covers-3-2026-12-20T164933.017-1024x536.jpg" medium="image" />
-    <enclosure url="/img/Dylan-Covers-3-2026-12-20T164933.017-1024x536.jpg" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-22</source>
+    <media:content url="https://content.maltatoday.com.mt/ui/images/photos/3_2_jpb_2619.jpg" medium="image" />
+    <enclosure url="https://content.maltatoday.com.mt/ui/images/photos/3_2_jpb_2619.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>Repubblika rates government media bill 3.6 out of 10 and calls for independent scrutiny</title>
-    <link>https://lovinmalta.com/news/repubblika-raises-concerns-over-proposed-media-reforms-and-calls-for-independent-review/</link>
-    <description>The NGO Repubblika gave Bill No. 16 of 2026 a score of 3.6 out of 10 and called for independent international review before Parliament's final vote. In its preliminary report, "Protecting Journalism in Malta", the bill was assessed against 45 recommendations on media freedom, journalists' safety and rule of law. Repubblika welcomed stronger protection against abusive lawsuits but said the reforms still fall short more than five years after the Daphne Caruana Galizia public inquiry findings.</description>
-    <content:encoded><![CDATA[<p>The NGO Repubblika gave Bill No. 16 of 2026 a score of 3.6 out of 10 and called for independent international review before Parliament&#x27;s final vote. In its preliminary report, &quot;Protecting Journalism in Malta&quot;, the bill was assessed against 45 recommendations on media freedom, journalists&#x27; safety and rule of law. Repubblika welcomed stronger protection against abusive lawsuits but said the reforms still fall short more than five years after the Daphne Caruana Galizia public inquiry findings.</p><p><img src="/img/FB-COVER-CHAR-2-1-6-1024x536.jpg" alt="Repubblika press conference on media reforms" /></p><p><em>Sources: Lovin Malta, Malta Today, Newsbook, Malta Independent</em></p>]]></content:encoded>
-    <pubDate>Mon, 21 Dec 2026 11:43:00 +0100</pubDate>
-    <guid isPermaLink="false">5d0d972de0b99dda149747923aa2a772</guid>
+    <title>19-year-old tourist fined €2,500 and banned from driving after hitting police car</title>
+    <link>https://www.maltatoday.com.mt/news/court_and_police/146466/tourist_fined_2500_banned_from_driving_in_malta_after_reversing_into_riu_vehicle</link>
+    <description>A 19-year-old French student was fined €2,500 and banned from driving in Malta for a year after taking his tour guide’s car for a joyride and reversing into a police vehicle in St Julian’s. He pleaded guilty to joyriding, driving without insurance, damaging a police vehicle and a traffic contravention. Prosecuting Inspector Pierguido Saliba told the court the teenager drove the wrong way at about 2am on 20 December and, on realising his mistake, panicked and reversed into a Rapid Intervention Unit vehicle.</description>
+    <content:encoded><![CDATA[<p>A 19-year-old French student was fined €2,500 and banned from driving in Malta for a year after taking his tour guide’s car for a joyride and reversing into a police vehicle in St Julian’s. He pleaded guilty to joyriding, driving without insurance, damaging a police vehicle and a traffic contravention. Prosecuting Inspector Pierguido Saliba told the court the teenager drove the wrong way at about 2am on 20 December and, on realising his mistake, panicked and reversed into a Rapid Intervention Unit vehicle.</p><p><img src="https://content.maltatoday.com.mt/ui/images/photos/police_cars_1.jpeg" alt="Police vehicles in Malta" /></p><p><em>Sources: Malta Today, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">54db088424669d4c9206712f974266c8</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-22</source>
+    <media:content url="https://content.maltatoday.com.mt/ui/images/photos/police_cars_1.jpeg" medium="image" />
+    <enclosure url="https://content.maltatoday.com.mt/ui/images/photos/police_cars_1.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Two-year suspended jail term for woman who tried to misappropriate €5,000 from National Lotteries</title>
+    <link>https://newsbook.com.mt/tammetti-li-pruvat-tiffroda-iktar-minn-e5000-minn-national-lotteri/</link>
+    <description>A 59-year-old woman was handed a two-year prison sentence suspended for four years after admitting an attempt to misappropriate more than €5,000 from National Lotteries. The offence, which occurred on 6 May 2025, was unsuccessful due to circumstances beyond her control. She and National Lotteries reached an agreement in October 2026 to compensate the company for the damage caused, and the court also imposed a treatment order and a restraint order, on top of two further pending cases.</description>
+    <content:encoded><![CDATA[<p>A 59-year-old woman was handed a two-year prison sentence suspended for four years after admitting an attempt to misappropriate more than €5,000 from National Lotteries. The offence, which occurred on 6 May 2025, was unsuccessful due to circumstances beyond her control. She and National Lotteries reached an agreement in October 2026 to compensate the company for the damage caused, and the court also imposed a treatment order and a restraint order, on top of two further pending cases.</p><p><img src="https://cdn.newsbook.com.mt/wp-content/uploads/2026/09/02184337/Court-Qorti.jpeg" alt="Maltese courtroom" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
+    <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">b468458c32c92ecd0f074d62a4313c6d</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-22</source>
+    <media:content url="https://cdn.newsbook.com.mt/wp-content/uploads/2026/09/02184337/Court-Qorti.jpeg" medium="image" />
+    <enclosure url="https://cdn.newsbook.com.mt/wp-content/uploads/2026/09/02184337/Court-Qorti.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Woman gets three years’ probation for stealing casino winnings</title>
+    <link>https://newsbook.com.mt/mara-tammetti-li-serqet-e2500-minn-ragel-li-taha-lift/</link>
+    <description>A 55-year-old woman from San Ġwann was placed on three years’ probation after pleading guilty to theft and recidivism over the theft of nearly €2,500 from a man she was travelling with in a car after leaving a casino on Manoel Island on 13 December. When confronted, she fled into another vehicle, but the victim followed her and recovered €1,000 of his winnings before the court ordered her to repay the remaining €1,500. The prosecution said she had previously been convicted for similar offences and was determined to continue offending against victims of crime.</description>
+    <content:encoded><![CDATA[<p>A 55-year-old woman from San Ġwann was placed on three years’ probation after pleading guilty to theft and recidivism over the theft of nearly €2,500 from a man she was travelling with in a car after leaving a casino on Manoel Island on 13 December. When confronted, she fled into another vehicle, but the victim followed her and recovered €1,000 of his winnings before the court ordered her to repay the remaining €1,500. The prosecution said she had previously been convicted for similar offences and was determined to continue offending against victims of crime.</p><p><img src="https://cdn.newsbook.com.mt/wp-content/uploads/2025/06/30121148/Court-Qorti-Malta-1.jpg" alt="Court of Justice in Malta" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
+    <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">6f63701e3887c5a77ebb93a0969b54af</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-22</source>
+    <media:content url="https://cdn.newsbook.com.mt/wp-content/uploads/2025/06/30121148/Court-Qorti-Malta-1.jpg" medium="image" />
+    <enclosure url="https://cdn.newsbook.com.mt/wp-content/uploads/2025/06/30121148/Court-Qorti-Malta-1.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Malta takes 5+5 dialogue presidency on research and innovation</title>
+    <link>https://lovinmalta.com/news/malta-takes-on-leading-role-in-western-mediterranean-research-and-innovation/</link>
+    <description>Malta has been entrusted with the presidency of the 5+5 Dialogue on Research, Innovation and Higher Education, announced at the seventh Ministerial Conference held on 16 December in Tripoli, Libya, attended by representatives of ten Western Mediterranean countries. The appointment was presented as recognition of Malta’s contribution to regional cooperation in research and innovation.</description>
+    <content:encoded><![CDATA[<p>Malta has been entrusted with the presidency of the 5+5 Dialogue on Research, Innovation and Higher Education, announced at the seventh Ministerial Conference held on 16 December in Tripoli, Libya, attended by representatives of ten Western Mediterranean countries. The appointment was presented as recognition of Malta’s contribution to regional cooperation in research and innovation.</p><p><img src="https://lovinmalta.com/wp-content/uploads/2026/12/esbo-2-1024x577.png" alt="Research and innovation in the Western Mediterranean" /></p><p><em>Sources: Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">de3cab0ca76bb5526411b756a3a2ae9c</guid>
     <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-21</source>
-    <media:content url="/img/FB-COVER-CHAR-2-1-6-1024x536.jpg" medium="image" />
-    <enclosure url="/img/FB-COVER-CHAR-2-1-6-1024x536.jpg" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-22</source>
+    <media:content url="https://lovinmalta.com/wp-content/uploads/2026/12/esbo-2-1024x577.png" medium="image" />
+    <enclosure url="https://lovinmalta.com/wp-content/uploads/2026/12/esbo-2-1024x577.png" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>Project Green says overtime was justified and paid, amid NAO findings</title>
-    <link>https://www.maltatoday.com.mt/news/national/146456/project_green_says_it_has_no_evidence_of_overtime_abuse_has_reservations_on_some_nao_findings</link>
-    <description>Project Green said it has "no evidence of any overtime abuse" in a statement addressing concerns flagged by the National Audit Office. The agency said all overtime is approved and signed off by management before payment and is used diligently. The NAO had reported that one Project Green officer worked about 1,000 hours of overtime in 2025, and could not validate that officer's overtime payments. Project Green said it has reservations on some of the NAO's findings and that taxes were paid.</description>
-    <content:encoded><![CDATA[<p>Project Green said it has &quot;no evidence of any overtime abuse&quot; in a statement addressing concerns flagged by the National Audit Office. The agency said all overtime is approved and signed off by management before payment and is used diligently. The NAO had reported that one Project Green officer worked about 1,000 hours of overtime in 2025, and could not validate that officer&#x27;s overtime payments. Project Green said it has reservations on some of the NAO&#x27;s findings and that taxes were paid.</p><p><img src="/img/project-green-fb-1200x800-1.jpg" alt="Project Green" /></p><p><em>Sources: Malta Today, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Mon, 21 Dec 2026 11:31:00 +0100</pubDate>
-    <guid isPermaLink="false">9a880f3e27b61df44e8b86f2692eef7e</guid>
-    <category>Economy</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-21</source>
-    <media:content url="/img/project-green-fb-1200x800-1.jpg" medium="image" />
-    <enclosure url="/img/project-green-fb-1200x800-1.jpg" length="0" type="image/jpeg" />
+    <title>Maltaijiet għamla ta’ irrigazzjoni tiffranka 35%–54% tal-ilma użat</title>
+    <link>https://newsbook.com.mt/teknologija-maltija-tiffranka-ilma-uzat-ghat-tisqija/</link>
+    <description>A Maltese irrigation technology that uses artificial intelligence to calculate how much water crops need is being used by more than 30 farmers in Malta and Gozo. In the first trial on large agricultural holdings, participants recorded savings of between 35% and 54% in irrigation water compared with conventional practices, the Ministry for Agriculture, Fisheries and Food said at the launch in Għammier.</description>
+    <content:encoded><![CDATA[<p>A Maltese irrigation technology that uses artificial intelligence to calculate how much water crops need is being used by more than 30 farmers in Malta and Gozo. In the first trial on large agricultural holdings, participants recorded savings of between 35% and 54% in irrigation water compared with conventional practices, the Ministry for Agriculture, Fisheries and Food said at the launch in Għammier.</p><p><img src="https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/21201749/teknologija-tisqija-bdiewa.jpeg" alt="Maltaijiet għamla ta&#x27; irrigazzjoni" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
+    <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">56912a5dccf250178e2a8496807b7095</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-22</source>
+    <media:content url="https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/21201749/teknologija-tisqija-bdiewa.jpeg" medium="image" />
+    <enclosure url="https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/21201749/teknologija-tisqija-bdiewa.jpeg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>Gozo Channel suspends ferries between noon and 3pm on Christmas and New Year's Day</title>
-    <link>https://timesofmalta.com/article/gozo-ferry-service-pause-lunchtime-christmas-new-year-day.1138892</link>
-    <description>Gozo Channel will suspend its ferry service between noon and 3pm on 25 December and 1 January so that staff on duty can have lunch with their families. The last trip from Mġarr before the pause will depart at 11.30am and the last from Ċirkewwa at noon, with services resuming at 3pm from Mġarr and 3.15pm from Ċirkewwa. The company said the pause is unrelated to service disruptions announced last week, which it said have since been resolved.</description>
-    <content:encoded><![CDATA[<p>Gozo Channel will suspend its ferry service between noon and 3pm on 25 December and 1 January so that staff on duty can have lunch with their families. The last trip from Mġarr before the pause will depart at 11.30am and the last from Ċirkewwa at noon, with services resuming at 3pm from Mġarr and 3.15pm from Ċirkewwa. The company said the pause is unrelated to service disruptions announced last week, which it said have since been resolved.</p><p><img src="/img/gozo-channel-ferry-7.jpg" alt="Gozo Channel ferry" /></p><p><em>Sources: Times of Malta, Malta Independent, Malta Today</em></p>]]></content:encoded>
-    <pubDate>Mon, 21 Dec 2026 10:54:00 +0100</pubDate>
-    <guid isPermaLink="false">325f9aea7e090e5f6b93a49c8d3cb912</guid>
-    <category>Infrastructure &amp; Transport</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-21</source>
-    <media:content url="/img/gozo-channel-ferry-7.jpg" medium="image" />
-    <enclosure url="/img/gozo-channel-ferry-7.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Rain and wind forecast for Christmas Eve and Christmas Day</title>
-    <link>https://newsbook.com.mt/lejlet-il-milied-bix-xita-u-jum-il-milied-bir-rih/</link>
-    <description>Malta's weather service forecast a week of rain followed by wind for the public holiday period, with forecasters indicating what conditions to expect on Christmas Eve and Christmas Day. The outlook covers the festive week, with residents advised to expect unsettled conditions over the holidays, including stronger winds on the day itself.</description>
-    <content:encoded><![CDATA[<p>Malta&#x27;s weather service forecast a week of rain followed by wind for the public holiday period, with forecasters indicating what conditions to expect on Christmas Eve and Christmas Day. The outlook covers the festive week, with residents advised to expect unsettled conditions over the holidays, including stronger winds on the day itself.</p><p><img src="/img/WhatsApp-Image-2026-01-19-at-16.24.46.jpeg" alt="Weather forecast for Christmas" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
-    <pubDate>Mon, 21 Dec 2026 10:42:00 +0100</pubDate>
-    <guid isPermaLink="false">548262ed335730f87f3cb771de06295c</guid>
+    <title>Non-EU workers join second blood donation drive in Malta</title>
+    <link>https://newsbook.com.mt/ara-nixtiequ-nikkontribwixxu-ghall-komunita-maltija-haddiema-minn-barra-l-ue/</link>
+    <description>Around 50 non-EU workers living in Malta dedicated part of Sunday to donating blood as part of a second such initiative organised in recent months. The volunteers said they feel welcome in Malta but wanted to give back to Maltese society during the festive period, joining the wider appeal for blood donors ahead of Christmas.</description>
+    <content:encoded><![CDATA[<p>Around 50 non-EU workers living in Malta dedicated part of Sunday to donating blood as part of a second such initiative organised in recent months. The volunteers said they feel welcome in Malta but wanted to give back to Maltese society during the festive period, joining the wider appeal for blood donors ahead of Christmas.</p><p><img src="https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/20125006/TCNs-blood-donation-3.jpeg" alt="Blood donation campaign in Malta" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
+    <pubDate>Tue, 22 Dec 2026 06:30:00 +0100</pubDate>
+    <guid isPermaLink="false">0db1b89b00ddeebb1712335503a46077</guid>
     <category>General</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-21</source>
-    <media:content url="/img/WhatsApp-Image-2026-01-19-at-16.24.46.jpeg" medium="image" />
-    <enclosure url="/img/WhatsApp-Image-2026-01-19-at-16.24.46.jpeg" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-22</source>
+    <media:content url="https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/20125006/TCNs-blood-donation-3.jpeg" medium="image" />
+    <enclosure url="https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/20125006/TCNs-blood-donation-3.jpeg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>Rome-bound flight returns to Malta following medical emergency on board</title>
-    <link>https://timesofmalta.com/article/romebound-flight-returns-malta-following-medical-emergency.1138886</link>
-    <description>A Rome-bound KM612 flight from Malta was diverted and landed back at Malta International Airport just after 7.15am on Monday after a passenger fell ill. The airport said an ambulance was dispatched and the passenger was transferred to hospital, while remaining passengers were escorted back to the terminal and the airline arranged a crew change. The rescheduled flight, KM612A, departed at 9am for Rome Fiumicino.</description>
-    <content:encoded><![CDATA[<p>A Rome-bound KM612 flight from Malta was diverted and landed back at Malta International Airport just after 7.15am on Monday after a passenger fell ill. The airport said an ambulance was dispatched and the passenger was transferred to hospital, while remaining passengers were escorted back to the terminal and the airline arranged a crew change. The rescheduled flight, KM612A, departed at 9am for Rome Fiumicino.</p><p><img src="/img/e306d9d83a3ac642a76a1b311a98e71f5e4378ec-1797845688-11307519-1200x630.jpg" alt="Flight returning to Malta International Airport" /></p><p><em>Sources: Times of Malta, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Mon, 21 Dec 2026 10:00:00 +0100</pubDate>
-    <guid isPermaLink="false">180b1fcddd99fdfbbae2b5bd3baefd78</guid>
-    <category>Infrastructure &amp; Transport</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-21</source>
-    <media:content url="/img/e306d9d83a3ac642a76a1b311a98e71f5e4378ec-1797845688-11307519-1200x630.jpg" medium="image" />
-    <enclosure url="/img/e306d9d83a3ac642a76a1b311a98e71f5e4378ec-1797845688-11307519-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Special free late-night bus services to Valletta for New Year's Eve</title>
-    <link>https://timesofmalta.com/article/special-bus-services-valletta-nye.1138890</link>
-    <description>Malta Public Transport will run additional daytime trips and special late-night services on Thursday 31 December for travel to and from Valletta during the national New Year's Eve celebrations. Special late-night departures and extra trips will operate from the Valletta Terminus between midnight and 2.35am, serving hubs including Sliema, St Julian's, Mosta, Birkirkara, Qawra and Ċirkewwa, with southern services reaching Paola, Marsaskala, Żejtun and Birżebbuġa. All special New Year's Eve services will be free of charge.</description>
-    <content:encoded><![CDATA[<p>Malta Public Transport will run additional daytime trips and special late-night services on Thursday 31 December for travel to and from Valletta during the national New Year&#x27;s Eve celebrations. Special late-night departures and extra trips will operate from the Valletta Terminus between midnight and 2.35am, serving hubs including Sliema, St Julian&#x27;s, Mosta, Birkirkara, Qawra and Ċirkewwa, with southern services reaching Paola, Marsaskala, Żejtun and Birżebbuġa. All special New Year&#x27;s Eve services will be free of charge.</p><p><img src="/img/f82514580a68e9c3de3d45264b549015c1bc45ed-1797847101-c753566b-1200x630.jpg" alt="Malta Public Transport bus" /></p><p><em>Sources: Times of Malta, Malta Independent</em></p>]]></content:encoded>
-    <pubDate>Mon, 21 Dec 2026 09:54:00 +0100</pubDate>
-    <guid isPermaLink="false">d4634c84c3f0f2571c15fb157bf736d4</guid>
-    <category>Infrastructure &amp; Transport</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-21</source>
-    <media:content url="/img/f82514580a68e9c3de3d45264b549015c1bc45ed-1797847101-c753566b-1200x630.jpg" medium="image" />
-    <enclosure url="/img/f82514580a68e9c3de3d45264b549015c1bc45ed-1797847101-c753566b-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Urgent appeal for blood donations across all blood groups ahead of Christmas</title>
-    <link>https://www.independent.com.mt/articles/2026-12-21/local-news/Urgent-appeal-All-blood-groups-needed-in-Malta-ahead-of-Christmas-6736295659</link>
-    <description>Health authorities issued an urgent appeal on Monday for blood donations across every blood group, warning that dwindling reserves risk postponing scheduled surgeries and oncology treatments over the festive period. The National Blood Transfusion Service said stocks must be replenished before emergencies and accidents occur, and urged healthy residents to donate as soon as possible. Donors are reminded to bring their ID card, and transport to Guardamangia can be booked by calling 2206 6201. Non-EU workers also joined a Christmas blood donation drive organised locally.</description>
-    <content:encoded><![CDATA[<p>Health authorities issued an urgent appeal on Monday for blood donations across every blood group, warning that dwindling reserves risk postponing scheduled surgeries and oncology treatments over the festive period. The National Blood Transfusion Service said stocks must be replenished before emergencies and accidents occur, and urged healthy residents to donate as soon as possible. Donors are reminded to bring their ID card, and transport to Guardamangia can be booked by calling 2206 6201. Non-EU workers also joined a Christmas blood donation drive organised locally.</p><p><img src="/img/Demm-9.jpg" alt="Blood donation bags" /></p><p><em>Sources: Malta Independent, Malta Today, Lovin Malta, Newsbook, Malta Today</em></p>]]></content:encoded>
-    <pubDate>Mon, 21 Dec 2026 08:55:00 +0100</pubDate>
-    <guid isPermaLink="false">6dd3598605f4c0f65e9cd2020a8085bc</guid>
-    <category>Infrastructure &amp; Transport</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-21</source>
-    <media:content url="/img/Demm-9.jpg" medium="image" />
-    <enclosure url="/img/Demm-9.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Urgent appeal for blood donations across all blood groups ahead of Christmas</title>
-    <link>https://www.maltatoday.com.mt/news/national/146452/blood_stocks_running_low_across_all_blood_groups_ahead_of_christmas</link>
-    <description>Health authorities issued an urgent appeal on Monday for blood donations across every blood group, warning that dwindling reserves risk postponing scheduled surgeries and oncology treatments over the festive period. The National Blood Transfusion Service said stocks must be replenished before emergencies and accidents occur, and urged healthy residents to donate as soon as possible. Donors are reminded to bring their ID card, and transport to Guardamangia can be booked by calling 2206 6201. Non-EU workers also joined a Christmas blood donation drive organised locally.</description>
-    <content:encoded><![CDATA[<p>Health authorities issued an urgent appeal on Monday for blood donations across every blood group, warning that dwindling reserves risk postponing scheduled surgeries and oncology treatments over the festive period. The National Blood Transfusion Service said stocks must be replenished before emergencies and accidents occur, and urged healthy residents to donate as soon as possible. Donors are reminded to bring their ID card, and transport to Guardamangia can be booked by calling 2206 6201. Non-EU workers also joined a Christmas blood donation drive organised locally.</p><p><img src="/img/Demm-9.jpg" alt="Blood donation bags" /></p><p><em>Sources: Malta Today, Lovin Malta, Newsbook, Malta Today</em></p>]]></content:encoded>
-    <pubDate>Mon, 21 Dec 2026 08:55:00 +0100</pubDate>
-    <guid isPermaLink="false">890d19a82fcfe55bc382c1250e35c929</guid>
-    <category>Infrastructure &amp; Transport</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-21</source>
-    <media:content url="/img/Demm-9.jpg" medium="image" />
-    <enclosure url="/img/Demm-9.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Ferry chosen for Gozo service hit harbour structures in Italy twice</title>
-    <link>https://timesofmalta.com/article/ferry-chosen-gozo-service-hit-harbour-structures-italy-twice.1138871</link>
-    <description>The MV Telepass, selected to replace the Nikolaos on the Malta-Gozo route, hit harbour structures at Italian ports in 2017 and 2024 according to media reports. The Italian-flagged vessel, which can carry 586 passengers and 165 vehicles and currently runs between Sicily and mainland Italy, was announced by Gozo Minister Clint Camilleri earlier this month. The Gozo ministry did not answer questions on the incidents, instead stressing that the tender process followed the correct procedures.</description>
-    <content:encoded><![CDATA[<p>The MV Telepass, selected to replace the Nikolaos on the Malta-Gozo route, hit harbour structures at Italian ports in 2017 and 2024 according to media reports. The Italian-flagged vessel, which can carry 586 passengers and 165 vehicles and currently runs between Sicily and mainland Italy, was announced by Gozo Minister Clint Camilleri earlier this month. The Gozo ministry did not answer questions on the incidents, instead stressing that the tender process followed the correct procedures.</p><p><img src="/img/7c6a3cfb7b8342db3dd7a7021b088e9cf13dd450-1797778913-2b053463-1200x630.jpg" alt="Ferry vessel" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Mon, 21 Dec 2026 07:05:00 +0100</pubDate>
-    <guid isPermaLink="false">508192370ba767479adbbc74db8648ad</guid>
+    <title>Marsalforn road delayed as bridge contract still unawarded</title>
+    <link>https://timesofmalta.com/article/marsalforn-road-completion-due-next-week-bridge-works-still-unawarded.1138922</link>
+    <description>The Marsalforn road in Gozo, due for completion by the end of the year, is far from finished and the contract for three bridges has not even been awarded. Gozo Minister Clint Camilleri told parliament in June that all works would be complete by December. The bridge tender, worth an estimated €3.15 million, was issued only last month, and if awarded at that value the total road cost would rise from €9 million to about €12 million.</description>
+    <content:encoded><![CDATA[<p>The Marsalforn road in Gozo, due for completion by the end of the year, is far from finished and the contract for three bridges has not even been awarded. Gozo Minister Clint Camilleri told parliament in June that all works would be complete by December. The bridge tender, worth an estimated €3.15 million, was issued only last month, and if awarded at that value the total road cost would rise from €9 million to about €12 million.</p><p><img src="https://cdn-attachments.timesofmalta.com/fbb2d06ae8244100009295d969e9054efbbadcfd-1797876234-87fc57f8-1200x630.jpg" alt="Marsalforn road works in Gozo" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Tue, 22 Dec 2026 06:10:00 +0100</pubDate>
+    <guid isPermaLink="false">5c5a0f8bab0a88807ab56a0e7233190d</guid>
     <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-21</source>
-    <media:content url="/img/7c6a3cfb7b8342db3dd7a7021b088e9cf13dd450-1797778913-2b053463-1200x630.jpg" medium="image" />
-    <enclosure url="/img/7c6a3cfb7b8342db3dd7a7021b088e9cf13dd450-1797778913-2b053463-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Free childcare talks stall as nurses' union warns of cancelled operations</title>
-    <link>https://timesofmalta.com/article/free-childcare-talks-stall-nurses-union-warns-cancelled-operations.1138877</link>
-    <description>Talks on retaining free childcare for foreign nurses have stalled, with the Malta Union of Midwives and Nurses warning that the measure risks driving away workers the healthcare system cannot afford to lose. MUMN president Paul Pace blamed resistance from the finance minister and the prime minister's office, saying Health Minister Ian Borg appeared sympathetic but was prevented from acting. "Without the support of third-country nationals today, the healthcare system would collapse," Pace said.</description>
-    <content:encoded><![CDATA[<p>Talks on retaining free childcare for foreign nurses have stalled, with the Malta Union of Midwives and Nurses warning that the measure risks driving away workers the healthcare system cannot afford to lose. MUMN president Paul Pace blamed resistance from the finance minister and the prime minister&#x27;s office, saying Health Minister Ian Borg appeared sympathetic but was prevented from acting. &quot;Without the support of third-country nationals today, the healthcare system would collapse,&quot; Pace said.</p><p><img src="/img/fbebc0bb84d175ec9222ff4ad8dd9b10cf171af2-1797786894-06853dfb-1200x630.jpg" alt="Nurses union and free childcare talks" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Mon, 21 Dec 2026 06:20:00 +0100</pubDate>
-    <guid isPermaLink="false">fe4ac7f99ac0732c6ec57ea893bb7f5f</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-21</source>
-    <media:content url="/img/fbebc0bb84d175ec9222ff4ad8dd9b10cf171af2-1797786894-06853dfb-1200x630.jpg" medium="image" />
-    <enclosure url="/img/fbebc0bb84d175ec9222ff4ad8dd9b10cf171af2-1797786894-06853dfb-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Mater Dei study finds gaps in infant health records, with foreign children more affected</title>
-    <link>https://www.maltatoday.com.mt/news/national/146419/gaps_in_infant_health_records_put_foreign_children_at_greater_risk</link>
-    <description>An audit of 100 child health record booklets by doctors at Mater Dei Hospital's Department of Child and Adolescent Health found key growth measurements often missing. Head circumference was plotted on growth charts in only 35% of cases and birth length in none, while children of foreign nationality were more likely to have incomplete records. The authors warn that poor monitoring could delay the detection of developmental and neurological conditions.</description>
-    <content:encoded><![CDATA[<p>An audit of 100 child health record booklets by doctors at Mater Dei Hospital&#x27;s Department of Child and Adolescent Health found key growth measurements often missing. Head circumference was plotted on growth charts in only 35% of cases and birth length in none, while children of foreign nationality were more likely to have incomplete records. The authors warn that poor monitoring could delay the detection of developmental and neurological conditions.</p><p><img src="/img/4_no-scientific-evidence-mmr-vaccine-causes-autism-20130827.png" alt="Child health records and immunisation" /></p><p><em>Sources: Malta Today</em></p>]]></content:encoded>
-    <pubDate>Mon, 21 Dec 2026 06:00:00 +0100</pubDate>
-    <guid isPermaLink="false">2f671ce2c85d4a84a90274039b3164dc</guid>
-    <category>Health &amp; Education</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-21</source>
-    <media:content url="/img/4_no-scientific-evidence-mmr-vaccine-causes-autism-20130827.png" medium="image" />
-    <enclosure url="/img/4_no-scientific-evidence-mmr-vaccine-causes-autism-20130827.png" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-22</source>
+    <media:content url="https://cdn-attachments.timesofmalta.com/fbb2d06ae8244100009295d969e9054efbbadcfd-1797876234-87fc57f8-1200x630.jpg" medium="image" />
+    <enclosure url="https://cdn-attachments.timesofmalta.com/fbb2d06ae8244100009295d969e9054efbbadcfd-1797876234-87fc57f8-1200x630.jpg" length="0" type="image/jpeg" />
   </item>
 </channel>
 </rss>
