@@ -9,8 +9,8 @@
   <link>https://maltanews.pages.dev/</link>
   <description>Daily Malta news digest, automated. Curated from local Maltese news sources.</description>
   <language>en-mt</language>
-  <lastBuildDate>Tue, 22 Dec 2026 09:39:55 +0100</lastBuildDate>
-  <pubDate>Tue, 22 Dec 2026 12:00:00 +0100</pubDate>
+  <lastBuildDate>Tue, 22 Dec 2026 13:30:32 +0100</lastBuildDate>
+  <pubDate>Tue, 22 Dec 2026 12:34:00 +0100</pubDate>
   <generator>Hermes Malta News pipeline v3 + RSS</generator>
   <managingEditor>dejjem@gmail.com (Mark Micallef)</managingEditor>
   <atom:link href="https://maltanews.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
@@ -19,6 +19,30 @@
     <title>Malta News Today</title>
     <link>https://maltanews.pages.dev/</link>
   </image>
+  <item>
+    <title>More than 51,000 passengers used Malta airport assistance service in 11 months</title>
+    <link>https://www.independent.com.mt/articles/2026-12-22/local-news/Over-51-000-passengers-received-assistance-at-Malta-International-Airport-by-end-of-November-6736295685</link>
+    <description>More than 51,000 passengers with disabilities used the assistance service at Malta International Airport in the first 11 months of 2026, surpassing the 40,000 who used it throughout 2025, the Ministry for Inclusion and Voluntary Work said. A new help desk was introduced at the start of December, with about 2,200 passengers using the service in the past two weeks alone.</description>
+    <content:encoded><![CDATA[<p>More than 51,000 passengers with disabilities used the assistance service at Malta International Airport in the first 11 months of 2026, surpassing the 40,000 who used it throughout 2025, the Ministry for Inclusion and Voluntary Work said. A new help desk was introduced at the start of December, with about 2,200 passengers using the service in the past two weeks alone.</p><p><img src="/img/dfa1daf01ced.jpg" alt="Passengers at Malta International Airport" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Tue, 22 Dec 2026 12:34:00 +0100</pubDate>
+    <guid isPermaLink="false">e47b45042686cc4f2e877d35ee08bc6c</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-22</source>
+    <media:content url="/img/dfa1daf01ced.jpg" medium="image" />
+    <enclosure url="/img/dfa1daf01ced.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Rome Fiumicino named Malta airport's busiest route of 2026</title>
+    <link>https://lovinmalta.com/news/local/rome-fiumicino-crowned-malta-international-airports-busiest-route-of-2026/</link>
+    <description>Malta International Airport welcomed its 11 millionth passenger of 2026 on Monday, arriving on a Ryanair flight from Rome Fiumicino. Italy and the United Kingdom together accounted for just over 39% of passenger traffic between January and November, with the capital topping the route table — the milestone coming a year after the airport first passed the 10 million mark.</description>
+    <content:encoded><![CDATA[<p>Malta International Airport welcomed its 11 millionth passenger of 2026 on Monday, arriving on a Ryanair flight from Rome Fiumicino. Italy and the United Kingdom together accounted for just over 39% of passenger traffic between January and November, with the capital topping the route table — the milestone coming a year after the airport first passed the 10 million mark.</p><p><img src="/img/GABE-FB-COVER-75-1-1024x536.jpg" alt="Malta International Airport terminal" /></p><p><em>Sources: Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Tue, 22 Dec 2026 12:26:00 +0100</pubDate>
+    <guid isPermaLink="false">07bb289cb83a400b69eee3e53b5e47a7</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-22</source>
+    <media:content url="/img/GABE-FB-COVER-75-1-1024x536.jpg" medium="image" />
+    <enclosure url="/img/GABE-FB-COVER-75-1-1024x536.jpg" length="0" type="image/jpeg" />
+  </item>
   <item>
     <title>ECB clears CrediaBank’s acquisition of HSBC Malta</title>
     <link>https://timesofmalta.com/article/ecb-green-lights-credia-bank-acquisition-hsbc-malta.1138924</link>
@@ -114,6 +138,126 @@
     <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-22</source>
     <media:content url="https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/21201749/teknologija-tisqija-bdiewa.jpeg" medium="image" />
     <enclosure url="https://cdn.newsbook.com.mt/wp-content/uploads/2026/12/21201749/teknologija-tisqija-bdiewa.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Study finds gaps in children's health record booklets</title>
+    <link>https://timesofmalta.com/article/baby-booklet-flaws-risk-leaving-health-problems-undetected.1138876</link>
+    <description>An audit of 100 Maltese children's baby booklets published in the Malta Medical Journal found not one recorded the child's length at birth, with deficiencies in the documentation and plotting of weight, length and head circumference up to age two. The authors warn such gaps could delay the identification of growth and developmental problems, with possible effects on child morbidity and mortality.</description>
+    <content:encoded><![CDATA[<p>An audit of 100 Maltese children&#x27;s baby booklets published in the Malta Medical Journal found not one recorded the child&#x27;s length at birth, with deficiencies in the documentation and plotting of weight, length and head circumference up to age two. The authors warn such gaps could delay the identification of growth and developmental problems, with possible effects on child morbidity and mortality.</p><p><img src="/img/ee4d812034eb97fe8fc099c7e7af9d84099b9e6f-1797785632-b51e9077-1200x630.jpg" alt="A child&#x27;s health record booklet" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Tue, 22 Dec 2026 11:35:00 +0100</pubDate>
+    <guid isPermaLink="false">07fb2816d0243cb9e56148a29dbe25e8</guid>
+    <category>Health &amp; Education</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-22</source>
+    <media:content url="/img/ee4d812034eb97fe8fc099c7e7af9d84099b9e6f-1797785632-b51e9077-1200x630.jpg" medium="image" />
+    <enclosure url="/img/ee4d812034eb97fe8fc099c7e7af9d84099b9e6f-1797785632-b51e9077-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Nearly one in three over-65s in Malta at risk of poverty</title>
+    <link>https://newsbook.com.mt/30-ta-dawk-li-ghandhom-65-sena-jew-aktar-jinsabu-friskju-ta-faqar/</link>
+    <description>The Poverty Observatory's second bulletin, published in December and based on Eurostat statistics, found that the share of people aged 65 and over at risk of poverty rose from 23.9% in 2016 to 28.9% in 2025, while the rate for those under 65 fell from 14.9% to 14.3%. Among those aged 75 and over, close to one in three are at risk.</description>
+    <content:encoded><![CDATA[<p>The Poverty Observatory&#x27;s second bulletin, published in December and based on Eurostat statistics, found that the share of people aged 65 and over at risk of poverty rose from 23.9% in 2016 to 28.9% in 2025, while the rate for those under 65 fell from 14.9% to 14.3%. Among those aged 75 and over, close to one in three are at risk.</p><p><img src="/img/budget-2027-anzjani-elderly-pensioners-pensjonanti.jpg" alt="Elderly pensioners in Malta" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
+    <pubDate>Tue, 22 Dec 2026 11:30:00 +0100</pubDate>
+    <guid isPermaLink="false">1378b9a1b6e275c4ea3b7ff37157b089</guid>
+    <category>General</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-22</source>
+    <media:content url="/img/budget-2027-anzjani-elderly-pensioners-pensjonanti.jpg" medium="image" />
+    <enclosure url="/img/budget-2027-anzjani-elderly-pensioners-pensjonanti.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Infrastructure Malta recoups €60,000 from contractor for undelivered services</title>
+    <link>https://timesofmalta.com/article/infrastructure-malta-recovers-60000-contractor-failed-carry-wo.1138933</link>
+    <description>The agency said on Tuesday it had recouped nearly €60,000 it had paid for quality assurance services that were never delivered, responding to a National Audit Office report. IM said the services were in fact carried out by an independent third party, that the Ħal Far drag track restoration was awarded via a Letter of Acceptance with a performance guarantee, and that the NAO's shortcoming concerned administrative formalisation rather than missing contractual protections.</description>
+    <content:encoded><![CDATA[<p>The agency said on Tuesday it had recouped nearly €60,000 it had paid for quality assurance services that were never delivered, responding to a National Audit Office report. IM said the services were in fact carried out by an independent third party, that the Ħal Far drag track restoration was awarded via a Letter of Acceptance with a performance guarantee, and that the NAO&#x27;s shortcoming concerned administrative formalisation rather than missing contractual protections.</p><p><img src="/img/21fce9d835e225f1d8705d677c0b9150baf4fffd-1797936145-90d41f70-1200x630.jpg" alt="Infrastructure Malta road works" /></p><p><em>Sources: Times of Malta, Malta Today</em></p>]]></content:encoded>
+    <pubDate>Tue, 22 Dec 2026 11:17:00 +0100</pubDate>
+    <guid isPermaLink="false">1b8be3f3a96ca53aadfd75d9d774a57a</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-22</source>
+    <media:content url="/img/21fce9d835e225f1d8705d677c0b9150baf4fffd-1797936145-90d41f70-1200x630.jpg" medium="image" />
+    <enclosure url="/img/21fce9d835e225f1d8705d677c0b9150baf4fffd-1797936145-90d41f70-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Italian vets revive passenger with CPR on Malta-Rome flight</title>
+    <link>https://timesofmalta.com/article/italian-vets-perform-15-minutes-cpr-passenger-maltarome-flight.1138934</link>
+    <description>Two Italian veterinarians travelling as passengers performed CPR for 15 minutes on a man who suffered an apparent cardiac arrest shortly after take-off from Malta, and the Rome-bound KM612 flight turned back. The passenger, whose wife raised the alarm during breakfast service, began to respond and said he felt better. Paramedics took over his care on arrival in Malta, and the airport confirmed the diversion.</description>
+    <content:encoded><![CDATA[<p>Two Italian veterinarians travelling as passengers performed CPR for 15 minutes on a man who suffered an apparent cardiac arrest shortly after take-off from Malta, and the Rome-bound KM612 flight turned back. The passenger, whose wife raised the alarm during breakfast service, began to respond and said he felt better. Paramedics took over his care on arrival in Malta, and the airport confirmed the diversion.</p><p><img src="/img/2d1f7b5aa9b9682c1d4c7a431264a428417300bc-1797934743-7e9fb887-1200x630.png" alt="KM Malta aircraft after returning to Malta" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Tue, 22 Dec 2026 10:54:00 +0100</pubDate>
+    <guid isPermaLink="false">e3a8dd3e646bdc1df81a87549e6f48c9</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-22</source>
+    <media:content url="/img/2d1f7b5aa9b9682c1d4c7a431264a428417300bc-1797934743-7e9fb887-1200x630.png" medium="image" />
+    <enclosure url="/img/2d1f7b5aa9b9682c1d4c7a431264a428417300bc-1797934743-7e9fb887-1200x630.png" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Momentum seeks full environmental assessment for Calypso Hotel redevelopment</title>
+    <link>https://www.independent.com.mt/articles/2026-12-22/local-news/Calypso-Hotel-redevelopment-risks-lasting-environmental-impact-on-Marsalforn-Momentum-says-6736295684</link>
+    <description>The party said in its response to the public consultation on the terms of reference for the environmental impact assessment of the former Calypso Hotel site that the proposed 141 apartments, 52-room hotel, restaurants and underground parking could have a lasting impact on Marsalforn. It raised concerns over building height, roughly 30,000 cubic metres of excavation, damage to local roads from heavy traffic and obstruction of countryside views.</description>
+    <content:encoded><![CDATA[<p>The party said in its response to the public consultation on the terms of reference for the environmental impact assessment of the former Calypso Hotel site that the proposed 141 apartments, 52-room hotel, restaurants and underground parking could have a lasting impact on Marsalforn. It raised concerns over building height, roughly 30,000 cubic metres of excavation, damage to local roads from heavy traffic and obstruction of countryside views.</p><p><img src="/img/e45db51a2395.jpg" alt="Proposed redevelopment of the Calypso Hotel site in Marsalforn" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Tue, 22 Dec 2026 10:38:00 +0100</pubDate>
+    <guid isPermaLink="false">d5bed1cf922021f464b210de563dd7a5</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-22</source>
+    <media:content url="/img/e45db51a2395.jpg" medium="image" />
+    <enclosure url="/img/e45db51a2395.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>OHSA defends €47,000 overtime bill after NAO audit</title>
+    <link>https://maltatoday.com.mt/news/national/146473/ohsa_defends_47000_overtime_bill_cites_roundtheclock_inspections</link>
+    <description>The Occupational Health and Safety Authority said €47,036 in 2025 overtime payments were driven by inspections outside working hours in response to calls on its 24-hour Helpline 138, following a National Audit Office report. It also defended the accuracy of the 23,711 inspections recorded in its 2025 annual report, saying there was no duplication or double counting, and maintained that all overtime payments complied with its collective agreement.</description>
+    <content:encoded><![CDATA[<p>The Occupational Health and Safety Authority said €47,036 in 2025 overtime payments were driven by inspections outside working hours in response to calls on its 24-hour Helpline 138, following a National Audit Office report. It also defended the accuracy of the 23,711 inspections recorded in its 2025 annual report, saying there was no duplication or double counting, and maintained that all overtime payments complied with its collective agreement.</p><p><img src="/img/3_8_constructionworker.jpeg" alt="Construction worker on a Malta building site" /></p><p><em>Sources: Malta Today, Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Tue, 22 Dec 2026 10:08:00 +0100</pubDate>
+    <guid isPermaLink="false">483a1be3a6a96497f6c981a9fc368206</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-22</source>
+    <media:content url="/img/3_8_constructionworker.jpeg" medium="image" />
+    <enclosure url="/img/3_8_constructionworker.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Man, 76, dies after falling seven storeys down a shaft in Ta' Xbiex</title>
+    <link>https://timesofmalta.com/article/man-dies-sevenstorey-building-shaft-fall.1138932</link>
+    <description>A 76-year-old Latvian man died on Tuesday morning after falling around seven storeys into a building shaft on Triq Giuseppe Cali, Ta' Xbiex, police said. He was found shortly after 8am, and preliminary findings suggest he was carrying out work on the roof of his residence when he fell. Civil Protection Department personnel and a medical team attended, but the man was pronounced dead at the scene. Magistrate Philip Galea Farrugia was informed and opened an inquiry, with police investigations continuing.</description>
+    <content:encoded><![CDATA[<p>A 76-year-old Latvian man died on Tuesday morning after falling around seven storeys into a building shaft on Triq Giuseppe Cali, Ta&#x27; Xbiex, police said. He was found shortly after 8am, and preliminary findings suggest he was carrying out work on the roof of his residence when he fell. Civil Protection Department personnel and a medical team attended, but the man was pronounced dead at the scene. Magistrate Philip Galea Farrugia was informed and opened an inquiry, with police investigations continuing.</p><p><img src="/img/fe010f9b6df02ff07586524821d023bbba4ed81a-1797930453-6145f4ac-1200x630.png" alt="Emergency services at the site of the fatal fall in Ta&#x27; Xbiex" /></p><p><em>Sources: Times of Malta, Malta Today, Malta Independent, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Tue, 22 Dec 2026 10:00:00 +0100</pubDate>
+    <guid isPermaLink="false">87a139a249410f5d4b69ab4f2360d594</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-22</source>
+    <media:content url="/img/fe010f9b6df02ff07586524821d023bbba4ed81a-1797930453-6145f4ac-1200x630.png" medium="image" />
+    <enclosure url="/img/fe010f9b6df02ff07586524821d023bbba4ed81a-1797930453-6145f4ac-1200x630.png" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>CrediaBank gets ECB and Bank of Greece approval to take over HSBC Malta</title>
+    <link>https://www.independent.com.mt/articles/2026-12-22/local-news/CrediaBank-gets-ECB-regulatory-green-light-to-acquire-HSBC-Malta-6736295679</link>
+    <description>The Greek bank's acquisition of HSBC Continental Europe's 70.03% stake in HSBC Bank Malta cleared a major hurdle on Tuesday, with the European Central Bank and the Bank of Greece issuing the required approvals. The Malta Financial Services Authority also approved the transaction, including the indirect acquisition of HSBC Life Assurance (Malta) and HSBC Global Asset Management (Malta). HSBC Malta CEO Geoffrey Fichte said customers would see no immediate changes and that the same team would continue to serve them; once the sale completes, the bank will be renamed CrediaBank Malta p.l.c. Staff terms are committed for at least two years and the Malta Stock Exchange listing is to be retained.</description>
+    <content:encoded><![CDATA[<p>The Greek bank&#x27;s acquisition of HSBC Continental Europe&#x27;s 70.03% stake in HSBC Bank Malta cleared a major hurdle on Tuesday, with the European Central Bank and the Bank of Greece issuing the required approvals. The Malta Financial Services Authority also approved the transaction, including the indirect acquisition of HSBC Life Assurance (Malta) and HSBC Global Asset Management (Malta). HSBC Malta CEO Geoffrey Fichte said customers would see no immediate changes and that the same team would continue to serve them; once the sale completes, the bank will be renamed CrediaBank Malta p.l.c. Staff terms are committed for at least two years and the Malta Stock Exchange listing is to be retained.</p><p><img src="/img/CrediaBank_EIB_2.jpg" alt="CrediaBank representatives at a European Investment Bank event" /></p><p><em>Sources: Malta Independent, Malta Today, Lovin Malta, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Tue, 22 Dec 2026 09:08:00 +0100</pubDate>
+    <guid isPermaLink="false">4448012893c7e1a5f56b29e661212f0a</guid>
+    <category>Economy</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-22</source>
+    <media:content url="/img/CrediaBank_EIB_2.jpg" medium="image" />
+    <enclosure url="/img/CrediaBank_EIB_2.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>KM Malta drops Maltese language requirement for cabin crew</title>
+    <link>https://newsbook.com.mt/il-malti-jithalla-barra-fl-ahhar-sejha-ghall-impjieg-ta-km-malta/</link>
+    <description>The national airline's final call for cabin crew, closing on 31 December, requires only good spoken and written English, with no reference to knowledge of Maltese — a departure from the language condition attached to the recruitment round announced by Prime Minister Robert Abela in 2024. Industry sources have expressed concern about the decision, particularly given the direction taken since KM Malta began operating.</description>
+    <content:encoded><![CDATA[<p>The national airline&#x27;s final call for cabin crew, closing on 31 December, requires only good spoken and written English, with no reference to knowledge of Maltese — a departure from the language condition attached to the recruitment round announced by Prime Minister Robert Abela in 2024. Industry sources have expressed concern about the decision, particularly given the direction taken since KM Malta began operating.</p><p><img src="/img/KM-Malta-Airlines1.jpg" alt="KM Malta Airlines aircraft" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
+    <pubDate>Tue, 22 Dec 2026 09:02:00 +0100</pubDate>
+    <guid isPermaLink="false">85d402a011248eaef2544fe49cd8f7ed</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-22</source>
+    <media:content url="/img/KM-Malta-Airlines1.jpg" medium="image" />
+    <enclosure url="/img/KM-Malta-Airlines1.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Cocaine driver in Qormi crash sentenced to suspended term</title>
+    <link>https://timesofmalta.com/article/driver-involved-qormi-crash-found-possession-drugs.1138927</link>
+    <description>Peter Abdilla, 32, of Birżebbuġa, admitted being involved in the crash that overturned his Toyota Yaris in Vjal ir-Royal Malta Artillery, Qormi, on Sunday evening, and to possession of cocaine. Police seized the drug and €2,483 in cash from the vehicle, and his test was positive. He was handed a suspended sentence by Magistrate Franco Agius after telling the court that two days in the lock-up had changed him.</description>
+    <content:encoded><![CDATA[<p>Peter Abdilla, 32, of Birżebbuġa, admitted being involved in the crash that overturned his Toyota Yaris in Vjal ir-Royal Malta Artillery, Qormi, on Sunday evening, and to possession of cocaine. Police seized the drug and €2,483 in cash from the vehicle, and his test was positive. He was handed a suspended sentence by Magistrate Franco Agius after telling the court that two days in the lock-up had changed him.</p><p><img src="/img/3295b08a18e1a26e0809ada5860377f49382c4f2-1797926315-264312cf-1200x630.jpeg" alt="Police evidence from the Qormi traffic accident" /></p><p><em>Sources: Times of Malta, Malta Independent, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0100</pubDate>
+    <guid isPermaLink="false">d3d4fba3d94edc794fde8d1018795c04</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-22</source>
+    <media:content url="/img/3295b08a18e1a26e0809ada5860377f49382c4f2-1797926315-264312cf-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/3295b08a18e1a26e0809ada5860377f49382c4f2-1797926315-264312cf-1200x630.jpeg" length="0" type="image/jpeg" />
   </item>
   <item>
     <title>Non-EU workers join second blood donation drive in Malta</title>
