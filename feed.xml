@@ -9,8 +9,8 @@
   <link>https://maltanews.pages.dev/</link>
   <description>Daily Malta news digest, automated. Curated from local Maltese news sources.</description>
   <language>en-mt</language>
-  <lastBuildDate>Wed, 23 Dec 2026 16:30:59 +0100</lastBuildDate>
-  <pubDate>Wed, 23 Dec 2026 15:25:00 +0100</pubDate>
+  <lastBuildDate>Thu, 24 Dec 2026 13:30:09 +0100</lastBuildDate>
+  <pubDate>Thu, 24 Dec 2026 11:42:00 +0100</pubDate>
   <generator>Hermes Malta News pipeline v3 + RSS</generator>
   <managingEditor>dejjem@gmail.com (Mark Micallef)</managingEditor>
   <atom:link href="https://maltanews.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
@@ -20,340 +20,112 @@
     <link>https://maltanews.pages.dev/</link>
   </image>
   <item>
-    <title>Arts community rallies behind Manoel Theatre artistic director</title>
-    <link>https://timesofmalta.com/article/arts-community-rallies-behind-manoel-theatre-artistic-director.1139005</link>
-    <description>Members of Malta’s arts community have expressed support for the Manoel Theatre’s artistic director following the position being placed under review, adding their voices to calls for the historic venue’s independence and artistic freedom to be safeguarded.</description>
-    <content:encoded><![CDATA[<p>Members of Malta’s arts community have expressed support for the Manoel Theatre’s artistic director following the position being placed under review, adding their voices to calls for the historic venue’s independence and artistic freedom to be safeguarded.</p><p><img src="/img/ac0406eb8887651941a2fc3a6a31432bb6c1b6dd-1798035198-8f3a1bd0-1200x630.jpg" alt="Manoel Theatre" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Wed, 23 Dec 2026 15:25:00 +0100</pubDate>
-    <guid isPermaLink="false">0abe0cbe2ac12f3908a878e66dcc3ab1</guid>
-    <category>Infrastructure &amp; Transport</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-23</source>
-    <media:content url="/img/ac0406eb8887651941a2fc3a6a31432bb6c1b6dd-1798035198-8f3a1bd0-1200x630.jpg" medium="image" />
-    <enclosure url="/img/ac0406eb8887651941a2fc3a6a31432bb6c1b6dd-1798035198-8f3a1bd0-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Man jailed over six years for grooming and sex with 14-year-old girl</title>
-    <link>https://timesofmalta.com/article/man-jailed-six-years-grooming-sex-14yearold-girl.1139006</link>
-    <description>The court heard that the accused contacted the girl through Facebook Messenger for months and knew she was 14, and that her parents alerted police after she failed to return from a sports activity. He was convicted of sexual activity with a minor, corrupting a minor and breaching bail.</description>
-    <content:encoded><![CDATA[<p>The court heard that the accused contacted the girl through Facebook Messenger for months and knew she was 14, and that her parents alerted police after she failed to return from a sports activity. He was convicted of sexual activity with a minor, corrupting a minor and breaching bail.</p><p><img src="/img/c75fffe131712a8bbe1867c5b2af7e95147ebaa4-1798036317-828aab0f-1200x630.jpg" alt="Court" /></p><p><em>Sources: Times of Malta, Malta Today</em></p>]]></content:encoded>
-    <pubDate>Wed, 23 Dec 2026 15:15:00 +0100</pubDate>
-    <guid isPermaLink="false">a92132c9bd9dbe09daf9efe51622fed1</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-23</source>
-    <media:content url="/img/c75fffe131712a8bbe1867c5b2af7e95147ebaa4-1798036317-828aab0f-1200x630.jpg" medium="image" />
-    <enclosure url="/img/c75fffe131712a8bbe1867c5b2af7e95147ebaa4-1798036317-828aab0f-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Nationalist Party calls prison security ‘unacceptable’ after fifth mobile phone found</title>
-    <link>https://timesofmalta.com/article/prisons-situation-unacceptable-pn-says-latest-mobile-phone-discovery.1139003</link>
-    <description>Five mobile phones have been discovered in Malta’s prisons in the space of three months, with the latest found on Tuesday at the Corradino Correctional Facility. Shadow Home Affairs Minister Conrad Borg Manche said the situation was “serious and unacceptable” and questioned how the devices entered the prisons, noting that a professional standards unit promised in October has still not been established. Home Affairs Minister Glenn Bedingfield said last week that he did not know how the phones were getting into cells.</description>
-    <content:encoded><![CDATA[<p>Five mobile phones have been discovered in Malta’s prisons in the space of three months, with the latest found on Tuesday at the Corradino Correctional Facility. Shadow Home Affairs Minister Conrad Borg Manche said the situation was “serious and unacceptable” and questioned how the devices entered the prisons, noting that a professional standards unit promised in October has still not been established. Home Affairs Minister Glenn Bedingfield said last week that he did not know how the phones were getting into cells.</p><p><img src="/img/4faf75faef9e0d01d770794f59957e044d066694-1798033286-d7453a56-1200x630.jpg" alt="Corradino prison" /></p><p><em>Sources: Times of Malta, Malta Today</em></p>]]></content:encoded>
-    <pubDate>Wed, 23 Dec 2026 14:29:00 +0100</pubDate>
-    <guid isPermaLink="false">13b5d39456247401ce7a36602a654a82</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-23</source>
-    <media:content url="/img/4faf75faef9e0d01d770794f59957e044d066694-1798033286-d7453a56-1200x630.jpg" medium="image" />
-    <enclosure url="/img/4faf75faef9e0d01d770794f59957e044d066694-1798033286-d7453a56-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Christmas to bring sunshine, showers and strong winds</title>
-    <link>https://timesofmalta.com/article/sun-rain-wind-weather-mixed-bag-christmas-day.1139002</link>
-    <description>The Met Office expects Christmas Day to start mainly sunny with strong northwesterly winds, cloud building in the afternoon and the chance of isolated showers, with a maximum of 17°C. Boxing Day will be the coldest of the three days, with temperatures not exceeding 15°C and dropping to 8°C overnight.</description>
-    <content:encoded><![CDATA[<p>The Met Office expects Christmas Day to start mainly sunny with strong northwesterly winds, cloud building in the afternoon and the chance of isolated showers, with a maximum of 17°C. Boxing Day will be the coldest of the three days, with temperatures not exceeding 15°C and dropping to 8°C overnight.</p><p><img src="/img/40353969dd7116df049c918ed3497fdf5d03b43c-1798032455-f4b6b9b4-1200x630.jpg" alt="Weather forecast" /></p><p><em>Sources: Times of Malta, Malta Independent, Malta Today</em></p>]]></content:encoded>
-    <pubDate>Wed, 23 Dec 2026 14:16:00 +0100</pubDate>
-    <guid isPermaLink="false">75f7e8118e6c879b0c12ccd15f7f0aa4</guid>
+    <title>Malta tops EU rankings for frequent online shopping</title>
+    <link>https://lovinmalta.com/news/local/malta-tops-eu-rankings-for-frequent-online-shopping/</link>
+    <description>According to 2025 Eurostat figures, Malta has the highest share of frequent online shoppers among all 27 EU member states, topping the ranking at 33%. The figure was shared in a festive EU social media post.</description>
+    <content:encoded><![CDATA[<p>According to 2025 Eurostat figures, Malta has the highest share of frequent online shoppers among all 27 EU member states, topping the ranking at 33%. The figure was shared in a festive EU social media post.</p><p><img src="/img/GABE-FB-COVER-2026-12-24T112537.819-1024x536.jpg" alt="Malta tops EU rankings for frequent online shopping" /></p><p><em>Sources: Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Thu, 24 Dec 2026 11:42:00 +0100</pubDate>
+    <guid isPermaLink="false">3e9b223c005c20da0705b5636ff8bf28</guid>
     <category>General</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-23</source>
-    <media:content url="/img/40353969dd7116df049c918ed3497fdf5d03b43c-1798032455-f4b6b9b4-1200x630.jpg" medium="image" />
-    <enclosure url="/img/40353969dd7116df049c918ed3497fdf5d03b43c-1798032455-f4b6b9b4-1200x630.jpg" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-24</source>
+    <media:content url="/img/GABE-FB-COVER-2026-12-24T112537.819-1024x536.jpg" medium="image" />
+    <enclosure url="/img/GABE-FB-COVER-2026-12-24T112537.819-1024x536.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>Man seen resisting police in viral Valletta video granted bail</title>
-    <link>https://timesofmalta.com/article/man-seen-resisting-police-in-viral-video-granted-bail.1138999</link>
-    <description>James Manfre, 32, pleads not guilty to 16 charges alleging he punched an inspector three times and threatened to kill police during a Valletta brawl on 30 September. Bail was granted with a daily signature, curfew, €3,500 deposit and €6,000 personal guarantee.</description>
-    <content:encoded><![CDATA[<p>James Manfre, 32, pleads not guilty to 16 charges alleging he punched an inspector three times and threatened to kill police during a Valletta brawl on 30 September. Bail was granted with a daily signature, curfew, €3,500 deposit and €6,000 personal guarantee.</p><p><img src="/img/bef6d2133114a7677183f883b8053e0fcb282c83-1798031471-c06e155f-1200x630.png" alt="Valletta brawl case" /></p><p><em>Sources: Times of Malta, Malta Independent, Malta Today</em></p>]]></content:encoded>
-    <pubDate>Wed, 23 Dec 2026 14:03:00 +0100</pubDate>
-    <guid isPermaLink="false">c17597da925ef31cc7d0d50b9857e348</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-23</source>
-    <media:content url="/img/bef6d2133114a7677183f883b8053e0fcb282c83-1798031471-c06e155f-1200x630.png" medium="image" />
-    <enclosure url="/img/bef6d2133114a7677183f883b8053e0fcb282c83-1798031471-c06e155f-1200x630.png" length="0" type="image/jpeg" />
+    <title>Gozo Tourism Association welcomes new tourism minister</title>
+    <link>https://timesofmalta.com/article/gozo-tourism-association-confident-new-minister-experience-commitment.1139032</link>
+    <description>The Gozo Tourism Association said it looks forward to a strong working relationship with Franco Mercieca, who replaced Jo Etienne Abela as tourism minister this week after Abela resigned. The GTA expressed confidence in Mercieca's experience and commitment and said it will work with him and the Malta Tourism Authority on Gozo's specific challenges as a distinct destination.</description>
+    <content:encoded><![CDATA[<p>The Gozo Tourism Association said it looks forward to a strong working relationship with Franco Mercieca, who replaced Jo Etienne Abela as tourism minister this week after Abela resigned. The GTA expressed confidence in Mercieca&#x27;s experience and commitment and said it will work with him and the Malta Tourism Authority on Gozo&#x27;s specific challenges as a distinct destination.</p><p><img src="/img/opr23122006_04.jpg" alt="Gozo Tourism Association statement welcoming the new tourism minister" /></p><p><em>Sources: Times of Malta, Malta Independent, Malta Today</em></p>]]></content:encoded>
+    <pubDate>Thu, 24 Dec 2026 11:35:00 +0100</pubDate>
+    <guid isPermaLink="false">e04df6b719c49342ce87556269d193a9</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-24</source>
+    <media:content url="/img/opr23122006_04.jpg" medium="image" />
+    <enclosure url="/img/opr23122006_04.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>Teenager escapes Msida bedroom fire, says she refused to leave her mother</title>
-    <link>https://timesofmalta.com/article/i-thought-life-ended-there-teen-recalls-terrifying-escape-fire.1138994</link>
-    <description>Malta’s Junior Eurovision representative, 16-year-old Kaya Gouder Curmi, recounted narrowly escaping a fire that destroyed her bedroom in a first-floor Msida apartment in the early hours of Sunday. Mother and daughter were treated for smoke inhalation and are spending Christmas away from home.</description>
-    <content:encoded><![CDATA[<p>Malta’s Junior Eurovision representative, 16-year-old Kaya Gouder Curmi, recounted narrowly escaping a fire that destroyed her bedroom in a first-floor Msida apartment in the early hours of Sunday. Mother and daughter were treated for smoke inhalation and are spending Christmas away from home.</p><p><img src="/img/f7ed8ad144c27de461f2c3838afd40cb97e90f50-1798026778-37f1a70c-1200x630.png" alt="Msida apartment fire" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Wed, 23 Dec 2026 13:56:00 +0100</pubDate>
-    <guid isPermaLink="false">3a251fbf11426e37770c1332a696e846</guid>
+    <title>President Metsola calls for unity, hope and peace at Christmas</title>
+    <link>https://www.independent.com.mt/articles/2026-12-24/local-news/President-Metsola-s-Christmas-message-What-unites-us-will-always-be-greater-than-what-sets-us-apart-6736295745</link>
+    <description>European Parliament President Roberta Metsola used her Christmas message to stress unity, solidarity and responsibility towards one another, describing the festive lights as a reminder to be a source of light within communities. She also reflected on Europe's promise to stand tall in the world and to be there for its people and families.</description>
+    <content:encoded><![CDATA[<p>European Parliament President Roberta Metsola used her Christmas message to stress unity, solidarity and responsibility towards one another, describing the festive lights as a reminder to be a source of light within communities. She also reflected on Europe&#x27;s promise to stand tall in the world and to be there for its people and families.</p><p><img src="/img/Roberta-Metsola-Milied.jpeg" alt="President Roberta Metsola Christmas message" /></p><p><em>Sources: Malta Independent, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Thu, 24 Dec 2026 11:28:00 +0100</pubDate>
+    <guid isPermaLink="false">d25fc1efbc81e075f90e1b5e8e447b96</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-24</source>
+    <media:content url="/img/Roberta-Metsola-Milied.jpeg" medium="image" />
+    <enclosure url="/img/Roberta-Metsola-Milied.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Woman and dog rescued from kitchen fire in Santa Luċija</title>
+    <link>https://timesofmalta.com/article/woman-dog-rescued-kitchen-fire-santa-lucija.1139030</link>
+    <description>Civil Protection firefighters tackled a kitchen fire at a Santa Luċija residence on Thursday morning, called in just after 9.30am. A woman and her dog were safely evacuated from the property while firefighting operations continued, and ventilation procedures were carried out afterwards.</description>
+    <content:encoded><![CDATA[<p>Civil Protection firefighters tackled a kitchen fire at a Santa Luċija residence on Thursday morning, called in just after 9.30am. A woman and her dog were safely evacuated from the property while firefighting operations continued, and ventilation procedures were carried out afterwards.</p><p><img src="/img/c30ba4b95c101d1056a799e084375715351907b0-1798107878-aa83743e-1200x630.jpg" alt="Civil Protection firefighters at a kitchen fire in Santa Lucija" /></p><p><em>Sources: Times of Malta, Newsbook, Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Thu, 24 Dec 2026 11:20:00 +0100</pubDate>
+    <guid isPermaLink="false">f42d3cd6fcd30193b74e61f13de8f173</guid>
     <category>General</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-23</source>
-    <media:content url="/img/f7ed8ad144c27de461f2c3838afd40cb97e90f50-1798026778-37f1a70c-1200x630.png" medium="image" />
-    <enclosure url="/img/f7ed8ad144c27de461f2c3838afd40cb97e90f50-1798026778-37f1a70c-1200x630.png" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-24</source>
+    <media:content url="/img/c30ba4b95c101d1056a799e084375715351907b0-1798107878-aa83743e-1200x630.jpg" medium="image" />
+    <enclosure url="/img/c30ba4b95c101d1056a799e084375715351907b0-1798107878-aa83743e-1200x630.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>Franco Mercieca sworn in as Tourism Minister after Jo Etienne Abela resigns</title>
-    <link>https://timesofmalta.com/article/new-tourism-minister-to-operate-for-free-before-giving-up-medical-practice.1138997</link>
-    <description>Ophthalmic surgeon Franco Mercieca was sworn in as Tourism Minister on Wednesday, a day after Jo Etienne Abela handed in his resignation for personal reasons. The Office of the Prime Minister confirmed that Mercieca will not practise medicine while in office except for surgeries already booked, which he will carry out without payment. The incoming minister said his priority for the sector is “quality, quality, quality”, stressing that tourism should generate more wealth, respect the environment and benefit Maltese residents as well as visitors. His appointment marks his return to Cabinet more than a decade after leaving the post of parliamentary secretary.</description>
-    <content:encoded><![CDATA[<p>Ophthalmic surgeon Franco Mercieca was sworn in as Tourism Minister on Wednesday, a day after Jo Etienne Abela handed in his resignation for personal reasons. The Office of the Prime Minister confirmed that Mercieca will not practise medicine while in office except for surgeries already booked, which he will carry out without payment. The incoming minister said his priority for the sector is “quality, quality, quality”, stressing that tourism should generate more wealth, respect the environment and benefit Maltese residents as well as visitors. His appointment marks his return to Cabinet more than a decade after leaving the post of parliamentary secretary.</p><p><img src="/img/468de5326a7c8951bb91d34a82b6f02aa0ab9cee-1798029626-9d326a10-1200x630.png" alt="Franco Mercieca sworn in as Tourism Minister" /></p><p><em>Sources: Times of Malta, Malta Independent, Newsbook, Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Wed, 23 Dec 2026 13:50:00 +0100</pubDate>
-    <guid isPermaLink="false">b5296c0d274621bbf4faafd410a3fea8</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-23</source>
-    <media:content url="/img/468de5326a7c8951bb91d34a82b6f02aa0ab9cee-1798029626-9d326a10-1200x630.png" medium="image" />
-    <enclosure url="/img/468de5326a7c8951bb91d34a82b6f02aa0ab9cee-1798029626-9d326a10-1200x630.png" length="0" type="image/jpeg" />
+    <title>Iranian shipping firm wins appeal over Sliema tenant's €87,000 rent</title>
+    <link>https://lovinmalta.com/news/local/irans-shipping-company-evicts-sliema-tenant-over-e87000-in-unpaid-rent/</link>
+    <description>A Sliema tenant has lost his appeal against an eviction order and must pay almost €87,000 in outstanding rent to Iran's sanctioned state-owned shipping company, according to reports. The court ruling keeps the tenant's eviction in place.</description>
+    <content:encoded><![CDATA[<p>A Sliema tenant has lost his appeal against an eviction order and must pay almost €87,000 in outstanding rent to Iran&#x27;s sanctioned state-owned shipping company, according to reports. The court ruling keeps the tenant&#x27;s eviction in place.</p><p><img src="/img/GABE-FB-COVER-100-1024x536.jpg" alt="Iranian shipping company evicts Sliema tenant over unpaid rent" /></p><p><em>Sources: Lovin Malta, Malta Today</em></p>]]></content:encoded>
+    <pubDate>Thu, 24 Dec 2026 09:56:00 +0100</pubDate>
+    <guid isPermaLink="false">fd0979cb88eb86d20f30d11c040c4c7a</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-24</source>
+    <media:content url="/img/GABE-FB-COVER-100-1024x536.jpg" medium="image" />
+    <enclosure url="/img/GABE-FB-COVER-100-1024x536.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>Government debt climbs to €12.1 billion, Consolidated Fund deficit €628 million</title>
-    <link>https://timesofmalta.com/article/government-consolidated-fund-reports-628-million-deficit-november.1138991</link>
-    <description>NSO data showed the Consolidated Fund deficit widened to €628 million by end-November, against €474.3 million a year earlier, as expenditure rose faster than revenue. Central government debt stood at €12.18 billion.</description>
-    <content:encoded><![CDATA[<p>NSO data showed the Consolidated Fund deficit widened to €628 million by end-November, against €474.3 million a year earlier, as expenditure rose faster than revenue. Central government debt stood at €12.18 billion.</p><p><img src="/img/03d2b156aa218480a3baba28607ce4984997e7e1-1798029700-03846748-1200x630.jpeg" alt="Government finances" /></p><p><em>Sources: Times of Malta, Malta Independent</em></p>]]></content:encoded>
-    <pubDate>Wed, 23 Dec 2026 13:40:00 +0100</pubDate>
-    <guid isPermaLink="false">4e0c3c4961d3ad7dae9179c76e5f2f72</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-23</source>
-    <media:content url="/img/03d2b156aa218480a3baba28607ce4984997e7e1-1798029700-03846748-1200x630.jpeg" medium="image" />
-    <enclosure url="/img/03d2b156aa218480a3baba28607ce4984997e7e1-1798029700-03846748-1200x630.jpeg" length="0" type="image/jpeg" />
+    <title>54-year-old motorcyclist grievously injured in Marsa crash</title>
+    <link>https://timesofmalta.com/article/motorcyclist-grievously-injured-marsa-traffic-accident.1139018</link>
+    <description>A 54-year-old man from Paola was grievously injured when the Harley-Davidson motorcycle he was riding collided with a Ford Ranger driven by a 44-year-old man from Kalkara. The crash happened at around 5pm on Wednesday on Aldo Moro Street in Marsa. The motorcyclist was given first aid on site and taken to Mater Dei Hospital. Police investigations are ongoing.</description>
+    <content:encoded><![CDATA[<p>A 54-year-old man from Paola was grievously injured when the Harley-Davidson motorcycle he was riding collided with a Ford Ranger driven by a 44-year-old man from Kalkara. The crash happened at around 5pm on Wednesday on Aldo Moro Street in Marsa. The motorcyclist was given first aid on site and taken to Mater Dei Hospital. Police investigations are ongoing.</p><p><img src="/img/incident-mutur-marsa.jpeg" alt="Motorcyclist seriously injured in Marsa traffic collision" /></p><p><em>Sources: Times of Malta, Malta Independent, Newsbook, Malta Today</em></p>]]></content:encoded>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 +0100</pubDate>
+    <guid isPermaLink="false">383eab1c96e8c0747b6f439f26944f4a</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-24</source>
+    <media:content url="/img/incident-mutur-marsa.jpeg" medium="image" />
+    <enclosure url="/img/incident-mutur-marsa.jpeg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>New national guidelines keep AI from taking human jobs in higher education</title>
-    <link>https://newsbook.com.mt/linji-gwida-godda-biex-l-ia-fl-edukazzjoni-oghla-ma-tihux-post-persuni-umani/</link>
-    <description>The Malta Further and Higher Education Authority published national guidelines allowing institutions to integrate artificial intelligence in teaching provided it does not replace human staff or take human decisions. Institutions must set clear student rules, treat AI as one source rather than conclusive evidence, and ensure human review remains possible.</description>
-    <content:encoded><![CDATA[<p>The Malta Further and Higher Education Authority published national guidelines allowing institutions to integrate artificial intelligence in teaching provided it does not replace human staff or take human decisions. Institutions must set clear student rules, treat AI as one source rather than conclusive evidence, and ensure human review remains possible.</p><p><img src="/img/Artificial_Intelligence__AI__Machine_Learning_-_30212411048.jpg" alt="Artificial intelligence and education" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
-    <pubDate>Wed, 23 Dec 2026 13:28:00 +0100</pubDate>
-    <guid isPermaLink="false">f9b26b41f6ecb635b5248462dfd9bcaf</guid>
-    <category>Health &amp; Education</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-23</source>
-    <media:content url="/img/Artificial_Intelligence__AI__Machine_Learning_-_30212411048.jpg" medium="image" />
-    <enclosure url="/img/Artificial_Intelligence__AI__Machine_Learning_-_30212411048.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>PN says two Labour resignations in 24 hours expose party turmoil</title>
-    <link>https://www.independent.com.mt/articles/2026-12-23/local-news/PN-says-two-resignations-in-less-than-24-hours-expose-growing-turmoil-within-Labour-camp-6736295728</link>
-    <description>The Nationalist Party said the resignations of Tourism Minister Jo Etienne Abela and Labour Party official Mario Fava in less than 24 hours reflect internal crisis, accusing the prime minister of focusing on party infighting rather than traffic and living-cost issues. Fava, president of the Local Councils’ Association, stepped down from his Labour posts after 28 years but keeps the LCA presidency.</description>
-    <content:encoded><![CDATA[<p>The Nationalist Party said the resignations of Tourism Minister Jo Etienne Abela and Labour Party official Mario Fava in less than 24 hours reflect internal crisis, accusing the prime minister of focusing on party infighting rather than traffic and living-cost issues. Fava, president of the Local Councils’ Association, stepped down from his Labour posts after 28 years but keeps the LCA presidency.</p><p><img src="/img/Dar-Centrali-2026.jpeg" alt="Labour Party headquarters" /></p><p><em>Sources: Malta Independent, Newsbook, Malta Independent (Fava)</em></p>]]></content:encoded>
-    <pubDate>Wed, 23 Dec 2026 13:20:00 +0100</pubDate>
-    <guid isPermaLink="false">1c3593fe8a57390bebb5cfd44f2a184c</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-23</source>
-    <media:content url="/img/Dar-Centrali-2026.jpeg" medium="image" />
-    <enclosure url="/img/Dar-Centrali-2026.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>14-year-old Amber Graziella Apap reported missing in Mosta</title>
+    <title>Missing 14-year-old found safe and sound</title>
     <link>https://timesofmalta.com/article/teenager-reported-missing.1138996</link>
-    <description>The police appealed for information on 14-year-old Amber Graziella Apap, last seen in Mosta wearing white shoes, black leggings, a blue top and a black hoodie. Calls can be made on 2122 4001 or 119.</description>
-    <content:encoded><![CDATA[<p>The police appealed for information on 14-year-old Amber Graziella Apap, last seen in Mosta wearing white shoes, black leggings, a blue top and a black hoodie. Calls can be made on 2122 4001 or 119.</p><p><img src="/img/05f42eb059d5e9f01765c98dfeeec951dc3d3f05-1798028560-63dd4c3a-1200x630.jpg" alt="Malta Police Force appeal" /></p><p><em>Sources: Times of Malta, Malta Today, Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Wed, 23 Dec 2026 13:20:00 +0100</pubDate>
-    <guid isPermaLink="false">558583623fdb4988c9d9b0281039081e</guid>
+    <description>Amber Graziella Apap, 14, has been found safe and sound, police confirmed on Thursday, after being reported missing on Wednesday when she was last seen in the Mosta area. The police had issued a public appeal for assistance and thanked the public for its help.</description>
+    <content:encoded><![CDATA[<p>Amber Graziella Apap, 14, has been found safe and sound, police confirmed on Thursday, after being reported missing on Wednesday when she was last seen in the Mosta area. The police had issued a public appeal for assistance and thanked the public for its help.</p><p><img src="/img/05f42eb059d5e9f01765c98dfeeec951dc3d3f05-1798028560-63dd4c3a-1200x630.jpg" alt="Missing teenager Amber Graziella Apap found safe and sound" /></p><p><em>Sources: Times of Malta, Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Thu, 24 Dec 2026 09:00:00 +0100</pubDate>
+    <guid isPermaLink="false">cfff7e3a6c6b4aedaba1f7c070a27994</guid>
     <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-23</source>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-24</source>
     <media:content url="/img/05f42eb059d5e9f01765c98dfeeec951dc3d3f05-1798028560-63dd4c3a-1200x630.jpg" medium="image" />
     <enclosure url="/img/05f42eb059d5e9f01765c98dfeeec951dc3d3f05-1798028560-63dd4c3a-1200x630.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>3,000-year-old goat tooth reveals early maritime trade links with Malta</title>
-    <link>https://www.maltatoday.com.mt/news/national/146487/foreign_goat_reveals_3000yearold_trade_links_with_malta</link>
-    <description>Analysis of a goat tooth recovered from the Tas-Silġ sanctuary suggests the animal, dating to between 991 and 826 BC, was not born in Malta but came from another region, possibly north Tunisia or the Levant, offering rare physical evidence of live animals being shipped across the Mediterranean.</description>
-    <content:encoded><![CDATA[<p>Analysis of a goat tooth recovered from the Tas-Silġ sanctuary suggests the animal, dating to between 991 and 826 BC, was not born in Malta but came from another region, possibly north Tunisia or the Levant, offering rare physical evidence of live animals being shipped across the Mediterranean.</p><p><img src="/img/GABE-FB-COVER-88-1024x536.jpg" alt="Ancient goat tooth research" /></p><p><em>Sources: Malta Today, Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Wed, 23 Dec 2026 13:15:00 +0100</pubDate>
-    <guid isPermaLink="false">090fb26ac376d9d421ad23c3b4b033bf</guid>
+    <title>APS and BOV suspend online banking overnight amid cyber threats</title>
+    <link>https://timesofmalta.com/article/aps-bov-suspend-online-banking-services-overnight-amid-cyber-threats.1139016</link>
+    <description>APS Bank and Bank of Valletta suspended their online and mobile banking services overnight as a precaution amid reports of cyber threats targeting Malta's banking infrastructure. Most services were restored by Thursday morning, with APS saying Bills Payment and Donations remained temporarily unavailable. The two banks have not specified the nature of the threats.</description>
+    <content:encoded><![CDATA[<p>APS Bank and Bank of Valletta suspended their online and mobile banking services overnight as a precaution amid reports of cyber threats targeting Malta&#x27;s banking infrastructure. Most services were restored by Thursday morning, with APS saying Bills Payment and Donations remained temporarily unavailable. The two banks have not specified the nature of the threats.</p><p><img src="/img/631eb04bb4129109deedab5bccd7018aaa8775f6-1798098372-ee70c618-1200x630.jpg" alt="APS and BOV banking services disrupted by cyber threats" /></p><p><em>Sources: Times of Malta, Newsbook, Lovin Malta, Malta Today</em></p>]]></content:encoded>
+    <pubDate>Thu, 24 Dec 2026 08:35:00 +0100</pubDate>
+    <guid isPermaLink="false">d44bc013fd38c63440ffc4ce7773447f</guid>
+    <category>Economy</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-24</source>
+    <media:content url="/img/631eb04bb4129109deedab5bccd7018aaa8775f6-1798098372-ee70c618-1200x630.jpg" medium="image" />
+    <enclosure url="/img/631eb04bb4129109deedab5bccd7018aaa8775f6-1798098372-ee70c618-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Christmas Eve supermoon lights up Maltese skies</title>
+    <link>https://www.independent.com.mt/articles/2026-12-24/local-news/Supermoon-illuminates-the-skies-over-Malta-on-the-morning-of-Christmas-Eve-6736295739</link>
+    <description>The last and biggest supermoon of 2026, the December Cold Moon, reached peak fullness in the early hours of Thursday, about 357,000km from Earth and the largest since 2018, according to the UK's Met Office. Local photographers captured the moon above Madliena Tower and Mellieħa, and it is expected to stay almost full on Christmas Day.</description>
+    <content:encoded><![CDATA[<p>The last and biggest supermoon of 2026, the December Cold Moon, reached peak fullness in the early hours of Thursday, about 357,000km from Earth and the largest since 2018, according to the UK&#x27;s Met Office. Local photographers captured the moon above Madliena Tower and Mellieħa, and it is expected to stay almost full on Christmas Day.</p><p><img src="/img/963e379d1625.jpg" alt="Christmas Eve supermoon over Malta" /></p><p><em>Sources: Malta Independent, Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Thu, 24 Dec 2026 07:20:00 +0100</pubDate>
+    <guid isPermaLink="false">3225bdad0864743f071baa808f65488c</guid>
     <category>General</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-23</source>
-    <media:content url="/img/GABE-FB-COVER-88-1024x536.jpg" medium="image" />
-    <enclosure url="/img/GABE-FB-COVER-88-1024x536.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Press freedom groups welcome Malta’s media reform bill</title>
-    <link>https://www.independent.com.mt/articles/2026-12-23/local-news/IPI-and-press-freedom-groups-welcome-proposed-media-reform-bill-as-step-forward-6736295727</link>
-    <description>Seven international organisations coordinated by the International Press Institute said the bill tabled in Parliament by the justice minister is a step forward but still overdue. They welcomed explicit recognition of media freedom in Malta’s Constitution, extension of SLAPP protections and stiffer penalties for physically assaulting journalists, but said many public-inquiry recommendations remain unimplemented.</description>
-    <content:encoded><![CDATA[<p>Seven international organisations coordinated by the International Press Institute said the bill tabled in Parliament by the justice minister is a step forward but still overdue. They welcomed explicit recognition of media freedom in Malta’s Constitution, extension of SLAPP protections and stiffer penalties for physically assaulting journalists, but said many public-inquiry recommendations remain unimplemented.</p><p><img src="/img/gurnalisti-journalists-microphones-scaled.jpg" alt="Journalists and microphones" /></p><p><em>Sources: Malta Independent, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Wed, 23 Dec 2026 13:14:00 +0100</pubDate>
-    <guid isPermaLink="false">de84c388730c78aa4eab789d2cc15173</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-23</source>
-    <media:content url="/img/gurnalisti-journalists-microphones-scaled.jpg" medium="image" />
-    <enclosure url="/img/gurnalisti-journalists-microphones-scaled.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Hotels seek reimbursement for eco-tax credit card fees</title>
-    <link>https://timesofmalta.com/article/hotels-want-to-be-reimbursed-for-credit-card-fees-taking-ecotax-payments.1138995</link>
-    <description>A group of hotels, including Hugo’s, Salini Resort, Hotel Juliani and Fitch Hotel, wants operators reimbursed for credit card fees when guests pay the tourist eco-contribution, which rises to €8 a night for hotels and €10 for short lets in January. The MHRA plans to present the case to government.</description>
-    <content:encoded><![CDATA[<p>A group of hotels, including Hugo’s, Salini Resort, Hotel Juliani and Fitch Hotel, wants operators reimbursed for credit card fees when guests pay the tourist eco-contribution, which rises to €8 a night for hotels and €10 for short lets in January. The MHRA plans to present the case to government.</p><p><img src="/img/a47c22209fcbbdedf6d981b36595087ab24b7ee7-1798027225-525129ff-1200x630.jpg" alt="Hotels and the tourist eco-contribution" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Wed, 23 Dec 2026 13:00:00 +0100</pubDate>
-    <guid isPermaLink="false">0054e99a4cce4358f6e6cbd4ae232b4d</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-23</source>
-    <media:content url="/img/a47c22209fcbbdedf6d981b36595087ab24b7ee7-1798027225-525129ff-1200x630.jpg" medium="image" />
-    <enclosure url="/img/a47c22209fcbbdedf6d981b36595087ab24b7ee7-1798027225-525129ff-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Man who shot Jean Paul Busuttil in road-rage killing jailed 37 years</title>
-    <link>https://timesofmalta.com/article/man-shot-dead-jean-paul-busuttil-roadrage-shooting-jailed-37-years.1138971</link>
-    <description>Mohamed Hamdan, 46, a Libyan national born in Syria, was sentenced to 37 years in prison on Wednesday after admitting to the murder of businessman Jean Paul Busuttil in Bidnija in June 2025 in a plea bargain. Judge Consuelo Scerri Herrera ordered him to pay €46,821 in court costs and €10,000 in compensation to the victim's family, and issued a restraining order protecting all civil parties. The shooting followed a collision in a one-way street while Busuttil was travelling with his wife and mother-in-law to Żebbuġ.</description>
-    <content:encoded><![CDATA[<p>Mohamed Hamdan, 46, a Libyan national born in Syria, was sentenced to 37 years in prison on Wednesday after admitting to the murder of businessman Jean Paul Busuttil in Bidnija in June 2025 in a plea bargain. Judge Consuelo Scerri Herrera ordered him to pay €46,821 in court costs and €10,000 in compensation to the victim&#x27;s family, and issued a restraining order protecting all civil parties. The shooting followed a collision in a one-way street while Busuttil was travelling with his wife and mother-in-law to Żebbuġ.</p><p><img src="/img/0c3d803801472aa8df5a510145bd53b8085e0fd9-1798014279-ed5345a5-1200x630.jpg" alt="Court verdict in the Jean Paul Busuttil murder case" /></p><p><em>Sources: Times of Malta, Lovin Malta, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Wed, 23 Dec 2026 12:20:00 +0100</pubDate>
-    <guid isPermaLink="false">4c6741ed133237a58548bf1ab40e84ca</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-23</source>
-    <media:content url="/img/0c3d803801472aa8df5a510145bd53b8085e0fd9-1798014279-ed5345a5-1200x630.jpg" medium="image" />
-    <enclosure url="/img/0c3d803801472aa8df5a510145bd53b8085e0fd9-1798014279-ed5345a5-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Man jailed 37 years over road-rage shooting of Jean Paul Busuttil</title>
-    <link>https://timesofmalta.com/article/man-who-killed-jean-paul-busuttil-in-road-rage-shooting-jailed-37-years.1138971</link>
-    <description>Mohamed Hamdan, 46, admitted killing businessman Jean Paul Busuttil in Bidnija in June 2025 after a collision on a one-way road, returning with a weapon and shooting the victim dead in front of his family. Judge Consuelo Scerri Herrera described the wilful homicide as committed in the coldest possible manner. He was also ordered to pay €10,000 in compensation.</description>
-    <content:encoded><![CDATA[<p>Mohamed Hamdan, 46, admitted killing businessman Jean Paul Busuttil in Bidnija in June 2025 after a collision on a one-way road, returning with a weapon and shooting the victim dead in front of his family. Judge Consuelo Scerri Herrera described the wilful homicide as committed in the coldest possible manner. He was also ordered to pay €10,000 in compensation.</p><p><img src="/img/0c3d803801472aa8df5a510145bd53b8085e0fd9-1798014279-ed5345a5-1200x630.jpg" alt="Court sentencing" /></p><p><em>Sources: Times of Malta, Malta Independent, Malta Today</em></p>]]></content:encoded>
-    <pubDate>Wed, 23 Dec 2026 12:20:00 +0100</pubDate>
-    <guid isPermaLink="false">cdc696ace48f2bc12e2da518d57a0ade</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-23</source>
-    <media:content url="/img/0c3d803801472aa8df5a510145bd53b8085e0fd9-1798014279-ed5345a5-1200x630.jpg" medium="image" />
-    <enclosure url="/img/0c3d803801472aa8df5a510145bd53b8085e0fd9-1798014279-ed5345a5-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Birkirkara apartment leased for ten years as well-being hub and night shelter</title>
-    <link>https://www.independent.com.mt/articles/2026-12-23/local-news/Apartment-in-Birkirkara-leased-for-ten-years-to-serve-as-a-Well-being-Hub-and-Night-Shelter-6736295726</link>
-    <description>Government signed a ten-year lease on a property known as ‘The Hive’ at the corner of Triq Misraħ 28 ta’ Frar and Triq il-Madonna ta’ Pompei in Birkirkara, to be used as a well-being hub and night shelter for the homeless.</description>
-    <content:encoded><![CDATA[<p>Government signed a ten-year lease on a property known as ‘The Hive’ at the corner of Triq Misraħ 28 ta’ Frar and Triq il-Madonna ta’ Pompei in Birkirkara, to be used as a well-being hub and night shelter for the homeless.</p><p><img src="/img/cc218c0aa8ef.jpg" alt="Well-being hub in Birkirkara" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
-    <pubDate>Wed, 23 Dec 2026 12:17:00 +0100</pubDate>
-    <guid isPermaLink="false">1727713f4b5cbf03e466850b24523c6c</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-23</source>
-    <media:content url="/img/cc218c0aa8ef.jpg" medium="image" />
-    <enclosure url="/img/cc218c0aa8ef.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Hoteliers warn new tourism minister: 2027 demands strong leadership</title>
-    <link>https://timesofmalta.com/article/2027-demand-strong-leadership-hoteliers-warn-new-tourism-minister.1138987</link>
-    <description>The Malta Hotels and Restaurants Association welcomed the appointment of Franco Mercieca as tourism minister, replacing Jo Etienne Abela who resigned on Tuesday, and warned that "the year ahead will demand strong leadership, clear priorities and decisive action". Mercieca, an ophthalmic surgeon, returns to cabinet for a fourth tourism minister in two years, with the association promising frank dialogue on the sector's competitiveness and long-term economic prospects.</description>
-    <content:encoded><![CDATA[<p>The Malta Hotels and Restaurants Association welcomed the appointment of Franco Mercieca as tourism minister, replacing Jo Etienne Abela who resigned on Tuesday, and warned that &quot;the year ahead will demand strong leadership, clear priorities and decisive action&quot;. Mercieca, an ophthalmic surgeon, returns to cabinet for a fourth tourism minister in two years, with the association promising frank dialogue on the sector&#x27;s competitiveness and long-term economic prospects.</p><p><img src="/img/fb01a07157d959d78692f971e9a42074fb01f785-1798023833-b289ec4a-1200x630.jpg" alt="Malta hotels and restaurants" /></p><p><em>Sources: Times of Malta, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Wed, 23 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">43c1e65decf2fc94473f09c7b1d9be6c</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-23</source>
-    <media:content url="/img/fb01a07157d959d78692f971e9a42074fb01f785-1798023833-b289ec4a-1200x630.jpg" medium="image" />
-    <enclosure url="/img/fb01a07157d959d78692f971e9a42074fb01f785-1798023833-b289ec4a-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Woman jailed three years for defrauding elderly man of €38,000</title>
-    <link>https://www.maltatoday.com.mt/news/court_and_police/146491/woman_jailed_for_three_years_after_defrauding_elderly_man_of_38000</link>
-    <description>Pauline Pisani, 41, pleaded guilty to defrauding a security-guard colleague she met while both worked at the Ministry for Gozo, misappropriating money and property entrusted to her between 2023 and March 2026.</description>
-    <content:encoded><![CDATA[<p>Pauline Pisani, 41, pleaded guilty to defrauding a security-guard colleague she met while both worked at the Ministry for Gozo, misappropriating money and property entrusted to her between 2023 and March 2026.</p><p><img src="/img/undeclared-cash10b4359eb65a53e01994406a.jpg" alt="Court" /></p><p><em>Sources: Malta Today</em></p>]]></content:encoded>
-    <pubDate>Wed, 23 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">71baecad3797f3d09fc534e33f7f5975</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-23</source>
-    <media:content url="/img/undeclared-cash10b4359eb65a53e01994406a.jpg" medium="image" />
-    <enclosure url="/img/undeclared-cash10b4359eb65a53e01994406a.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Carpenter admits headbutting attorney general lawyer in Valletta</title>
-    <link>https://www.maltatoday.com.mt/news/court_and_police/146494/carpenter_admits_to_assaulting_ag_lawyer_with_headbutt_in_valletta</link>
-    <description>A 29-year-old carpenter pleaded guilty in court on Wednesday to causing grievous bodily harm to a lawyer who was headbutted in Valletta on 17 December, an incident captured on CCTV. The court ordered a publication ban on the names of those involved and a pre-sentencing report was requested.</description>
-    <content:encoded><![CDATA[<p>A 29-year-old carpenter pleaded guilty in court on Wednesday to causing grievous bodily harm to a lawyer who was headbutted in Valletta on 17 December, an incident captured on CCTV. The court ordered a publication ban on the names of those involved and a pre-sentencing report was requested.</p><p><img src="/img/jjb00132.jpg" alt="CCTV footage of an assault" /></p><p><em>Sources: Malta Today</em></p>]]></content:encoded>
-    <pubDate>Wed, 23 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">ee71d8a7709519d2bf628997b10ad7ca</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-23</source>
-    <media:content url="/img/jjb00132.jpg" medium="image" />
-    <enclosure url="/img/jjb00132.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Man admits headbutting lawyer during St Ivo celebrations</title>
-    <link>https://timesofmalta.com/article/lawyer-headbutted-celebrations-honouring-patron-saint-lawyers.1138988</link>
-    <description>A 29-year-old carpenter pleaded guilty to grievously injuring a lawyer from the Office of the Attorney General by headbutting him during St Ivo celebrations on 17 December, the patron saint of lawyers. Police identified the accused from CCTV footage. He was granted bail pending sentencing on condition he signs the bail book three times a week, observes a curfew, avoids premises serving alcohol, pays a €1,000 deposit and gives a €9,000 personal guarantee, and the court banned publication of the names involved.</description>
-    <content:encoded><![CDATA[<p>A 29-year-old carpenter pleaded guilty to grievously injuring a lawyer from the Office of the Attorney General by headbutting him during St Ivo celebrations on 17 December, the patron saint of lawyers. Police identified the accused from CCTV footage. He was granted bail pending sentencing on condition he signs the bail book three times a week, observes a curfew, avoids premises serving alcohol, pays a €1,000 deposit and gives a €9,000 personal guarantee, and the court banned publication of the names involved.</p><p><img src="/img/e566d83cd4730dcbe3552170f3d4ceea7369c876-1798022282-63292ba9-1200x630.jpg" alt="Court proceedings" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Wed, 23 Dec 2026 11:38:00 +0100</pubDate>
-    <guid isPermaLink="false">b1e2e2ab692f1b74b94e1244d6157ccc</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-23</source>
-    <media:content url="/img/e566d83cd4730dcbe3552170f3d4ceea7369c876-1798022282-63292ba9-1200x630.jpg" medium="image" />
-    <enclosure url="/img/e566d83cd4730dcbe3552170f3d4ceea7369c876-1798022282-63292ba9-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>MaltaPost to shut on Boxing Day and 2 January</title>
-    <link>https://timesofmalta.com/article/maltapost-shutdown-boxing-day-january-2.1138986</link>
-    <description>MaltaPost will keep its post offices closed on Saturday 26 December and Saturday 2 January, with no mail collected or delivered on those days. The company said the decision was taken in collaboration with the Malta Communications Authority. Regular postal services resume on Monday 28 December and Monday 4 January respectively.</description>
-    <content:encoded><![CDATA[<p>MaltaPost will keep its post offices closed on Saturday 26 December and Saturday 2 January, with no mail collected or delivered on those days. The company said the decision was taken in collaboration with the Malta Communications Authority. Regular postal services resume on Monday 28 December and Monday 4 January respectively.</p><p><img src="/img/eb935ce7a510d121b35ff8e1cc6c8f2403b34536-1798022127-abb7e960-1200x630.jpg" alt="MaltaPost post office" /></p><p><em>Sources: Times of Malta, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Wed, 23 Dec 2026 11:30:00 +0100</pubDate>
-    <guid isPermaLink="false">3a6bde8aa133c0d3f5eb9cf1dcdf10e2</guid>
-    <category>General</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-23</source>
-    <media:content url="/img/eb935ce7a510d121b35ff8e1cc6c8f2403b34536-1798022127-abb7e960-1200x630.jpg" medium="image" />
-    <enclosure url="/img/eb935ce7a510d121b35ff8e1cc6c8f2403b34536-1798022127-abb7e960-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>MFHEA sets first national rules on AI in further and higher education</title>
-    <link>https://lovinmalta.com/news/local/mfhea-introduces-new-guidelines-on-ai-use-in-maltas-higher-education/</link>
-    <description>The Malta Further and Higher Education Authority published its first guidelines on the use of artificial intelligence in further and higher education, placing human judgement at the centre of teaching and assessment. Institutions remain accountable for decisions and must offer human review where students are significantly affected, cannot rely solely on AI detection tools to judge academic misconduct, and may not use AI to infer students' or staff' emotions. AI agents cannot replace educators in online or blended learning.</description>
-    <content:encoded><![CDATA[<p>The Malta Further and Higher Education Authority published its first guidelines on the use of artificial intelligence in further and higher education, placing human judgement at the centre of teaching and assessment. Institutions remain accountable for decisions and must offer human review where students are significantly affected, cannot rely solely on AI detection tools to judge academic misconduct, and may not use AI to infer students&#x27; or staff&#x27; emotions. AI agents cannot replace educators in online or blended learning.</p><p><img src="/img/GABE-FB-COVER-85-1024x536.jpg" alt="AI use in higher education" /></p><p><em>Sources: Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Wed, 23 Dec 2026 11:18:00 +0100</pubDate>
-    <guid isPermaLink="false">f1fbd3a2fcbebc416d18f06e626e6427</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-23</source>
-    <media:content url="/img/GABE-FB-COVER-85-1024x536.jpg" medium="image" />
-    <enclosure url="/img/GABE-FB-COVER-85-1024x536.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>International press groups welcome Malta's media reform bill</title>
-    <link>https://timesofmalta.com/article/press-organisations-welcome-longoverdue-media-reform-bill.1138982</link>
-    <description>Seven international press freedom and journalist organisations, coordinated by the International Press Institute, said on Wednesday that Malta's draft media reform bill was a welcome step forward but "regrettably" long overdue. The bill, tabled in parliament on 2 December, would give Malta its first explicit constitutional recognition of media freedom and pluralism, allow penalties of up to €10,000 for abusive libel lawsuits and increase punishment for assaults on journalists. The groups said key recommendations from the public inquiry into Daphne Caruana Galizia's murder remain unaddressed and urged the government to allow enough time for OSCE recommendations to be assessed before the final vote, expected in early 2027.</description>
-    <content:encoded><![CDATA[<p>Seven international press freedom and journalist organisations, coordinated by the International Press Institute, said on Wednesday that Malta&#x27;s draft media reform bill was a welcome step forward but &quot;regrettably&quot; long overdue. The bill, tabled in parliament on 2 December, would give Malta its first explicit constitutional recognition of media freedom and pluralism, allow penalties of up to €10,000 for abusive libel lawsuits and increase punishment for assaults on journalists. The groups said key recommendations from the public inquiry into Daphne Caruana Galizia&#x27;s murder remain unaddressed and urged the government to allow enough time for OSCE recommendations to be assessed before the final vote, expected in early 2027.</p><p><img src="/img/c9e23825da6b14bb797e9aaf2b6d0fff45b30055-1798020813-e830353e-1200x630.jpg" alt="Journalists and microphones at a press conference" /></p><p><em>Sources: Times of Malta, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Wed, 23 Dec 2026 11:00:00 +0100</pubDate>
-    <guid isPermaLink="false">2c4e68405ebf2e17b9c63b173adc1c83</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-23</source>
-    <media:content url="/img/c9e23825da6b14bb797e9aaf2b6d0fff45b30055-1798020813-e830353e-1200x630.jpg" medium="image" />
-    <enclosure url="/img/c9e23825da6b14bb797e9aaf2b6d0fff45b30055-1798020813-e830353e-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Woman jailed three years for swindling elderly man of €38,000</title>
-    <link>https://timesofmalta.com/article/woman-defrauded-elderly-man-38k-jailed-three-years.1138983</link>
-    <description>Pauline Pisani, 41, of Qala, Gozo, was sentenced to three years in jail after pleading guilty to defrauding a former colleague, a security officer at the Gozo Ministry, of €38,000 between 2023 and 2026 through repeated loans and false claims about an inherited property. The court ordered her to repay the full sum within 18 months of completing her sentence.</description>
-    <content:encoded><![CDATA[<p>Pauline Pisani, 41, of Qala, Gozo, was sentenced to three years in jail after pleading guilty to defrauding a former colleague, a security officer at the Gozo Ministry, of €38,000 between 2023 and 2026 through repeated loans and false claims about an inherited property. The court ordered her to repay the full sum within 18 months of completing her sentence.</p><p><img src="/img/144eb111ad909898e9e656c5901db29d75565a4e-1798020069-30e56a06-1200x630.jpg" alt="Court fraud case" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Wed, 23 Dec 2026 10:55:00 +0100</pubDate>
-    <guid isPermaLink="false">400d97d7153d5a80f2906b5d9cb507a2</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-23</source>
-    <media:content url="/img/144eb111ad909898e9e656c5901db29d75565a4e-1798020069-30e56a06-1200x630.jpg" medium="image" />
-    <enclosure url="/img/144eb111ad909898e9e656c5901db29d75565a4e-1798020069-30e56a06-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Heritage Malta sold vintage buses that cannot be driven on the road</title>
-    <link>https://timesofmalta.com/article/stuck-4-buses-man-bought-vintage-fleet-state-cant-register.1138873</link>
-    <description>A car enthusiast who bought four traditional Maltese buses from Heritage Malta in 2016 says he was never told they could not be registered or driven. Transport Malta reportedly told him that an agreement between the two state entities meant the vehicles would only be kept as items of historic value.</description>
-    <content:encoded><![CDATA[<p>A car enthusiast who bought four traditional Maltese buses from Heritage Malta in 2016 says he was never told they could not be registered or driven. Transport Malta reportedly told him that an agreement between the two state entities meant the vehicles would only be kept as items of historic value.</p><p><img src="/img/bb2affdc69db5ae8033aeab2096d97b836a721d4-1797783176-79b331a6-1200x630.jpeg" alt="Vintage Maltese buses" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Wed, 23 Dec 2026 10:55:00 +0100</pubDate>
-    <guid isPermaLink="false">47a7fd706e7892e94778f0a6cbb50238</guid>
-    <category>Infrastructure &amp; Transport</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-23</source>
-    <media:content url="/img/bb2affdc69db5ae8033aeab2096d97b836a721d4-1797783176-79b331a6-1200x630.jpeg" medium="image" />
-    <enclosure url="/img/bb2affdc69db5ae8033aeab2096d97b836a721d4-1797783176-79b331a6-1200x630.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Ferry services cut back on Christmas Day and New Year's Day</title>
-    <link>https://lovinmalta.com/news/local/ferry-services-set-to-be-reduced-on-christmas-day-and-new-years-day/</link>
-    <description>Transport Malta announced reduced ferry operations on Friday 25 December and Friday 1 January. Harbour services between Sliema and Valletta and between the Three Cities and Valletta will run normally until noon, suspend between noon and 4pm, then resume until 6.30pm, with no night sailings. Several fast ferry crossings are cancelled, while the Sliema–Buġibba–Gozo fast ferry will keep running late into the evening.</description>
-    <content:encoded><![CDATA[<p>Transport Malta announced reduced ferry operations on Friday 25 December and Friday 1 January. Harbour services between Sliema and Valletta and between the Three Cities and Valletta will run normally until noon, suspend between noon and 4pm, then resume until 6.30pm, with no night sailings. Several fast ferry crossings are cancelled, while the Sliema–Buġibba–Gozo fast ferry will keep running late into the evening.</p><p><img src="/img/GABE-FB-COVER-83-1024x536.jpg" alt="Ferry timetable changes" /></p><p><em>Sources: Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Wed, 23 Dec 2026 10:14:00 +0100</pubDate>
-    <guid isPermaLink="false">0e6d964f33d6cc62899cd82d47074bef</guid>
-    <category>Infrastructure &amp; Transport</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-23</source>
-    <media:content url="/img/GABE-FB-COVER-83-1024x536.jpg" medium="image" />
-    <enclosure url="/img/GABE-FB-COVER-83-1024x536.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Labour local councillors head quits party roles after 28 years</title>
-    <link>https://timesofmalta.com/article/head-labour-councillors-quits-party-roles-28-years.1138965</link>
-    <description>Mario Fava has resigned from his roles within the Labour Party, ending nearly three decades of involvement, but remains president of the Local Councils' Association. He gave up leadership of Labour's local councillors section and his seat on the party's administrative council, which he chaired for 12 years. Sources say he left earlier this month because he felt the government was not giving local councils the importance they deserve; the party confirmed the resignation without giving a reason.</description>
-    <content:encoded><![CDATA[<p>Mario Fava has resigned from his roles within the Labour Party, ending nearly three decades of involvement, but remains president of the Local Councils&#x27; Association. He gave up leadership of Labour&#x27;s local councillors section and his seat on the party&#x27;s administrative council, which he chaired for 12 years. Sources say he left earlier this month because he felt the government was not giving local councils the importance they deserve; the party confirmed the resignation without giving a reason.</p><p><img src="/img/ca6c25ad143c72a47021914a1b0f98aabe8d19ca-1797962464-7dde079f-1200x630.png" alt="Local councils and Labour party" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Wed, 23 Dec 2026 06:30:00 +0100</pubDate>
-    <guid isPermaLink="false">2d0915515dfa9b548c8ea447907e22f2</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-23</source>
-    <media:content url="/img/ca6c25ad143c72a47021914a1b0f98aabe8d19ca-1797962464-7dde079f-1200x630.png" medium="image" />
-    <enclosure url="/img/ca6c25ad143c72a47021914a1b0f98aabe8d19ca-1797962464-7dde079f-1200x630.png" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-24</source>
+    <media:content url="/img/963e379d1625.jpg" medium="image" />
+    <enclosure url="/img/963e379d1625.jpg" length="0" type="image/jpeg" />
   </item>
 </channel>
 </rss>
