@@ -9,8 +9,8 @@
   <link>https://maltanews.pages.dev/</link>
   <description>Daily Malta news digest, automated. Curated from local Maltese news sources.</description>
   <language>en-mt</language>
-  <lastBuildDate>Thu, 24 Dec 2026 13:30:09 +0100</lastBuildDate>
-  <pubDate>Thu, 24 Dec 2026 11:42:00 +0100</pubDate>
+  <lastBuildDate>Thu, 24 Dec 2026 17:21:06 +0100</lastBuildDate>
+  <pubDate>Thu, 24 Dec 2026 15:21:00 +0100</pubDate>
   <generator>Hermes Malta News pipeline v3 + RSS</generator>
   <managingEditor>dejjem@gmail.com (Mark Micallef)</managingEditor>
   <atom:link href="https://maltanews.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
@@ -19,6 +19,66 @@
     <title>Malta News Today</title>
     <link>https://maltanews.pages.dev/</link>
   </image>
+  <item>
+    <title>Motorcyclist grievously injured in Ħamrun collision</title>
+    <link>https://timesofmalta.com/article/motorcyclist-grievously-injured-hamrun-collision.1139054</link>
+    <description>A 31-year-old man from Birkirkara was grievously injured in a traffic accident in Ħamrun on Thursday morning. Police were called to Triq San Ġużepp at around 8.30am, where a Honda CB500 XA ridden by the 31-year-old collided with a Toyota Vitz driven by a 55-year-old man from Santa Venera. The motorcyclist was treated on site and taken to Mater Dei Hospital, where he was certified to have suffered grievous injuries. Police investigations are ongoing.</description>
+    <content:encoded><![CDATA[<p>A 31-year-old man from Birkirkara was grievously injured in a traffic accident in Ħamrun on Thursday morning. Police were called to Triq San Ġużepp at around 8.30am, where a Honda CB500 XA ridden by the 31-year-old collided with a Toyota Vitz driven by a 55-year-old man from Santa Venera. The motorcyclist was treated on site and taken to Mater Dei Hospital, where he was certified to have suffered grievous injuries. Police investigations are ongoing.</p><p><img src="/img/aa5716cae343323a364c7e20c9ba13e292e98ab6-1798122165-fc8deee9-1200x630.jpeg" alt="Motorcyclist grievously injured in Hamrun collision" /></p><p><em>Sources: Times of Malta, Malta Independent, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Thu, 24 Dec 2026 15:21:00 +0100</pubDate>
+    <guid isPermaLink="false">4fea33c495f6a9d25aaf0e47edfa05ac</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-24</source>
+    <media:content url="/img/aa5716cae343323a364c7e20c9ba13e292e98ab6-1798122165-fc8deee9-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/aa5716cae343323a364c7e20c9ba13e292e98ab6-1798122165-fc8deee9-1200x630.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Keep the Maltese language alive abroad, President tells diaspora</title>
+    <link>https://timesofmalta.com/article/keep-maltese-language-alive-abroad-president-tells-diaspora.1139053</link>
+    <description>President Myriam Spiteri Debono used her annual Christmas message to the Maltese diaspora to stress the importance of continuing to speak and learn Maltese abroad. She appealed to emigrants to take the lead in using the available language courses, including online ones, so that Maltese remains a living language within the expatriate community as well as in Malta.</description>
+    <content:encoded><![CDATA[<p>President Myriam Spiteri Debono used her annual Christmas message to the Maltese diaspora to stress the importance of continuing to speak and learn Maltese abroad. She appealed to emigrants to take the lead in using the available language courses, including online ones, so that Maltese remains a living language within the expatriate community as well as in Malta.</p><p><img src="/img/0f244f1e6cd6c89e0ef6ece558f7f69a4c1d930d-1798120903-a9181c89-1200x630.jpeg" alt="President Myriam Spiteri Debono addresses the Maltese diaspora" /></p><p><em>Sources: Times of Malta, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Thu, 24 Dec 2026 15:08:00 +0100</pubDate>
+    <guid isPermaLink="false">aa9493ccf99aaf417e363ad6e39d4a53</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-24</source>
+    <media:content url="/img/0f244f1e6cd6c89e0ef6ece558f7f69a4c1d930d-1798120903-a9181c89-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/0f244f1e6cd6c89e0ef6ece558f7f69a4c1d930d-1798120903-a9181c89-1200x630.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Loneliness accounts for nearly a third of welfare helpline calls</title>
+    <link>https://timesofmalta.com/article/minister-urges-experiencing-loneliness-reach-christmas.1139049</link>
+    <description>More than 3,200 calls concerning loneliness were received in 2025, accounting for nearly a third of all genuine calls to Malta's two social welfare helplines. On Christmas Eve, Social Policy and Family Minister Michael Falzon joined Permanent Secretary Mark Musu and officials from the Foundation for Social Welfare Services and the Social Care Standards Authority in answering calls to the 1772 helpline, to raise awareness of loneliness and social isolation during the festive season.</description>
+    <content:encoded><![CDATA[<p>More than 3,200 calls concerning loneliness were received in 2025, accounting for nearly a third of all genuine calls to Malta&#x27;s two social welfare helplines. On Christmas Eve, Social Policy and Family Minister Michael Falzon joined Permanent Secretary Mark Musu and officials from the Foundation for Social Welfare Services and the Social Care Standards Authority in answering calls to the 1772 helpline, to raise awareness of loneliness and social isolation during the festive season.</p><p><img src="/img/af892989c335e96a12d73e82ef2410f9b18045dd-1798120258-09c4a318-1200x630.jpeg" alt="Loneliness accounts for nearly a third of calls to Malta&#x27;s welfare helplines" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Thu, 24 Dec 2026 14:49:00 +0100</pubDate>
+    <guid isPermaLink="false">05f66aef1de07beccd1ad863da9459eb</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-24</source>
+    <media:content url="/img/af892989c335e96a12d73e82ef2410f9b18045dd-1798120258-09c4a318-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/af892989c335e96a12d73e82ef2410f9b18045dd-1798120258-09c4a318-1200x630.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Gozo trapper fined for using an illegal electronic bird caller</title>
+    <link>https://lovinmalta.com/news/local/watch-gozo-trapper-fined-after-being-caught-using-illegal-electronic-bird-caller/</link>
+    <description>A trapper in Gozo was fined after police caught him using an illegal electronic bird caller on Wednesday afternoon, according to the Malta Ranger Unit. Gozo police confiscated the device and fined the trapper as per SL 549.42. The unit said the site was one of several across Gozo where it has documented such offences for years, and raised concerns about a lack of dedicated Environmental Protection Unit patrols on the island.</description>
+    <content:encoded><![CDATA[<p>A trapper in Gozo was fined after police caught him using an illegal electronic bird caller on Wednesday afternoon, according to the Malta Ranger Unit. Gozo police confiscated the device and fined the trapper as per SL 549.42. The unit said the site was one of several across Gozo where it has documented such offences for years, and raised concerns about a lack of dedicated Environmental Protection Unit patrols on the island.</p><p><img src="/img/GABE-FB-COVER-2026-12-24T130623.932-1024x536.jpg" alt="Gozo trapper fined for using an illegal electronic bird caller" /></p><p><em>Sources: Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Thu, 24 Dec 2026 14:07:00 +0100</pubDate>
+    <guid isPermaLink="false">1a9f2aa1c1902ad869415c199c6eb197</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-24</source>
+    <media:content url="/img/GABE-FB-COVER-2026-12-24T130623.932-1024x536.jpg" medium="image" />
+    <enclosure url="/img/GABE-FB-COVER-2026-12-24T130623.932-1024x536.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Prison guard arrested on suspicion of acting as inmates' messenger</title>
+    <link>https://timesofmalta.com/article/prison-guard-arrested-suspicion-acting-inmates-messenger.1139044</link>
+    <description>A prison guard was arrested on Thursday morning at the Corradino prison complex, suspected of relaying information to high-profile inmates. The Home Affairs Ministry said a correctional officer was helping police with an ongoing investigation and would not comment further, while a police spokesperson said a prison guard was also helping. The arrest follows a series of mobile phone discoveries in cells, including one found on Tuesday, and Home Affairs minister Glenn Bedingfield's pledge to tighten prison security.</description>
+    <content:encoded><![CDATA[<p>A prison guard was arrested on Thursday morning at the Corradino prison complex, suspected of relaying information to high-profile inmates. The Home Affairs Ministry said a correctional officer was helping police with an ongoing investigation and would not comment further, while a police spokesperson said a prison guard was also helping. The arrest follows a series of mobile phone discoveries in cells, including one found on Tuesday, and Home Affairs minister Glenn Bedingfield&#x27;s pledge to tighten prison security.</p><p><img src="/img/03786c338f078a6b730498a29cec57da3ff3f401-1798115064-3af36aa0-1200x630.jpg" alt="Prison guard arrested on suspicion of passing phones to inmates" /></p><p><em>Sources: Times of Malta, Newsbook, Malta Today</em></p>]]></content:encoded>
+    <pubDate>Thu, 24 Dec 2026 13:25:00 +0100</pubDate>
+    <guid isPermaLink="false">3de5e7424cde99b393c63b239f054d84</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-24</source>
+    <media:content url="/img/03786c338f078a6b730498a29cec57da3ff3f401-1798115064-3af36aa0-1200x630.jpg" medium="image" />
+    <enclosure url="/img/03786c338f078a6b730498a29cec57da3ff3f401-1798115064-3af36aa0-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
   <item>
     <title>Malta tops EU rankings for frequent online shopping</title>
     <link>https://lovinmalta.com/news/local/malta-tops-eu-rankings-for-frequent-online-shopping/</link>
@@ -34,8 +94,8 @@
   <item>
     <title>Gozo Tourism Association welcomes new tourism minister</title>
     <link>https://timesofmalta.com/article/gozo-tourism-association-confident-new-minister-experience-commitment.1139032</link>
-    <description>The Gozo Tourism Association said it looks forward to a strong working relationship with Franco Mercieca, who replaced Jo Etienne Abela as tourism minister this week after Abela resigned. The GTA expressed confidence in Mercieca's experience and commitment and said it will work with him and the Malta Tourism Authority on Gozo's specific challenges as a distinct destination.</description>
-    <content:encoded><![CDATA[<p>The Gozo Tourism Association said it looks forward to a strong working relationship with Franco Mercieca, who replaced Jo Etienne Abela as tourism minister this week after Abela resigned. The GTA expressed confidence in Mercieca&#x27;s experience and commitment and said it will work with him and the Malta Tourism Authority on Gozo&#x27;s specific challenges as a distinct destination.</p><p><img src="/img/opr23122006_04.jpg" alt="Gozo Tourism Association statement welcoming the new tourism minister" /></p><p><em>Sources: Times of Malta, Malta Independent, Malta Today</em></p>]]></content:encoded>
+    <description>The Gozo Tourism Association said it looks forward to a strong working relationship with Franco Mercieca, who replaced Jo Etienne Abela as tourism minister this week after Abela resigned. The GTA expressed confidence in Mercieca's experience and commitment, and said it will work with him and the Malta Tourism Authority on the specific challenges and opportunities facing Gozo as a distinct tourism destination.</description>
+    <content:encoded><![CDATA[<p>The Gozo Tourism Association said it looks forward to a strong working relationship with Franco Mercieca, who replaced Jo Etienne Abela as tourism minister this week after Abela resigned. The GTA expressed confidence in Mercieca&#x27;s experience and commitment, and said it will work with him and the Malta Tourism Authority on the specific challenges and opportunities facing Gozo as a distinct tourism destination.</p><p><img src="/img/opr23122006_04.jpg" alt="Gozo Tourism Association statement welcoming the new tourism minister" /></p><p><em>Sources: Times of Malta, Malta Independent, Malta Today</em></p>]]></content:encoded>
     <pubDate>Thu, 24 Dec 2026 11:35:00 +0100</pubDate>
     <guid isPermaLink="false">e04df6b719c49342ce87556269d193a9</guid>
     <category>Politics</category>
@@ -59,7 +119,7 @@
     <title>Woman and dog rescued from kitchen fire in Santa Luċija</title>
     <link>https://timesofmalta.com/article/woman-dog-rescued-kitchen-fire-santa-lucija.1139030</link>
     <description>Civil Protection firefighters tackled a kitchen fire at a Santa Luċija residence on Thursday morning, called in just after 9.30am. A woman and her dog were safely evacuated from the property while firefighting operations continued, and ventilation procedures were carried out afterwards.</description>
-    <content:encoded><![CDATA[<p>Civil Protection firefighters tackled a kitchen fire at a Santa Luċija residence on Thursday morning, called in just after 9.30am. A woman and her dog were safely evacuated from the property while firefighting operations continued, and ventilation procedures were carried out afterwards.</p><p><img src="/img/c30ba4b95c101d1056a799e084375715351907b0-1798107878-aa83743e-1200x630.jpg" alt="Civil Protection firefighters at a kitchen fire in Santa Lucija" /></p><p><em>Sources: Times of Malta, Newsbook, Lovin Malta</em></p>]]></content:encoded>
+    <content:encoded><![CDATA[<p>Civil Protection firefighters tackled a kitchen fire at a Santa Luċija residence on Thursday morning, called in just after 9.30am. A woman and her dog were safely evacuated from the property while firefighting operations continued, and ventilation procedures were carried out afterwards.</p><p><img src="/img/c30ba4b95c101d1056a799e084375715351907b0-1798107878-aa83743e-1200x630.jpg" alt="Civil Protection firefighters at a kitchen fire in Santa Lucija" /></p><p><em>Sources: Times of Malta, Newsbook, Lovin Malta, Malta Independent</em></p>]]></content:encoded>
     <pubDate>Thu, 24 Dec 2026 11:20:00 +0100</pubDate>
     <guid isPermaLink="false">f42d3cd6fcd30193b74e61f13de8f173</guid>
     <category>General</category>
@@ -68,12 +128,12 @@
     <enclosure url="/img/c30ba4b95c101d1056a799e084375715351907b0-1798107878-aa83743e-1200x630.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>Iranian shipping firm wins appeal over Sliema tenant's €87,000 rent</title>
+    <title>Sliema tenant loses appeal over €87,000 rent owed to Iranian shipping line</title>
     <link>https://lovinmalta.com/news/local/irans-shipping-company-evicts-sliema-tenant-over-e87000-in-unpaid-rent/</link>
-    <description>A Sliema tenant has lost his appeal against an eviction order and must pay almost €87,000 in outstanding rent to Iran's sanctioned state-owned shipping company, according to reports. The court ruling keeps the tenant's eviction in place.</description>
-    <content:encoded><![CDATA[<p>A Sliema tenant has lost his appeal against an eviction order and must pay almost €87,000 in outstanding rent to Iran&#x27;s sanctioned state-owned shipping company, according to reports. The court ruling keeps the tenant&#x27;s eviction in place.</p><p><img src="/img/GABE-FB-COVER-100-1024x536.jpg" alt="Iranian shipping company evicts Sliema tenant over unpaid rent" /></p><p><em>Sources: Lovin Malta, Malta Today</em></p>]]></content:encoded>
+    <description>A Sliema tenant has lost his appeal against an eviction order and must pay almost €87,000 in outstanding rent to Iran's sanctioned state-owned shipping line, IRISL. The court left both the eviction order and the bill in place, and the tenant must hand back the keys to the Tower Road duplex.</description>
+    <content:encoded><![CDATA[<p>A Sliema tenant has lost his appeal against an eviction order and must pay almost €87,000 in outstanding rent to Iran&#x27;s sanctioned state-owned shipping line, IRISL. The court left both the eviction order and the bill in place, and the tenant must hand back the keys to the Tower Road duplex.</p><p><img src="/img/GABE-FB-COVER-100-1024x536.jpg" alt="Iranian shipping company evicts Sliema tenant over unpaid rent" /></p><p><em>Sources: Lovin Malta, Malta Today</em></p>]]></content:encoded>
     <pubDate>Thu, 24 Dec 2026 09:56:00 +0100</pubDate>
-    <guid isPermaLink="false">fd0979cb88eb86d20f30d11c040c4c7a</guid>
+    <guid isPermaLink="false">4cf5367f0c7222ae5ee9de9938570fcf</guid>
     <category>Courts &amp; Crime</category>
     <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-24</source>
     <media:content url="/img/GABE-FB-COVER-100-1024x536.jpg" medium="image" />
@@ -82,8 +142,8 @@
   <item>
     <title>54-year-old motorcyclist grievously injured in Marsa crash</title>
     <link>https://timesofmalta.com/article/motorcyclist-grievously-injured-marsa-traffic-accident.1139018</link>
-    <description>A 54-year-old man from Paola was grievously injured when the Harley-Davidson motorcycle he was riding collided with a Ford Ranger driven by a 44-year-old man from Kalkara. The crash happened at around 5pm on Wednesday on Aldo Moro Street in Marsa. The motorcyclist was given first aid on site and taken to Mater Dei Hospital. Police investigations are ongoing.</description>
-    <content:encoded><![CDATA[<p>A 54-year-old man from Paola was grievously injured when the Harley-Davidson motorcycle he was riding collided with a Ford Ranger driven by a 44-year-old man from Kalkara. The crash happened at around 5pm on Wednesday on Aldo Moro Street in Marsa. The motorcyclist was given first aid on site and taken to Mater Dei Hospital. Police investigations are ongoing.</p><p><img src="/img/incident-mutur-marsa.jpeg" alt="Motorcyclist seriously injured in Marsa traffic collision" /></p><p><em>Sources: Times of Malta, Malta Independent, Newsbook, Malta Today</em></p>]]></content:encoded>
+    <description>A 54-year-old motorcyclist was grievously injured when the Harley-Davidson motorcycle he was riding collided with a Ford Ranger driven by a 44-year-old man from Kalkara. The accident happened on Wednesday afternoon and was reported at around 5pm on Aldo Moro Street in Marsa. The motorcyclist was given first aid on site and taken to Mater Dei Hospital. Police investigations are ongoing.</description>
+    <content:encoded><![CDATA[<p>A 54-year-old motorcyclist was grievously injured when the Harley-Davidson motorcycle he was riding collided with a Ford Ranger driven by a 44-year-old man from Kalkara. The accident happened on Wednesday afternoon and was reported at around 5pm on Aldo Moro Street in Marsa. The motorcyclist was given first aid on site and taken to Mater Dei Hospital. Police investigations are ongoing.</p><p><img src="/img/incident-mutur-marsa.jpeg" alt="Motorcyclist seriously injured in Marsa traffic collision" /></p><p><em>Sources: Times of Malta, Malta Independent, Newsbook, Malta Today</em></p>]]></content:encoded>
     <pubDate>Thu, 24 Dec 2026 09:00:00 +0100</pubDate>
     <guid isPermaLink="false">383eab1c96e8c0747b6f439f26944f4a</guid>
     <category>Courts &amp; Crime</category>
@@ -106,8 +166,8 @@
   <item>
     <title>APS and BOV suspend online banking overnight amid cyber threats</title>
     <link>https://timesofmalta.com/article/aps-bov-suspend-online-banking-services-overnight-amid-cyber-threats.1139016</link>
-    <description>APS Bank and Bank of Valletta suspended their online and mobile banking services overnight as a precaution amid reports of cyber threats targeting Malta's banking infrastructure. Most services were restored by Thursday morning, with APS saying Bills Payment and Donations remained temporarily unavailable. The two banks have not specified the nature of the threats.</description>
-    <content:encoded><![CDATA[<p>APS Bank and Bank of Valletta suspended their online and mobile banking services overnight as a precaution amid reports of cyber threats targeting Malta&#x27;s banking infrastructure. Most services were restored by Thursday morning, with APS saying Bills Payment and Donations remained temporarily unavailable. The two banks have not specified the nature of the threats.</p><p><img src="/img/631eb04bb4129109deedab5bccd7018aaa8775f6-1798098372-ee70c618-1200x630.jpg" alt="APS and BOV banking services disrupted by cyber threats" /></p><p><em>Sources: Times of Malta, Newsbook, Lovin Malta, Malta Today</em></p>]]></content:encoded>
+    <description>APS Bank and Bank of Valletta suspended their online and mobile banking services overnight as a precaution amid reports of cyber threats targeting Malta's banking infrastructure. Most services were restored by Thursday morning, with APS saying Bills Payment and Donations remained temporarily unavailable. Bank of Valletta then suspended its online and mobile banking services again on Thursday afternoon after further threats were identified, saying customer accounts and funds "remain safe". Both banks said the interruptions were precautionary measures taken to protect customer information and funds.</description>
+    <content:encoded><![CDATA[<p>APS Bank and Bank of Valletta suspended their online and mobile banking services overnight as a precaution amid reports of cyber threats targeting Malta&#x27;s banking infrastructure. Most services were restored by Thursday morning, with APS saying Bills Payment and Donations remained temporarily unavailable. Bank of Valletta then suspended its online and mobile banking services again on Thursday afternoon after further threats were identified, saying customer accounts and funds &quot;remain safe&quot;. Both banks said the interruptions were precautionary measures taken to protect customer information and funds.</p><p><img src="/img/631eb04bb4129109deedab5bccd7018aaa8775f6-1798098372-ee70c618-1200x630.jpg" alt="APS and BOV banking services disrupted by cyber threats" /></p><p><em>Sources: Times of Malta, Newsbook, Lovin Malta, Malta Today, Malta Independent</em></p>]]></content:encoded>
     <pubDate>Thu, 24 Dec 2026 08:35:00 +0100</pubDate>
     <guid isPermaLink="false">d44bc013fd38c63440ffc4ce7773447f</guid>
     <category>Economy</category>
