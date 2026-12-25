@@ -9,8 +9,8 @@
   <link>https://maltanews.pages.dev/</link>
   <description>Daily Malta news digest, automated. Curated from local Maltese news sources.</description>
   <language>en-mt</language>
-  <lastBuildDate>Thu, 24 Dec 2026 17:21:06 +0100</lastBuildDate>
-  <pubDate>Thu, 24 Dec 2026 15:21:00 +0100</pubDate>
+  <lastBuildDate>Fri, 25 Dec 2026 06:31:29 +0100</lastBuildDate>
+  <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
   <generator>Hermes Malta News pipeline v3 + RSS</generator>
   <managingEditor>dejjem@gmail.com (Mark Micallef)</managingEditor>
   <atom:link href="https://maltanews.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
@@ -20,172 +20,88 @@
     <link>https://maltanews.pages.dev/</link>
   </image>
   <item>
-    <title>Motorcyclist grievously injured in Ħamrun collision</title>
-    <link>https://timesofmalta.com/article/motorcyclist-grievously-injured-hamrun-collision.1139054</link>
-    <description>A 31-year-old man from Birkirkara was grievously injured in a traffic accident in Ħamrun on Thursday morning. Police were called to Triq San Ġużepp at around 8.30am, where a Honda CB500 XA ridden by the 31-year-old collided with a Toyota Vitz driven by a 55-year-old man from Santa Venera. The motorcyclist was treated on site and taken to Mater Dei Hospital, where he was certified to have suffered grievous injuries. Police investigations are ongoing.</description>
-    <content:encoded><![CDATA[<p>A 31-year-old man from Birkirkara was grievously injured in a traffic accident in Ħamrun on Thursday morning. Police were called to Triq San Ġużepp at around 8.30am, where a Honda CB500 XA ridden by the 31-year-old collided with a Toyota Vitz driven by a 55-year-old man from Santa Venera. The motorcyclist was treated on site and taken to Mater Dei Hospital, where he was certified to have suffered grievous injuries. Police investigations are ongoing.</p><p><img src="/img/aa5716cae343323a364c7e20c9ba13e292e98ab6-1798122165-fc8deee9-1200x630.jpeg" alt="Motorcyclist grievously injured in Hamrun collision" /></p><p><em>Sources: Times of Malta, Malta Independent, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Thu, 24 Dec 2026 15:21:00 +0100</pubDate>
-    <guid isPermaLink="false">4fea33c495f6a9d25aaf0e47edfa05ac</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-24</source>
-    <media:content url="/img/aa5716cae343323a364c7e20c9ba13e292e98ab6-1798122165-fc8deee9-1200x630.jpeg" medium="image" />
-    <enclosure url="/img/aa5716cae343323a364c7e20c9ba13e292e98ab6-1798122165-fc8deee9-1200x630.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Keep the Maltese language alive abroad, President tells diaspora</title>
-    <link>https://timesofmalta.com/article/keep-maltese-language-alive-abroad-president-tells-diaspora.1139053</link>
-    <description>President Myriam Spiteri Debono used her annual Christmas message to the Maltese diaspora to stress the importance of continuing to speak and learn Maltese abroad. She appealed to emigrants to take the lead in using the available language courses, including online ones, so that Maltese remains a living language within the expatriate community as well as in Malta.</description>
-    <content:encoded><![CDATA[<p>President Myriam Spiteri Debono used her annual Christmas message to the Maltese diaspora to stress the importance of continuing to speak and learn Maltese abroad. She appealed to emigrants to take the lead in using the available language courses, including online ones, so that Maltese remains a living language within the expatriate community as well as in Malta.</p><p><img src="/img/0f244f1e6cd6c89e0ef6ece558f7f69a4c1d930d-1798120903-a9181c89-1200x630.jpeg" alt="President Myriam Spiteri Debono addresses the Maltese diaspora" /></p><p><em>Sources: Times of Malta, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Thu, 24 Dec 2026 15:08:00 +0100</pubDate>
-    <guid isPermaLink="false">aa9493ccf99aaf417e363ad6e39d4a53</guid>
+    <title>President calls for solidarity and dialogue free of prejudice in Christmas message</title>
+    <link>https://timesofmalta.com/article/listen-hold-different-views-president-says-christmas-message.1139058</link>
+    <description>President Myriam Spiteri Debono used her annual Christmas message to appeal for open-minded listening to those who hold different views, drawing a parallel between Malta's contribution to dialogue and peace among nations and the need for the same courtesy at home. She said unity and solidarity are a collective duty, highlighted continued economic growth and a safety net of benefits strengthened in Budget 2027, and noted measures against pension discrimination, tax cuts for young families and fostering and adoption incentives. She acknowledged that more can always be done as people aspire to a better life.</description>
+    <content:encoded><![CDATA[<p>President Myriam Spiteri Debono used her annual Christmas message to appeal for open-minded listening to those who hold different views, drawing a parallel between Malta&#x27;s contribution to dialogue and peace among nations and the need for the same courtesy at home. She said unity and solidarity are a collective duty, highlighted continued economic growth and a safety net of benefits strengthened in Budget 2027, and noted measures against pension discrimination, tax cuts for young families and fostering and adoption incentives. She acknowledged that more can always be done as people aspire to a better life.</p><p><img src="/img/697db41fc840557eba8cc9fb532a5c2e52f42976-1798130080-cf983398-1200x630.jpg" alt="President Myriam Spiteri Debono delivers her Christmas message" /></p><p><em>Sources: Times of Malta, Malta Independent, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">9f8edcf11c925d3dcab7537941813051</guid>
     <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-24</source>
-    <media:content url="/img/0f244f1e6cd6c89e0ef6ece558f7f69a4c1d930d-1798120903-a9181c89-1200x630.jpeg" medium="image" />
-    <enclosure url="/img/0f244f1e6cd6c89e0ef6ece558f7f69a4c1d930d-1798120903-a9181c89-1200x630.jpeg" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-25</source>
+    <media:content url="/img/697db41fc840557eba8cc9fb532a5c2e52f42976-1798130080-cf983398-1200x630.jpg" medium="image" />
+    <enclosure url="/img/697db41fc840557eba8cc9fb532a5c2e52f42976-1798130080-cf983398-1200x630.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>Loneliness accounts for nearly a third of welfare helpline calls</title>
-    <link>https://timesofmalta.com/article/minister-urges-experiencing-loneliness-reach-christmas.1139049</link>
-    <description>More than 3,200 calls concerning loneliness were received in 2025, accounting for nearly a third of all genuine calls to Malta's two social welfare helplines. On Christmas Eve, Social Policy and Family Minister Michael Falzon joined Permanent Secretary Mark Musu and officials from the Foundation for Social Welfare Services and the Social Care Standards Authority in answering calls to the 1772 helpline, to raise awareness of loneliness and social isolation during the festive season.</description>
-    <content:encoded><![CDATA[<p>More than 3,200 calls concerning loneliness were received in 2025, accounting for nearly a third of all genuine calls to Malta&#x27;s two social welfare helplines. On Christmas Eve, Social Policy and Family Minister Michael Falzon joined Permanent Secretary Mark Musu and officials from the Foundation for Social Welfare Services and the Social Care Standards Authority in answering calls to the 1772 helpline, to raise awareness of loneliness and social isolation during the festive season.</p><p><img src="/img/af892989c335e96a12d73e82ef2410f9b18045dd-1798120258-09c4a318-1200x630.jpeg" alt="Loneliness accounts for nearly a third of calls to Malta&#x27;s welfare helplines" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Thu, 24 Dec 2026 14:49:00 +0100</pubDate>
-    <guid isPermaLink="false">05f66aef1de07beccd1ad863da9459eb</guid>
+    <title>Archbishop Scicluna urges greater respect for everyone living in Malta</title>
+    <link>https://timesofmalta.com/article/show-greater-respect-towards-everyone-living-malta-archbishop.1139060</link>
+    <description>Archbishop Charles Scicluna asked for a society built on welcome, justice, peace, harmony and love in his Christmas message, describing Malta's increasingly multicultural society as a family of many different colours. He recalled the opening of the 'Maltese Hospital' section at HopeXchange in Kumasi, Ghana, and said the same respect owed to those abroad should be shown to neighbours and to those with whom people disagree, including online.</description>
+    <content:encoded><![CDATA[<p>Archbishop Charles Scicluna asked for a society built on welcome, justice, peace, harmony and love in his Christmas message, describing Malta&#x27;s increasingly multicultural society as a family of many different colours. He recalled the opening of the &#x27;Maltese Hospital&#x27; section at HopeXchange in Kumasi, Ghana, and said the same respect owed to those abroad should be shown to neighbours and to those with whom people disagree, including online.</p><p><img src="/img/86102be59c0eb65f23d6f7abae3fd51ae5eed56a-1798133760-2387d3e2-1200x630.jpg" alt="Archbishop Charles Scicluna during his Christmas message" /></p><p><em>Sources: Times of Malta, Malta Independent, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">79a68b5e2275b43619f5a3cd5b0d5579</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-25</source>
+    <media:content url="/img/86102be59c0eb65f23d6f7abae3fd51ae5eed56a-1798133760-2387d3e2-1200x630.jpg" medium="image" />
+    <enclosure url="/img/86102be59c0eb65f23d6f7abae3fd51ae5eed56a-1798133760-2387d3e2-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Alex Borg urges unity beyond the festive season</title>
+    <link>https://timesofmalta.com/article/what-unites-us-greater-divides-us-alex-borg.1139061</link>
+    <description>Opposition leader Alex Borg used his Christmas message to appeal for unity, urging people to make time for one another not only over the holidays but throughout the year, including those who are alone, unwell or struggling to make ends meet. He said people can care for each other even when they disagree, as what unites them is greater than what divides them.</description>
+    <content:encoded><![CDATA[<p>Opposition leader Alex Borg used his Christmas message to appeal for unity, urging people to make time for one another not only over the holidays but throughout the year, including those who are alone, unwell or struggling to make ends meet. He said people can care for each other even when they disagree, as what unites them is greater than what divides them.</p><p><img src="/img/3519ada71bb777871eaac1f51c720b2eb4fb13a9-1798137019-7e26cb86-1200x630.jpg" alt="Opposition leader Alex Borg" /></p><p><em>Sources: Times of Malta, Malta Independent, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">19b85cbc168459507f43f8954cba855f</guid>
     <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-24</source>
-    <media:content url="/img/af892989c335e96a12d73e82ef2410f9b18045dd-1798120258-09c4a318-1200x630.jpeg" medium="image" />
-    <enclosure url="/img/af892989c335e96a12d73e82ef2410f9b18045dd-1798120258-09c4a318-1200x630.jpeg" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-25</source>
+    <media:content url="/img/3519ada71bb777871eaac1f51c720b2eb4fb13a9-1798137019-7e26cb86-1200x630.jpg" medium="image" />
+    <enclosure url="/img/3519ada71bb777871eaac1f51c720b2eb4fb13a9-1798137019-7e26cb86-1200x630.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>Gozo trapper fined for using an illegal electronic bird caller</title>
-    <link>https://lovinmalta.com/news/local/watch-gozo-trapper-fined-after-being-caught-using-illegal-electronic-bird-caller/</link>
-    <description>A trapper in Gozo was fined after police caught him using an illegal electronic bird caller on Wednesday afternoon, according to the Malta Ranger Unit. Gozo police confiscated the device and fined the trapper as per SL 549.42. The unit said the site was one of several across Gozo where it has documented such offences for years, and raised concerns about a lack of dedicated Environmental Protection Unit patrols on the island.</description>
-    <content:encoded><![CDATA[<p>A trapper in Gozo was fined after police caught him using an illegal electronic bird caller on Wednesday afternoon, according to the Malta Ranger Unit. Gozo police confiscated the device and fined the trapper as per SL 549.42. The unit said the site was one of several across Gozo where it has documented such offences for years, and raised concerns about a lack of dedicated Environmental Protection Unit patrols on the island.</p><p><img src="/img/GABE-FB-COVER-2026-12-24T130623.932-1024x536.jpg" alt="Gozo trapper fined for using an illegal electronic bird caller" /></p><p><em>Sources: Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Thu, 24 Dec 2026 14:07:00 +0100</pubDate>
-    <guid isPermaLink="false">1a9f2aa1c1902ad869415c199c6eb197</guid>
+    <title>Police search for 15-year-old girl last seen in Iklin</title>
+    <link>https://timesofmalta.com/article/police-searching-missing-15yearold-girl.1139059</link>
+    <description>Police are appealing for information on Buglem Su Kardas, 15, who was reported missing on Thursday and was last seen in Iklin wearing brown leggings. Anyone with information is asked to contact the police confidentially on 2122 4001 or 119, or at the nearest police station.</description>
+    <content:encoded><![CDATA[<p>Police are appealing for information on Buglem Su Kardas, 15, who was reported missing on Thursday and was last seen in Iklin wearing brown leggings. Anyone with information is asked to contact the police confidentially on 2122 4001 or 119, or at the nearest police station.</p><p><img src="/img/684ab8c42168ec4b15e24baf0841d6b608fd0b97-1798131378-b758b6d3-1200x630.jpg" alt="Police appeal over missing 15-year-old girl" /></p><p><em>Sources: Times of Malta, Lovin Malta, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">5b03d3c86eb50c3ded1228fc45a99f7e</guid>
     <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-24</source>
-    <media:content url="/img/GABE-FB-COVER-2026-12-24T130623.932-1024x536.jpg" medium="image" />
-    <enclosure url="/img/GABE-FB-COVER-2026-12-24T130623.932-1024x536.jpg" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-25</source>
+    <media:content url="/img/684ab8c42168ec4b15e24baf0841d6b608fd0b97-1798131378-b758b6d3-1200x630.jpg" medium="image" />
+    <enclosure url="/img/684ab8c42168ec4b15e24baf0841d6b608fd0b97-1798131378-b758b6d3-1200x630.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>Prison guard arrested on suspicion of acting as inmates' messenger</title>
-    <link>https://timesofmalta.com/article/prison-guard-arrested-suspicion-acting-inmates-messenger.1139044</link>
-    <description>A prison guard was arrested on Thursday morning at the Corradino prison complex, suspected of relaying information to high-profile inmates. The Home Affairs Ministry said a correctional officer was helping police with an ongoing investigation and would not comment further, while a police spokesperson said a prison guard was also helping. The arrest follows a series of mobile phone discoveries in cells, including one found on Tuesday, and Home Affairs minister Glenn Bedingfield's pledge to tighten prison security.</description>
-    <content:encoded><![CDATA[<p>A prison guard was arrested on Thursday morning at the Corradino prison complex, suspected of relaying information to high-profile inmates. The Home Affairs Ministry said a correctional officer was helping police with an ongoing investigation and would not comment further, while a police spokesperson said a prison guard was also helping. The arrest follows a series of mobile phone discoveries in cells, including one found on Tuesday, and Home Affairs minister Glenn Bedingfield&#x27;s pledge to tighten prison security.</p><p><img src="/img/03786c338f078a6b730498a29cec57da3ff3f401-1798115064-3af36aa0-1200x630.jpg" alt="Prison guard arrested on suspicion of passing phones to inmates" /></p><p><em>Sources: Times of Malta, Newsbook, Malta Today</em></p>]]></content:encoded>
-    <pubDate>Thu, 24 Dec 2026 13:25:00 +0100</pubDate>
-    <guid isPermaLink="false">3de5e7424cde99b393c63b239f054d84</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-24</source>
-    <media:content url="/img/03786c338f078a6b730498a29cec57da3ff3f401-1798115064-3af36aa0-1200x630.jpg" medium="image" />
-    <enclosure url="/img/03786c338f078a6b730498a29cec57da3ff3f401-1798115064-3af36aa0-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Malta tops EU rankings for frequent online shopping</title>
-    <link>https://lovinmalta.com/news/local/malta-tops-eu-rankings-for-frequent-online-shopping/</link>
-    <description>According to 2025 Eurostat figures, Malta has the highest share of frequent online shoppers among all 27 EU member states, topping the ranking at 33%. The figure was shared in a festive EU social media post.</description>
-    <content:encoded><![CDATA[<p>According to 2025 Eurostat figures, Malta has the highest share of frequent online shoppers among all 27 EU member states, topping the ranking at 33%. The figure was shared in a festive EU social media post.</p><p><img src="/img/GABE-FB-COVER-2026-12-24T112537.819-1024x536.jpg" alt="Malta tops EU rankings for frequent online shopping" /></p><p><em>Sources: Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Thu, 24 Dec 2026 11:42:00 +0100</pubDate>
-    <guid isPermaLink="false">3e9b223c005c20da0705b5636ff8bf28</guid>
-    <category>General</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-24</source>
-    <media:content url="/img/GABE-FB-COVER-2026-12-24T112537.819-1024x536.jpg" medium="image" />
-    <enclosure url="/img/GABE-FB-COVER-2026-12-24T112537.819-1024x536.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Gozo Tourism Association welcomes new tourism minister</title>
-    <link>https://timesofmalta.com/article/gozo-tourism-association-confident-new-minister-experience-commitment.1139032</link>
-    <description>The Gozo Tourism Association said it looks forward to a strong working relationship with Franco Mercieca, who replaced Jo Etienne Abela as tourism minister this week after Abela resigned. The GTA expressed confidence in Mercieca's experience and commitment, and said it will work with him and the Malta Tourism Authority on the specific challenges and opportunities facing Gozo as a distinct tourism destination.</description>
-    <content:encoded><![CDATA[<p>The Gozo Tourism Association said it looks forward to a strong working relationship with Franco Mercieca, who replaced Jo Etienne Abela as tourism minister this week after Abela resigned. The GTA expressed confidence in Mercieca&#x27;s experience and commitment, and said it will work with him and the Malta Tourism Authority on the specific challenges and opportunities facing Gozo as a distinct tourism destination.</p><p><img src="/img/opr23122006_04.jpg" alt="Gozo Tourism Association statement welcoming the new tourism minister" /></p><p><em>Sources: Times of Malta, Malta Independent, Malta Today</em></p>]]></content:encoded>
-    <pubDate>Thu, 24 Dec 2026 11:35:00 +0100</pubDate>
-    <guid isPermaLink="false">e04df6b719c49342ce87556269d193a9</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-24</source>
-    <media:content url="/img/opr23122006_04.jpg" medium="image" />
-    <enclosure url="/img/opr23122006_04.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>President Metsola calls for unity, hope and peace at Christmas</title>
-    <link>https://www.independent.com.mt/articles/2026-12-24/local-news/President-Metsola-s-Christmas-message-What-unites-us-will-always-be-greater-than-what-sets-us-apart-6736295745</link>
-    <description>European Parliament President Roberta Metsola used her Christmas message to stress unity, solidarity and responsibility towards one another, describing the festive lights as a reminder to be a source of light within communities. She also reflected on Europe's promise to stand tall in the world and to be there for its people and families.</description>
-    <content:encoded><![CDATA[<p>European Parliament President Roberta Metsola used her Christmas message to stress unity, solidarity and responsibility towards one another, describing the festive lights as a reminder to be a source of light within communities. She also reflected on Europe&#x27;s promise to stand tall in the world and to be there for its people and families.</p><p><img src="/img/Roberta-Metsola-Milied.jpeg" alt="President Roberta Metsola Christmas message" /></p><p><em>Sources: Malta Independent, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Thu, 24 Dec 2026 11:28:00 +0100</pubDate>
-    <guid isPermaLink="false">d25fc1efbc81e075f90e1b5e8e447b96</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-24</source>
-    <media:content url="/img/Roberta-Metsola-Milied.jpeg" medium="image" />
-    <enclosure url="/img/Roberta-Metsola-Milied.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Woman and dog rescued from kitchen fire in Santa Luċija</title>
-    <link>https://timesofmalta.com/article/woman-dog-rescued-kitchen-fire-santa-lucija.1139030</link>
-    <description>Civil Protection firefighters tackled a kitchen fire at a Santa Luċija residence on Thursday morning, called in just after 9.30am. A woman and her dog were safely evacuated from the property while firefighting operations continued, and ventilation procedures were carried out afterwards.</description>
-    <content:encoded><![CDATA[<p>Civil Protection firefighters tackled a kitchen fire at a Santa Luċija residence on Thursday morning, called in just after 9.30am. A woman and her dog were safely evacuated from the property while firefighting operations continued, and ventilation procedures were carried out afterwards.</p><p><img src="/img/c30ba4b95c101d1056a799e084375715351907b0-1798107878-aa83743e-1200x630.jpg" alt="Civil Protection firefighters at a kitchen fire in Santa Lucija" /></p><p><em>Sources: Times of Malta, Newsbook, Lovin Malta, Malta Independent</em></p>]]></content:encoded>
-    <pubDate>Thu, 24 Dec 2026 11:20:00 +0100</pubDate>
-    <guid isPermaLink="false">f42d3cd6fcd30193b74e61f13de8f173</guid>
-    <category>General</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-24</source>
-    <media:content url="/img/c30ba4b95c101d1056a799e084375715351907b0-1798107878-aa83743e-1200x630.jpg" medium="image" />
-    <enclosure url="/img/c30ba4b95c101d1056a799e084375715351907b0-1798107878-aa83743e-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Sliema tenant loses appeal over €87,000 rent owed to Iranian shipping line</title>
-    <link>https://lovinmalta.com/news/local/irans-shipping-company-evicts-sliema-tenant-over-e87000-in-unpaid-rent/</link>
-    <description>A Sliema tenant has lost his appeal against an eviction order and must pay almost €87,000 in outstanding rent to Iran's sanctioned state-owned shipping line, IRISL. The court left both the eviction order and the bill in place, and the tenant must hand back the keys to the Tower Road duplex.</description>
-    <content:encoded><![CDATA[<p>A Sliema tenant has lost his appeal against an eviction order and must pay almost €87,000 in outstanding rent to Iran&#x27;s sanctioned state-owned shipping line, IRISL. The court left both the eviction order and the bill in place, and the tenant must hand back the keys to the Tower Road duplex.</p><p><img src="/img/GABE-FB-COVER-100-1024x536.jpg" alt="Iranian shipping company evicts Sliema tenant over unpaid rent" /></p><p><em>Sources: Lovin Malta, Malta Today</em></p>]]></content:encoded>
-    <pubDate>Thu, 24 Dec 2026 09:56:00 +0100</pubDate>
-    <guid isPermaLink="false">4cf5367f0c7222ae5ee9de9938570fcf</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-24</source>
-    <media:content url="/img/GABE-FB-COVER-100-1024x536.jpg" medium="image" />
-    <enclosure url="/img/GABE-FB-COVER-100-1024x536.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>54-year-old motorcyclist grievously injured in Marsa crash</title>
-    <link>https://timesofmalta.com/article/motorcyclist-grievously-injured-marsa-traffic-accident.1139018</link>
-    <description>A 54-year-old motorcyclist was grievously injured when the Harley-Davidson motorcycle he was riding collided with a Ford Ranger driven by a 44-year-old man from Kalkara. The accident happened on Wednesday afternoon and was reported at around 5pm on Aldo Moro Street in Marsa. The motorcyclist was given first aid on site and taken to Mater Dei Hospital. Police investigations are ongoing.</description>
-    <content:encoded><![CDATA[<p>A 54-year-old motorcyclist was grievously injured when the Harley-Davidson motorcycle he was riding collided with a Ford Ranger driven by a 44-year-old man from Kalkara. The accident happened on Wednesday afternoon and was reported at around 5pm on Aldo Moro Street in Marsa. The motorcyclist was given first aid on site and taken to Mater Dei Hospital. Police investigations are ongoing.</p><p><img src="/img/incident-mutur-marsa.jpeg" alt="Motorcyclist seriously injured in Marsa traffic collision" /></p><p><em>Sources: Times of Malta, Malta Independent, Newsbook, Malta Today</em></p>]]></content:encoded>
-    <pubDate>Thu, 24 Dec 2026 09:00:00 +0100</pubDate>
-    <guid isPermaLink="false">383eab1c96e8c0747b6f439f26944f4a</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-24</source>
-    <media:content url="/img/incident-mutur-marsa.jpeg" medium="image" />
-    <enclosure url="/img/incident-mutur-marsa.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Missing 14-year-old found safe and sound</title>
-    <link>https://timesofmalta.com/article/teenager-reported-missing.1138996</link>
-    <description>Amber Graziella Apap, 14, has been found safe and sound, police confirmed on Thursday, after being reported missing on Wednesday when she was last seen in the Mosta area. The police had issued a public appeal for assistance and thanked the public for its help.</description>
-    <content:encoded><![CDATA[<p>Amber Graziella Apap, 14, has been found safe and sound, police confirmed on Thursday, after being reported missing on Wednesday when she was last seen in the Mosta area. The police had issued a public appeal for assistance and thanked the public for its help.</p><p><img src="/img/05f42eb059d5e9f01765c98dfeeec951dc3d3f05-1798028560-63dd4c3a-1200x630.jpg" alt="Missing teenager Amber Graziella Apap found safe and sound" /></p><p><em>Sources: Times of Malta, Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Thu, 24 Dec 2026 09:00:00 +0100</pubDate>
-    <guid isPermaLink="false">cfff7e3a6c6b4aedaba1f7c070a27994</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-24</source>
-    <media:content url="/img/05f42eb059d5e9f01765c98dfeeec951dc3d3f05-1798028560-63dd4c3a-1200x630.jpg" medium="image" />
-    <enclosure url="/img/05f42eb059d5e9f01765c98dfeeec951dc3d3f05-1798028560-63dd4c3a-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>APS and BOV suspend online banking overnight amid cyber threats</title>
-    <link>https://timesofmalta.com/article/aps-bov-suspend-online-banking-services-overnight-amid-cyber-threats.1139016</link>
-    <description>APS Bank and Bank of Valletta suspended their online and mobile banking services overnight as a precaution amid reports of cyber threats targeting Malta's banking infrastructure. Most services were restored by Thursday morning, with APS saying Bills Payment and Donations remained temporarily unavailable. Bank of Valletta then suspended its online and mobile banking services again on Thursday afternoon after further threats were identified, saying customer accounts and funds "remain safe". Both banks said the interruptions were precautionary measures taken to protect customer information and funds.</description>
-    <content:encoded><![CDATA[<p>APS Bank and Bank of Valletta suspended their online and mobile banking services overnight as a precaution amid reports of cyber threats targeting Malta&#x27;s banking infrastructure. Most services were restored by Thursday morning, with APS saying Bills Payment and Donations remained temporarily unavailable. Bank of Valletta then suspended its online and mobile banking services again on Thursday afternoon after further threats were identified, saying customer accounts and funds &quot;remain safe&quot;. Both banks said the interruptions were precautionary measures taken to protect customer information and funds.</p><p><img src="/img/631eb04bb4129109deedab5bccd7018aaa8775f6-1798098372-ee70c618-1200x630.jpg" alt="APS and BOV banking services disrupted by cyber threats" /></p><p><em>Sources: Times of Malta, Newsbook, Lovin Malta, Malta Today, Malta Independent</em></p>]]></content:encoded>
-    <pubDate>Thu, 24 Dec 2026 08:35:00 +0100</pubDate>
-    <guid isPermaLink="false">d44bc013fd38c63440ffc4ce7773447f</guid>
+    <title>Mosta restaurant offers free Christmas meal to those in need or alone</title>
+    <link>https://newsbook.com.mt/hadd-mghandu-jqatta-l-milied-bil-guh-jew-wahdu-ristorant-fil-mosta-joffri-ikla-bxejn/</link>
+    <description>Bodega, a restaurant in Mosta, said it will open its doors on Christmas Day to offer a free meal to people and families facing financial difficulties or spending the holiday on their own. The initiative will run between 11am and 3pm and applies to those dining in, who must show the published post to a staff member before ordering.</description>
+    <content:encoded><![CDATA[<p>Bodega, a restaurant in Mosta, said it will open its doors on Christmas Day to offer a free meal to people and families facing financial difficulties or spending the holiday on their own. The initiative will run between 11am and 3pm and applies to those dining in, who must show the published post to a staff member before ordering.</p><p><img src="/img/josh-withers-ZDogPfR_Xd4-unsplash.jpg" alt="Restaurant table set for a meal" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
+    <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">1c3c6297ea8fa9204f9930510bbc7877</guid>
     <category>Economy</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-24</source>
-    <media:content url="/img/631eb04bb4129109deedab5bccd7018aaa8775f6-1798098372-ee70c618-1200x630.jpg" medium="image" />
-    <enclosure url="/img/631eb04bb4129109deedab5bccd7018aaa8775f6-1798098372-ee70c618-1200x630.jpg" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-25</source>
+    <media:content url="/img/josh-withers-ZDogPfR_Xd4-unsplash.jpg" medium="image" />
+    <enclosure url="/img/josh-withers-ZDogPfR_Xd4-unsplash.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>Christmas Eve supermoon lights up Maltese skies</title>
-    <link>https://www.independent.com.mt/articles/2026-12-24/local-news/Supermoon-illuminates-the-skies-over-Malta-on-the-morning-of-Christmas-Eve-6736295739</link>
-    <description>The last and biggest supermoon of 2026, the December Cold Moon, reached peak fullness in the early hours of Thursday, about 357,000km from Earth and the largest since 2018, according to the UK's Met Office. Local photographers captured the moon above Madliena Tower and Mellieħa, and it is expected to stay almost full on Christmas Day.</description>
-    <content:encoded><![CDATA[<p>The last and biggest supermoon of 2026, the December Cold Moon, reached peak fullness in the early hours of Thursday, about 357,000km from Earth and the largest since 2018, according to the UK&#x27;s Met Office. Local photographers captured the moon above Madliena Tower and Mellieħa, and it is expected to stay almost full on Christmas Day.</p><p><img src="/img/963e379d1625.jpg" alt="Christmas Eve supermoon over Malta" /></p><p><em>Sources: Malta Independent, Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Thu, 24 Dec 2026 07:20:00 +0100</pubDate>
-    <guid isPermaLink="false">3225bdad0864743f071baa808f65488c</guid>
-    <category>General</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-24</source>
-    <media:content url="/img/963e379d1625.jpg" medium="image" />
-    <enclosure url="/img/963e379d1625.jpg" length="0" type="image/jpeg" />
+    <title>Woman hospitalised after feeling unwell on Sicily-to-Malta ferry</title>
+    <link>https://newsbook.com.mt/mara-l-isptar-wara-li-hassitha-ma-tiflahx-waqt-vjagg-minn-sqallija-lejn-malta/</link>
+    <description>A woman was hospitalised after feeling unwell during the 9:30pm Virtu Ferries sailing from Sicily to Malta on Monday night. Sandra Alessi thanked the crew and management for their kindness and care, saying her mother is still in hospital but is recovering well. The case was highlighted to thank the crew for its assistance during the difficult moment.</description>
+    <content:encoded><![CDATA[<p>A woman was hospitalised after feeling unwell during the 9:30pm Virtu Ferries sailing from Sicily to Malta on Monday night. Sandra Alessi thanked the crew and management for their kindness and care, saying her mother is still in hospital but is recovering well. The case was highlighted to thank the crew for its assistance during the difficult moment.</p><p><img src="/img/293A7629.HIGH-RES.jpg" alt="Virtu Ferries vessel" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
+    <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">1e8a013d4689efa5f86614c347b3d0d8</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-25</source>
+    <media:content url="/img/293A7629.HIGH-RES.jpg" medium="image" />
+    <enclosure url="/img/293A7629.HIGH-RES.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Santa Paws launches Christmas donation drive for abandoned dogs</title>
+    <link>https://lovinmalta.com/news/streetmedia-rss/santa-paws-christmas-collection-calls-for-donations-to-help-maltas-abandoned-dogs/</link>
+    <description>Santa Paws 2026 is collecting essential supplies for the Association for Abandoned Animals until 6 January 2027, following an urgent appeal for bedding. Sheets, towels, blankets, wet dog food and cleaning products can be dropped off at the Qormi Local Council offices between 8am and 1pm from 28 to 31 December and from 4 to 6 January. The initiative is organised by Ruth Zammit DeBono and her miniature poodle Roy, with the support of Qormi Local Council.</description>
+    <content:encoded><![CDATA[<p>Santa Paws 2026 is collecting essential supplies for the Association for Abandoned Animals until 6 January 2027, following an urgent appeal for bedding. Sheets, towels, blankets, wet dog food and cleaning products can be dropped off at the Qormi Local Council offices between 8am and 1pm from 28 to 31 December and from 4 to 6 January. The initiative is organised by Ruth Zammit DeBono and her miniature poodle Roy, with the support of Qormi Local Council.</p><p><img src="/img/GABE-FB-COVER-2026-12-24T164744.109-1024x536.jpg" alt="Santa Paws Christmas donation drive" /></p><p><em>Sources: Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">d1b619488b4f6e5e7671219898485ca9</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-25</source>
+    <media:content url="/img/GABE-FB-COVER-2026-12-24T164744.109-1024x536.jpg" medium="image" />
+    <enclosure url="/img/GABE-FB-COVER-2026-12-24T164744.109-1024x536.jpg" length="0" type="image/jpeg" />
   </item>
 </channel>
 </rss>
