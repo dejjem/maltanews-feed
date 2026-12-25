@@ -9,8 +9,8 @@
   <link>https://maltanews.pages.dev/</link>
   <description>Daily Malta news digest, automated. Curated from local Maltese news sources.</description>
   <language>en-mt</language>
-  <lastBuildDate>Fri, 25 Dec 2026 13:29:44 +0100</lastBuildDate>
-  <pubDate>Fri, 25 Dec 2026 12:18:00 +0100</pubDate>
+  <lastBuildDate>Fri, 25 Dec 2026 16:30:05 +0100</lastBuildDate>
+  <pubDate>Fri, 25 Dec 2026 16:07:00 +0100</pubDate>
   <generator>Hermes Malta News pipeline v3 + RSS</generator>
   <managingEditor>dejjem@gmail.com (Mark Micallef)</managingEditor>
   <atom:link href="https://maltanews.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
@@ -19,6 +19,42 @@
     <title>Malta News Today</title>
     <link>https://maltanews.pages.dev/</link>
   </image>
+  <item>
+    <title>Maltese florist decorates St Peter's Basilica for Christmas</title>
+    <link>https://newsbook.com.mt/fjorista-malti-jzejjen-il-bazilika-ta-san-pietru-ghall-milied-2/</link>
+    <description>St Peter's Basilica was decorated with flowers by Maltese florist David Grech for the Christmas celebrations, with Pope Leo XIV presiding over Mass at the basilica. Grech, a nurse and long-time SOS Malta volunteer, first worked at St Peter's after a 2023 humanitarian mission to Turkey, when a Vatican florist invited him to take charge of the floral arrangements during the Holy Week. He now works with an international team on the arrangements, this time on a voluntary basis.</description>
+    <content:encoded><![CDATA[<p>St Peter&#x27;s Basilica was decorated with flowers by Maltese florist David Grech for the Christmas celebrations, with Pope Leo XIV presiding over Mass at the basilica. Grech, a nurse and long-time SOS Malta volunteer, first worked at St Peter&#x27;s after a 2023 humanitarian mission to Turkey, when a Vatican florist invited him to take charge of the floral arrangements during the Holy Week. He now works with an international team on the arrangements, this time on a voluntary basis.</p><p><img src="/img/David-Grech-florist-fjuri-Vatikan-6.jpeg" alt="Maltese florist decorating St Peter&#x27;s Basilica for Christmas" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
+    <pubDate>Fri, 25 Dec 2026 16:07:00 +0100</pubDate>
+    <guid isPermaLink="false">09b0bcb755f4b5009f6157f057b46539</guid>
+    <category>Health &amp; Education</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-25</source>
+    <media:content url="/img/David-Grech-florist-fjuri-Vatikan-6.jpeg" medium="image" />
+    <enclosure url="/img/David-Grech-florist-fjuri-Vatikan-6.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Record 660 attend Caritas Malta's Christmas lunch</title>
+    <link>https://timesofmalta.com/article/record-number-people-attend-caritas-christmas-lunch.1139069</link>
+    <description>A record 660 people attended Caritas Malta's 12th annual Christmas lunch, held at the Archbishop's Curia and open to anyone wishing to spend Christmas Day in the company of others. A Caritas spokesperson said attendance was up from 600 last year, with more than 100 volunteers helping to organise and serve the event. Caritas Malta director Anthony Gatt said the occasion went beyond a meal, offering company to people facing loneliness over the festive season.</description>
+    <content:encoded><![CDATA[<p>A record 660 people attended Caritas Malta&#x27;s 12th annual Christmas lunch, held at the Archbishop&#x27;s Curia and open to anyone wishing to spend Christmas Day in the company of others. A Caritas spokesperson said attendance was up from 600 last year, with more than 100 volunteers helping to organise and serve the event. Caritas Malta director Anthony Gatt said the occasion went beyond a meal, offering company to people facing loneliness over the festive season.</p><p><img src="/img/0a29b743d3d0cb2eed5bd1cbcfde0bf5effa706a-1798207628-35670e2f-1200x630.jpeg" alt="Caritas Christmas lunch held at the Archbishop&#x27;s Curia" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Fri, 25 Dec 2026 15:17:00 +0100</pubDate>
+    <guid isPermaLink="false">51875209c9b7c1c1e4baa3e5d6a5f2ee</guid>
+    <category>General</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-25</source>
+    <media:content url="/img/0a29b743d3d0cb2eed5bd1cbcfde0bf5effa706a-1798207628-35670e2f-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/0a29b743d3d0cb2eed5bd1cbcfde0bf5effa706a-1798207628-35670e2f-1200x630.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>AFM helicopter lands on tanker to evacuate crew member in Christmas Day rescue</title>
+    <link>https://lovinmalta.com/news/local/watch-afm-helicopter-lands-on-tanker-to-evacuate-crew-member-in-christmas-day-rescue/</link>
+    <description>The Armed Forces of Malta carried out an emergency medical evacuation on Christmas morning after a crew member aboard a tanker east of Malta required medical assistance. The Rescue Coordination Centre alerted the AFM, which dispatched a helicopter that landed directly on the vessel's deck, and the patient was airlifted to the Mater Dei Hospital helipad and handed over to medical staff. The nature of the emergency and the patient's condition were not disclosed.</description>
+    <content:encoded><![CDATA[<p>The Armed Forces of Malta carried out an emergency medical evacuation on Christmas morning after a crew member aboard a tanker east of Malta required medical assistance. The Rescue Coordination Centre alerted the AFM, which dispatched a helicopter that landed directly on the vessel&#x27;s deck, and the patient was airlifted to the Mater Dei Hospital helipad and handed over to medical staff. The nature of the emergency and the patient&#x27;s condition were not disclosed.</p><p><img src="/img/Dylan-Covers-3-2026-12-25T134219.386-1024x536.jpg" alt="AFM helicopter lands on tanker to evacuate crew member" /></p><p><em>Sources: Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Fri, 25 Dec 2026 13:47:00 +0100</pubDate>
+    <guid isPermaLink="false">0797c2c118cce84a1e80f07e81c712ec</guid>
+    <category>Health &amp; Education</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-25</source>
+    <media:content url="/img/Dylan-Covers-3-2026-12-25T134219.386-1024x536.jpg" medium="image" />
+    <enclosure url="/img/Dylan-Covers-3-2026-12-25T134219.386-1024x536.jpg" length="0" type="image/jpeg" />
+  </item>
   <item>
     <title>All'Antico Vinaio treats 150 people at Valletta soup kitchen</title>
     <link>https://lovinmalta.com/news/local/allantico-vinaio-brings-a-taste-of-italy-to-over-150-people-at-valletta-soup-kitchen/</link>
@@ -178,8 +214,8 @@
   <item>
     <title>Missing 15-year-old girl from Iklin found safe and sound</title>
     <link>https://timesofmalta.com/article/missing-teenager-found-safe-sound.1139067</link>
-    <description>Police confirmed on Christmas morning that a 15-year-old girl reported missing from Iklin has been found safe and sound and is no longer missing. Buglem Su Kardas was reported missing on Thursday, after last being seen in Iklin wearing brown leggings, prompting a public appeal. The police thanked members of the public who shared the appeal online. No further details on where she was found were released.</description>
-    <content:encoded><![CDATA[<p>Police confirmed on Christmas morning that a 15-year-old girl reported missing from Iklin has been found safe and sound and is no longer missing. Buglem Su Kardas was reported missing on Thursday, after last being seen in Iklin wearing brown leggings, prompting a public appeal. The police thanked members of the public who shared the appeal online. No further details on where she was found were released.</p><p><img src="/img/d5382630a11b4925347dac43f5246eb9c201a124-1798182433-eda029ee-1200x630.jpg" alt="Police appeal: missing teenager found safe and sound" /></p><p><em>Sources: Times of Malta, Lovin Malta</em></p>]]></content:encoded>
+    <description>Police confirmed on Christmas morning that a 15-year-old girl reported missing from Iklin has been found safe and sound and is no longer missing. Buglem Su Kardas was reported missing on Thursday, after last being seen in Iklin wearing brown leggings, prompting a public appeal. The police thanked members of the public who shared the appeal online, and no further details on where she was found were released.</description>
+    <content:encoded><![CDATA[<p>Police confirmed on Christmas morning that a 15-year-old girl reported missing from Iklin has been found safe and sound and is no longer missing. Buglem Su Kardas was reported missing on Thursday, after last being seen in Iklin wearing brown leggings, prompting a public appeal. The police thanked members of the public who shared the appeal online, and no further details on where she was found were released.</p><p><img src="/img/d5382630a11b4925347dac43f5246eb9c201a124-1798182433-eda029ee-1200x630.jpg" alt="Police appeal: missing teenager found safe and sound" /></p><p><em>Sources: Times of Malta, Lovin Malta</em></p>]]></content:encoded>
     <pubDate>Fri, 25 Dec 2026 08:08:00 +0100</pubDate>
     <guid isPermaLink="false">621c8db9ce1040940982a71b1d3fe8fd</guid>
     <category>Courts &amp; Crime</category>
@@ -203,7 +239,7 @@
     <title>List of pharmacies open on Christmas Day published</title>
     <link>https://timesofmalta.com/article/pharmacies-open-today-december-25-2026.1139000</link>
     <description>Pharmacies across Malta are open on Christmas Day between 9am and 12pm and 4pm to 7pm, with the list of participating outlets published by the health authorities. Pharmacies on duty include Chemimart in Valletta, Thomas's in Ħamrun, Evans in Qormi and Brown's Quad in Birkirkara, together with outlets in San Ġwann, Paceville, Sliema and Naxxar.</description>
-    <content:encoded><![CDATA[<p>Pharmacies across Malta are open on Christmas Day between 9am and 12pm and 4pm to 7pm, with the list of participating outlets published by the health authorities. Pharmacies on duty include Chemimart in Valletta, Thomas&#x27;s in Ħamrun, Evans in Qormi and Brown&#x27;s Quad in Birkirkara, together with outlets in San Ġwann, Paceville, Sliema and Naxxar.</p><p><img src="/img/624d5b0c9b7cccdceb8bc91d72f9c500a44bf04a-1798033618-bc91471f-1200x630.jpeg" alt="Pharmacies open on Christmas Day" /></p><p><em>Sources: Times of Malta, Malta Independent</em></p>]]></content:encoded>
+    <content:encoded><![CDATA[<p>Pharmacies across Malta are open on Christmas Day between 9am and 12pm and 4pm to 7pm, with the list of participating outlets published by the health authorities. Pharmacies on duty include Chemimart in Valletta, Thomas&#x27;s in Ħamrun, Evans in Qormi and Brown&#x27;s Quad in Birkirkara, together with outlets in San Ġwann, Paceville, Sliema and Naxxar.</p><p><img src="/img/624d5b0c9b7cccdceb8bc91d72f9c500a44bf04a-1798033618-bc91471f-1200x630.jpeg" alt="Pharmacies open on Christmas Day" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
     <pubDate>Fri, 25 Dec 2026 06:33:00 +0100</pubDate>
     <guid isPermaLink="false">570902f1cc93998e90646d274b30ea49</guid>
     <category>Health &amp; Education</category>
