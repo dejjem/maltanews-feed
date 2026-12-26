@@ -9,8 +9,8 @@
   <link>https://maltanews.pages.dev/</link>
   <description>Daily Malta news digest, automated. Curated from local Maltese news sources.</description>
   <language>en-mt</language>
-  <lastBuildDate>Sat, 26 Dec 2026 13:33:49 +0100</lastBuildDate>
-  <pubDate>Sat, 26 Dec 2026 12:00:00 +0100</pubDate>
+  <lastBuildDate>Sat, 26 Dec 2026 16:30:46 +0100</lastBuildDate>
+  <pubDate>Sat, 26 Dec 2026 16:00:00 +0100</pubDate>
   <generator>Hermes Malta News pipeline v3 + RSS</generator>
   <managingEditor>dejjem@gmail.com (Mark Micallef)</managingEditor>
   <atom:link href="https://maltanews.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
@@ -19,6 +19,42 @@
     <title>Malta News Today</title>
     <link>https://maltanews.pages.dev/</link>
   </image>
+  <item>
+    <title>Pharmacies open on Sunday 27 December</title>
+    <link>https://newsbook.com.mt/spizeriji-miftuha-l-hadd-27-ta-dicembru/</link>
+    <description>Pharmacies across Malta will open on Sunday 27 December, with the sector’s published list of opening hours and on-call arrangements available for residents who need medication over the holiday weekend.</description>
+    <content:encoded><![CDATA[<p>Pharmacies across Malta will open on Sunday 27 December, with the sector’s published list of opening hours and on-call arrangements available for residents who need medication over the holiday weekend.</p><p><img src="/img/Pharm3.jpg" alt="Pharmacy counter in Malta" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
+    <pubDate>Sat, 26 Dec 2026 16:00:00 +0100</pubDate>
+    <guid isPermaLink="false">6710e1a69ebaa8863596c15a9987dcdf</guid>
+    <category>General</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-26</source>
+    <media:content url="/img/Pharm3.jpg" medium="image" />
+    <enclosure url="/img/Pharm3.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Police officer blinded in line of duty completes POLRUN for L-Istrina</title>
+    <link>https://timesofmalta.com/article/johann-vella-blinded-officer-police-run-istrina.1139083</link>
+    <description>Sergeant Johann Vella, who was shot in the face and neck during a police operation in Ta’ Giorni earlier this year and left critically injured and blinded, took part in the police force charity event POLRUN on Saturday morning. Tethered to his brother and flanked by Police Commissioner Angelo Gafa, he completed the 5km Coast Road run from Kennedy Grove in St Paul’s Bay to Baħar iċ-Ċagħaq. President Myriam Spiteri Debono and Home Affairs Minister Glenn Bedingfield were among those who congratulated him, with Bedingfield noting a record number of runners took part.</description>
+    <content:encoded><![CDATA[<p>Sergeant Johann Vella, who was shot in the face and neck during a police operation in Ta’ Giorni earlier this year and left critically injured and blinded, took part in the police force charity event POLRUN on Saturday morning. Tethered to his brother and flanked by Police Commissioner Angelo Gafa, he completed the 5km Coast Road run from Kennedy Grove in St Paul’s Bay to Baħar iċ-Ċagħaq. President Myriam Spiteri Debono and Home Affairs Minister Glenn Bedingfield were among those who congratulated him, with Bedingfield noting a record number of runners took part.</p><p><img src="/img/0463090c365ad206d40b4f495d3c316ff9066a8c-1798286984-3839f13e-1200x630.jpg" alt="Blinded police sergeant Johann Vella completes the POLRUN charity run" /></p><p><em>Sources: Times of Malta, Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Sat, 26 Dec 2026 13:15:00 +0100</pubDate>
+    <guid isPermaLink="false">61656fad92d058bc38d080277b9c7f39</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-26</source>
+    <media:content url="/img/0463090c365ad206d40b4f495d3c316ff9066a8c-1798286984-3839f13e-1200x630.jpg" medium="image" />
+    <enclosure url="/img/0463090c365ad206d40b4f495d3c316ff9066a8c-1798286984-3839f13e-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Malta records the EU’s highest rate of frequent online shopping</title>
+    <link>https://newsbook.com.mt/malta-fl-ewwel-post-fl-ue-ghax-xiri-onlajn/</link>
+    <description>Malta registered the highest percentage of frequent online shoppers in the European Union, with 33 per cent of residents making frequent internet purchases, according to Eurostat data for 2025. Malta leads Ireland, on 24 per cent, and the Netherlands, on 22 per cent, by nine percentage points. Greece and Germany both recorded 20 per cent, while Luxembourg, Denmark and Estonia each stood at 18 to 19 per cent.</description>
+    <content:encoded><![CDATA[<p>Malta registered the highest percentage of frequent online shoppers in the European Union, with 33 per cent of residents making frequent internet purchases, according to Eurostat data for 2025. Malta leads Ireland, on 24 per cent, and the Netherlands, on 22 per cent, by nine percentage points. Greece and Germany both recorded 20 per cent, while Luxembourg, Denmark and Estonia each stood at 18 to 19 per cent.</p><p><img src="/img/online-shopping.jpg" alt="Online shopping illustration used for Malta&#x27;s EU ranking story" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
+    <pubDate>Sat, 26 Dec 2026 12:07:00 +0100</pubDate>
+    <guid isPermaLink="false">a4a33acb190aa7d4254c554dd5d5315b</guid>
+    <category>General</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-26</source>
+    <media:content url="/img/online-shopping.jpg" medium="image" />
+    <enclosure url="/img/online-shopping.jpg" length="0" type="image/jpeg" />
+  </item>
   <item>
     <title>Record 660 attend Caritas Malta Christmas lunch at the Curia</title>
     <link>https://www.independent.com.mt/articles/2026-12-25/local-news/Record-660-people-gather-at-the-Archbishop-s-Curia-for-Caritas-Malta-Christmas-meal-6736295760</link>
@@ -46,9 +82,9 @@
   <item>
     <title>More than 200 join Neil Agius in 12-hour Boxing Day swim for L-Istrina</title>
     <link>https://timesofmalta.com/article/neil-agius-boxing-day-swim-istrina.1139076</link>
-    <description>Ultra-endurance swimmer and world record holder Neil Agius began a 12-hour swimming challenge at the Neptunes pool in Balluta, with more than 200 people signed up to join him in the water in exchange for a donation to the Malta Community Chest Fund. More than €7,000 had been raised by Saturday morning. The swim runs from 9am to 9pm, with walk-ins welcome, and is supported by GO, Trident Trust, Colours of Malta Repo Malta and R. Cauchi Enterprises Ltd. President Myriam Spiteri Debono visited the pool on Saturday morning to show her support.</description>
-    <content:encoded><![CDATA[<p>Ultra-endurance swimmer and world record holder Neil Agius began a 12-hour swimming challenge at the Neptunes pool in Balluta, with more than 200 people signed up to join him in the water in exchange for a donation to the Malta Community Chest Fund. More than €7,000 had been raised by Saturday morning. The swim runs from 9am to 9pm, with walk-ins welcome, and is supported by GO, Trident Trust, Colours of Malta Repo Malta and R. Cauchi Enterprises Ltd. President Myriam Spiteri Debono visited the pool on Saturday morning to show her support.</p><p><img src="/img/6c58ef76614f7cc63a0f5218b44960788e07692a-1798276798-70e251fc-1200x630.jpeg" alt="Neil Agius 12-hour swimming challenge at Neptunes pool in Balluta" /></p><p><em>Sources: Times of Malta, Malta Today, Malta Independent, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Sat, 26 Dec 2026 09:55:00 +0100</pubDate>
+    <description>Ultra-endurance swimmer Neil Agius began his 12-hour swimming challenge at the Neptunes pool in Balluta, with more than 200 people signed up to join him in the water in exchange for a donation to the Malta Community Chest Fund. Over €7,000 had been raised by Saturday morning, and President Myriam Spiteri Debono visited the pool to show her support.</description>
+    <content:encoded><![CDATA[<p>Ultra-endurance swimmer Neil Agius began his 12-hour swimming challenge at the Neptunes pool in Balluta, with more than 200 people signed up to join him in the water in exchange for a donation to the Malta Community Chest Fund. Over €7,000 had been raised by Saturday morning, and President Myriam Spiteri Debono visited the pool to show her support.</p><p><img src="/img/6c58ef76614f7cc63a0f5218b44960788e07692a-1798276798-70e251fc-1200x630.jpeg" alt="Neil Agius begins his 12-hour Boxing Day swim at Neptunes pool in Balluta" /></p><p><em>Sources: Times of Malta, Malta Independent, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Sat, 26 Dec 2026 10:16:00 +0100</pubDate>
     <guid isPermaLink="false">c60814fda887fa46072485fc7c556b8c</guid>
     <category>Politics</category>
     <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-26</source>
@@ -56,24 +92,36 @@
     <enclosure url="/img/6c58ef76614f7cc63a0f5218b44960788e07692a-1798276798-70e251fc-1200x630.jpeg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>L-Istrina telethon under way as donations pass €500,000 and Peppi Azzopardi appeals from hospital</title>
+    <title>Record attendance at Caritas Malta’s Christmas lunch</title>
+    <link>https://lovinmalta.com/news/local/over-660-people-come-together-for-record-breaking-caritas-christmas-lunch/</link>
+    <description>Caritas Malta’s annual Christmas lunch, held for the 12th time in 11 years, drew a record crowd of more than 660 people to the Archbishop’s Curia on Christmas Day. Around 100 volunteers helped organise the meal, half of them first-timers. Attendees ranged from a five-month-old baby to a person aged around 95, and Caritas said loneliness, rather than financial hardship alone, was the predominant reason many attendees had signed up.</description>
+    <content:encoded><![CDATA[<p>Caritas Malta’s annual Christmas lunch, held for the 12th time in 11 years, drew a record crowd of more than 660 people to the Archbishop’s Curia on Christmas Day. Around 100 volunteers helped organise the meal, half of them first-timers. Attendees ranged from a five-month-old baby to a person aged around 95, and Caritas said loneliness, rather than financial hardship alone, was the predominant reason many attendees had signed up.</p><p><img src="/img/GABE-FB-COVER-2026-12-26T093956.618-1024x536.jpg" alt="Attendees at the Caritas Malta Christmas lunch at the Archbishop&#x27;s Curia" /></p><p><em>Sources: Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Sat, 26 Dec 2026 09:40:00 +0100</pubDate>
+    <guid isPermaLink="false">8dce9b2a0279c3417219458f4c619b9a</guid>
+    <category>Economy</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-26</source>
+    <media:content url="/img/GABE-FB-COVER-2026-12-26T093956.618-1024x536.jpg" medium="image" />
+    <enclosure url="/img/GABE-FB-COVER-2026-12-26T093956.618-1024x536.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>L-Istrina telethon passes €1.3 million as government adds €100,000 and BOV gives €250,000</title>
     <link>https://timesofmalta.com/article/istrina-charity-tv-telethon-returns-2026-31-edition.1139074</link>
-    <description>The 31st edition of the annual Boxing Day charity telethon L-Istrina got under way this morning at the new BLAST Arena Studios at the Malta Fairs and Conventions Centre in Ta’ Qali, broadcast live on local television between 11am and 11pm. Donations topped €500,000 by early afternoon. For the first time in 30 years, founder Peppi Azzopardi did not host the show because of health concerns, and he made an emotional appeal by live link from Mater Dei Hospital, saying he had been on the brink of death five weeks ago. He was replaced by Times of Malta assistant editor Mark-Laurence Zammit alongside presenter Fabian Demicoli.President Myriam Spiteri Debono, Prime Minister Robert Abela, Opposition leader Alex Borg and Archbishop Charles Scicluna also made appeals, with some beneficiaries and their families manning telephone lines alongside the President. Last year’s edition raised €5.76 million for the Malta Community Chest Fund, with the 2018 record standing at over €7 million.</description>
-    <content:encoded><![CDATA[<p>The 31st edition of the annual Boxing Day charity telethon L-Istrina got under way this morning at the new BLAST Arena Studios at the Malta Fairs and Conventions Centre in Ta’ Qali, broadcast live on local television between 11am and 11pm. Donations topped €500,000 by early afternoon. For the first time in 30 years, founder Peppi Azzopardi did not host the show because of health concerns, and he made an emotional appeal by live link from Mater Dei Hospital, saying he had been on the brink of death five weeks ago. He was replaced by Times of Malta assistant editor Mark-Laurence Zammit alongside presenter Fabian Demicoli.President Myriam Spiteri Debono, Prime Minister Robert Abela, Opposition leader Alex Borg and Archbishop Charles Scicluna also made appeals, with some beneficiaries and their families manning telephone lines alongside the President. Last year’s edition raised €5.76 million for the Malta Community Chest Fund, with the 2018 record standing at over €7 million.</p><p><img src="/img/8f60cfd30fc17e91cfa219c3f85da6ad781e7ba9-1798285604-517d20e4-1200x630.jpeg" alt="L-Istrina charity telethon studios at the Malta Fairs and Conventions Centre" /></p><p><em>Sources: Times of Malta, Lovin Malta, Malta Independent, Newsbook</em></p>]]></content:encoded>
+    <description>The 31st edition of the annual Boxing Day charity telethon L-Istrina got under way at BLAST Arena Studios in the Malta Fairs and Conventions Centre in Ta’ Qali, broadcast live between 11am and 11pm in aid of the Malta Community Chest Fund. Donations reached €1.3 million shortly after 3pm, with the government contributing €100,000 from the Social Causes Fund and Bank of Valletta adding €250,000, taking the total past the €1 million mark. Founder Peppi Azzopardi, absent from hosting for the first time in 30 years due to health concerns, appealed from Mater Dei Hospital, where he said he had been on the brink of death five weeks ago. Last year’s edition raised €5.76 million, with the record of over €7 million set in 2018.</description>
+    <content:encoded><![CDATA[<p>The 31st edition of the annual Boxing Day charity telethon L-Istrina got under way at BLAST Arena Studios in the Malta Fairs and Conventions Centre in Ta’ Qali, broadcast live between 11am and 11pm in aid of the Malta Community Chest Fund. Donations reached €1.3 million shortly after 3pm, with the government contributing €100,000 from the Social Causes Fund and Bank of Valletta adding €250,000, taking the total past the €1 million mark. Founder Peppi Azzopardi, absent from hosting for the first time in 30 years due to health concerns, appealed from Mater Dei Hospital, where he said he had been on the brink of death five weeks ago. Last year’s edition raised €5.76 million, with the record of over €7 million set in 2018.</p><p><img src="/img/8f60cfd30fc17e91cfa219c3f85da6ad781e7ba9-1798285604-517d20e4-1200x630.jpeg" alt="L-Istrina 2026 charity telethon under way at the Malta Fairs and Conventions Centre" /></p><p><em>Sources: Times of Malta, Malta Today, Malta Independent, Lovin Malta, Newsbook</em></p>]]></content:encoded>
     <pubDate>Sat, 26 Dec 2026 08:18:00 +0100</pubDate>
-    <guid isPermaLink="false">8ef1fc595442b63079f596b96a08c59a</guid>
+    <guid isPermaLink="false">7e47f1aca62f260c88a3baa2eb301e71</guid>
     <category>Politics</category>
     <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-26</source>
     <media:content url="/img/8f60cfd30fc17e91cfa219c3f85da6ad781e7ba9-1798285604-517d20e4-1200x630.jpeg" medium="image" />
     <enclosure url="/img/8f60cfd30fc17e91cfa219c3f85da6ad781e7ba9-1798285604-517d20e4-1200x630.jpeg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>Uber's lack of physical office 'not necessarily illegal', Transport Malta says</title>
+    <title>Uber’s lack of physical office ‘not necessarily illegal’, Transport Malta says</title>
     <link>https://www.maltatoday.com.mt/news/national/146423/ubers_lack_of_physical_office_not_necessarily_illegal_transport_malta_says</link>
-    <description>Transport Malta told MaltaToday that Uber's lack of a physical office in Malta, which is drawing complaints from cab drivers, may not breach the law. Ride-hailing platforms are only required to have an office where booking data is kept, the authority said, adding that it is not its role to determine the commercial or administrative support model used by individual platforms. The Light Passenger Operators Association says drivers have faced delays of days or weeks after Uber's automated verification tools rejected their documentation.</description>
-    <content:encoded><![CDATA[<p>Transport Malta told MaltaToday that Uber&#x27;s lack of a physical office in Malta, which is drawing complaints from cab drivers, may not breach the law. Ride-hailing platforms are only required to have an office where booking data is kept, the authority said, adding that it is not its role to determine the commercial or administrative support model used by individual platforms. The Light Passenger Operators Association says drivers have faced delays of days or weeks after Uber&#x27;s automated verification tools rejected their documentation.</p><p><img src="/img/2_dsc03541.jpg" alt="Transport Malta and Uber regulations" /></p><p><em>Sources: Malta Today</em></p>]]></content:encoded>
+    <description>Transport Malta has told MaltaToday that Uber’s lack of a physical office on the island may not be illegal, saying its role is to ensure compliance with legislation rather than determine the commercial support model of booking platforms. Cab operators have been complaining about extended delays, sometimes lasting days or weeks, when Uber’s automated verification tools reject driver documentation. The law only requires platforms to keep booking data in Malta.</description>
+    <content:encoded><![CDATA[<p>Transport Malta has told MaltaToday that Uber’s lack of a physical office on the island may not be illegal, saying its role is to ensure compliance with legislation rather than determine the commercial support model of booking platforms. Cab operators have been complaining about extended delays, sometimes lasting days or weeks, when Uber’s automated verification tools reject driver documentation. The law only requires platforms to keep booking data in Malta.</p><p><img src="/img/2_dsc03541.jpg" alt="Malta taxis and ride-hailing vehicles on the road" /></p><p><em>Sources: Malta Today</em></p>]]></content:encoded>
     <pubDate>Sat, 26 Dec 2026 06:31:00 +0100</pubDate>
-    <guid isPermaLink="false">5c506d6e5dfe7366b112ae4b453d8af8</guid>
+    <guid isPermaLink="false">5978d3e370f1c7f17d30fced219c2b02</guid>
     <category>Infrastructure &amp; Transport</category>
     <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-26</source>
     <media:content url="/img/2_dsc03541.jpg" medium="image" />
