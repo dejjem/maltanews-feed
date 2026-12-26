@@ -9,8 +9,8 @@
   <link>https://maltanews.pages.dev/</link>
   <description>Daily Malta news digest, automated. Curated from local Maltese news sources.</description>
   <language>en-mt</language>
-  <lastBuildDate>Fri, 25 Dec 2026 16:30:05 +0100</lastBuildDate>
-  <pubDate>Fri, 25 Dec 2026 16:07:00 +0100</pubDate>
+  <lastBuildDate>Sat, 26 Dec 2026 06:29:43 +0100</lastBuildDate>
+  <pubDate>Sat, 26 Dec 2026 12:00:00 +0100</pubDate>
   <generator>Hermes Malta News pipeline v3 + RSS</generator>
   <managingEditor>dejjem@gmail.com (Mark Micallef)</managingEditor>
   <atom:link href="https://maltanews.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
@@ -20,232 +20,28 @@
     <link>https://maltanews.pages.dev/</link>
   </image>
   <item>
-    <title>Maltese florist decorates St Peter's Basilica for Christmas</title>
-    <link>https://newsbook.com.mt/fjorista-malti-jzejjen-il-bazilika-ta-san-pietru-ghall-milied-2/</link>
-    <description>St Peter's Basilica was decorated with flowers by Maltese florist David Grech for the Christmas celebrations, with Pope Leo XIV presiding over Mass at the basilica. Grech, a nurse and long-time SOS Malta volunteer, first worked at St Peter's after a 2023 humanitarian mission to Turkey, when a Vatican florist invited him to take charge of the floral arrangements during the Holy Week. He now works with an international team on the arrangements, this time on a voluntary basis.</description>
-    <content:encoded><![CDATA[<p>St Peter&#x27;s Basilica was decorated with flowers by Maltese florist David Grech for the Christmas celebrations, with Pope Leo XIV presiding over Mass at the basilica. Grech, a nurse and long-time SOS Malta volunteer, first worked at St Peter&#x27;s after a 2023 humanitarian mission to Turkey, when a Vatican florist invited him to take charge of the floral arrangements during the Holy Week. He now works with an international team on the arrangements, this time on a voluntary basis.</p><p><img src="/img/David-Grech-florist-fjuri-Vatikan-6.jpeg" alt="Maltese florist decorating St Peter&#x27;s Basilica for Christmas" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
-    <pubDate>Fri, 25 Dec 2026 16:07:00 +0100</pubDate>
-    <guid isPermaLink="false">09b0bcb755f4b5009f6157f057b46539</guid>
+    <title>Record 660 attend Caritas Malta Christmas lunch at the Curia</title>
+    <link>https://www.independent.com.mt/articles/2026-12-25/local-news/Record-660-people-gather-at-the-Archbishop-s-Curia-for-Caritas-Malta-Christmas-meal-6736295760</link>
+    <description>More than 660 people attended Caritas Malta's Christmas lunch at the Archbishop's Curia on 25 December, a record for the annual event that has run for several years. Around 100 volunteers helped serve the meal, half of them taking part for the first time, and 38 residents from the Persons in Prison Therapeutic Community and the San Blas therapeutic centre prepared and distributed food. The youngest attendee was five months old and the oldest was 95, with single mothers, students and professionals among those present. Caritas said that while material poverty remains a challenge, loneliness was the main reason people asked to attend.</description>
+    <content:encoded><![CDATA[<p>More than 660 people attended Caritas Malta&#x27;s Christmas lunch at the Archbishop&#x27;s Curia on 25 December, a record for the annual event that has run for several years. Around 100 volunteers helped serve the meal, half of them taking part for the first time, and 38 residents from the Persons in Prison Therapeutic Community and the San Blas therapeutic centre prepared and distributed food. The youngest attendee was five months old and the oldest was 95, with single mothers, students and professionals among those present. Caritas said that while material poverty remains a challenge, loneliness was the main reason people asked to attend.</p><p><img src="/img/ikel-caritas-milied-kurja.jpg" alt="Delegates at the Caritas Malta Christmas lunch at the Archbishop&#x27;s Curia" /></p><p><em>Sources: Malta Independent, Newsbook, Malta Today, Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Sat, 26 Dec 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">affa7b998579ba75a5cc9251c0ef6d60</guid>
     <category>Health &amp; Education</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-25</source>
-    <media:content url="/img/David-Grech-florist-fjuri-Vatikan-6.jpeg" medium="image" />
-    <enclosure url="/img/David-Grech-florist-fjuri-Vatikan-6.jpeg" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-26</source>
+    <media:content url="/img/ikel-caritas-milied-kurja.jpg" medium="image" />
+    <enclosure url="/img/ikel-caritas-milied-kurja.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>Record 660 attend Caritas Malta's Christmas lunch</title>
-    <link>https://timesofmalta.com/article/record-number-people-attend-caritas-christmas-lunch.1139069</link>
-    <description>A record 660 people attended Caritas Malta's 12th annual Christmas lunch, held at the Archbishop's Curia and open to anyone wishing to spend Christmas Day in the company of others. A Caritas spokesperson said attendance was up from 600 last year, with more than 100 volunteers helping to organise and serve the event. Caritas Malta director Anthony Gatt said the occasion went beyond a meal, offering company to people facing loneliness over the festive season.</description>
-    <content:encoded><![CDATA[<p>A record 660 people attended Caritas Malta&#x27;s 12th annual Christmas lunch, held at the Archbishop&#x27;s Curia and open to anyone wishing to spend Christmas Day in the company of others. A Caritas spokesperson said attendance was up from 600 last year, with more than 100 volunteers helping to organise and serve the event. Caritas Malta director Anthony Gatt said the occasion went beyond a meal, offering company to people facing loneliness over the festive season.</p><p><img src="/img/0a29b743d3d0cb2eed5bd1cbcfde0bf5effa706a-1798207628-35670e2f-1200x630.jpeg" alt="Caritas Christmas lunch held at the Archbishop&#x27;s Curia" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Fri, 25 Dec 2026 15:17:00 +0100</pubDate>
-    <guid isPermaLink="false">51875209c9b7c1c1e4baa3e5d6a5f2ee</guid>
-    <category>General</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-25</source>
-    <media:content url="/img/0a29b743d3d0cb2eed5bd1cbcfde0bf5effa706a-1798207628-35670e2f-1200x630.jpeg" medium="image" />
-    <enclosure url="/img/0a29b743d3d0cb2eed5bd1cbcfde0bf5effa706a-1798207628-35670e2f-1200x630.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>AFM helicopter lands on tanker to evacuate crew member in Christmas Day rescue</title>
-    <link>https://lovinmalta.com/news/local/watch-afm-helicopter-lands-on-tanker-to-evacuate-crew-member-in-christmas-day-rescue/</link>
-    <description>The Armed Forces of Malta carried out an emergency medical evacuation on Christmas morning after a crew member aboard a tanker east of Malta required medical assistance. The Rescue Coordination Centre alerted the AFM, which dispatched a helicopter that landed directly on the vessel's deck, and the patient was airlifted to the Mater Dei Hospital helipad and handed over to medical staff. The nature of the emergency and the patient's condition were not disclosed.</description>
-    <content:encoded><![CDATA[<p>The Armed Forces of Malta carried out an emergency medical evacuation on Christmas morning after a crew member aboard a tanker east of Malta required medical assistance. The Rescue Coordination Centre alerted the AFM, which dispatched a helicopter that landed directly on the vessel&#x27;s deck, and the patient was airlifted to the Mater Dei Hospital helipad and handed over to medical staff. The nature of the emergency and the patient&#x27;s condition were not disclosed.</p><p><img src="/img/Dylan-Covers-3-2026-12-25T134219.386-1024x536.jpg" alt="AFM helicopter lands on tanker to evacuate crew member" /></p><p><em>Sources: Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Fri, 25 Dec 2026 13:47:00 +0100</pubDate>
-    <guid isPermaLink="false">0797c2c118cce84a1e80f07e81c712ec</guid>
+    <title>AFM helicopter lands on tanker to evacuate crew member</title>
+    <link>https://newsbook.com.mt/evakwazzjoni-medika-minn-fuq-tanker-fil-lvant-ta-malta/</link>
+    <description>The Armed Forces of Malta carried out an emergency medical evacuation on Christmas morning after a crew member aboard a tanker east of Malta required assistance. Following an alert to the Rescue Coordination Centre, an AFM helicopter was dispatched and landed on the vessel's deck so the crew member could be evacuated without risk. The helicopter then flew to Mater Dei Hospital and landed on the hospital helipad, where the patient was handed over to medical staff for further assessment and treatment.</description>
+    <content:encoded><![CDATA[<p>The Armed Forces of Malta carried out an emergency medical evacuation on Christmas morning after a crew member aboard a tanker east of Malta required assistance. Following an alert to the Rescue Coordination Centre, an AFM helicopter was dispatched and landed on the vessel&#x27;s deck so the crew member could be evacuated without risk. The helicopter then flew to Mater Dei Hospital and landed on the hospital helipad, where the patient was handed over to medical staff for further assessment and treatment.</p><p><img src="/img/AFM-rescue-helicopter.jpeg" alt="Armed Forces of Malta helicopter during the tanker rescue" /></p><p><em>Sources: Newsbook, Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Sat, 26 Dec 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">92a8c212f381d03f02a0c0677b4cf138</guid>
     <category>Health &amp; Education</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-25</source>
-    <media:content url="/img/Dylan-Covers-3-2026-12-25T134219.386-1024x536.jpg" medium="image" />
-    <enclosure url="/img/Dylan-Covers-3-2026-12-25T134219.386-1024x536.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>All'Antico Vinaio treats 150 people at Valletta soup kitchen</title>
-    <link>https://lovinmalta.com/news/local/allantico-vinaio-brings-a-taste-of-italy-to-over-150-people-at-valletta-soup-kitchen/</link>
-    <description>The Valletta branch of All'Antico Vinaio served food to more than 150 people at the Soup Kitchen OFM Valletta on Christmas Day, supporting the charity's mission of helping vulnerable members of the community. The soup kitchen, led by Franciscan friar Fr Marcellino Micallef, served over 112,600 meals, welcomed 28,500 people and helped 302 individuals find employment during 2025, with 75 volunteers and volunteers from 62 countries over the past five years.</description>
-    <content:encoded><![CDATA[<p>The Valletta branch of All&#x27;Antico Vinaio served food to more than 150 people at the Soup Kitchen OFM Valletta on Christmas Day, supporting the charity&#x27;s mission of helping vulnerable members of the community. The soup kitchen, led by Franciscan friar Fr Marcellino Micallef, served over 112,600 meals, welcomed 28,500 people and helped 302 individuals find employment during 2025, with 75 volunteers and volunteers from 62 countries over the past five years.</p><p><img src="/img/Dylan-Covers-3-2026-12-25T121646.455-1024x536.jpg" alt="All&#x27;Antico Vinaio serves the Valletta soup kitchen on Christmas Day" /></p><p><em>Sources: Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Fri, 25 Dec 2026 12:18:00 +0100</pubDate>
-    <guid isPermaLink="false">9c7af9da2865f82c621f9640f8778976</guid>
-    <category>Infrastructure &amp; Transport</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-25</source>
-    <media:content url="/img/Dylan-Covers-3-2026-12-25T121646.455-1024x536.jpg" medium="image" />
-    <enclosure url="/img/Dylan-Covers-3-2026-12-25T121646.455-1024x536.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>President calls for solidarity and dialogue free of prejudice in Christmas message</title>
-    <link>https://timesofmalta.com/article/listen-hold-different-views-president-says-christmas-message.1139058</link>
-    <description>President Myriam Spiteri Debono used her annual Christmas message to appeal for open-minded listening to those who hold different views, drawing a parallel between Malta's contribution to dialogue and peace among nations and the need for the same courtesy at home. She said unity and solidarity are a collective duty, highlighted continued economic growth and a safety net of benefits strengthened in Budget 2027, and noted measures against pension discrimination, tax cuts for young families and fostering and adoption incentives. She acknowledged that more can always be done as people aspire to a better life.</description>
-    <content:encoded><![CDATA[<p>President Myriam Spiteri Debono used her annual Christmas message to appeal for open-minded listening to those who hold different views, drawing a parallel between Malta&#x27;s contribution to dialogue and peace among nations and the need for the same courtesy at home. She said unity and solidarity are a collective duty, highlighted continued economic growth and a safety net of benefits strengthened in Budget 2027, and noted measures against pension discrimination, tax cuts for young families and fostering and adoption incentives. She acknowledged that more can always be done as people aspire to a better life.</p><p><img src="/img/697db41fc840557eba8cc9fb532a5c2e52f42976-1798130080-cf983398-1200x630.jpg" alt="President Myriam Spiteri Debono delivers her Christmas message" /></p><p><em>Sources: Times of Malta, Malta Independent, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">9f8edcf11c925d3dcab7537941813051</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-25</source>
-    <media:content url="/img/697db41fc840557eba8cc9fb532a5c2e52f42976-1798130080-cf983398-1200x630.jpg" medium="image" />
-    <enclosure url="/img/697db41fc840557eba8cc9fb532a5c2e52f42976-1798130080-cf983398-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Archbishop Scicluna urges greater respect for everyone living in Malta</title>
-    <link>https://timesofmalta.com/article/show-greater-respect-towards-everyone-living-malta-archbishop.1139060</link>
-    <description>Archbishop Charles Scicluna asked for a society built on welcome, justice, peace, harmony and love in his Christmas message, describing Malta's increasingly multicultural society as a family of many different colours. He recalled the opening of the 'Maltese Hospital' section at HopeXchange in Kumasi, Ghana, and said the same respect owed to those abroad should be shown to neighbours and to those with whom people disagree, including online.</description>
-    <content:encoded><![CDATA[<p>Archbishop Charles Scicluna asked for a society built on welcome, justice, peace, harmony and love in his Christmas message, describing Malta&#x27;s increasingly multicultural society as a family of many different colours. He recalled the opening of the &#x27;Maltese Hospital&#x27; section at HopeXchange in Kumasi, Ghana, and said the same respect owed to those abroad should be shown to neighbours and to those with whom people disagree, including online.</p><p><img src="/img/86102be59c0eb65f23d6f7abae3fd51ae5eed56a-1798133760-2387d3e2-1200x630.jpg" alt="Archbishop Charles Scicluna during his Christmas message" /></p><p><em>Sources: Times of Malta, Malta Independent, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">79a68b5e2275b43619f5a3cd5b0d5579</guid>
-    <category>Infrastructure &amp; Transport</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-25</source>
-    <media:content url="/img/86102be59c0eb65f23d6f7abae3fd51ae5eed56a-1798133760-2387d3e2-1200x630.jpg" medium="image" />
-    <enclosure url="/img/86102be59c0eb65f23d6f7abae3fd51ae5eed56a-1798133760-2387d3e2-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Alex Borg urges unity beyond the festive season</title>
-    <link>https://timesofmalta.com/article/what-unites-us-greater-divides-us-alex-borg.1139061</link>
-    <description>Opposition leader Alex Borg used his Christmas message to appeal for unity, urging people to make time for one another not only over the holidays but throughout the year, including those who are alone, unwell or struggling to make ends meet. He said people can care for each other even when they disagree, as what unites them is greater than what divides them.</description>
-    <content:encoded><![CDATA[<p>Opposition leader Alex Borg used his Christmas message to appeal for unity, urging people to make time for one another not only over the holidays but throughout the year, including those who are alone, unwell or struggling to make ends meet. He said people can care for each other even when they disagree, as what unites them is greater than what divides them.</p><p><img src="/img/3519ada71bb777871eaac1f51c720b2eb4fb13a9-1798137019-7e26cb86-1200x630.jpg" alt="Opposition leader Alex Borg" /></p><p><em>Sources: Times of Malta, Malta Independent, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">19b85cbc168459507f43f8954cba855f</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-25</source>
-    <media:content url="/img/3519ada71bb777871eaac1f51c720b2eb4fb13a9-1798137019-7e26cb86-1200x630.jpg" medium="image" />
-    <enclosure url="/img/3519ada71bb777871eaac1f51c720b2eb4fb13a9-1798137019-7e26cb86-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Police search for 15-year-old girl last seen in Iklin</title>
-    <link>https://timesofmalta.com/article/police-searching-missing-15yearold-girl.1139059</link>
-    <description>Police are appealing for information on Buglem Su Kardas, 15, who was reported missing on Thursday and was last seen in Iklin wearing brown leggings. Anyone with information is asked to contact the police confidentially on 2122 4001 or 119, or at the nearest police station.</description>
-    <content:encoded><![CDATA[<p>Police are appealing for information on Buglem Su Kardas, 15, who was reported missing on Thursday and was last seen in Iklin wearing brown leggings. Anyone with information is asked to contact the police confidentially on 2122 4001 or 119, or at the nearest police station.</p><p><img src="/img/684ab8c42168ec4b15e24baf0841d6b608fd0b97-1798131378-b758b6d3-1200x630.jpg" alt="Police appeal over missing 15-year-old girl" /></p><p><em>Sources: Times of Malta, Lovin Malta, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">5b03d3c86eb50c3ded1228fc45a99f7e</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-25</source>
-    <media:content url="/img/684ab8c42168ec4b15e24baf0841d6b608fd0b97-1798131378-b758b6d3-1200x630.jpg" medium="image" />
-    <enclosure url="/img/684ab8c42168ec4b15e24baf0841d6b608fd0b97-1798131378-b758b6d3-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Mosta restaurant offers free Christmas meal to those in need or alone</title>
-    <link>https://newsbook.com.mt/hadd-mghandu-jqatta-l-milied-bil-guh-jew-wahdu-ristorant-fil-mosta-joffri-ikla-bxejn/</link>
-    <description>Bodega, a restaurant in Mosta, said it will open its doors on Christmas Day to offer a free meal to people and families facing financial difficulties or spending the holiday on their own. The initiative will run between 11am and 3pm and applies to those dining in, who must show the published post to a staff member before ordering.</description>
-    <content:encoded><![CDATA[<p>Bodega, a restaurant in Mosta, said it will open its doors on Christmas Day to offer a free meal to people and families facing financial difficulties or spending the holiday on their own. The initiative will run between 11am and 3pm and applies to those dining in, who must show the published post to a staff member before ordering.</p><p><img src="/img/josh-withers-ZDogPfR_Xd4-unsplash.jpg" alt="Restaurant table set for a meal" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
-    <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">1c3c6297ea8fa9204f9930510bbc7877</guid>
-    <category>Economy</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-25</source>
-    <media:content url="/img/josh-withers-ZDogPfR_Xd4-unsplash.jpg" medium="image" />
-    <enclosure url="/img/josh-withers-ZDogPfR_Xd4-unsplash.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Woman hospitalised after feeling unwell on Sicily-to-Malta ferry</title>
-    <link>https://newsbook.com.mt/mara-l-isptar-wara-li-hassitha-ma-tiflahx-waqt-vjagg-minn-sqallija-lejn-malta/</link>
-    <description>A woman was hospitalised after feeling unwell during the 9:30pm Virtu Ferries sailing from Sicily to Malta on Monday night. Sandra Alessi thanked the crew and management for their kindness and care, saying her mother is still in hospital but is recovering well. The case was highlighted to thank the crew for its assistance during the difficult moment.</description>
-    <content:encoded><![CDATA[<p>A woman was hospitalised after feeling unwell during the 9:30pm Virtu Ferries sailing from Sicily to Malta on Monday night. Sandra Alessi thanked the crew and management for their kindness and care, saying her mother is still in hospital but is recovering well. The case was highlighted to thank the crew for its assistance during the difficult moment.</p><p><img src="/img/293A7629.HIGH-RES.jpg" alt="Virtu Ferries vessel" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
-    <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">1e8a013d4689efa5f86614c347b3d0d8</guid>
-    <category>Infrastructure &amp; Transport</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-25</source>
-    <media:content url="/img/293A7629.HIGH-RES.jpg" medium="image" />
-    <enclosure url="/img/293A7629.HIGH-RES.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Santa Paws launches Christmas donation drive for abandoned dogs</title>
-    <link>https://lovinmalta.com/news/streetmedia-rss/santa-paws-christmas-collection-calls-for-donations-to-help-maltas-abandoned-dogs/</link>
-    <description>Santa Paws 2026 is collecting essential supplies for the Association for Abandoned Animals until 6 January 2027, following an urgent appeal for bedding. Sheets, towels, blankets, wet dog food and cleaning products can be dropped off at the Qormi Local Council offices between 8am and 1pm from 28 to 31 December and from 4 to 6 January. The initiative is organised by Ruth Zammit DeBono and her miniature poodle Roy, with the support of Qormi Local Council.</description>
-    <content:encoded><![CDATA[<p>Santa Paws 2026 is collecting essential supplies for the Association for Abandoned Animals until 6 January 2027, following an urgent appeal for bedding. Sheets, towels, blankets, wet dog food and cleaning products can be dropped off at the Qormi Local Council offices between 8am and 1pm from 28 to 31 December and from 4 to 6 January. The initiative is organised by Ruth Zammit DeBono and her miniature poodle Roy, with the support of Qormi Local Council.</p><p><img src="/img/GABE-FB-COVER-2026-12-24T164744.109-1024x536.jpg" alt="Santa Paws Christmas donation drive" /></p><p><em>Sources: Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Fri, 25 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">d1b619488b4f6e5e7671219898485ca9</guid>
-    <category>Infrastructure &amp; Transport</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-25</source>
-    <media:content url="/img/GABE-FB-COVER-2026-12-24T164744.109-1024x536.jpg" medium="image" />
-    <enclosure url="/img/GABE-FB-COVER-2026-12-24T164744.109-1024x536.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>L-Istrina BOV piggy bank campaign enters final stage</title>
-    <link>https://thebusinesspicture.com/2026/12/25/l-istrina-bov-piggy-bank-campaign-enters-final-stage/</link>
-    <description>President Myriam Spiteri Debono visited the Bank of Valletta's Santa Venera headquarters as the L-Istrina piggy bank campaign, run by BOV with the Malta Community Chest Fund, entered its counting stage, with staff volunteers tallying contributions from schoolchildren. The campaign has run for 23 years and has raised more than €3 million, with schoolchildren contributing over €50,000 last year alone. The president also visited 21 schools this year.</description>
-    <content:encoded><![CDATA[<p>President Myriam Spiteri Debono visited the Bank of Valletta&#x27;s Santa Venera headquarters as the L-Istrina piggy bank campaign, run by BOV with the Malta Community Chest Fund, entered its counting stage, with staff volunteers tallying contributions from schoolchildren. The campaign has run for 23 years and has raised more than €3 million, with schoolchildren contributing over €50,000 last year alone. The president also visited 21 schools this year.</p><p><img src="/img/ZMRZloQqX3W7wuUm.jpg" alt="L-Istrina BOV piggy bank campaign" /></p><p><em>Sources: The Business Picture</em></p>]]></content:encoded>
-    <pubDate>Fri, 25 Dec 2026 11:00:00 +0100</pubDate>
-    <guid isPermaLink="false">1e5dc78781eaf19c2601cb637ebf0c15</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-25</source>
-    <media:content url="/img/ZMRZloQqX3W7wuUm.jpg" medium="image" />
-    <enclosure url="/img/ZMRZloQqX3W7wuUm.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Blood donation points confirmed for Sunday 27 December</title>
-    <link>https://newsbook.com.mt/ara-fejn-tista-taghti-d-demm-il-hadd-27-ta-dicembru/</link>
-    <description>The National Blood Transfusion Service announced that blood donations on Sunday 27 December will be accepted at the mobile unit parked outside the Santa Marija band club in Ħamrun and at the Xewkija Gozo blood donation centre, both between 8:00am and 1:00pm, while the G'Manġa centre will open every day from 8:00am to 6:00pm. Donors are asked to bring identification and are advised not to wear wet shoes.</description>
-    <content:encoded><![CDATA[<p>The National Blood Transfusion Service announced that blood donations on Sunday 27 December will be accepted at the mobile unit parked outside the Santa Marija band club in Ħamrun and at the Xewkija Gozo blood donation centre, both between 8:00am and 1:00pm, while the G&#x27;Manġa centre will open every day from 8:00am to 6:00pm. Donors are asked to bring identification and are advised not to wear wet shoes.</p><p><img src="/img/DEMM-AWWISSU.jpg" alt="Blood donation points on Sunday 27 December" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
-    <pubDate>Fri, 25 Dec 2026 10:30:00 +0100</pubDate>
-    <guid isPermaLink="false">6fa8653ef9d6997754b79357835071a0</guid>
-    <category>General</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-25</source>
-    <media:content url="/img/DEMM-AWWISSU.jpg" medium="image" />
-    <enclosure url="/img/DEMM-AWWISSU.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>30 years on, Malta remembers the F174 Christmas Eve ferry disaster</title>
-    <link>https://newsbook.com.mt/30-sena-mit-tragedja-tal-f174-fil-lejl-tal-milied-bejn-malta-u-sqallija/</link>
-    <description>Thirty years after the F174, a former Royal Air Force rescue vessel registered in Malta, sank between Malta and Sicily on Christmas Eve 1996 while carrying hundreds of migrants, at least 283 people are believed to have drowned. Accounts still differ on the exact date and precise circumstances of the disaster. Remains were found in 2001, and the tragedy remains among the worst maritime disasters in the Mediterranean since the Second World War, with most of the victims travelling towards a new life in Europe.</description>
-    <content:encoded><![CDATA[<p>Thirty years after the F174, a former Royal Air Force rescue vessel registered in Malta, sank between Malta and Sicily on Christmas Eve 1996 while carrying hundreds of migrants, at least 283 people are believed to have drowned. Accounts still differ on the exact date and precise circumstances of the disaster. Remains were found in 2001, and the tragedy remains among the worst maritime disasters in the Mediterranean since the Second World War, with most of the victims travelling towards a new life in Europe.</p><p><img src="/img/338123.jpg" alt="F174 ferry disaster of Christmas 1996" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
-    <pubDate>Fri, 25 Dec 2026 09:30:00 +0100</pubDate>
-    <guid isPermaLink="false">8ff45ecf1ef8ccbf93cfd3e24cda1024</guid>
-    <category>Infrastructure &amp; Transport</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-25</source>
-    <media:content url="/img/338123.jpg" medium="image" />
-    <enclosure url="/img/338123.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Christmas presents delivered to children hospitalised at Mater Dei</title>
-    <link>https://newsbook.com.mt/rigali-tal-milied-ghat-tfal-rikoverati-fmater-dei/</link>
-    <description>For the second consecutive year, Francesco Ascanio and a group of volunteers delivered presents and essential items to children hospitalised at Mater Dei through the Christmas Father at Mater Dei initiative, this year distributing gifts across four hospital wards. Young boxing champions including Delson Grech, Roderick Fenech and Nicholas Aquilina took part, and the organiser described the project as a peaceful protest for parents who, due to court decisions, cannot spend Christmas with their children.</description>
-    <content:encoded><![CDATA[<p>For the second consecutive year, Francesco Ascanio and a group of volunteers delivered presents and essential items to children hospitalised at Mater Dei through the Christmas Father at Mater Dei initiative, this year distributing gifts across four hospital wards. Young boxing champions including Delson Grech, Roderick Fenech and Nicholas Aquilina took part, and the organiser described the project as a peaceful protest for parents who, due to court decisions, cannot spend Christmas with their children.</p><p><img src="/img/Francesco-2.jpg" alt="Christmas presents for children hospitalised at Mater Dei" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
-    <pubDate>Fri, 25 Dec 2026 09:30:00 +0100</pubDate>
-    <guid isPermaLink="false">cc388846a3f83e7b7eb8f3a9a6fb5e1d</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-25</source>
-    <media:content url="/img/Francesco-2.jpg" medium="image" />
-    <enclosure url="/img/Francesco-2.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>President calls for unity and solidarity in Christmas address</title>
-    <link>https://lovinmalta.com/news/local/watch-president-myriam-spiteri-debono-reflects-on-maltas-progress-and-calls-for-unity-in-christmas-address/</link>
-    <description>President Myriam Spiteri Debono used her annual Christmas and New Year address to reflect on Malta's economic and social progress during 2026, highlighting social measures in Budget 2027 for pensioners, widows, elderly people and young families. She urged Maltese and Gozitan people to show greater solidarity, to listen to those with different opinions and to remember those facing loneliness or illness over the festive period. She also praised healthcare workers, security services, essential workers and volunteers.</description>
-    <content:encoded><![CDATA[<p>President Myriam Spiteri Debono used her annual Christmas and New Year address to reflect on Malta&#x27;s economic and social progress during 2026, highlighting social measures in Budget 2027 for pensioners, widows, elderly people and young families. She urged Maltese and Gozitan people to show greater solidarity, to listen to those with different opinions and to remember those facing loneliness or illness over the festive period. She also praised healthcare workers, security services, essential workers and volunteers.</p><p><img src="/img/GABE-FB-COVER-2026-12-24T132731.590-1024x536.jpg" alt="President Myriam Spiteri Debono delivers Christmas address" /></p><p><em>Sources: Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Fri, 25 Dec 2026 08:30:00 +0100</pubDate>
-    <guid isPermaLink="false">106fd172da251d07872bf864a35504e8</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-25</source>
-    <media:content url="/img/GABE-FB-COVER-2026-12-24T132731.590-1024x536.jpg" medium="image" />
-    <enclosure url="/img/GABE-FB-COVER-2026-12-24T132731.590-1024x536.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Missing 15-year-old girl from Iklin found safe and sound</title>
-    <link>https://timesofmalta.com/article/missing-teenager-found-safe-sound.1139067</link>
-    <description>Police confirmed on Christmas morning that a 15-year-old girl reported missing from Iklin has been found safe and sound and is no longer missing. Buglem Su Kardas was reported missing on Thursday, after last being seen in Iklin wearing brown leggings, prompting a public appeal. The police thanked members of the public who shared the appeal online, and no further details on where she was found were released.</description>
-    <content:encoded><![CDATA[<p>Police confirmed on Christmas morning that a 15-year-old girl reported missing from Iklin has been found safe and sound and is no longer missing. Buglem Su Kardas was reported missing on Thursday, after last being seen in Iklin wearing brown leggings, prompting a public appeal. The police thanked members of the public who shared the appeal online, and no further details on where she was found were released.</p><p><img src="/img/d5382630a11b4925347dac43f5246eb9c201a124-1798182433-eda029ee-1200x630.jpg" alt="Police appeal: missing teenager found safe and sound" /></p><p><em>Sources: Times of Malta, Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Fri, 25 Dec 2026 08:08:00 +0100</pubDate>
-    <guid isPermaLink="false">621c8db9ce1040940982a71b1d3fe8fd</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-25</source>
-    <media:content url="/img/d5382630a11b4925347dac43f5246eb9c201a124-1798182433-eda029ee-1200x630.jpg" medium="image" />
-    <enclosure url="/img/d5382630a11b4925347dac43f5246eb9c201a124-1798182433-eda029ee-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Gozo's mechanical Christmas crib keeps running after 40 years</title>
-    <link>https://timesofmalta.com/article/72yearold-keeping-gozo-largest-mechanical-crib-alive.1139019</link>
-    <description>At 72, John Attard of Xagħra continues to maintain the mechanical Christmas crib he and his sister Joey Borg built in 1984, a 13-minute performance using recorded voices from more than 40 years ago. The crib is seven metres deep and five metres long and takes visitors through a choreographed Nativity with moving figures, angels and timed lighting. Attard hopes a younger generation will keep the tradition running once he is gone.</description>
-    <content:encoded><![CDATA[<p>At 72, John Attard of Xagħra continues to maintain the mechanical Christmas crib he and his sister Joey Borg built in 1984, a 13-minute performance using recorded voices from more than 40 years ago. The crib is seven metres deep and five metres long and takes visitors through a choreographed Nativity with moving figures, angels and timed lighting. Attard hopes a younger generation will keep the tradition running once he is gone.</p><p><img src="/img/96c0c95781eb7f571207917be95bc6449d689ea9-1798101455-920166d6-1200x630.png" alt="Mechanical Christmas crib in Xagħra, Gozo" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Fri, 25 Dec 2026 06:37:00 +0100</pubDate>
-    <guid isPermaLink="false">f75acb7ed9f0e3d442a9fd1e9fdc62fd</guid>
-    <category>General</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-25</source>
-    <media:content url="/img/96c0c95781eb7f571207917be95bc6449d689ea9-1798101455-920166d6-1200x630.png" medium="image" />
-    <enclosure url="/img/96c0c95781eb7f571207917be95bc6449d689ea9-1798101455-920166d6-1200x630.png" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>List of pharmacies open on Christmas Day published</title>
-    <link>https://timesofmalta.com/article/pharmacies-open-today-december-25-2026.1139000</link>
-    <description>Pharmacies across Malta are open on Christmas Day between 9am and 12pm and 4pm to 7pm, with the list of participating outlets published by the health authorities. Pharmacies on duty include Chemimart in Valletta, Thomas's in Ħamrun, Evans in Qormi and Brown's Quad in Birkirkara, together with outlets in San Ġwann, Paceville, Sliema and Naxxar.</description>
-    <content:encoded><![CDATA[<p>Pharmacies across Malta are open on Christmas Day between 9am and 12pm and 4pm to 7pm, with the list of participating outlets published by the health authorities. Pharmacies on duty include Chemimart in Valletta, Thomas&#x27;s in Ħamrun, Evans in Qormi and Brown&#x27;s Quad in Birkirkara, together with outlets in San Ġwann, Paceville, Sliema and Naxxar.</p><p><img src="/img/624d5b0c9b7cccdceb8bc91d72f9c500a44bf04a-1798033618-bc91471f-1200x630.jpeg" alt="Pharmacies open on Christmas Day" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Fri, 25 Dec 2026 06:33:00 +0100</pubDate>
-    <guid isPermaLink="false">570902f1cc93998e90646d274b30ea49</guid>
-    <category>Health &amp; Education</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-25</source>
-    <media:content url="/img/624d5b0c9b7cccdceb8bc91d72f9c500a44bf04a-1798033618-bc91471f-1200x630.jpeg" medium="image" />
-    <enclosure url="/img/624d5b0c9b7cccdceb8bc91d72f9c500a44bf04a-1798033618-bc91471f-1200x630.jpeg" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-26</source>
+    <media:content url="/img/AFM-rescue-helicopter.jpeg" medium="image" />
+    <enclosure url="/img/AFM-rescue-helicopter.jpeg" length="0" type="image/jpeg" />
   </item>
 </channel>
 </rss>
