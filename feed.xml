@@ -9,8 +9,8 @@
   <link>https://maltanews.pages.dev/</link>
   <description>Daily Malta news digest, automated. Curated from local Maltese news sources.</description>
   <language>en-mt</language>
-  <lastBuildDate>Sat, 26 Dec 2026 16:30:46 +0100</lastBuildDate>
-  <pubDate>Sat, 26 Dec 2026 16:00:00 +0100</pubDate>
+  <lastBuildDate>Sun, 27 Dec 2026 06:37:15 +0100</lastBuildDate>
+  <pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate>
   <generator>Hermes Malta News pipeline v3 + RSS</generator>
   <managingEditor>dejjem@gmail.com (Mark Micallef)</managingEditor>
   <atom:link href="https://maltanews.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
@@ -20,112 +20,88 @@
     <link>https://maltanews.pages.dev/</link>
   </image>
   <item>
-    <title>Pharmacies open on Sunday 27 December</title>
-    <link>https://newsbook.com.mt/spizeriji-miftuha-l-hadd-27-ta-dicembru/</link>
-    <description>Pharmacies across Malta will open on Sunday 27 December, with the sector’s published list of opening hours and on-call arrangements available for residents who need medication over the holiday weekend.</description>
-    <content:encoded><![CDATA[<p>Pharmacies across Malta will open on Sunday 27 December, with the sector’s published list of opening hours and on-call arrangements available for residents who need medication over the holiday weekend.</p><p><img src="/img/Pharm3.jpg" alt="Pharmacy counter in Malta" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
-    <pubDate>Sat, 26 Dec 2026 16:00:00 +0100</pubDate>
-    <guid isPermaLink="false">6710e1a69ebaa8863596c15a9987dcdf</guid>
+    <title>L-Istrina raises over €6.2 million for the Malta Community Chest Fund</title>
+    <link>https://lovinmalta.com/news/local/watch-malta-and-gozo-raise-over-e6-2-million-during-l-istrina-2026/</link>
+    <description>The 31st edition of the L-Istrina telethon, held at BLAST Arena Studios at the Malta Fairs and Convention Centre in Ta’ Qali, closed on Boxing Day having raised more than €6.2 million in 12 hours — almost €250,000 more than last year’s €5.76 million. President Myriam Spiteri Debono, Prime Minister Robert Abela and Opposition leader Alex Borg all appealed to the public to donate, and the Malta Police Force contributed €26,000 presented by injured Special Intervention Unit officer Johann Vella. Veteran presenter Peppi Azzopardi, recovering in hospital, joined by phone link and urged well-wishers to call in instead of sending flowers.</description>
+    <content:encoded><![CDATA[<p>The 31st edition of the L-Istrina telethon, held at BLAST Arena Studios at the Malta Fairs and Convention Centre in Ta’ Qali, closed on Boxing Day having raised more than €6.2 million in 12 hours — almost €250,000 more than last year’s €5.76 million. President Myriam Spiteri Debono, Prime Minister Robert Abela and Opposition leader Alex Borg all appealed to the public to donate, and the Malta Police Force contributed €26,000 presented by injured Special Intervention Unit officer Johann Vella. Veteran presenter Peppi Azzopardi, recovering in hospital, joined by phone link and urged well-wishers to call in instead of sending flowers.</p><p><img src="/img/l-istrina_2026.jpeg" alt="L-Istrina 2026 charity telethon at BLAST Arena Studios" /></p><p><em>Sources: Lovin Malta, Malta Today, Newsbook, Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">0a5d945e8865f370e579a0d0e5f4f292</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-27</source>
+    <media:content url="/img/l-istrina_2026.jpeg" medium="image" />
+    <enclosure url="/img/l-istrina_2026.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Woman jailed for three years over Sliema shop theft during which attendant was beaten</title>
+    <link>https://newsbook.com.mt/tliet-snin-habs-wara-serqa-minn-hanut-u-aggressjoni-fuq-impjegat/</link>
+    <description>Leanne Chalbi, 38, admitted her part in a January 2024 armed robbery at a Sliema shop in which the sole attendant was struck and robbed of cash and goods. The court found she had allowed the two women to conceal themselves, and ordered a three-year prison sentence, a treatment order for drug abuse, a protection order for the attendant and payment of €121.50, her share of the stolen money.</description>
+    <content:encoded><![CDATA[<p>Leanne Chalbi, 38, admitted her part in a January 2024 armed robbery at a Sliema shop in which the sole attendant was struck and robbed of cash and goods. The court found she had allowed the two women to conceal themselves, and ordered a three-year prison sentence, a treatment order for drug abuse, a protection order for the attendant and payment of €121.50, her share of the stolen money.</p><p><img src="/img/qorti-courts-of-justice-gustizzja-1-scaled.jpg" alt="Maltese Courts of Justice" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
+    <pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">36d305d6ab21f910ff29730261ff4992</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-27</source>
+    <media:content url="/img/qorti-courts-of-justice-gustizzja-1-scaled.jpg" medium="image" />
+    <enclosure url="/img/qorti-courts-of-justice-gustizzja-1-scaled.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Valletta public toilet smashed on Christmas Day; police report filed</title>
+    <link>https://newsbook.com.mt/en/vandals-target-new-valletta-public-toilet-on-christmas-day/</link>
+    <description>Two vandals smashed the glass door of the recently opened public toilet at Hastings Garden on Christmas Day. Valletta mayor Olaf McKay said the incident was filmed from several angles by security cameras and that the identities of the perpetrators, believed to be Maltese nationals, are known. The council has retrieved the footage, alerted the police and started repairs.</description>
+    <content:encoded><![CDATA[<p>Two vandals smashed the glass door of the recently opened public toilet at Hastings Garden on Christmas Day. Valletta mayor Olaf McKay said the incident was filmed from several angles by security cameras and that the identities of the perpetrators, believed to be Maltese nationals, are known. The council has retrieved the footage, alerted the police and started repairs.</p><p><img src="/img/Vandalizmu-Belt-Valletta-latrina-pubblika.jpg" alt="Vandalised public toilet in Valletta" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
+    <pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">bcd5edb240c35ab72c86752063264530</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-27</source>
+    <media:content url="/img/Vandalizmu-Belt-Valletta-latrina-pubblika.jpg" medium="image" />
+    <enclosure url="/img/Vandalizmu-Belt-Valletta-latrina-pubblika.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Injured officer Johann Vella completes POLRUN in aid of L-Istrina</title>
+    <link>https://www.maltatoday.com.mt/news/national/146539/johann_vella_returns_to_running_for_boxing_day_charity_event</link>
+    <description>Special Intervention Unit officer Johann Vella, who lost his sight after sustaining critical injuries in a police operation in Ta’ Giorni, completed the 5km POLRUN from Kennedy Grove to Baħar iċ-Ċagħaq with his brother and Police Commissioner Angelo Gafà. The run drew a record number of participants, and the Malta Police Force donated €26,000 to the Community Chest Fund.</description>
+    <content:encoded><![CDATA[<p>Special Intervention Unit officer Johann Vella, who lost his sight after sustaining critical injuries in a police operation in Ta’ Giorni, completed the 5km POLRUN from Kennedy Grove to Baħar iċ-Ċagħaq with his brother and Police Commissioner Angelo Gafà. The run drew a record number of participants, and the Malta Police Force donated €26,000 to the Community Chest Fund.</p><p><img src="/img/980806646_2067393423942878_2762237571827054939_n.jpeg" alt="SIU officer Johann Vella at the L-Istrina POLRUN" /></p><p><em>Sources: Malta Today</em></p>]]></content:encoded>
+    <pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">3fdfd57ab724d06293bd88fb252478f8</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-27</source>
+    <media:content url="/img/980806646_2067393423942878_2762237571827054939_n.jpeg" medium="image" />
+    <enclosure url="/img/980806646_2067393423942878_2762237571827054939_n.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Nature Trust appeals against glue traps after rescuing trapped bat</title>
+    <link>https://newsbook.com.mt/en/nature-trust-appeals-against-glue-traps-after-rescuing-trapped-bat/</link>
+    <description>Nature Trust – FEE Malta has appealed against the use of glue traps after its Wildlife Rescue Team removed an adult female Savi’s pipistrelle from one, warning that such traps are indiscriminate and that alternatives to pest control should be used. The bat, protected under the EU Habitats Directive, is being rested and assessed before release.</description>
+    <content:encoded><![CDATA[<p>Nature Trust – FEE Malta has appealed against the use of glue traps after its Wildlife Rescue Team removed an adult female Savi’s pipistrelle from one, warning that such traps are indiscriminate and that alternatives to pest control should be used. The bat, protected under the EU Habitats Directive, is being rested and assessed before release.</p><p><img src="/img/980482722_1744945114342656_4080583597104223400_n.jpg" alt="Bat rescued by Nature Trust Wildlife Rescue Team" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
+    <pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">8f09748336098393ee3d3076c48ed205</guid>
     <category>General</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-26</source>
-    <media:content url="/img/Pharm3.jpg" medium="image" />
-    <enclosure url="/img/Pharm3.jpg" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-27</source>
+    <media:content url="/img/980482722_1744945114342656_4080583597104223400_n.jpg" medium="image" />
+    <enclosure url="/img/980482722_1744945114342656_4080583597104223400_n.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>Police officer blinded in line of duty completes POLRUN for L-Istrina</title>
-    <link>https://timesofmalta.com/article/johann-vella-blinded-officer-police-run-istrina.1139083</link>
-    <description>Sergeant Johann Vella, who was shot in the face and neck during a police operation in Ta’ Giorni earlier this year and left critically injured and blinded, took part in the police force charity event POLRUN on Saturday morning. Tethered to his brother and flanked by Police Commissioner Angelo Gafa, he completed the 5km Coast Road run from Kennedy Grove in St Paul’s Bay to Baħar iċ-Ċagħaq. President Myriam Spiteri Debono and Home Affairs Minister Glenn Bedingfield were among those who congratulated him, with Bedingfield noting a record number of runners took part.</description>
-    <content:encoded><![CDATA[<p>Sergeant Johann Vella, who was shot in the face and neck during a police operation in Ta’ Giorni earlier this year and left critically injured and blinded, took part in the police force charity event POLRUN on Saturday morning. Tethered to his brother and flanked by Police Commissioner Angelo Gafa, he completed the 5km Coast Road run from Kennedy Grove in St Paul’s Bay to Baħar iċ-Ċagħaq. President Myriam Spiteri Debono and Home Affairs Minister Glenn Bedingfield were among those who congratulated him, with Bedingfield noting a record number of runners took part.</p><p><img src="/img/0463090c365ad206d40b4f495d3c316ff9066a8c-1798286984-3839f13e-1200x630.jpg" alt="Blinded police sergeant Johann Vella completes the POLRUN charity run" /></p><p><em>Sources: Times of Malta, Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Sat, 26 Dec 2026 13:15:00 +0100</pubDate>
-    <guid isPermaLink="false">61656fad92d058bc38d080277b9c7f39</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-26</source>
-    <media:content url="/img/0463090c365ad206d40b4f495d3c316ff9066a8c-1798286984-3839f13e-1200x630.jpg" medium="image" />
-    <enclosure url="/img/0463090c365ad206d40b4f495d3c316ff9066a8c-1798286984-3839f13e-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Malta records the EU’s highest rate of frequent online shopping</title>
-    <link>https://newsbook.com.mt/malta-fl-ewwel-post-fl-ue-ghax-xiri-onlajn/</link>
-    <description>Malta registered the highest percentage of frequent online shoppers in the European Union, with 33 per cent of residents making frequent internet purchases, according to Eurostat data for 2025. Malta leads Ireland, on 24 per cent, and the Netherlands, on 22 per cent, by nine percentage points. Greece and Germany both recorded 20 per cent, while Luxembourg, Denmark and Estonia each stood at 18 to 19 per cent.</description>
-    <content:encoded><![CDATA[<p>Malta registered the highest percentage of frequent online shoppers in the European Union, with 33 per cent of residents making frequent internet purchases, according to Eurostat data for 2025. Malta leads Ireland, on 24 per cent, and the Netherlands, on 22 per cent, by nine percentage points. Greece and Germany both recorded 20 per cent, while Luxembourg, Denmark and Estonia each stood at 18 to 19 per cent.</p><p><img src="/img/online-shopping.jpg" alt="Online shopping illustration used for Malta&#x27;s EU ranking story" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
-    <pubDate>Sat, 26 Dec 2026 12:07:00 +0100</pubDate>
-    <guid isPermaLink="false">a4a33acb190aa7d4254c554dd5d5315b</guid>
-    <category>General</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-26</source>
-    <media:content url="/img/online-shopping.jpg" medium="image" />
-    <enclosure url="/img/online-shopping.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Record 660 attend Caritas Malta Christmas lunch at the Curia</title>
-    <link>https://www.independent.com.mt/articles/2026-12-25/local-news/Record-660-people-gather-at-the-Archbishop-s-Curia-for-Caritas-Malta-Christmas-meal-6736295760</link>
-    <description>More than 660 people attended Caritas Malta's Christmas lunch at the Archbishop's Curia on 25 December, a record for the annual event that has run for several years. Around 100 volunteers helped serve the meal, half of them taking part for the first time, and 38 residents from the Persons in Prison Therapeutic Community and the San Blas therapeutic centre prepared and distributed food. The youngest attendee was five months old and the oldest was 95, with single mothers, students and professionals among those present. Caritas said that while material poverty remains a challenge, loneliness was the main reason people asked to attend.</description>
-    <content:encoded><![CDATA[<p>More than 660 people attended Caritas Malta&#x27;s Christmas lunch at the Archbishop&#x27;s Curia on 25 December, a record for the annual event that has run for several years. Around 100 volunteers helped serve the meal, half of them taking part for the first time, and 38 residents from the Persons in Prison Therapeutic Community and the San Blas therapeutic centre prepared and distributed food. The youngest attendee was five months old and the oldest was 95, with single mothers, students and professionals among those present. Caritas said that while material poverty remains a challenge, loneliness was the main reason people asked to attend.</p><p><img src="/img/ikel-caritas-milied-kurja.jpg" alt="Delegates at the Caritas Malta Christmas lunch at the Archbishop&#x27;s Curia" /></p><p><em>Sources: Malta Independent, Newsbook, Malta Today, Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Sat, 26 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">affa7b998579ba75a5cc9251c0ef6d60</guid>
-    <category>Health &amp; Education</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-26</source>
-    <media:content url="/img/ikel-caritas-milied-kurja.jpg" medium="image" />
-    <enclosure url="/img/ikel-caritas-milied-kurja.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>AFM helicopter lands on tanker to evacuate crew member</title>
-    <link>https://newsbook.com.mt/evakwazzjoni-medika-minn-fuq-tanker-fil-lvant-ta-malta/</link>
-    <description>The Armed Forces of Malta carried out an emergency medical evacuation on Christmas morning after a crew member aboard a tanker east of Malta required assistance. Following an alert to the Rescue Coordination Centre, an AFM helicopter was dispatched and landed on the vessel's deck so the crew member could be evacuated without risk. The helicopter then flew to Mater Dei Hospital and landed on the hospital helipad, where the patient was handed over to medical staff for further assessment and treatment.</description>
-    <content:encoded><![CDATA[<p>The Armed Forces of Malta carried out an emergency medical evacuation on Christmas morning after a crew member aboard a tanker east of Malta required assistance. Following an alert to the Rescue Coordination Centre, an AFM helicopter was dispatched and landed on the vessel&#x27;s deck so the crew member could be evacuated without risk. The helicopter then flew to Mater Dei Hospital and landed on the hospital helipad, where the patient was handed over to medical staff for further assessment and treatment.</p><p><img src="/img/AFM-rescue-helicopter.jpeg" alt="Armed Forces of Malta helicopter during the tanker rescue" /></p><p><em>Sources: Newsbook, Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Sat, 26 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">92a8c212f381d03f02a0c0677b4cf138</guid>
-    <category>Health &amp; Education</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-26</source>
-    <media:content url="/img/AFM-rescue-helicopter.jpeg" medium="image" />
-    <enclosure url="/img/AFM-rescue-helicopter.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>More than 200 join Neil Agius in 12-hour Boxing Day swim for L-Istrina</title>
-    <link>https://timesofmalta.com/article/neil-agius-boxing-day-swim-istrina.1139076</link>
-    <description>Ultra-endurance swimmer Neil Agius began his 12-hour swimming challenge at the Neptunes pool in Balluta, with more than 200 people signed up to join him in the water in exchange for a donation to the Malta Community Chest Fund. Over €7,000 had been raised by Saturday morning, and President Myriam Spiteri Debono visited the pool to show her support.</description>
-    <content:encoded><![CDATA[<p>Ultra-endurance swimmer Neil Agius began his 12-hour swimming challenge at the Neptunes pool in Balluta, with more than 200 people signed up to join him in the water in exchange for a donation to the Malta Community Chest Fund. Over €7,000 had been raised by Saturday morning, and President Myriam Spiteri Debono visited the pool to show her support.</p><p><img src="/img/6c58ef76614f7cc63a0f5218b44960788e07692a-1798276798-70e251fc-1200x630.jpeg" alt="Neil Agius begins his 12-hour Boxing Day swim at Neptunes pool in Balluta" /></p><p><em>Sources: Times of Malta, Malta Independent, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Sat, 26 Dec 2026 10:16:00 +0100</pubDate>
-    <guid isPermaLink="false">c60814fda887fa46072485fc7c556b8c</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-26</source>
-    <media:content url="/img/6c58ef76614f7cc63a0f5218b44960788e07692a-1798276798-70e251fc-1200x630.jpeg" medium="image" />
-    <enclosure url="/img/6c58ef76614f7cc63a0f5218b44960788e07692a-1798276798-70e251fc-1200x630.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Record attendance at Caritas Malta’s Christmas lunch</title>
-    <link>https://lovinmalta.com/news/local/over-660-people-come-together-for-record-breaking-caritas-christmas-lunch/</link>
-    <description>Caritas Malta’s annual Christmas lunch, held for the 12th time in 11 years, drew a record crowd of more than 660 people to the Archbishop’s Curia on Christmas Day. Around 100 volunteers helped organise the meal, half of them first-timers. Attendees ranged from a five-month-old baby to a person aged around 95, and Caritas said loneliness, rather than financial hardship alone, was the predominant reason many attendees had signed up.</description>
-    <content:encoded><![CDATA[<p>Caritas Malta’s annual Christmas lunch, held for the 12th time in 11 years, drew a record crowd of more than 660 people to the Archbishop’s Curia on Christmas Day. Around 100 volunteers helped organise the meal, half of them first-timers. Attendees ranged from a five-month-old baby to a person aged around 95, and Caritas said loneliness, rather than financial hardship alone, was the predominant reason many attendees had signed up.</p><p><img src="/img/GABE-FB-COVER-2026-12-26T093956.618-1024x536.jpg" alt="Attendees at the Caritas Malta Christmas lunch at the Archbishop&#x27;s Curia" /></p><p><em>Sources: Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Sat, 26 Dec 2026 09:40:00 +0100</pubDate>
-    <guid isPermaLink="false">8dce9b2a0279c3417219458f4c619b9a</guid>
-    <category>Economy</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-26</source>
-    <media:content url="/img/GABE-FB-COVER-2026-12-26T093956.618-1024x536.jpg" medium="image" />
-    <enclosure url="/img/GABE-FB-COVER-2026-12-26T093956.618-1024x536.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>L-Istrina telethon passes €1.3 million as government adds €100,000 and BOV gives €250,000</title>
-    <link>https://timesofmalta.com/article/istrina-charity-tv-telethon-returns-2026-31-edition.1139074</link>
-    <description>The 31st edition of the annual Boxing Day charity telethon L-Istrina got under way at BLAST Arena Studios in the Malta Fairs and Conventions Centre in Ta’ Qali, broadcast live between 11am and 11pm in aid of the Malta Community Chest Fund. Donations reached €1.3 million shortly after 3pm, with the government contributing €100,000 from the Social Causes Fund and Bank of Valletta adding €250,000, taking the total past the €1 million mark. Founder Peppi Azzopardi, absent from hosting for the first time in 30 years due to health concerns, appealed from Mater Dei Hospital, where he said he had been on the brink of death five weeks ago. Last year’s edition raised €5.76 million, with the record of over €7 million set in 2018.</description>
-    <content:encoded><![CDATA[<p>The 31st edition of the annual Boxing Day charity telethon L-Istrina got under way at BLAST Arena Studios in the Malta Fairs and Conventions Centre in Ta’ Qali, broadcast live between 11am and 11pm in aid of the Malta Community Chest Fund. Donations reached €1.3 million shortly after 3pm, with the government contributing €100,000 from the Social Causes Fund and Bank of Valletta adding €250,000, taking the total past the €1 million mark. Founder Peppi Azzopardi, absent from hosting for the first time in 30 years due to health concerns, appealed from Mater Dei Hospital, where he said he had been on the brink of death five weeks ago. Last year’s edition raised €5.76 million, with the record of over €7 million set in 2018.</p><p><img src="/img/8f60cfd30fc17e91cfa219c3f85da6ad781e7ba9-1798285604-517d20e4-1200x630.jpeg" alt="L-Istrina 2026 charity telethon under way at the Malta Fairs and Conventions Centre" /></p><p><em>Sources: Times of Malta, Malta Today, Malta Independent, Lovin Malta, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Sat, 26 Dec 2026 08:18:00 +0100</pubDate>
-    <guid isPermaLink="false">7e47f1aca62f260c88a3baa2eb301e71</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-26</source>
-    <media:content url="/img/8f60cfd30fc17e91cfa219c3f85da6ad781e7ba9-1798285604-517d20e4-1200x630.jpeg" medium="image" />
-    <enclosure url="/img/8f60cfd30fc17e91cfa219c3f85da6ad781e7ba9-1798285604-517d20e4-1200x630.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Uber’s lack of physical office ‘not necessarily illegal’, Transport Malta says</title>
-    <link>https://www.maltatoday.com.mt/news/national/146423/ubers_lack_of_physical_office_not_necessarily_illegal_transport_malta_says</link>
-    <description>Transport Malta has told MaltaToday that Uber’s lack of a physical office on the island may not be illegal, saying its role is to ensure compliance with legislation rather than determine the commercial support model of booking platforms. Cab operators have been complaining about extended delays, sometimes lasting days or weeks, when Uber’s automated verification tools reject driver documentation. The law only requires platforms to keep booking data in Malta.</description>
-    <content:encoded><![CDATA[<p>Transport Malta has told MaltaToday that Uber’s lack of a physical office on the island may not be illegal, saying its role is to ensure compliance with legislation rather than determine the commercial support model of booking platforms. Cab operators have been complaining about extended delays, sometimes lasting days or weeks, when Uber’s automated verification tools reject driver documentation. The law only requires platforms to keep booking data in Malta.</p><p><img src="/img/2_dsc03541.jpg" alt="Malta taxis and ride-hailing vehicles on the road" /></p><p><em>Sources: Malta Today</em></p>]]></content:encoded>
-    <pubDate>Sat, 26 Dec 2026 06:31:00 +0100</pubDate>
-    <guid isPermaLink="false">5978d3e370f1c7f17d30fced219c2b02</guid>
+    <title>Maltese Salesian Fr Fabio Attard presents international award to George and Amal Clooney</title>
+    <link>https://newsbook.com.mt/dun-fabio-attard-jipprezenta-premju-internazzjonali-lil-george-clooney-u-martu/</link>
+    <description>Fr Fabio Attard, rector major of the Salesians, presented the International Peace and Education Award to the Clooney Foundation for Justice at a ceremony in Rome’s Campidoglio alongside the mayor Roberto Gualtieri. The award was linked to the Vatican’s Christmas concert, broadcast on 25 December, whose proceeds went to the Don Bosco mission building a school in Vohibe, Madagascar.</description>
+    <content:encoded><![CDATA[<p>Fr Fabio Attard, rector major of the Salesians, presented the International Peace and Education Award to the Clooney Foundation for Justice at a ceremony in Rome’s Campidoglio alongside the mayor Roberto Gualtieri. The award was linked to the Vatican’s Christmas concert, broadcast on 25 December, whose proceeds went to the Don Bosco mission building a school in Vohibe, Madagascar.</p><p><img src="/img/14515953-scaled.jpg" alt="George Clooney receiving the Peace and Education Award in Rome" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
+    <pubDate>Sun, 27 Dec 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">715f82a5ce1918042d4e059a0c7efd30</guid>
     <category>Infrastructure &amp; Transport</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-26</source>
-    <media:content url="/img/2_dsc03541.jpg" medium="image" />
-    <enclosure url="/img/2_dsc03541.jpg" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-27</source>
+    <media:content url="/img/14515953-scaled.jpg" medium="image" />
+    <enclosure url="/img/14515953-scaled.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Global tycoons and business dynasties feature on Malta’s new citizens list</title>
+    <link>https://timesofmalta.com/article/global-tycoons-feature-malta-new-citizens-list.1139085</link>
+    <description>The Government Gazette list of those who acquired Maltese citizenship by registration or naturalisation in 2025 contains 3,681 entries, including names matching the co-founder of banking technology firm Zeta, valued at $2 billion, four members of the US Gochman retail family, and the founder of sports betting technology supplier Digitain. The disclosures come weeks after the EU’s highest court ruled that Malta’s golden passport scheme breached EU law, and the government does not disclose how each individual applicant obtained citizenship.</description>
+    <content:encoded><![CDATA[<p>The Government Gazette list of those who acquired Maltese citizenship by registration or naturalisation in 2025 contains 3,681 entries, including names matching the co-founder of banking technology firm Zeta, valued at $2 billion, four members of the US Gochman retail family, and the founder of sports betting technology supplier Digitain. The disclosures come weeks after the EU’s highest court ruled that Malta’s golden passport scheme breached EU law, and the government does not disclose how each individual applicant obtained citizenship.</p><p><img src="/img/300065382c92b5801b556f405d3f8435141688a2-1798295750-35e4d4b6-1200x630.jpg" alt="Report on Malta&#x27;s 2025 list of new citizens" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Sun, 27 Dec 2026 06:26:00 +0100</pubDate>
+    <guid isPermaLink="false">e30b46ba6856073afc6702926aebdfb5</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-27</source>
+    <media:content url="/img/300065382c92b5801b556f405d3f8435141688a2-1798295750-35e4d4b6-1200x630.jpg" medium="image" />
+    <enclosure url="/img/300065382c92b5801b556f405d3f8435141688a2-1798295750-35e4d4b6-1200x630.jpg" length="0" type="image/jpeg" />
   </item>
 </channel>
 </rss>
