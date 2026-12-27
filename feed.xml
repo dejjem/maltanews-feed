@@ -9,8 +9,8 @@
   <link>https://maltanews.pages.dev/</link>
   <description>Daily Malta news digest, automated. Curated from local Maltese news sources.</description>
   <language>en-mt</language>
-  <lastBuildDate>Sun, 27 Dec 2026 13:30:20 +0100</lastBuildDate>
-  <pubDate>Sun, 27 Dec 2026 12:11:00 +0100</pubDate>
+  <lastBuildDate>Sun, 27 Dec 2026 16:31:02 +0100</lastBuildDate>
+  <pubDate>Sun, 27 Dec 2026 15:20:00 +0100</pubDate>
   <generator>Hermes Malta News pipeline v3 + RSS</generator>
   <managingEditor>dejjem@gmail.com (Mark Micallef)</managingEditor>
   <atom:link href="https://maltanews.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
@@ -20,16 +20,64 @@
     <link>https://maltanews.pages.dev/</link>
   </image>
   <item>
-    <title>Home affairs minister urges public to report vandals after Gzira car door handle ripped off</title>
-    <link>https://timesofmalta.com/article/report-vandals-home-affairs-minister-urges.1139095</link>
-    <description>Home affairs minister Glenn Bedingfield appealed to the public to report vandals after a man was seen pulling the handle off a car door in Triq Vilhena, Gżira, and leaving it on the ground. He said such acts are unacceptable and that public cooperation is essential in catching those responsible for damage to public and private property.</description>
-    <content:encoded><![CDATA[<p>Home affairs minister Glenn Bedingfield appealed to the public to report vandals after a man was seen pulling the handle off a car door in Triq Vilhena, Gżira, and leaving it on the ground. He said such acts are unacceptable and that public cooperation is essential in catching those responsible for damage to public and private property.</p><p><img src="/img/480e3a7a1c98701fe77b6cc93056abac63e725ee-1798356139-3a9f67d1-1200x630.jpg" alt="Car door handle ripped off in Gzira" /></p><p><em>Sources: Times of Malta, Newsbook, Malta Independent, Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Sun, 27 Dec 2026 12:11:00 +0100</pubDate>
-    <guid isPermaLink="false">c2143b5aae859a48e3aa2009f1c23323</guid>
-    <category>Politics</category>
+    <title>Small fire at Dingli parish church prompts evacuation during Sunday Mass</title>
+    <link>https://timesofmalta.com/article/fire-breaks-dingli-parish-church.1139108</link>
+    <description>A small fire broke out at Dingli parish church during Sunday Mass at about 9.30am, when it was noticed on a Christmas decoration hanging near the roof. Firefighters and police were called, but churchgoers managed to extinguish the flames quickly. No one was injured; the church was evacuated as a precaution and CPD personnel believe the fire started from a candle.</description>
+    <content:encoded><![CDATA[<p>A small fire broke out at Dingli parish church during Sunday Mass at about 9.30am, when it was noticed on a Christmas decoration hanging near the roof. Firefighters and police were called, but churchgoers managed to extinguish the flames quickly. No one was injured; the church was evacuated as a precaution and CPD personnel believe the fire started from a candle.</p><p><img src="/img/6ee0fe1387d20afaddf84c5f5d46fd4de527fec2-1798381864-c7d499f2-1200x630.png" alt="Dingli parish church" /></p><p><em>Sources: Times of Malta, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Sun, 27 Dec 2026 15:20:00 +0100</pubDate>
+    <guid isPermaLink="false">264410a0dd50f34de65df7c7e0fe684e</guid>
+    <category>Courts &amp; Crime</category>
     <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-27</source>
-    <media:content url="/img/480e3a7a1c98701fe77b6cc93056abac63e725ee-1798356139-3a9f67d1-1200x630.jpg" medium="image" />
-    <enclosure url="/img/480e3a7a1c98701fe77b6cc93056abac63e725ee-1798356139-3a9f67d1-1200x630.jpg" length="0" type="image/jpeg" />
+    <media:content url="/img/6ee0fe1387d20afaddf84c5f5d46fd4de527fec2-1798381864-c7d499f2-1200x630.png" medium="image" />
+    <enclosure url="/img/6ee0fe1387d20afaddf84c5f5d46fd4de527fec2-1798381864-c7d499f2-1200x630.png" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Father and son, 9, airlifted to safety after getting lost in Majjistral park</title>
+    <link>https://timesofmalta.com/article/father-son-9-airlifted-rugged-terrain.1139107</link>
+    <description>The Civil Protection Department was alerted on Sunday that a man and his nine-year-old son had lost their way while trekking in the area of Il-Park tal-Majjistral, Mellieħa. Rescuers located both and, given the rugged terrain and limited access, airlifted them by AFM helicopter. Both were assessed by a medical team from Mater Dei's Emergency Department and discharged on site.</description>
+    <content:encoded><![CDATA[<p>The Civil Protection Department was alerted on Sunday that a man and his nine-year-old son had lost their way while trekking in the area of Il-Park tal-Majjistral, Mellieħa. Rescuers located both and, given the rugged terrain and limited access, airlifted them by AFM helicopter. Both were assessed by a medical team from Mater Dei&#x27;s Emergency Department and discharged on site.</p><p><img src="/img/171ec3b9fa57918c33b047698d224e9f443cdc85-1798381309-2b69f089-1200x630.jpeg" alt="AFM helicopter rescue at Majjistral park" /></p><p><em>Sources: Times of Malta, Malta Today, Lovin Malta, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Sun, 27 Dec 2026 15:16:00 +0100</pubDate>
+    <guid isPermaLink="false">6eb6dc393d1d964719b8a23d0391ebd8</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-27</source>
+    <media:content url="/img/171ec3b9fa57918c33b047698d224e9f443cdc85-1798381309-2b69f089-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/171ec3b9fa57918c33b047698d224e9f443cdc85-1798381309-2b69f089-1200x630.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>One person evacuated and treated for smoke inhalation after fire in Qormi maisonette</title>
+    <link>https://timesofmalta.com/article/firefighters-tackle-blaze-qormi-home.1139105</link>
+    <description>A fire broke out in a first-floor maisonette in Triq San Bartolomew, Qormi at around 12.30pm on Sunday. Civil Protection Department firefighters wearing breathing apparatus located and extinguished the blaze, then ventilated the premises. One person was safely evacuated and given medical attention on site by a team from Mater Dei Hospital's Emergency Department; police, Transport Malta and Enemalta personnel also assisted.</description>
+    <content:encoded><![CDATA[<p>A fire broke out in a first-floor maisonette in Triq San Bartolomew, Qormi at around 12.30pm on Sunday. Civil Protection Department firefighters wearing breathing apparatus located and extinguished the blaze, then ventilated the premises. One person was safely evacuated and given medical attention on site by a team from Mater Dei Hospital&#x27;s Emergency Department; police, Transport Malta and Enemalta personnel also assisted.</p><p><img src="/img/0aceba4e646252774acca1b8ab921c18ea6bfcda-1798377710-3a54769d-1200x630.jpeg" alt="Fire in a Qormi residential building" /></p><p><em>Sources: Times of Malta, Malta Today, Lovin Malta, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Sun, 27 Dec 2026 14:17:00 +0100</pubDate>
+    <guid isPermaLink="false">2e15d97e64bdaa32040d7c33a01fe03f</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-27</source>
+    <media:content url="/img/0aceba4e646252774acca1b8ab921c18ea6bfcda-1798377710-3a54769d-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/0aceba4e646252774acca1b8ab921c18ea6bfcda-1798377710-3a54769d-1200x630.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Rangers say legal loophole allows continued use of illegal bird callers near Nadur</title>
+    <link>https://timesofmalta.com/article/rangers-call-action-legal-loophole-involving-bird-callers.1139104</link>
+    <description>Malta Rangers said illegal electronic bird callers were confiscated at a site near Nadur on Sunday, where another man had previously been found using them. The group said flawed regulations let several trappers share one registered site and take turns taking responsibility, spreading penalty points so that no individual is likely to reach the 12 points that trigger prosecution. They called on decision makers to link penalty points to the registered site rather than the people on it.</description>
+    <content:encoded><![CDATA[<p>Malta Rangers said illegal electronic bird callers were confiscated at a site near Nadur on Sunday, where another man had previously been found using them. The group said flawed regulations let several trappers share one registered site and take turns taking responsibility, spreading penalty points so that no individual is likely to reach the 12 points that trigger prosecution. They called on decision makers to link penalty points to the registered site rather than the people on it.</p><p><img src="/img/54ca1eb70811ebf10dd013174559f686702b6912-1798377224-ee885a38-1200x630.jpg" alt="Malta Rangers on illegal bird callers" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Sun, 27 Dec 2026 13:56:00 +0100</pubDate>
+    <guid isPermaLink="false">8b1aecc83c8d17f610a3a9e8995192da</guid>
+    <category>General</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-27</source>
+    <media:content url="/img/54ca1eb70811ebf10dd013174559f686702b6912-1798377224-ee885a38-1200x630.jpg" medium="image" />
+    <enclosure url="/img/54ca1eb70811ebf10dd013174559f686702b6912-1798377224-ee885a38-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>L-Istrina raises €6.24m in 2026; €88.78m collected over 21 editions</title>
+    <link>https://newsbook.com.mt/kwazi-e89-miljun-f21-edizzjoni-l-istorja-ta-l-istrina-fcifri/</link>
+    <description>Newsbook reported that the 2026 edition of the L-Istrina charity telethon raised €6.24 million, an increase of €480,000 or about 8.3% on 2025, and the third-highest total since the marathon's beginnings. Across the 21 editions from 2006 to 2026, the initiative has collected about €88.78 million.</description>
+    <content:encoded><![CDATA[<p>Newsbook reported that the 2026 edition of the L-Istrina charity telethon raised €6.24 million, an increase of €480,000 or about 8.3% on 2025, and the third-highest total since the marathon&#x27;s beginnings. Across the 21 editions from 2006 to 2026, the initiative has collected about €88.78 million.</p><p><img src="/img/l-istrina_2026.jpeg" alt="L-Istrina charity telethon" /></p><p><em>Sources: Newsbook, Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Sun, 27 Dec 2026 13:38:00 +0100</pubDate>
+    <guid isPermaLink="false">27ef720c7c6cd28469891b19735a7a21</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-27</source>
+    <media:content url="/img/l-istrina_2026.jpeg" medium="image" />
+    <enclosure url="/img/l-istrina_2026.jpeg" length="0" type="image/jpeg" />
   </item>
   <item>
     <title>L-Istrina raises over €6.2 million for the Malta Community Chest Fund</title>
@@ -116,52 +164,64 @@
     <enclosure url="/img/Incident_Zebbug2.jpeg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>Interconnector to be switched off for six to eight hours on Monday as second link work progresses</title>
-    <link>https://timesofmalta.com/article/interconnector-shut-hours-monday-equipment-installed.1139097</link>
-    <description>Malta's existing electricity interconnector with Sicily will be taken out of service on Monday for six to eight hours while a new hybrid switchgear module is installed at the Ragusa terminal station, Interconnect Malta and Enemalta said. Enemalta confirmed that Malta's electricity demand will be fully met through local generation at the Delimara power stations for the duration of the outage. Works will continue at both the Ragusa and Magħtab stations, and a further planned interruption will be needed for final commissioning.</description>
-    <content:encoded><![CDATA[<p>Malta&#x27;s existing electricity interconnector with Sicily will be taken out of service on Monday for six to eight hours while a new hybrid switchgear module is installed at the Ragusa terminal station, Interconnect Malta and Enemalta said. Enemalta confirmed that Malta&#x27;s electricity demand will be fully met through local generation at the Delimara power stations for the duration of the outage. Works will continue at both the Ragusa and Magħtab stations, and a further planned interruption will be needed for final commissioning.</p><p><img src="/img/65aef3c6302b7d8c52a7eed15fe41288390d2f09-1798357359-c46b817d-1200x630.jpeg" alt="Ragusa terminal station of the Malta-Sicily interconnector" /></p><p><em>Sources: Times of Malta, Malta Independent, Lovin Malta, Newsbook, Malta Today</em></p>]]></content:encoded>
-    <pubDate>Sun, 27 Dec 2026 10:48:00 +0100</pubDate>
-    <guid isPermaLink="false">f5a56977ae1698109f6388470a43c04d</guid>
-    <category>General</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-27</source>
-    <media:content url="/img/65aef3c6302b7d8c52a7eed15fe41288390d2f09-1798357359-c46b817d-1200x630.jpeg" medium="image" />
-    <enclosure url="/img/65aef3c6302b7d8c52a7eed15fe41288390d2f09-1798357359-c46b817d-1200x630.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Food safety warning over Panettone Bianco</title>
+    <title>Food safety warning over Panettone Bianco over undeclared allergens</title>
     <link>https://timesofmalta.com/article/food-safety-warning-panettone-bianco.1139100</link>
-    <description>The Food Safety Authority warned that Panettone Bianco by Duca Moscati may contain undeclared traces of mustard, soya and nuts, and should not be consumed by allergic or intolerant consumers. All 800g lots with a best-before date of 30/04/2027 are affected; consumers are advised to dispose of the product or return it to the store.</description>
-    <content:encoded><![CDATA[<p>The Food Safety Authority warned that Panettone Bianco by Duca Moscati may contain undeclared traces of mustard, soya and nuts, and should not be consumed by allergic or intolerant consumers. All 800g lots with a best-before date of 30/04/2027 are affected; consumers are advised to dispose of the product or return it to the store.</p><p><img src="/img/b6b63f4468413c44a6b1e6b887395ff1fffbc134-1798364791-ae23a5fa-1200x630.jpeg" alt="Panettone Bianco by Duca Moscati product" /></p><p><em>Sources: Times of Malta, Newsbook</em></p>]]></content:encoded>
+    <description>The Food Safety Authority warned that Panettone Bianco by Duca Moscati may contain traces of mustard, soybean and nuts that are undeclared on the label, and advised people who are allergic or intolerant to those allergens not to consume it. The product carries a best-before date of 30 April 2027, and consumers were told to dispose of it or return it to the store where it was bought.</description>
+    <content:encoded><![CDATA[<p>The Food Safety Authority warned that Panettone Bianco by Duca Moscati may contain traces of mustard, soybean and nuts that are undeclared on the label, and advised people who are allergic or intolerant to those allergens not to consume it. The product carries a best-before date of 30 April 2027, and consumers were told to dispose of it or return it to the store where it was bought.</p><p><img src="/img/b6b63f4468413c44a6b1e6b887395ff1fffbc134-1798364791-ae23a5fa-1200x630.jpeg" alt="Panettone Bianco by Duca Moscati" /></p><p><em>Sources: Times of Malta, Newsbook</em></p>]]></content:encoded>
     <pubDate>Sun, 27 Dec 2026 10:39:00 +0100</pubDate>
-    <guid isPermaLink="false">f2f591aafed1cdb13c0bf8067c6371e7</guid>
+    <guid isPermaLink="false">c30f80145147d1072efd3ab90079a30a</guid>
     <category>General</category>
     <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-27</source>
     <media:content url="/img/b6b63f4468413c44a6b1e6b887395ff1fffbc134-1798364791-ae23a5fa-1200x630.jpeg" medium="image" />
     <enclosure url="/img/b6b63f4468413c44a6b1e6b887395ff1fffbc134-1798364791-ae23a5fa-1200x630.jpeg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>Pensioners to receive €3,679 in cumulative increases over nine years, ministry says</title>
+    <title>Pensioners received a cumulative €3,679 in increases over nine years, ministry says</title>
     <link>https://www.independent.com.mt/articles/2026-12-27/local-news/Pensioners-will-receive-3-679-in-cumulative-increases-over-nine-years-ministry-says-6736295779</link>
-    <description>The Ministry for Social Policy and the Family said pensioners have received a cumulative €3,679 in pension increases and cost-of-living adjustments over the past nine years. The figures were outlined in the ministry's statement on its 2026 expenditure, with nearly €2.6 billion spent during the year.</description>
-    <content:encoded><![CDATA[<p>The Ministry for Social Policy and the Family said pensioners have received a cumulative €3,679 in pension increases and cost-of-living adjustments over the past nine years. The figures were outlined in the ministry&#x27;s statement on its 2026 expenditure, with nearly €2.6 billion spent during the year.</p><p><img src="/img/1ca634d0d35e.jpg" alt="Pension increase illustration" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
+    <description>The Ministry for Social Policy and the Family said pensioners have received a cumulative €3,679 in pension increases and cost-of-living adjustments over nine years. In a statement on its 2026 expenditure, the ministry said nearly €2.6 billion was spent during the year, of which more than €1.8 billion went towards social benefits and services — around a quarter of total government spending.</description>
+    <content:encoded><![CDATA[<p>The Ministry for Social Policy and the Family said pensioners have received a cumulative €3,679 in pension increases and cost-of-living adjustments over nine years. In a statement on its 2026 expenditure, the ministry said nearly €2.6 billion was spent during the year, of which more than €1.8 billion went towards social benefits and services — around a quarter of total government spending.</p><p><img src="/img/1ca634d0d35e.jpg" alt="Pension and social policy statistics" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
     <pubDate>Sun, 27 Dec 2026 09:33:00 +0100</pubDate>
-    <guid isPermaLink="false">d6ac9d5753c788de751db4c1a56668ed</guid>
-    <category>General</category>
+    <guid isPermaLink="false">76d8331a50562fc8780d6c05ac898128</guid>
+    <category>Politics</category>
     <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-27</source>
     <media:content url="/img/1ca634d0d35e.jpg" medium="image" />
     <enclosure url="/img/1ca634d0d35e.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>31-year-old man seriously injured after 3.30am crash in Qormi</title>
+    <title>Interconnector to shut down for six to eight hours on Monday as switchgear module is installed at Ragusa</title>
+    <link>https://timesofmalta.com/article/interconnector-shut-hours-monday-equipment-installed.1139097</link>
+    <description>Malta's existing Sicily-Malta electricity interconnector will be taken out of service on Monday for six to eight hours while a new switchgear module is lifted into place at the Ragusa terminal station in Sicily. Interconnect Malta and Enemalta said the outage is needed to safeguard workers on site, with Malta's electricity demand met entirely by local generation from the Delimara power stations during the interruption. The module was tested at a Hitachi facility in Italy in the presence of Interconnect Malta representatives.The work comes amid a major €300m second-interconnector project, for which a ship carrying the 100km cable arrived in Malta on Saturday. Earlier this month a worker died and another was seriously injured in an accident involving interconnector cables at Baħar iċ-Ċagħaq. One further planned interruption will be needed for final commissioning, which will be announced in advance.</description>
+    <content:encoded><![CDATA[<p>Malta&#x27;s existing Sicily-Malta electricity interconnector will be taken out of service on Monday for six to eight hours while a new switchgear module is lifted into place at the Ragusa terminal station in Sicily. Interconnect Malta and Enemalta said the outage is needed to safeguard workers on site, with Malta&#x27;s electricity demand met entirely by local generation from the Delimara power stations during the interruption. The module was tested at a Hitachi facility in Italy in the presence of Interconnect Malta representatives.The work comes amid a major €300m second-interconnector project, for which a ship carrying the 100km cable arrived in Malta on Saturday. Earlier this month a worker died and another was seriously injured in an accident involving interconnector cables at Baħar iċ-Ċagħaq. One further planned interruption will be needed for final commissioning, which will be announced in advance.</p><p><img src="/img/65aef3c6302b7d8c52a7eed15fe41288390d2f09-1798357359-c46b817d-1200x630.jpeg" alt="Ragusa terminal station of the Malta-Sicily interconnector" /></p><p><em>Sources: Times of Malta, Malta Today, Lovin Malta, Newsbook, Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Sun, 27 Dec 2026 08:25:00 +0100</pubDate>
+    <guid isPermaLink="false">1e064ae1eb50d60458243dfe954cec21</guid>
+    <category>General</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-27</source>
+    <media:content url="/img/65aef3c6302b7d8c52a7eed15fe41288390d2f09-1798357359-c46b817d-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/65aef3c6302b7d8c52a7eed15fe41288390d2f09-1798357359-c46b817d-1200x630.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Man, 31, seriously injured after car crashes into barriers and pole in Qormi</title>
     <link>https://timesofmalta.com/article/motorist-serious-condition-car-crashes-barriers.1139096</link>
-    <description>A 31-year-old man from Birkirkara was seriously injured when the Peugeot 308 he was driving crashed into barriers and an electricity pole in Triq is-Sebħ, Qormi, at around 3.30am on Sunday. Civil Protection Department rescuers extracted him from the vehicle and took him to Mater Dei Hospital by ambulance. Police said investigations are ongoing.</description>
-    <content:encoded><![CDATA[<p>A 31-year-old man from Birkirkara was seriously injured when the Peugeot 308 he was driving crashed into barriers and an electricity pole in Triq is-Sebħ, Qormi, at around 3.30am on Sunday. Civil Protection Department rescuers extracted him from the vehicle and took him to Mater Dei Hospital by ambulance. Police said investigations are ongoing.</p><p><img src="/img/3fc6a0efe8a1cad88a79249cf6cdb689d4e7cd9e-1798361713-6918a48d-1200x630.jpeg" alt="Scene of the early morning crash in Qormi" /></p><p><em>Sources: Times of Malta, Malta Independent, Lovin Malta, Malta Today</em></p>]]></content:encoded>
-    <pubDate>Sun, 27 Dec 2026 08:59:00 +0100</pubDate>
-    <guid isPermaLink="false">4bb1a26206cb39b83a9c77d7443ed99b</guid>
+    <description>A 31-year-old man from Birkirkara was seriously injured in a traffic accident in the early hours of Sunday. Police said the accident happened on Triq is-Sebħ, the Qormi bypass, where the victim's Peugeot 308 crashed into barriers and an electricity pole. Civil Protection Department rescuers extracted the man from the vehicle and he was rushed to Mater Dei Hospital by ambulance, with police still investigating.</description>
+    <content:encoded><![CDATA[<p>A 31-year-old man from Birkirkara was seriously injured in a traffic accident in the early hours of Sunday. Police said the accident happened on Triq is-Sebħ, the Qormi bypass, where the victim&#x27;s Peugeot 308 crashed into barriers and an electricity pole. Civil Protection Department rescuers extracted the man from the vehicle and he was rushed to Mater Dei Hospital by ambulance, with police still investigating.</p><p><img src="/img/3fc6a0efe8a1cad88a79249cf6cdb689d4e7cd9e-1798361713-6918a48d-1200x630.jpeg" alt="Scene of the car crash in Qormi" /></p><p><em>Sources: Times of Malta, Malta Today, Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Sun, 27 Dec 2026 08:25:00 +0100</pubDate>
+    <guid isPermaLink="false">0aa981290886425e88af72e0018a1a0c</guid>
     <category>Courts &amp; Crime</category>
     <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-27</source>
     <media:content url="/img/3fc6a0efe8a1cad88a79249cf6cdb689d4e7cd9e-1798361713-6918a48d-1200x630.jpeg" medium="image" />
     <enclosure url="/img/3fc6a0efe8a1cad88a79249cf6cdb689d4e7cd9e-1798361713-6918a48d-1200x630.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Home affairs minister urges public to report vandals after Gzira car door handle ripped off</title>
+    <link>https://timesofmalta.com/article/report-vandals-home-affairs-minister-urges.1139095</link>
+    <description>Home affairs minister Glenn Bedingfield appealed to the public on Sunday to report vandals after a man was filmed pulling a car door's handle off in Vilhena Street, Gzira and leaving it on the ground. He said such behaviour on public or private property was unacceptable and that public cooperation was needed in both minor and major cases so that those who commit such acts can be caught.</description>
+    <content:encoded><![CDATA[<p>Home affairs minister Glenn Bedingfield appealed to the public on Sunday to report vandals after a man was filmed pulling a car door&#x27;s handle off in Vilhena Street, Gzira and leaving it on the ground. He said such behaviour on public or private property was unacceptable and that public cooperation was needed in both minor and major cases so that those who commit such acts can be caught.</p><p><img src="/img/480e3a7a1c98701fe77b6cc93056abac63e725ee-1798356139-3a9f67d1-1200x630.jpg" alt="Vandalised car door handle in Gzira" /></p><p><em>Sources: Times of Malta, Lovin Malta, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Sun, 27 Dec 2026 08:12:00 +0100</pubDate>
+    <guid isPermaLink="false">c2143b5aae859a48e3aa2009f1c23323</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-27</source>
+    <media:content url="/img/480e3a7a1c98701fe77b6cc93056abac63e725ee-1798356139-3a9f67d1-1200x630.jpg" medium="image" />
+    <enclosure url="/img/480e3a7a1c98701fe77b6cc93056abac63e725ee-1798356139-3a9f67d1-1200x630.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
     <title>More than 50 traffic summons issued per hour, Parliament told</title>
@@ -178,11 +238,11 @@
   <item>
     <title>Global tycoons feature on Malta's new citizens list</title>
     <link>https://timesofmalta.com/article/global-tycoons-feature-malta-new-citizens-list.1139085</link>
-    <description>Malta's recently published list of new citizens features several internationally prominent business figures alongside private individuals. The names have attracted attention because of the scale of business interests associated with some of the naturalised Maltese citizens.</description>
-    <content:encoded><![CDATA[<p>Malta&#x27;s recently published list of new citizens features several internationally prominent business figures alongside private individuals. The names have attracted attention because of the scale of business interests associated with some of the naturalised Maltese citizens.</p><p><img src="/img/367582ae6d26bb4679105090a82478f27937de33-1798364473-724dfeee-1200x630.png" alt="Malta&#x27;s new citizens list" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <description>Malta's Government Gazette list of 3,681 people who acquired citizenship through registration or naturalisation in 2025 includes names matching internationally prominent financiers and entrepreneurs, the Times of Malta reported. The government does not disclose how each applicant obtained citizenship, and the EU's highest court had ruled weeks earlier that the golden passport scheme breached EU law.</description>
+    <content:encoded><![CDATA[<p>Malta&#x27;s Government Gazette list of 3,681 people who acquired citizenship through registration or naturalisation in 2025 includes names matching internationally prominent financiers and entrepreneurs, the Times of Malta reported. The government does not disclose how each applicant obtained citizenship, and the EU&#x27;s highest court had ruled weeks earlier that the golden passport scheme breached EU law.</p><p><img src="/img/367582ae6d26bb4679105090a82478f27937de33-1798364473-724dfeee-1200x630.png" alt="Government Gazette citizenship list" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
     <pubDate>Sun, 27 Dec 2026 06:26:00 +0100</pubDate>
     <guid isPermaLink="false">2c7f5f0954b5e61dcf1a70fe12eff46f</guid>
-    <category>Infrastructure &amp; Transport</category>
+    <category>Politics</category>
     <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-27</source>
     <media:content url="/img/367582ae6d26bb4679105090a82478f27937de33-1798364473-724dfeee-1200x630.png" medium="image" />
     <enclosure url="/img/367582ae6d26bb4679105090a82478f27937de33-1798364473-724dfeee-1200x630.png" length="0" type="image/jpeg" />
