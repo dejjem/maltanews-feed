@@ -9,8 +9,8 @@
   <link>https://maltanews.pages.dev/</link>
   <description>Daily Malta news digest, automated. Curated from local Maltese news sources.</description>
   <language>en-mt</language>
-  <lastBuildDate>Thu, 31 Dec 2026 13:29:46 +0100</lastBuildDate>
-  <pubDate>Thu, 31 Dec 2026 13:05:00 +0100</pubDate>
+  <lastBuildDate>Thu, 31 Dec 2026 16:31:17 +0100</lastBuildDate>
+  <pubDate>Thu, 31 Dec 2026 15:26:00 +0100</pubDate>
   <generator>Hermes Malta News pipeline v3 + RSS</generator>
   <managingEditor>dejjem@gmail.com (Mark Micallef)</managingEditor>
   <atom:link href="https://maltanews.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
@@ -20,10 +20,82 @@
     <link>https://maltanews.pages.dev/</link>
   </image>
   <item>
+    <title>Warning issued on roasted peanuts over possible larvae</title>
+    <link>https://timesofmalta.com/article/consume-nuts.1139310</link>
+    <description>The Food Safety and Security Authority warned consumers not to eat 500g packets of Vita Natura roasted peanuts after samples were found possibly to contain larvae. The affected product originates from China and carries lot number 25062026 with a best-before date of 25 March 2027. Consumers are advised to dispose of the packets or return them to the shop where they were bought.</description>
+    <content:encoded><![CDATA[<p>The Food Safety and Security Authority warned consumers not to eat 500g packets of Vita Natura roasted peanuts after samples were found possibly to contain larvae. The affected product originates from China and carries lot number 25062026 with a best-before date of 25 March 2027. Consumers are advised to dispose of the packets or return them to the shop where they were bought.</p><p><img src="/img/d24efd75eff932ec30a43a9668de0f7394b42ada-1798727237-268d5ca4-1200x630.jpg" alt="Roasted peanuts" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Thu, 31 Dec 2026 15:26:00 +0100</pubDate>
+    <guid isPermaLink="false">ff252b9f45aaab82b8a2f1906212c6c8</guid>
+    <category>General</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-31</source>
+    <media:content url="/img/d24efd75eff932ec30a43a9668de0f7394b42ada-1798727237-268d5ca4-1200x630.jpg" medium="image" />
+    <enclosure url="/img/d24efd75eff932ec30a43a9668de0f7394b42ada-1798727237-268d5ca4-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>All cheese Twistees recalled as manufacturer suspends sales</title>
+    <link>https://timesofmalta.com/article/cheese-twistees-recalled-manufacturer-suspends-sales.1139302</link>
+    <description>Manufacturer Strand Palace Agencies announced a nationwide recall of all cheese-flavoured Twistees packets on sale, regardless of batch number, and temporarily suspended production and sales while investigations continue. Other flavours are unaffected. The company said it had fallen short of its own safety and quality standards and is coordinating with retailers to remove packets from shelves, with refunds available at its Santa Venera premises without a receipt. The recall follows a Food Safety and Security Authority warning on 4 December over traces of the unauthorised colouring Sunset Yellow and undeclared tartrazine.</description>
+    <content:encoded><![CDATA[<p>Manufacturer Strand Palace Agencies announced a nationwide recall of all cheese-flavoured Twistees packets on sale, regardless of batch number, and temporarily suspended production and sales while investigations continue. Other flavours are unaffected. The company said it had fallen short of its own safety and quality standards and is coordinating with retailers to remove packets from shelves, with refunds available at its Santa Venera premises without a receipt. The recall follows a Food Safety and Security Authority warning on 4 December over traces of the unauthorised colouring Sunset Yellow and undeclared tartrazine.</p><p><img src="/img/6266bec1e1b4c29cb6c65d8e7ef3e9d068781f3b-1798725963-682b526c-1200x630.png" alt="Cheese Twistees snack packets" /></p><p><em>Sources: Times of Malta, Lovin Malta, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Thu, 31 Dec 2026 14:50:00 +0100</pubDate>
+    <guid isPermaLink="false">e077bf12c7dc0043a70ec8c8cc64b316</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-31</source>
+    <media:content url="/img/6266bec1e1b4c29cb6c65d8e7ef3e9d068781f3b-1798725963-682b526c-1200x630.png" medium="image" />
+    <enclosure url="/img/6266bec1e1b4c29cb6c65d8e7ef3e9d068781f3b-1798725963-682b526c-1200x630.png" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Cyber security committee urges public to use official banking channels</title>
+    <link>https://timesofmalta.com/article/gain-access-banking-services-official-channels-committee-warns.1139287</link>
+    <description>The National Cyber Security Steering Committee said national coordination arrangements are in place and that authorities, affected banks and other stakeholders are sharing intelligence and deploying technical support, with enhanced monitoring and incident response assistance. Investigations into each incident are ongoing, and the public was urged to stay alert to fraudulent messages and to access banking services only through official channels.</description>
+    <content:encoded><![CDATA[<p>The National Cyber Security Steering Committee said national coordination arrangements are in place and that authorities, affected banks and other stakeholders are sharing intelligence and deploying technical support, with enhanced monitoring and incident response assistance. Investigations into each incident are ongoing, and the public was urged to stay alert to fraudulent messages and to access banking services only through official channels.</p><p><img src="/img/GABE-FB-COVER-2026-12-31T134026.587-1024x536.jpg" alt="Cybersecurity response in Malta" /></p><p><em>Sources: Times of Malta, Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Thu, 31 Dec 2026 14:00:00 +0100</pubDate>
+    <guid isPermaLink="false">f0c393f2a2a161303de5fbf44a07dfc8</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-31</source>
+    <media:content url="/img/GABE-FB-COVER-2026-12-31T134026.587-1024x536.jpg" medium="image" />
+    <enclosure url="/img/GABE-FB-COVER-2026-12-31T134026.587-1024x536.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>BOV gives no timeline for restoring internet and mobile banking after four-day outage</title>
+    <link>https://timesofmalta.com/article/no-timeline-restoration-bov-mobile-internet-banking.1139290</link>
+    <description>Bank of Valletta said on Thursday it cannot yet say when internet and mobile banking will be restored after the cyberattack that forced the bank to suspend the services on Sunday. CEO Kenneth Farrugia said the bank was still reviewing affected files and cannot yet contact clients directly, adding that PINs and passwords were not among the data involved and that no customer deposits were lost. Payments, ATMs and card payments are working, SWIFT international payments have been reopened, branches now open until 6pm, and late-payment penalties and branch transfer charges will be waived.</description>
+    <content:encoded><![CDATA[<p>Bank of Valletta said on Thursday it cannot yet say when internet and mobile banking will be restored after the cyberattack that forced the bank to suspend the services on Sunday. CEO Kenneth Farrugia said the bank was still reviewing affected files and cannot yet contact clients directly, adding that PINs and passwords were not among the data involved and that no customer deposits were lost. Payments, ATMs and card payments are working, SWIFT international payments have been reopened, branches now open until 6pm, and late-payment penalties and branch transfer charges will be waived.</p><p><img src="/img/8d5c27f7e9a54dfe9ebe847d1dc0981519754236-1798720520-6e22906d-1200x630.jpeg" alt="Bank of Valletta chief executive at the New Year&#x27;s Eve press conference" /></p><p><em>Sources: Times of Malta, Malta Today, Malta Independent, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Thu, 31 Dec 2026 13:35:00 +0100</pubDate>
+    <guid isPermaLink="false">2d823d15a328b05c9335604e0f2d5556</guid>
+    <category>Economy</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-31</source>
+    <media:content url="/img/8d5c27f7e9a54dfe9ebe847d1dc0981519754236-1798720520-6e22906d-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/8d5c27f7e9a54dfe9ebe847d1dc0981519754236-1798720520-6e22906d-1200x630.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Free bus travel for TCNs and driving licence charge delayed past 1 January</title>
+    <link>https://timesofmalta.com/article/free-bus-travel-tcns-continue-january-plans-ironed.1139282</link>
+    <description>The restrictions on free bus travel for third-country nationals and the €33 monthly bus charge, along with the €83 administrative charge for non-EU driving licences announced in Budget 2027, will not come into effect on 1 January. Transport sources said the changes are complicated by distinguishing categories of residents, and the Transport Ministry said a statement with full details will follow. Gozo Channel fare changes do take effect on 1 January.</description>
+    <content:encoded><![CDATA[<p>The restrictions on free bus travel for third-country nationals and the €33 monthly bus charge, along with the €83 administrative charge for non-EU driving licences announced in Budget 2027, will not come into effect on 1 January. Transport sources said the changes are complicated by distinguishing categories of residents, and the Transport Ministry said a statement with full details will follow. Gozo Channel fare changes do take effect on 1 January.</p><p><img src="/img/17ebe65e405f883ae6d502abd631156f2e7a48db-1798718931-939dc6fe-1200x630.jpeg" alt="Malta public transport" /></p><p><em>Sources: Times of Malta, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Thu, 31 Dec 2026 13:33:00 +0100</pubDate>
+    <guid isPermaLink="false">1ef62a03a7ea76f751f2c46fc5df1916</guid>
+    <category>Economy</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-31</source>
+    <media:content url="/img/17ebe65e405f883ae6d502abd631156f2e7a48db-1798718931-939dc6fe-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/17ebe65e405f883ae6d502abd631156f2e7a48db-1798718931-939dc6fe-1200x630.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Gozo theft rate falls to a 25-year low, minister says</title>
+    <link>https://timesofmalta.com/article/gozo-theft-rate-falls-25year-low-minister-says.1139280</link>
+    <description>Home Affairs Minister Glenn Bedingfield said reported thefts in Gozo stood at four per 1,000 residents, down 64% on 20 years ago, with residential thefts down 32% and thefts from beaches down 85% compared with 2025. The 2025 Annual Crime Review recorded 175 theft reports in Gozo against a 2006 peak of 331, although reports of domestic violence rose 30%.</description>
+    <content:encoded><![CDATA[<p>Home Affairs Minister Glenn Bedingfield said reported thefts in Gozo stood at four per 1,000 residents, down 64% on 20 years ago, with residential thefts down 32% and thefts from beaches down 85% compared with 2025. The 2025 Annual Crime Review recorded 175 theft reports in Gozo against a 2006 peak of 331, although reports of domestic violence rose 30%.</p><p><img src="/img/301cc8004d988c6fd0bd115b0f9567cdacabb07b-1798719244-246e098c-1200x630.jpeg" alt="Gozo street" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Thu, 31 Dec 2026 13:14:00 +0100</pubDate>
+    <guid isPermaLink="false">b9f1907a5415ea046ad4b662df50f8e8</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-31</source>
+    <media:content url="/img/301cc8004d988c6fd0bd115b0f9567cdacabb07b-1798719244-246e098c-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/301cc8004d988c6fd0bd115b0f9567cdacabb07b-1798719244-246e098c-1200x630.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
     <title>'Malta needs a plan B', credit management association urges</title>
     <link>https://timesofmalta.com/article/malta-needs-plan-b-credit-management-association-amid-cyber-attacks.1139279</link>
-    <description>The Malta Association of Credit Management said continued banking disruption could seriously hurt SME liquidity, given the average payment collection period of 74 days. It proposed postponing the new cheque rules, establishing a national payment continuity plan, and tightening operational resilience rules.</description>
-    <content:encoded><![CDATA[<p>The Malta Association of Credit Management said continued banking disruption could seriously hurt SME liquidity, given the average payment collection period of 74 days. It proposed postponing the new cheque rules, establishing a national payment continuity plan, and tightening operational resilience rules.</p><p><img src="/img/7439016ceb8442b10da39ba211983d9742c3c2c0-1798718781-ee3bf2b3-1200x630.jpg" alt="Credit management association statement on cyber attacks" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <description>The Malta Association of Credit Management warned that continued banking disruption could hit SME liquidity, citing an average payment collection period of 74.16 days. It proposed a three-month postponement of the new CBM cheque rules, the creation of a national payment continuity plan modelled on Finnish, Swedish and Dutch arrangements, and stricter regulatory oversight of banks' operational resilience under the EU Digital Operational Resilience Act.</description>
+    <content:encoded><![CDATA[<p>The Malta Association of Credit Management warned that continued banking disruption could hit SME liquidity, citing an average payment collection period of 74.16 days. It proposed a three-month postponement of the new CBM cheque rules, the creation of a national payment continuity plan modelled on Finnish, Swedish and Dutch arrangements, and stricter regulatory oversight of banks&#x27; operational resilience under the EU Digital Operational Resilience Act.</p><p><img src="/img/7439016ceb8442b10da39ba211983d9742c3c2c0-1798718781-ee3bf2b3-1200x630.jpg" alt="Banking sector and payment disruption" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
     <pubDate>Thu, 31 Dec 2026 13:05:00 +0100</pubDate>
     <guid isPermaLink="false">f7773871cd4c03276115e38f922a2a8d</guid>
     <category>General</category>
@@ -104,12 +176,12 @@
     <enclosure url="/img/GABE-FB-COVER-2026-12-31T100255.375-1024x536.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>Enemalta resumes Gżira and Sliema electricity works on 4 January</title>
+    <title>Enemalta resumes Gżira and Sliema network works on 4 January</title>
     <link>https://timesofmalta.com/article/enemalta-resume-work-gzira-sliema-electricity-network-monday.1139264</link>
-    <description>Enemalta will resume its project to strengthen the electricity network serving Gżira and Sliema on 4 January, laying a further 2.5km of new cables over an estimated 12 weeks as part of a 7.2km scheme. The inner lane along The Strand will be closed between Manoel Dimech Street and Tower Road, delivery vans on Bisazza Street will be directed towards Tower Road at set hours, and the bus stop opposite Marks &amp; Spencer will be relocated to the taxi stand near St Anne Square. Transport Malta officials will be on site to manage traffic.</description>
-    <content:encoded><![CDATA[<p>Enemalta will resume its project to strengthen the electricity network serving Gżira and Sliema on 4 January, laying a further 2.5km of new cables over an estimated 12 weeks as part of a 7.2km scheme. The inner lane along The Strand will be closed between Manoel Dimech Street and Tower Road, delivery vans on Bisazza Street will be directed towards Tower Road at set hours, and the bus stop opposite Marks &amp; Spencer will be relocated to the taxi stand near St Anne Square. Transport Malta officials will be on site to manage traffic.</p><p><img src="/img/446e5574d79b5eba36785a209507ae86e56240a2-1798713322-d8eeb3ce-1200x630.jpeg" alt="Enemalta electricity network works in Sliema" /></p><p><em>Sources: Times of Malta, Malta Independent, Lovin Malta</em></p>]]></content:encoded>
+    <description>Enemalta said work to strengthen the Gżira and Sliema electricity network resumes on 4 January, with 2.5km of new cables to be laid over roughly 12 weeks as part of a wider 7.2km project. The inner lane along The Strand will be closed between Manoel Dimech Street and Tower Road, the bus stop opposite Marks &amp; Spencer moves to the taxi stand near St Anne Square, and delivery van access on Bisazza Street is rearranged. The utility said the works were paused over Black Friday and the Christmas shopping period.</description>
+    <content:encoded><![CDATA[<p>Enemalta said work to strengthen the Gżira and Sliema electricity network resumes on 4 January, with 2.5km of new cables to be laid over roughly 12 weeks as part of a wider 7.2km project. The inner lane along The Strand will be closed between Manoel Dimech Street and Tower Road, the bus stop opposite Marks &amp; Spencer moves to the taxi stand near St Anne Square, and delivery van access on Bisazza Street is rearranged. The utility said the works were paused over Black Friday and the Christmas shopping period.</p><p><img src="/img/446e5574d79b5eba36785a209507ae86e56240a2-1798713322-d8eeb3ce-1200x630.jpeg" alt="Street works in Sliema" /></p><p><em>Sources: Times of Malta, Malta Independent, Lovin Malta</em></p>]]></content:encoded>
     <pubDate>Thu, 31 Dec 2026 11:30:00 +0100</pubDate>
-    <guid isPermaLink="false">5eb021b32137358367e5b3149b2b300c</guid>
+    <guid isPermaLink="false">c065902e9687f6706c9f9c5ca5cb762e</guid>
     <category>Economy</category>
     <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-31</source>
     <media:content url="/img/446e5574d79b5eba36785a209507ae86e56240a2-1798713322-d8eeb3ce-1200x630.jpeg" medium="image" />
@@ -118,8 +190,8 @@
   <item>
     <title>Transport Malta extends vehicle licence renewals to 10 January</title>
     <link>https://timesofmalta.com/article/transport-watchdog-extends-renewal-window-vehicle-road-licenses.1139266</link>
-    <description>Transport Malta has extended the renewal deadline for road licences expiring in December 2026 to 10 January 2027, following the disruption to banking services caused by the wave of cyberattacks. The authority stressed that affected vehicles must still be covered by a valid insurance policy until the end of December 2027. Renewals can be paid for online once the service is available, or through insurance agents, tied insurance intermediaries or brokers.</description>
-    <content:encoded><![CDATA[<p>Transport Malta has extended the renewal deadline for road licences expiring in December 2026 to 10 January 2027, following the disruption to banking services caused by the wave of cyberattacks. The authority stressed that affected vehicles must still be covered by a valid insurance policy until the end of December 2027. Renewals can be paid for online once the service is available, or through insurance agents, tied insurance intermediaries or brokers.</p><p><img src="/img/c9995b5cdfdb6ed0370b3a718cd45a534f3e9e35-1798707529-8f10ae29-1200x630.jpeg" alt="Vehicle road licence renewal" /></p><p><em>Sources: Times of Malta, Malta Independent, Malta Today, Lovin Malta, Newsbook</em></p>]]></content:encoded>
+    <description>Transport Malta extended the renewal window for road licences expiring in December 2026 until 10 January 2027, because of the banking disruption caused by the cyberattacks. Vehicles must still carry valid insurance until the end of December 2027, and payments can be made online once the service is restored or through insurance agents, tied insurance intermediaries or brokers.</description>
+    <content:encoded><![CDATA[<p>Transport Malta extended the renewal window for road licences expiring in December 2026 until 10 January 2027, because of the banking disruption caused by the cyberattacks. Vehicles must still carry valid insurance until the end of December 2027, and payments can be made online once the service is restored or through insurance agents, tied insurance intermediaries or brokers.</p><p><img src="/img/c9995b5cdfdb6ed0370b3a718cd45a534f3e9e35-1798707529-8f10ae29-1200x630.jpeg" alt="Vehicle licence renewal paperwork" /></p><p><em>Sources: Times of Malta, Malta Today</em></p>]]></content:encoded>
     <pubDate>Thu, 31 Dec 2026 09:50:00 +0100</pubDate>
     <guid isPermaLink="false">535d86cfa4186a7c6704ce619af1c6ad</guid>
     <category>Infrastructure &amp; Transport</category>
