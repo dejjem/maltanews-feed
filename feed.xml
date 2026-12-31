@@ -9,8 +9,8 @@
   <link>https://maltanews.pages.dev/</link>
   <description>Daily Malta news digest, automated. Curated from local Maltese news sources.</description>
   <language>en-mt</language>
-  <lastBuildDate>Mon, 28 Dec 2026 17:27:58 +0100</lastBuildDate>
-  <pubDate>Mon, 28 Dec 2026 16:47:00 +0100</pubDate>
+  <lastBuildDate>Thu, 31 Dec 2026 06:29:42 +0100</lastBuildDate>
+  <pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate>
   <generator>Hermes Malta News pipeline v3 + RSS</generator>
   <managingEditor>dejjem@gmail.com (Mark Micallef)</managingEditor>
   <atom:link href="https://maltanews.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
@@ -20,256 +20,88 @@
     <link>https://maltanews.pages.dev/</link>
   </image>
   <item>
-    <title>Coast is Clear says it removed 27 tonnes of waste in 2026</title>
-    <link>https://lovinmalta.com/news/local/watch-over-27-tonnes-of-waste-cleared-from-maltas-land-and-seas-by-coast-is-clear-in-2026/</link>
-    <description>The environmental organisation Coast is Clear said it removed 27,203kg of waste from Malta's land and seas during 2026, including 9,762kg recovered from the seabed. Since May 2021 the total stands at more than 150 tonnes, and the group also planted over 700 trees and involved more than 1,300 volunteers this year.</description>
-    <content:encoded><![CDATA[<p>The environmental organisation Coast is Clear said it removed 27,203kg of waste from Malta&#x27;s land and seas during 2026, including 9,762kg recovered from the seabed. Since May 2021 the total stands at more than 150 tonnes, and the group also planted over 700 trees and involved more than 1,300 volunteers this year.</p><p><img src="/img/Dylan-Covers-3-2026-12-28T160609.127-1024x536.jpg" alt="Coast is Clear 2026 clean-up figures" /></p><p><em>Sources: Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Mon, 28 Dec 2026 16:47:00 +0100</pubDate>
-    <guid isPermaLink="false">3ff725e9f2942744b6dc29ff4f7e30ad</guid>
+    <title>MFSA and Central Bank say banking client funds ‘adequately safeguarded’ as Izola Bank suspends online services</title>
+    <link>https://timesofmalta.com/article/banking-client-funds-adequately-safeguarded-mfsa-central-bank.1139257</link>
+    <description>The Malta Financial Services Authority and the Central Bank of Malta said in a joint statement that client funds held by banks operating in Malta remain adequately safeguarded, adding that cyber incidents across the financial sector have increased significantly over the last quarter. Izola Bank became the fourth local bank to suspend mobile and online banking as a precautionary security measure, stating that funds held with the bank are unaffected.</description>
+    <content:encoded><![CDATA[<p>The Malta Financial Services Authority and the Central Bank of Malta said in a joint statement that client funds held by banks operating in Malta remain adequately safeguarded, adding that cyber incidents across the financial sector have increased significantly over the last quarter. Izola Bank became the fourth local bank to suspend mobile and online banking as a precautionary security measure, stating that funds held with the bank are unaffected.</p><p><img src="/img/1c6d79405f802cd8d2ab1910763ab4a560f893f6-1798656474-18d0405d-1200x630.jpg" alt="MFSA and Central Bank statement on safeguarded banking client funds" /></p><p><em>Sources: Times of Malta, Newsbook, Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">cef564cb0a74031a3f618d2c4e988984</guid>
+    <category>Economy</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-31</source>
+    <media:content url="/img/1c6d79405f802cd8d2ab1910763ab4a560f893f6-1798656474-18d0405d-1200x630.jpg" medium="image" />
+    <enclosure url="/img/1c6d79405f802cd8d2ab1910763ab4a560f893f6-1798656474-18d0405d-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Installation works on second Malta-Italy electricity interconnector to begin in coming days</title>
+    <link>https://newsbook.com.mt/vapur-jasal-malta-ghat-tqeghid-tal-cable-tal-interconnector/</link>
+    <description>Installation works on Malta’s second electricity interconnector with Italy are expected to begin in the coming days, following the arrival in Maltese waters of the vessel carrying the submarine cable. The roughly 100 kilometre cable will link Baħar iċ-Ċagħaq with Marina di Ragusa in Sicily, and the laying works are to start from Malta.</description>
+    <content:encoded><![CDATA[<p>Installation works on Malta’s second electricity interconnector with Italy are expected to begin in the coming days, following the arrival in Maltese waters of the vessel carrying the submarine cable. The roughly 100 kilometre cable will link Baħar iċ-Ċagħaq with Marina di Ragusa in Sicily, and the laying works are to start from Malta.</p><p><img src="/img/747c5fec1195.jpg" alt="Submarine cable vessel for the second Malta-Italy interconnector" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
+    <pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">f4610d9823b6d8aca8606efbd735be94</guid>
     <category>Environment</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-28</source>
-    <media:content url="/img/Dylan-Covers-3-2026-12-28T160609.127-1024x536.jpg" medium="image" />
-    <enclosure url="/img/Dylan-Covers-3-2026-12-28T160609.127-1024x536.jpg" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-31</source>
+    <media:content url="/img/747c5fec1195.jpg" medium="image" />
+    <enclosure url="/img/747c5fec1195.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>Bank of Valletta confirms data breach after suspending online banking</title>
-    <link>https://timesofmalta.com/article/bov-announces-data-breach-suspending-services-cyberattack-fears.1139159</link>
-    <description>Bank of Valletta has confirmed that the confidentiality of certain customer information was affected after it suspended internet and mobile banking late on Sunday following a suspected cybersecurity incident. The bank said investigations have found no evidence of unauthorised transactions or changes to account balances, and that branches, ATMs and point-of-sale terminals remain operational, with the customer service centre running extended hours. BOV has activated its response procedures, informed the relevant authorities and is working to restore the suspended services, and has urged customers to watch out for online fraud attempts during the interruption.</description>
-    <content:encoded><![CDATA[<p>Bank of Valletta has confirmed that the confidentiality of certain customer information was affected after it suspended internet and mobile banking late on Sunday following a suspected cybersecurity incident. The bank said investigations have found no evidence of unauthorised transactions or changes to account balances, and that branches, ATMs and point-of-sale terminals remain operational, with the customer service centre running extended hours. BOV has activated its response procedures, informed the relevant authorities and is working to restore the suspended services, and has urged customers to watch out for online fraud attempts during the interruption.</p><p><img src="/img/186547673b5972126e48c4246e182176f343130d-1798471780-cdc0ea97-1200x630.jpg" alt="Bank of Valletta confirms customer data breach" /></p><p><em>Sources: Times of Malta, Lovin Malta, Newsbook Malta, Malta Today</em></p>]]></content:encoded>
-    <pubDate>Mon, 28 Dec 2026 16:29:00 +0100</pubDate>
-    <guid isPermaLink="false">74bc3d2b52a1203f821200bc3f80cab4</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-28</source>
-    <media:content url="/img/186547673b5972126e48c4246e182176f343130d-1798471780-cdc0ea97-1200x630.jpg" medium="image" />
-    <enclosure url="/img/186547673b5972126e48c4246e182176f343130d-1798471780-cdc0ea97-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Two more charged over cocaine and heroin trafficking network</title>
-    <link>https://timesofmalta.com/article/two-charged-alleged-cocaine-heroin-trafficking-ring.1139157</link>
-    <description>Sean Micallef, 23, already in custody over a separate drug case, and Rebecca Pisani, 26, arrested in hospital, were charged with trafficking and conspiring to traffic cocaine and heroin, money laundering and belonging to a criminal organisation. Both pleaded not guilty before Magistrate Abigail Critien; bail for Pisani was refused and the assets of both defendants were frozen.</description>
-    <content:encoded><![CDATA[<p>Sean Micallef, 23, already in custody over a separate drug case, and Rebecca Pisani, 26, arrested in hospital, were charged with trafficking and conspiring to traffic cocaine and heroin, money laundering and belonging to a criminal organisation. Both pleaded not guilty before Magistrate Abigail Critien; bail for Pisani was refused and the assets of both defendants were frozen.</p><p><img src="/img/caeb1e804eb5ba7b0ea1bbffaab39b66f0220535-1798472481-b9e0886b-1200x630.jpg" alt="Drug trafficking ring court case" /></p><p><em>Sources: Times of Malta, Malta Today</em></p>]]></content:encoded>
-    <pubDate>Mon, 28 Dec 2026 16:20:00 +0100</pubDate>
-    <guid isPermaLink="false">7320ec1349fecdfb6dc0eb54d44685e5</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-28</source>
-    <media:content url="/img/caeb1e804eb5ba7b0ea1bbffaab39b66f0220535-1798472481-b9e0886b-1200x630.jpg" medium="image" />
-    <enclosure url="/img/caeb1e804eb5ba7b0ea1bbffaab39b66f0220535-1798472481-b9e0886b-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Shipping container blocks main road after Gozo truck incident</title>
-    <link>https://lovinmalta.com/news/local/watch-truck-accident-in-gozo-leaves-shipping-container-blocking-main-road/</link>
-    <description>A truck carrying a large shipping container was involved in an incident along Triq l-Imġarr in Xewkija, Gozo, at around 3pm, with footage showing the trailer appearing to detach and obstruct the road. Police said they had no information on the incident at the time of writing, and it remained unclear whether anyone was injured.</description>
-    <content:encoded><![CDATA[<p>A truck carrying a large shipping container was involved in an incident along Triq l-Imġarr in Xewkija, Gozo, at around 3pm, with footage showing the trailer appearing to detach and obstruct the road. Police said they had no information on the incident at the time of writing, and it remained unclear whether anyone was injured.</p><p><img src="/img/Dylan-Covers-3-2026-12-28T160645.144-1024x536.jpg" alt="Truck accident in Gozo" /></p><p><em>Sources: Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Mon, 28 Dec 2026 16:11:00 +0100</pubDate>
-    <guid isPermaLink="false">36822950000a2409c72b1284fb43685c</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-28</source>
-    <media:content url="/img/Dylan-Covers-3-2026-12-28T160645.144-1024x536.jpg" medium="image" />
-    <enclosure url="/img/Dylan-Covers-3-2026-12-28T160645.144-1024x536.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Man accused of threatening to ram truck with children aboard</title>
-    <link>https://timesofmalta.com/article/man-accused-threatening-crash-car-truck-children-inside.1139158</link>
-    <description>A 31-year-old from Tarxien pleaded not guilty to domestic violence charges after a court heard he threatened during a holiday in Sicily to crash his car into a truck with his former partner and their children inside, and drove off as a nine-year-old was climbing out. The woman filed a police report on returning to Malta; a risk assessment scored 14, indicating high risk.</description>
-    <content:encoded><![CDATA[<p>A 31-year-old from Tarxien pleaded not guilty to domestic violence charges after a court heard he threatened during a holiday in Sicily to crash his car into a truck with his former partner and their children inside, and drove off as a nine-year-old was climbing out. The woman filed a police report on returning to Malta; a risk assessment scored 14, indicating high risk.</p><p><img src="/img/4391e4d03cccf270e3cd0ac0487c896fb7d49fa8-1798469508-ff40d2e9-1200x630.jpg" alt="Court case over threat to crash car" /></p><p><em>Sources: Times of Malta, Malta Today</em></p>]]></content:encoded>
-    <pubDate>Mon, 28 Dec 2026 15:45:00 +0100</pubDate>
-    <guid isPermaLink="false">96babfd194f65d7ac4ce1b513ca83cc8</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-28</source>
-    <media:content url="/img/4391e4d03cccf270e3cd0ac0487c896fb7d49fa8-1798469508-ff40d2e9-1200x630.jpg" medium="image" />
-    <enclosure url="/img/4391e4d03cccf270e3cd0ac0487c896fb7d49fa8-1798469508-ff40d2e9-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>APS restricts overseas online banking as authorities step up cyber response</title>
-    <link>https://www.maltatoday.com.mt/news/national/146556/authorities_on_alert_as_financial_institutions_push_back_against_cyber_attacks</link>
-    <description>APS Bank temporarily restricted access to its myAPS platform from outside Malta and suspended the bill payments and donations functions as a precaution against rising cyber threats, telling customers overseas to call +356 2122 6644 for help. Finance Minister Clyde Caruana said the government is in contact with local financial institutions and their service providers, with the Foreign Ministry pressing overseas providers to restore services, while the MFSA said the holiday-season attacks were being handled with the sector.</description>
-    <content:encoded><![CDATA[<p>APS Bank temporarily restricted access to its myAPS platform from outside Malta and suspended the bill payments and donations functions as a precaution against rising cyber threats, telling customers overseas to call +356 2122 6644 for help. Finance Minister Clyde Caruana said the government is in contact with local financial institutions and their service providers, with the Foreign Ministry pressing overseas providers to restore services, while the MFSA said the holiday-season attacks were being handled with the sector.</p><p><img src="/img/close-up_of_a_senior_man_using_a_laptop_to_shop_online_with_his_credit_card_original_3281225.jpg" alt="Malta banks restrict services amid cyber threats" /></p><p><em>Sources: Malta Today, Times of Malta, Lovin Malta, Malta Independent</em></p>]]></content:encoded>
-    <pubDate>Mon, 28 Dec 2026 15:26:00 +0100</pubDate>
-    <guid isPermaLink="false">016429c24745f22b3a933393a173a15d</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-28</source>
-    <media:content url="/img/close-up_of_a_senior_man_using_a_laptop_to_shop_online_with_his_credit_card_original_3281225.jpg" medium="image" />
-    <enclosure url="/img/close-up_of_a_senior_man_using_a_laptop_to_shop_online_with_his_credit_card_original_3281225.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Government invests over €84 million in more than 700 social housing apartments</title>
-    <link>https://www.independent.com.mt/articles/2026-12-28/local-news/Government-investing-84-million-in-more-than-700-new-social-housing-apartments-6736295803</link>
-    <description>More than 700 social housing apartments are being developed through an investment of over €84 million, with construction under way in seven localities during 2026. Housing and Lands Minister Owen Bonnici said 245 new agreements were signed with social housing tenants during the year and that funding for the Nikru Biex Nassistu scheme was increased.</description>
-    <content:encoded><![CDATA[<p>More than 700 social housing apartments are being developed through an investment of over €84 million, with construction under way in seven localities during 2026. Housing and Lands Minister Owen Bonnici said 245 new agreements were signed with social housing tenants during the year and that funding for the Nikru Biex Nassistu scheme was increased.</p><p><img src="/img/d720731c5f03.jpg" alt="Government investing in new social housing apartments" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
-    <pubDate>Mon, 28 Dec 2026 15:25:00 +0100</pubDate>
-    <guid isPermaLink="false">5337d061f3a291abeb3f6b2991b7497a</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-28</source>
-    <media:content url="/img/d720731c5f03.jpg" medium="image" />
-    <enclosure url="/img/d720731c5f03.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Long queues reported at Gozo Channel after ticketing system fault</title>
-    <link>https://www.independent.com.mt/articles/2026-12-28/local-news/Long-queues-build-up-as-Gozo-Channel-online-ticketing-system-down-6736295800</link>
-    <description>Motorists reported lengthy delays and long queues of vehicles at either end of the Gozo Channel after the company's online ticketing system went down, with some waiting hours to board. Gozo Channel said the electronic ticketing system had technical issues that were resolved within minutes, and that the vehicle queue at Ċirkewwa was unrelated to them, being caused by festive-season demand.</description>
-    <content:encoded><![CDATA[<p>Motorists reported lengthy delays and long queues of vehicles at either end of the Gozo Channel after the company&#x27;s online ticketing system went down, with some waiting hours to board. Gozo Channel said the electronic ticketing system had technical issues that were resolved within minutes, and that the vehicle queue at Ċirkewwa was unrelated to them, being caused by festive-season demand.</p><p><img src="/img/4_mgarr_port_1.jpg" alt="Vehicle queues at the Gozo Channel" /></p><p><em>Sources: Malta Independent, Malta Today</em></p>]]></content:encoded>
-    <pubDate>Mon, 28 Dec 2026 13:39:00 +0100</pubDate>
-    <guid isPermaLink="false">22e59d4fa8a01778588e883a8e96c77e</guid>
-    <category>Infrastructure &amp; Transport</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-28</source>
-    <media:content url="/img/4_mgarr_port_1.jpg" medium="image" />
-    <enclosure url="/img/4_mgarr_port_1.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Isolated showers forecast for New Year’s Eve and New Year’s Day</title>
-    <link>https://newsbook.com.mt/en/rain-forecast-for-new-years-eve-and-new-years-day/</link>
-    <description>The Meteorological Office expects isolated showers on both 31 December and 1 January, with southerly winds strengthening to Force 4 to 5 for the New Year’s Eve celebrations. Temperatures are forecast to range between 12°C and 17°C on Thursday evening and between 10°C and 16°C on Friday, dropping to around 10°C overnight. Monday and Tuesday are expected to bring scattered showers with maximums of 15°C and 16°C, before Wednesday turns brighter and sunnier at 17°C. The Office said the current daily forecast does not indicate whether rain will coincide with the midnight celebrations, and advised those attending outdoor festivities to follow the latest updates.</description>
-    <content:encoded><![CDATA[<p>The Meteorological Office expects isolated showers on both 31 December and 1 January, with southerly winds strengthening to Force 4 to 5 for the New Year’s Eve celebrations. Temperatures are forecast to range between 12°C and 17°C on Thursday evening and between 10°C and 16°C on Friday, dropping to around 10°C overnight. Monday and Tuesday are expected to bring scattered showers with maximums of 15°C and 16°C, before Wednesday turns brighter and sunnier at 17°C. The Office said the current daily forecast does not indicate whether rain will coincide with the midnight celebrations, and advised those attending outdoor festivities to follow the latest updates.</p><p><img src="/img/xita-rain-storm-maltemp_3-scaled.jpg" alt="Rain clouds over Malta" /></p><p><em>Sources: Newsbook, Newsbook (Malti)</em></p>]]></content:encoded>
-    <pubDate>Mon, 28 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">cdbe9348b70984f2ec299c8f4697cce5</guid>
-    <category>General</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-28</source>
-    <media:content url="/img/xita-rain-storm-maltemp_3-scaled.jpg" medium="image" />
-    <enclosure url="/img/xita-rain-storm-maltemp_3-scaled.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Tourists stranded after a car battery froze in Switzerland</title>
-    <link>https://newsbook.com.mt/turisti-midruba-wara-li-silg-fuq-ghadira-frizata-ceda-tahthom-fl-izvizzera/</link>
-    <description>Members of a group of about ten tourists were stranded in the St Moritz area of Switzerland late on 25 December after their car battery froze. Two people fell into the water when the ice on a frozen lake gave way beneath them, police in the canton of Grisons reported. Firefighters, police and emergency medical teams attended and everyone involved was brought to safety, with some taken to hospital by ambulance. The authorities said the ice on local lakes remains unsafe and urged visitors to take care on frozen surfaces.</description>
-    <content:encoded><![CDATA[<p>Members of a group of about ten tourists were stranded in the St Moritz area of Switzerland late on 25 December after their car battery froze. Two people fell into the water when the ice on a frozen lake gave way beneath them, police in the canton of Grisons reported. Firefighters, police and emergency medical teams attended and everyone involved was brought to safety, with some taken to hospital by ambulance. The authorities said the ice on local lakes remains unsafe and urged visitors to take care on frozen surfaces.</p><p><img src="/img/st-moritz-scaled.jpg" alt="Frozen lake at St Moritz, Switzerland" /></p><p><em>Sources: Newsbook (Malti)</em></p>]]></content:encoded>
-    <pubDate>Mon, 28 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">71361cb75a4f1f66bd00a0f3e3a054e7</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-28</source>
-    <media:content url="/img/st-moritz-scaled.jpg" medium="image" />
-    <enclosure url="/img/st-moritz-scaled.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Rangers seek tougher rules after illegal bird callers seized twice at one Gozo site</title>
-    <link>https://newsbook.com.mt/en/illegal-bird-callers-seized-twice-from-same-gozo-trapping-site-in-four-days/</link>
-    <description>The Malta Ranger Unit says illegal electronic bird callers were confiscated twice from the same trapping site in Gozo within four days, with police seizing the equipment within minutes on both occasions. The organisation argues that penalty points under Subsidiary Legislation 549.42 are shared between trappers using the same registered site, so repeat offences can go unpunished. It is calling for penalty points to be linked to registered sites rather than individuals, and for the two-year accumulation period to be shortened, and criticised Environment Minister Miriam Dalli’s silence on the matter.</description>
-    <content:encoded><![CDATA[<p>The Malta Ranger Unit says illegal electronic bird callers were confiscated twice from the same trapping site in Gozo within four days, with police seizing the equipment within minutes on both occasions. The organisation argues that penalty points under Subsidiary Legislation 549.42 are shared between trappers using the same registered site, so repeat offences can go unpunished. It is calling for penalty points to be linked to registered sites rather than individuals, and for the two-year accumulation period to be shortened, and criticised Environment Minister Miriam Dalli’s silence on the matter.</p><p><img src="/img/Bird-Callers_Gozo_Malta-Ranger-Unit.jpg" alt="Malta Ranger Unit officers at a Gozo bird-trapping site" /></p><p><em>Sources: Newsbook, Newsbook (Malti)</em></p>]]></content:encoded>
-    <pubDate>Mon, 28 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">cad82dc86fde38994cc54225086a9c23</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-28</source>
-    <media:content url="/img/Bird-Callers_Gozo_Malta-Ranger-Unit.jpg" medium="image" />
-    <enclosure url="/img/Bird-Callers_Gozo_Malta-Ranger-Unit.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Court rules double property registration fee is not discriminatory</title>
-    <link>https://www.maltatoday.com.mt/news/court_and_police/146549/double_fee_for_gozo_notaries_clients_buying_in_malta_not_discriminatory_court_rules</link>
-    <description>The court held that the system requiring property contracts to be registered twice — once in Malta and once in Gozo — is not discriminatory, in a case brought by Gozo notary Kristen Dimech in 2020. The Notarial Council has called the arrangement useless, and the judgment has since been appealed.</description>
-    <content:encoded><![CDATA[<p>The court held that the system requiring property contracts to be registered twice — once in Malta and once in Gozo — is not discriminatory, in a case brought by Gozo notary Kristen Dimech in 2020. The Notarial Council has called the arrangement useless, and the judgment has since been appealed.</p><p><img src="/img/leon-seibert-KgLkBRGyDLM-unsplash.jpg" alt="Court judgment on property registration fees" /></p><p><em>Sources: Malta Today, Newsbook Malta</em></p>]]></content:encoded>
-    <pubDate>Mon, 28 Dec 2026 11:38:00 +0100</pubDate>
-    <guid isPermaLink="false">bd6ae0ff326f48e5d7f76e8fb5cc77fd</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-28</source>
-    <media:content url="/img/leon-seibert-KgLkBRGyDLM-unsplash.jpg" medium="image" />
-    <enclosure url="/img/leon-seibert-KgLkBRGyDLM-unsplash.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Central Bank: economy still growing strongly but below historic average</title>
-    <link>https://timesofmalta.com/article/business-activity-strong-historic-average-central-bank.1139140</link>
-    <description>The Central Bank said economic activity moderated in recent months, with most indicators still signalling annual growth of over 4%. Its Business Conditions Index for November was slightly higher than October but below the long-term average, consumer confidence dipped, and the property market showed signs of cooling as residential building permits fell year on year.</description>
-    <content:encoded><![CDATA[<p>The Central Bank said economic activity moderated in recent months, with most indicators still signalling annual growth of over 4%. Its Business Conditions Index for November was slightly higher than October but below the long-term average, consumer confidence dipped, and the property market showed signs of cooling as residential building permits fell year on year.</p><p><img src="/img/1bc08c12546592e5b381bd7c814b5431fd6f556a-1798454590-7d8511eb-1200x630.png" alt="Central Bank economic update" /></p><p><em>Sources: Times of Malta, Malta Today, Newsbook Malta</em></p>]]></content:encoded>
-    <pubDate>Mon, 28 Dec 2026 11:35:00 +0100</pubDate>
-    <guid isPermaLink="false">1afeeb18e19754517b17512b614197ea</guid>
+    <title>Nearly 111,000 pension and social benefit payments credited a day early</title>
+    <link>https://timesofmalta.com/article/pensions-social-benefit-payments-deposited-one-day-ahead-schedule.1139254</link>
+    <description>All pension and social benefit payments scheduled for the week were deposited into beneficiaries’ bank accounts on Wednesday, a day ahead of schedule, the Department of Social Security said. About 111,000 payments were processed, including over 86,500 retirement pensions, invalidity pensions and social assistance payments, plus more than 24,300 in-work benefit and carer’s grant payments due for October to December, together worth more than €90 million.</description>
+    <content:encoded><![CDATA[<p>All pension and social benefit payments scheduled for the week were deposited into beneficiaries’ bank accounts on Wednesday, a day ahead of schedule, the Department of Social Security said. About 111,000 payments were processed, including over 86,500 retirement pensions, invalidity pensions and social assistance payments, plus more than 24,300 in-work benefit and carer’s grant payments due for October to December, together worth more than €90 million.</p><p><img src="/img/1461d9efc461ca7925e0e5b67758b6cc1a44c16b-1798649750-cbc67403-1200x630.jpeg" alt="Pension and social benefit payments credited to beneficiaries" /></p><p><em>Sources: Times of Malta, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">600593351b6adb5aba222d2825a5271c</guid>
     <category>Economy</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-28</source>
-    <media:content url="/img/1bc08c12546592e5b381bd7c814b5431fd6f556a-1798454590-7d8511eb-1200x630.png" medium="image" />
-    <enclosure url="/img/1bc08c12546592e5b381bd7c814b5431fd6f556a-1798454590-7d8511eb-1200x630.png" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-31</source>
+    <media:content url="/img/1461d9efc461ca7925e0e5b67758b6cc1a44c16b-1798649750-cbc67403-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/1461d9efc461ca7925e0e5b67758b6cc1a44c16b-1798649750-cbc67403-1200x630.jpeg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>Cottonera to welcome 2027 with drone show, concert and fireworks</title>
-    <link>https://timesofmalta.com/article/drone-show-entertainment-fireworks-usher-new-year-cottonera.1139139</link>
-    <description>A free New Year's Eve concert with live music, a drone display and midnight fireworks will be held around the old dock in Cottonera on Thursday, the third edition of the event organised by the Cottonera Foundation with the Ministry for Local Government. The programme starts at 9pm, with extended ferry and bus services planned for visitors.</description>
-    <content:encoded><![CDATA[<p>A free New Year&#x27;s Eve concert with live music, a drone display and midnight fireworks will be held around the old dock in Cottonera on Thursday, the third edition of the event organised by the Cottonera Foundation with the Ministry for Local Government. The programme starts at 9pm, with extended ferry and bus services planned for visitors.</p><p><img src="/img/ed3a377d0a38c2c99eb8aeeecc587324035c83d9-1798452786-18e61f52-1200x630.jpeg" alt="New Year drone show and fireworks in Cottonera" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Mon, 28 Dec 2026 11:09:00 +0100</pubDate>
-    <guid isPermaLink="false">6164e033fa3525ebbeb3eb14a48833e9</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-28</source>
-    <media:content url="/img/ed3a377d0a38c2c99eb8aeeecc587324035c83d9-1798452786-18e61f52-1200x630.jpeg" medium="image" />
-    <enclosure url="/img/ed3a377d0a38c2c99eb8aeeecc587324035c83d9-1798452786-18e61f52-1200x630.jpeg" length="0" type="image/jpeg" />
+    <title>Court of Appeal ruling on parking and building heights near heritage sites welcomed by NGOs</title>
+    <link>https://timesofmalta.com/article/ngos-hail-ruling-parking-building-heights-near-heritage-sites.1139252</link>
+    <description>Environmental NGOs welcomed a Court of Appeal decision that could have wider implications for parking provision and building heights near protected historic sites. The court upheld two grounds of appeal concerning a four-storey apartment block in Xagħra, Gozo, located metres from the Grade 1 scheduled Ta’ Kola Windmill and within the buffer zone of the Ġgantija temples, sending the case back to the Environment and Planning Review Tribunal.</description>
+    <content:encoded><![CDATA[<p>Environmental NGOs welcomed a Court of Appeal decision that could have wider implications for parking provision and building heights near protected historic sites. The court upheld two grounds of appeal concerning a four-storey apartment block in Xagħra, Gozo, located metres from the Grade 1 scheduled Ta’ Kola Windmill and within the buffer zone of the Ġgantija temples, sending the case back to the Environment and Planning Review Tribunal.</p><p><img src="/img/29889701b55cbcffe1623488a7a9dad6d9a3c598-1798648449-34ed3646-1200x630.png" alt="Court of Appeal ruling on Xagħra apartment block near heritage sites" /></p><p><em>Sources: Times of Malta, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">7e9bf52edc0858b4422def14d026216d</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-31</source>
+    <media:content url="/img/29889701b55cbcffe1623488a7a9dad6d9a3c598-1798648449-34ed3646-1200x630.png" medium="image" />
+    <enclosure url="/img/29889701b55cbcffe1623488a7a9dad6d9a3c598-1798648449-34ed3646-1200x630.png" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>Bonello and Grech to contest PN general council presidency</title>
-    <link>https://timesofmalta.com/article/david-bonello-joseph-grech-run-president-pn-general-council.1139127</link>
-    <description>Lawyers David Bonello and Joseph Grech will run for president of the Nationalist Party's general council next month, a post that organises the party's annual meeting and interprets the party statute. Incumbent Mark Anthony Sammut is seriously considering a bid for the deputy leader role for party affairs. The election will be held next month.</description>
-    <content:encoded><![CDATA[<p>Lawyers David Bonello and Joseph Grech will run for president of the Nationalist Party&#x27;s general council next month, a post that organises the party&#x27;s annual meeting and interprets the party statute. Incumbent Mark Anthony Sammut is seriously considering a bid for the deputy leader role for party affairs. The election will be held next month.</p><p><img src="/img/fc52fb803646fdb83b3eee665deebbb2d3ff184e-1798398702-8da5b080-1200x630.png" alt="PN general council candidates" /></p><p><em>Sources: Times of Malta, Malta Independent</em></p>]]></content:encoded>
-    <pubDate>Mon, 28 Dec 2026 10:48:00 +0100</pubDate>
-    <guid isPermaLink="false">ec51825f7922a543e75487f85d9a6466</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-28</source>
-    <media:content url="/img/fc52fb803646fdb83b3eee665deebbb2d3ff184e-1798398702-8da5b080-1200x630.png" medium="image" />
-    <enclosure url="/img/fc52fb803646fdb83b3eee665deebbb2d3ff184e-1798398702-8da5b080-1200x630.png" length="0" type="image/jpeg" />
+    <title>Malta had the EU’s lowest share of renewable electricity in Q3 2026</title>
+    <link>https://timesofmalta.com/article/malta-lowest-share-electricity-produced-renewable-sources-eu.1139248</link>
+    <description>Malta had the lowest share of electricity produced from renewable sources in the EU in the third quarter of 2026, according to Eurostat data. The EU average was 50.7%, while Malta stood at 13.5%, followed by Slovakia at 16.8% and Czechia at 19.5%. Latvia, Denmark and Austria recorded the highest shares, and solar was the leading renewable source across the bloc.</description>
+    <content:encoded><![CDATA[<p>Malta had the lowest share of electricity produced from renewable sources in the EU in the third quarter of 2026, according to Eurostat data. The EU average was 50.7%, while Malta stood at 13.5%, followed by Slovakia at 16.8% and Czechia at 19.5%. Latvia, Denmark and Austria recorded the highest shares, and solar was the leading renewable source across the bloc.</p><p><img src="/img/4df65374131eb42ababcae1b9ad53d57b773f1e2-1798647945-19f7aa8f-1200x630.jpg" alt="Chart on share of renewable electricity in the EU" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">ddab3f45dadd3b96b24a7dfe893accdc</guid>
+    <category>Environment</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-31</source>
+    <media:content url="/img/4df65374131eb42ababcae1b9ad53d57b773f1e2-1798647945-19f7aa8f-1200x630.jpg" medium="image" />
+    <enclosure url="/img/4df65374131eb42ababcae1b9ad53d57b773f1e2-1798647945-19f7aa8f-1200x630.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>KM Malta Airlines adds Nice to its summer 2027 schedule</title>
-    <link>https://timesofmalta.com/article/km-malta-airlines-adds-another-french-destination-summer-2027.1139137</link>
-    <description>The national carrier will operate twice-weekly flights to Nice from May 31, 2027, on Mondays and Thursdays. The route takes its French summer schedule to four destinations, alongside Paris, Lyon and Bordeaux, and chairman David G. Curmi said the expansion strengthens Malta's connectivity with French markets.</description>
-    <content:encoded><![CDATA[<p>The national carrier will operate twice-weekly flights to Nice from May 31, 2027, on Mondays and Thursdays. The route takes its French summer schedule to four destinations, alongside Paris, Lyon and Bordeaux, and chairman David G. Curmi said the expansion strengthens Malta&#x27;s connectivity with French markets.</p><p><img src="/img/56c4518c26cd305f248b0a0648452ae72c8e1503-1798450596-30c534aa-1200x630.jpg" alt="KM Malta Airlines aircraft" /></p><p><em>Sources: Times of Malta, Malta Independent, Newsbook Malta</em></p>]]></content:encoded>
-    <pubDate>Mon, 28 Dec 2026 10:27:00 +0100</pubDate>
-    <guid isPermaLink="false">8e83ef5b1746fb17f1aa08afc9388c4f</guid>
-    <category>Infrastructure &amp; Transport</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-28</source>
-    <media:content url="/img/56c4518c26cd305f248b0a0648452ae72c8e1503-1798450596-30c534aa-1200x630.jpg" medium="image" />
-    <enclosure url="/img/56c4518c26cd305f248b0a0648452ae72c8e1503-1798450596-30c534aa-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Dione Borg testifies in Raymond Caruana murder inquiry with new documents</title>
-    <link>https://timesofmalta.com/article/dione-borg-presents-new-evidence-raymond-caruana-murder-inquiry.1139134</link>
-    <description>Journalist Dione Borg said he was summoned by magistrate Monica Borg Galea and presented documents he believes could help the inquiry into the 1986 murder of Nationalist Party president Raymond Caruana. Accompanied by lawyer Mario de Marco, he told journalists the inquiry remains open and that he believes the material can help investigators.</description>
-    <content:encoded><![CDATA[<p>Journalist Dione Borg said he was summoned by magistrate Monica Borg Galea and presented documents he believes could help the inquiry into the 1986 murder of Nationalist Party president Raymond Caruana. Accompanied by lawyer Mario de Marco, he told journalists the inquiry remains open and that he believes the material can help investigators.</p><p><img src="/img/33c0ad0f7881a2814626ca90a9ef5d485265fabe-1798448835-da22324f-1200x630.jpeg" alt="Dione Borg outside court" /></p><p><em>Sources: Times of Malta, Malta Today, Newsbook Malta</em></p>]]></content:encoded>
-    <pubDate>Mon, 28 Dec 2026 09:50:00 +0100</pubDate>
-    <guid isPermaLink="false">600e3aaa95927dfb049d75f6a7db6b2d</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-28</source>
-    <media:content url="/img/33c0ad0f7881a2814626ca90a9ef5d485265fabe-1798448835-da22324f-1200x630.jpeg" medium="image" />
-    <enclosure url="/img/33c0ad0f7881a2814626ca90a9ef5d485265fabe-1798448835-da22324f-1200x630.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Karin Grech marked 49 years on, Momentum calls for magistrates to be named</title>
-    <link>https://www.independent.com.mt/articles/2026-12-28/local-news/Labour-Party-pays-tribute-to-Karin-Grech-49-years-after-her-murder-6736295794</link>
-    <description>The Labour Party laid flowers at Karin Grech's memorial in San Ġwann 49 years after she was killed by a letter bomb, with Robert Abela saying the case shows Malta must reject political violence. Momentum, led by Arnold Cassola, called for the names of the magistrates heading the Grech and Caruana inquiries to be published, criticising the police response.</description>
-    <content:encoded><![CDATA[<p>The Labour Party laid flowers at Karin Grech&#x27;s memorial in San Ġwann 49 years after she was killed by a letter bomb, with Robert Abela saying the case shows Malta must reject political violence. Momentum, led by Arnold Cassola, called for the names of the magistrates heading the Grech and Caruana inquiries to be published, criticising the police response.</p><p><img src="/img/28th-December-Photo-1.jpeg" alt="Commemoration of Karin Grech" /></p><p><em>Sources: Malta Independent, Newsbook Malta, Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Mon, 28 Dec 2026 09:48:00 +0100</pubDate>
-    <guid isPermaLink="false">e0235f1e405ba53f39993e616dae757f</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-28</source>
-    <media:content url="/img/28th-December-Photo-1.jpeg" medium="image" />
-    <enclosure url="/img/28th-December-Photo-1.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Cloudy and showery New Year's Eve forecast for Malta</title>
-    <link>https://lovinmalta.com/news/local/malta-set-for-cloudy-new-years-eve-with-possible-showers-to-kick-off-2027/</link>
-    <description>The Malta Airport Met Office forecast isolated showers on Monday and light showers on Tuesday, with temperatures dropping as low as 10°C. New Year's Eve is expected to be mainly cloudy with temperatures between 13°C and 17°C and south-southwesterly winds reaching force 4 to 5, with further showers possible on New Year's Day.</description>
-    <content:encoded><![CDATA[<p>The Malta Airport Met Office forecast isolated showers on Monday and light showers on Tuesday, with temperatures dropping as low as 10°C. New Year&#x27;s Eve is expected to be mainly cloudy with temperatures between 13°C and 17°C and south-southwesterly winds reaching force 4 to 5, with further showers possible on New Year&#x27;s Day.</p><p><img src="/img/Dylan-Covers-3-2026-12-28T094416.252-1024x536.jpg" alt="Weather forecast for New Year&#x27;s Eve" /></p><p><em>Sources: Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Mon, 28 Dec 2026 09:46:00 +0100</pubDate>
-    <guid isPermaLink="false">173f3437f20fa77518be5ed0ff4bc844</guid>
-    <category>Infrastructure &amp; Transport</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-28</source>
-    <media:content url="/img/Dylan-Covers-3-2026-12-28T094416.252-1024x536.jpg" medium="image" />
-    <enclosure url="/img/Dylan-Covers-3-2026-12-28T094416.252-1024x536.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Nine schools recognised for promoting financial education</title>
-    <link>https://www.independent.com.mt/articles/2026-12-28/business-news/Nine-schools-recognised-for-promoting-financial-education-6736295787</link>
-    <description>Nine educational institutions received Centre of Excellence Awards for embedding financial capability and entrepreneurship in teaching, with seven further Financial Capability Awards recognising initiatives including student projects. The programme, run with the HSBC Malta Foundation, JA Malta Foundation and the Education Ministry, reached 3,435 students across 13 schools in its first two academic years.</description>
-    <content:encoded><![CDATA[<p>Nine educational institutions received Centre of Excellence Awards for embedding financial capability and entrepreneurship in teaching, with seven further Financial Capability Awards recognising initiatives including student projects. The programme, run with the HSBC Malta Foundation, JA Malta Foundation and the Education Ministry, reached 3,435 students across 13 schools in its first two academic years.</p><p><img src="/img/c61424f4d23e.jpg" alt="Schools recognised for financial education" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
-    <pubDate>Mon, 28 Dec 2026 08:28:00 +0100</pubDate>
-    <guid isPermaLink="false">c6740021a7f0159ca31b4666c55c8e6d</guid>
-    <category>Economy</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-28</source>
-    <media:content url="/img/c61424f4d23e.jpg" medium="image" />
-    <enclosure url="/img/c61424f4d23e.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Tal-Pietà General Bazaar owner Michael Debattista remembered</title>
-    <link>https://newsbook.com.mt/in-nuqqas-tieghek-se-jinhass-mar-rahal-kollu-imut-michael-debattista-tal-general-bazaar-ftal-pieta/</link>
-    <description>The owner of the General Bazaar in Tal-Pietà, Michael Debattista, has died. Tributes were paid by the Madonna tar-Rużarju feast committee, Gwardamanġa and the Floriana Families’ Association, which described him as a man with a good heart. Debattista, a father of two, was a long-standing active member of the feast committee.</description>
-    <content:encoded><![CDATA[<p>The owner of the General Bazaar in Tal-Pietà, Michael Debattista, has died. Tributes were paid by the Madonna tar-Rużarju feast committee, Gwardamanġa and the Floriana Families’ Association, which described him as a man with a good heart. Debattista, a father of two, was a long-standing active member of the feast committee.</p><p><img src="/img/Michael-Debattista.jpg" alt="Michael Debattista of the General Bazaar" /></p><p><em>Sources: Newsbook (Malti)</em></p>]]></content:encoded>
-    <pubDate>Mon, 28 Dec 2026 05:55:00 +0100</pubDate>
-    <guid isPermaLink="false">2f013f16677964bba4276a8a67becdd4</guid>
+    <title>Mild temperatures and windy conditions to usher in 2027</title>
+    <link>https://www.independent.com.mt/articles/2026-12-31/local-news/Mild-temperatures-and-windy-conditions-to-usher-in-2027-6736295859</link>
+    <description>Cloudy skies interrupted by sunny intervals and the possibility of isolated light showers are expected as Malta prepares to welcome the New Year, with overnight temperatures remaining above the seasonal average. The forecast also points to windy conditions through the holiday period.</description>
+    <content:encoded><![CDATA[<p>Cloudy skies interrupted by sunny intervals and the possibility of isolated light showers are expected as Malta prepares to welcome the New Year, with overnight temperatures remaining above the seasonal average. The forecast also points to windy conditions through the holiday period.</p><p><img src="/img/77fac8619cdf.jpg" alt="Mild and windy weather forecast for Malta" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Thu, 31 Dec 2026 03:39:00 +0100</pubDate>
+    <guid isPermaLink="false">b2697c24c07c1a9b21cfc83cf42f7910</guid>
     <category>General</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-28</source>
-    <media:content url="/img/Michael-Debattista.jpg" medium="image" />
-    <enclosure url="/img/Michael-Debattista.jpg" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-31</source>
+    <media:content url="/img/77fac8619cdf.jpg" medium="image" />
+    <enclosure url="/img/77fac8619cdf.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>ADPD calls for greater reassurance and transparency after bank cyberattack</title>
+    <link>https://www.independent.com.mt/articles/2026-12-31/local-news/Banking-system-vulnerability-ADPD-calls-for-greater-reassurance-and-transparency-after-cyberattack-6736295858</link>
+    <description>The attack on the electronic systems of local banks has caused not only inconvenience but serious concern among customers, the ADPD-The Green Party said in a press release issued overnight. The party said customers are owed greater reassurance and transparency from the banks and from the authorities about the security of their funds and data.</description>
+    <content:encoded><![CDATA[<p>The attack on the electronic systems of local banks has caused not only inconvenience but serious concern among customers, the ADPD-The Green Party said in a press release issued overnight. The party said customers are owed greater reassurance and transparency from the banks and from the authorities about the security of their funds and data.</p><p><img src="/img/8fc420466cd2.jpg" alt="Data protection authority statement on banking cyberattack" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Thu, 31 Dec 2026 03:37:00 +0100</pubDate>
+    <guid isPermaLink="false">ec113bbe50be06d6cb5e65a887a001bc</guid>
+    <category>Economy</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-31</source>
+    <media:content url="/img/8fc420466cd2.jpg" medium="image" />
+    <enclosure url="/img/8fc420466cd2.jpg" length="0" type="image/jpeg" />
   </item>
 </channel>
 </rss>
