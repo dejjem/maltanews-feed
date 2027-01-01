@@ -9,8 +9,8 @@
   <link>https://maltanews.pages.dev/</link>
   <description>Daily Malta news digest, automated. Curated from local Maltese news sources.</description>
   <language>en-mt</language>
-  <lastBuildDate>Fri, 01 Jan 2027 06:30:33 +0100</lastBuildDate>
-  <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
+  <lastBuildDate>Fri, 01 Jan 2027 13:31:08 +0100</lastBuildDate>
+  <pubDate>Fri, 01 Jan 2027 12:15:00 +0100</pubDate>
   <generator>Hermes Malta News pipeline v3 + RSS</generator>
   <managingEditor>dejjem@gmail.com (Mark Micallef)</managingEditor>
   <atom:link href="https://maltanews.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
@@ -19,6 +19,18 @@
     <title>Malta News Today</title>
     <link>https://maltanews.pages.dev/</link>
   </image>
+  <item>
+    <title>Police stop 668 vehicles in New Year road checks; nine test positive or refuse testing</title>
+    <link>https://timesofmalta.com/article/18-fines-four-charges-issued-motorists-police-new-year-eve.1139336</link>
+    <description>Police carried out 23 road checks across Malta and Gozo overnight between New Year's Eve and New Year's Day, stopping 668 vehicles. Nine drivers either tested positive for alcohol or drugs or refused testing, and 18 fines and four charges were issued. No major traffic accidents were reported. Over the whole of December, officers conducted 288 road checks, stopping 6,997 vehicles.</description>
+    <content:encoded><![CDATA[<p>Police carried out 23 road checks across Malta and Gozo overnight between New Year&#x27;s Eve and New Year&#x27;s Day, stopping 668 vehicles. Nine drivers either tested positive for alcohol or drugs or refused testing, and 18 fines and four charges were issued. No major traffic accidents were reported. Over the whole of December, officers conducted 288 road checks, stopping 6,997 vehicles.</p><p><img src="/img/15ec3255138f4595a46dac52357586b939539d87-1798802792-9622e758-1200x630.jpeg" alt="Police road checks over the New Year period in Malta" /></p><p><em>Sources: Times of Malta, Malta Today, Newsbook, Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Fri, 01 Jan 2027 12:15:00 +0100</pubDate>
+    <guid isPermaLink="false">2fdaeda0211497fe6afd5a607283b380</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2027-01-01</source>
+    <media:content url="/img/15ec3255138f4595a46dac52357586b939539d87-1798802792-9622e758-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/15ec3255138f4595a46dac52357586b939539d87-1798802792-9622e758-1200x630.jpeg" length="0" type="image/jpeg" />
+  </item>
   <item>
     <title>Abela pledges €400m energy subsidies and new Fort Campbell national park in New Year message</title>
     <link>https://timesofmalta.com/article/our-country-best-years-still-ahead-us-says-abela.1139295</link>
@@ -102,6 +114,66 @@
     <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2027-01-01</source>
     <media:content url="/img/GABE-FB-COVER-2026-12-31T180657.684-1024x536.jpg" medium="image" />
     <enclosure url="/img/GABE-FB-COVER-2026-12-31T180657.684-1024x536.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>BOV warns customers against fraudulent links as online banking stays down for a fifth day</title>
+    <link>https://timesofmalta.com/article/click-fraudulent-links-steal-data-bov-warns.1139334</link>
+    <description>Bank of Valletta, whose online and mobile banking services have been offline since the start of the week as a precaution against cyberattacks, warned customers on Friday not to click links claiming to come from the bank. The bank says it never asks clients to click SMS links or provide passwords, PINs or security codes. BOV says no unauthorised transactions or balance changes occurred, but confirmed some customer information was affected and gave no timeline for restoring services. APS, FIMBank and Izola Bank have also suspended online banking.</description>
+    <content:encoded><![CDATA[<p>Bank of Valletta, whose online and mobile banking services have been offline since the start of the week as a precaution against cyberattacks, warned customers on Friday not to click links claiming to come from the bank. The bank says it never asks clients to click SMS links or provide passwords, PINs or security codes. BOV says no unauthorised transactions or balance changes occurred, but confirmed some customer information was affected and gave no timeline for restoring services. APS, FIMBank and Izola Bank have also suspended online banking.</p><p><img src="/img/d40cf071cbfb9203e3fa204b4713721664e26c8a-1798803439-0c86d238-1200x630.jpg" alt="Bank of Valletta warning against fraudulent links" /></p><p><em>Sources: Times of Malta, Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">8bd853b1d2931d821ec81d15da24b305</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2027-01-01</source>
+    <media:content url="/img/d40cf071cbfb9203e3fa204b4713721664e26c8a-1798803439-0c86d238-1200x630.jpg" medium="image" />
+    <enclosure url="/img/d40cf071cbfb9203e3fa204b4713721664e26c8a-1798803439-0c86d238-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Blood donation sessions scheduled for Sunday, 3 January</title>
+    <link>https://newsbook.com.mt/ara-fejn-tista-taghti-d-demm-il-hadd-3-ta-jannar/</link>
+    <description>Newsbook published a guide to the venues and hours where blood donations can be made on Sunday, 3 January, as part of the national drive to increase donor numbers.</description>
+    <content:encoded><![CDATA[<p>Newsbook published a guide to the venues and hours where blood donations can be made on Sunday, 3 January, as part of the national drive to increase donor numbers.</p><p><img src="/img/Demm-9.jpg" alt="Blood donation campaign" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
+    <pubDate>Fri, 01 Jan 2027 11:30:00 +0100</pubDate>
+    <guid isPermaLink="false">5ee27b96573918ee3ebe68f170b29b93</guid>
+    <category>General</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2027-01-01</source>
+    <media:content url="/img/Demm-9.jpg" medium="image" />
+    <enclosure url="/img/Demm-9.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Puttinu Cares starts 2027 with a €12,750 donation</title>
+    <link>https://lovinmalta.com/news/puttinu-cares-starts-2027-with-generous-e12750-donation/</link>
+    <description>The Maltese charity Puttinu Cares began the year with a €12,750 donation raised by hunters, trappers and friends from Mġarr, Rabat and Mellieħa, to be used in support of its mission.</description>
+    <content:encoded><![CDATA[<p>The Maltese charity Puttinu Cares began the year with a €12,750 donation raised by hunters, trappers and friends from Mġarr, Rabat and Mellieħa, to be used in support of its mission.</p><p><img src="/img/FB-COVER-CHAR-2-4-1024x536.jpg" alt="Puttinu Cares charity donation" /></p><p><em>Sources: Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Fri, 01 Jan 2027 10:11:00 +0100</pubDate>
+    <guid isPermaLink="false">4f216d6dd773b1ebb05d95d70593ca55</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2027-01-01</source>
+    <media:content url="/img/FB-COVER-CHAR-2-4-1024x536.jpg" medium="image" />
+    <enclosure url="/img/FB-COVER-CHAR-2-4-1024x536.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>VCA estimates 70,000 people welcomed the new year in Valletta</title>
+    <link>https://timesofmalta.com/article/pictures-tens-thousands-usher-new-year-valletta.1139326</link>
+    <description>The Valletta Cultural Agency estimated that some 70,000 people attended the national New Year's Eve celebrations, filling St George's Square, Republic Street and surrounding streets, with large crowds also gathering around the Grand Harbour.</description>
+    <content:encoded><![CDATA[<p>The Valletta Cultural Agency estimated that some 70,000 people attended the national New Year&#x27;s Eve celebrations, filling St George&#x27;s Square, Republic Street and surrounding streets, with large crowds also gathering around the Grand Harbour.</p><p><img src="/img/8ef6576d26964b7e32549d0e65076b911c9c9e79-1798791970-a5fcab35-1200x630.jpg" alt="Crowds in Valletta welcoming the new year" /></p><p><em>Sources: Times of Malta, Malta Today, Newsbook, Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Fri, 01 Jan 2027 09:15:00 +0100</pubDate>
+    <guid isPermaLink="false">ae78260fd4175699e9716bada311f1a3</guid>
+    <category>General</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2027-01-01</source>
+    <media:content url="/img/8ef6576d26964b7e32549d0e65076b911c9c9e79-1798791970-a5fcab35-1200x630.jpg" medium="image" />
+    <enclosure url="/img/8ef6576d26964b7e32549d0e65076b911c9c9e79-1798791970-a5fcab35-1200x630.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Gozo tourism operators worried as eco-tax cap resets at every property</title>
+    <link>https://timesofmalta.com/article/gozo-tourism-operators-worried-ecotax-cap-resets-every-accommodation.1139284</link>
+    <description>From January 1 the tourist eco-contribution rises to €8 a night for hotels (capped at €64) and €10 a night for short lets (capped at €80), with the cap applying separately to each property, so tourists who change accommodation pay the maximum again. The Gozo Tourism Association said operators were already reporting cancellations and warned the rule could push visitors to stay in Malta and visit Gozo as a day trip.</description>
+    <content:encoded><![CDATA[<p>From January 1 the tourist eco-contribution rises to €8 a night for hotels (capped at €64) and €10 a night for short lets (capped at €80), with the cap applying separately to each property, so tourists who change accommodation pay the maximum again. The Gozo Tourism Association said operators were already reporting cancellations and warned the rule could push visitors to stay in Malta and visit Gozo as a day trip.</p><p><img src="/img/bd50ca679d6ba2184dc9f8953d42a6f76f5fcdcb-1798717984-cec5f42c-1200x630.jpg" alt="Tourist eco-contribution rules affecting Gozo accommodation" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Fri, 01 Jan 2027 06:30:00 +0100</pubDate>
+    <guid isPermaLink="false">da93fa57e889c177e61e8c31ad5cc899</guid>
+    <category>Economy</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2027-01-01</source>
+    <media:content url="/img/bd50ca679d6ba2184dc9f8953d42a6f76f5fcdcb-1798717984-cec5f42c-1200x630.jpg" medium="image" />
+    <enclosure url="/img/bd50ca679d6ba2184dc9f8953d42a6f76f5fcdcb-1798717984-cec5f42c-1200x630.jpg" length="0" type="image/jpeg" />
   </item>
 </channel>
 </rss>
