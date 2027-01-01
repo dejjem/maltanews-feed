@@ -9,7 +9,7 @@
   <link>https://maltanews.pages.dev/</link>
   <description>Daily Malta news digest, automated. Curated from local Maltese news sources.</description>
   <language>en-mt</language>
-  <lastBuildDate>Fri, 01 Jan 2027 13:31:08 +0100</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 13:33:59 +0100</lastBuildDate>
   <pubDate>Fri, 01 Jan 2027 12:15:00 +0100</pubDate>
   <generator>Hermes Malta News pipeline v3 + RSS</generator>
   <managingEditor>dejjem@gmail.com (Mark Micallef)</managingEditor>
@@ -166,8 +166,8 @@
   <item>
     <title>Gozo tourism operators worried as eco-tax cap resets at every property</title>
     <link>https://timesofmalta.com/article/gozo-tourism-operators-worried-ecotax-cap-resets-every-accommodation.1139284</link>
-    <description>From January 1 the tourist eco-contribution rises to €8 a night for hotels (capped at €64) and €10 a night for short lets (capped at €80), with the cap applying separately to each property, so tourists who change accommodation pay the maximum again. The Gozo Tourism Association said operators were already reporting cancellations and warned the rule could push visitors to stay in Malta and visit Gozo as a day trip.</description>
-    <content:encoded><![CDATA[<p>From January 1 the tourist eco-contribution rises to €8 a night for hotels (capped at €64) and €10 a night for short lets (capped at €80), with the cap applying separately to each property, so tourists who change accommodation pay the maximum again. The Gozo Tourism Association said operators were already reporting cancellations and warned the rule could push visitors to stay in Malta and visit Gozo as a day trip.</p><p><img src="/img/bd50ca679d6ba2184dc9f8953d42a6f76f5fcdcb-1798717984-cec5f42c-1200x630.jpg" alt="Tourist eco-contribution rules affecting Gozo accommodation" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <description>From January 1 the tourist eco-contribution rises to €8 a night for hotels (capped at €64) and €10 a night for short lets (capped at €80), with the cap applying separately to each property, so tourists who change accommodation may pay more overall. The Gozo Tourism Association said operators were already reporting cancellations and warned the rule could push visitors to stay in Malta and visit Gozo as a day trip.</description>
+    <content:encoded><![CDATA[<p>From January 1 the tourist eco-contribution rises to €8 a night for hotels (capped at €64) and €10 a night for short lets (capped at €80), with the cap applying separately to each property, so tourists who change accommodation may pay more overall. The Gozo Tourism Association said operators were already reporting cancellations and warned the rule could push visitors to stay in Malta and visit Gozo as a day trip.</p><p><img src="/img/bd50ca679d6ba2184dc9f8953d42a6f76f5fcdcb-1798717984-cec5f42c-1200x630.jpg" alt="Tourist eco-contribution rules affecting Gozo accommodation" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
     <pubDate>Fri, 01 Jan 2027 06:30:00 +0100</pubDate>
     <guid isPermaLink="false">da93fa57e889c177e61e8c31ad5cc899</guid>
     <category>Economy</category>
