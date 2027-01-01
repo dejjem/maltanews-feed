@@ -9,8 +9,8 @@
   <link>https://maltanews.pages.dev/</link>
   <description>Daily Malta news digest, automated. Curated from local Maltese news sources.</description>
   <language>en-mt</language>
-  <lastBuildDate>Fri, 01 Jan 2027 13:33:59 +0100</lastBuildDate>
-  <pubDate>Fri, 01 Jan 2027 12:15:00 +0100</pubDate>
+  <lastBuildDate>Fri, 01 Jan 2027 16:30:27 +0100</lastBuildDate>
+  <pubDate>Fri, 01 Jan 2027 13:41:00 +0100</pubDate>
   <generator>Hermes Malta News pipeline v3 + RSS</generator>
   <managingEditor>dejjem@gmail.com (Mark Micallef)</managingEditor>
   <atom:link href="https://maltanews.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
@@ -20,16 +20,40 @@
     <link>https://maltanews.pages.dev/</link>
   </image>
   <item>
-    <title>Police stop 668 vehicles in New Year road checks; nine test positive or refuse testing</title>
-    <link>https://timesofmalta.com/article/18-fines-four-charges-issued-motorists-police-new-year-eve.1139336</link>
-    <description>Police carried out 23 road checks across Malta and Gozo overnight between New Year's Eve and New Year's Day, stopping 668 vehicles. Nine drivers either tested positive for alcohol or drugs or refused testing, and 18 fines and four charges were issued. No major traffic accidents were reported. Over the whole of December, officers conducted 288 road checks, stopping 6,997 vehicles.</description>
-    <content:encoded><![CDATA[<p>Police carried out 23 road checks across Malta and Gozo overnight between New Year&#x27;s Eve and New Year&#x27;s Day, stopping 668 vehicles. Nine drivers either tested positive for alcohol or drugs or refused testing, and 18 fines and four charges were issued. No major traffic accidents were reported. Over the whole of December, officers conducted 288 road checks, stopping 6,997 vehicles.</p><p><img src="/img/15ec3255138f4595a46dac52357586b939539d87-1798802792-9622e758-1200x630.jpeg" alt="Police road checks over the New Year period in Malta" /></p><p><em>Sources: Times of Malta, Malta Today, Newsbook, Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Fri, 01 Jan 2027 12:15:00 +0100</pubDate>
-    <guid isPermaLink="false">2fdaeda0211497fe6afd5a607283b380</guid>
-    <category>Courts &amp; Crime</category>
+    <title>Archbishop Scicluna calls for respect for human dignity in New Year message</title>
+    <link>https://www.maltatoday.com.mt/news/national/146605/archbishop_calls_for_respect_for_human_dignity_in_new_years_message</link>
+    <description>Archbishop Charles Scicluna addressed the Solemnity of Mary, Mother of God during Mass at the House of Providence in Siġġiewi, saying people are respected and loved not because of their abilities but because they are human beings. He reflected on the Gospel accounts of the naming of Jesus, noting that the name given by God means "God who saves".</description>
+    <content:encoded><![CDATA[<p>Archbishop Charles Scicluna addressed the Solemnity of Mary, Mother of God during Mass at the House of Providence in Siġġiewi, saying people are respected and loved not because of their abilities but because they are human beings. He reflected on the Gospel accounts of the naming of Jesus, noting that the name given by God means &quot;God who saves&quot;.</p><p><img src="/img/whatsapp-image-2027-01-01-at-10.33.20.jpeg" alt="Archbishop Charles Scicluna" /></p><p><em>Sources: MaltaToday</em></p>]]></content:encoded>
+    <pubDate>Fri, 01 Jan 2027 13:41:00 +0100</pubDate>
+    <guid isPermaLink="false">6c835ff977ab6acb44a118e6924af7b2</guid>
+    <category>General</category>
     <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2027-01-01</source>
-    <media:content url="/img/15ec3255138f4595a46dac52357586b939539d87-1798802792-9622e758-1200x630.jpeg" medium="image" />
-    <enclosure url="/img/15ec3255138f4595a46dac52357586b939539d87-1798802792-9622e758-1200x630.jpeg" length="0" type="image/jpeg" />
+    <media:content url="/img/whatsapp-image-2027-01-01-at-10.33.20.jpeg" medium="image" />
+    <enclosure url="/img/whatsapp-image-2027-01-01-at-10.33.20.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>BOV reassures customers after card payment reversals as cyber outage enters fifth day</title>
+    <link>https://timesofmalta.com/article/bov-card-payments-reversed.1139340</link>
+    <description>Bank of Valletta confirmed that some card payments made by customers had been reversed, but said no action was required from affected clients and that the transactions were being handled by its systems. The bank's internet and mobile banking services remained unavailable for a fifth day, while all 94 ATMs across Malta and Gozo were reported to be operating normally. BOV also issued a fresh scam alert after fake SMS messages began circulating that impersonated the bank and urged customers to activate a supposed new security system, and confirmed that 15 branches will keep extended opening hours on Monday, with 18 branches open until 12:30pm on Saturday.</description>
+    <content:encoded><![CDATA[<p>Bank of Valletta confirmed that some card payments made by customers had been reversed, but said no action was required from affected clients and that the transactions were being handled by its systems. The bank&#x27;s internet and mobile banking services remained unavailable for a fifth day, while all 94 ATMs across Malta and Gozo were reported to be operating normally. BOV also issued a fresh scam alert after fake SMS messages began circulating that impersonated the bank and urged customers to activate a supposed new security system, and confirmed that 15 branches will keep extended opening hours on Monday, with 18 branches open until 12:30pm on Saturday.</p><p><img src="/img/6b99b15d3c3823178ef2903e223a4366b48e1af8-1798805633-8742012d-1200x630.jpeg" alt="Bank of Valletta" /></p><p><em>Sources: Times of Malta, Newsbook Malta, MaltaToday, Lovin Malta, Times of Malta (scam warning), Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Fri, 01 Jan 2027 13:15:00 +0100</pubDate>
+    <guid isPermaLink="false">c7c5ac0bd50a8610baebcc8285ad9ece</guid>
+    <category>Economy</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2027-01-01</source>
+    <media:content url="/img/6b99b15d3c3823178ef2903e223a4366b48e1af8-1798805633-8742012d-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/6b99b15d3c3823178ef2903e223a4366b48e1af8-1798805633-8742012d-1200x630.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Six babies born at Mater Dei Hospital on New Year's Day</title>
+    <link>https://timesofmalta.com/article/six-babies-born-new-year-day.1139339</link>
+    <description>Six babies — four boys and two girls — were born at Mater Dei Hospital in the first hours of 1 January. The hospital congratulated the parents and thanked its midwifery and obstetrics teams, paying tribute to staff who worked through the festive season caring for patients and their families.</description>
+    <content:encoded><![CDATA[<p>Six babies — four boys and two girls — were born at Mater Dei Hospital in the first hours of 1 January. The hospital congratulated the parents and thanked its midwifery and obstetrics teams, paying tribute to staff who worked through the festive season caring for patients and their families.</p><p><img src="/img/6891f5b4dd92fd52955df1032c6121f1afb964b9-1798804876-8bf28706-1200x630.png" alt="Mater Dei Hospital new year arrivals" /></p><p><em>Sources: Times of Malta, MaltaToday, Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Fri, 01 Jan 2027 13:10:00 +0100</pubDate>
+    <guid isPermaLink="false">c9a3d278b9ca596359338981e887a679</guid>
+    <category>Health &amp; Education</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2027-01-01</source>
+    <media:content url="/img/6891f5b4dd92fd52955df1032c6121f1afb964b9-1798804876-8bf28706-1200x630.png" medium="image" />
+    <enclosure url="/img/6891f5b4dd92fd52955df1032c6121f1afb964b9-1798804876-8bf28706-1200x630.png" length="0" type="image/jpeg" />
   </item>
   <item>
     <title>Abela pledges €400m energy subsidies and new Fort Campbell national park in New Year message</title>
@@ -128,6 +152,18 @@
     <enclosure url="/img/d40cf071cbfb9203e3fa204b4713721664e26c8a-1798803439-0c86d238-1200x630.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
+    <title>668 vehicles stopped in New Year road checks; nine drivers tested positive or refused</title>
+    <link>https://timesofmalta.com/article/18-fines-four-charges-issued-motorists-police-new-year-eve.1139336</link>
+    <description>Police carried out 23 road checks on the night of 31 December and 1 January, stopping 668 vehicles and issuing 18 fines and four charges. Of 37 tests carried out, six drivers tested positive for alcohol or refused the test, and three tested positive for drugs or refused. No major traffic accidents were reported. In December overall, 288 checks led to 6,997 vehicles being stopped and 314 contraventions and 17 charges.</description>
+    <content:encoded><![CDATA[<p>Police carried out 23 road checks on the night of 31 December and 1 January, stopping 668 vehicles and issuing 18 fines and four charges. Of 37 tests carried out, six drivers tested positive for alcohol or refused the test, and three tested positive for drugs or refused. No major traffic accidents were reported. In December overall, 288 checks led to 6,997 vehicles being stopped and 314 contraventions and 17 charges.</p><p><img src="/img/15ec3255138f4595a46dac52357586b939539d87-1798802792-9622e758-1200x630.jpeg" alt="Police road checks" /></p><p><em>Sources: Times of Malta, MaltaToday, Newsbook Malta, Lovin Malta, Malta Independent</em></p>]]></content:encoded>
+    <pubDate>Fri, 01 Jan 2027 11:59:00 +0100</pubDate>
+    <guid isPermaLink="false">f8f2d2af10a9f89653df21e1f0c223cb</guid>
+    <category>Courts &amp; Crime</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2027-01-01</source>
+    <media:content url="/img/15ec3255138f4595a46dac52357586b939539d87-1798802792-9622e758-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/15ec3255138f4595a46dac52357586b939539d87-1798802792-9622e758-1200x630.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
     <title>Blood donation sessions scheduled for Sunday, 3 January</title>
     <link>https://newsbook.com.mt/ara-fejn-tista-taghti-d-demm-il-hadd-3-ta-jannar/</link>
     <description>Newsbook published a guide to the venues and hours where blood donations can be made on Sunday, 3 January, as part of the national drive to increase donor numbers.</description>
@@ -152,24 +188,24 @@
     <enclosure url="/img/FB-COVER-CHAR-2-4-1024x536.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>VCA estimates 70,000 people welcomed the new year in Valletta</title>
+    <title>70,000 attend New Year festivities in Valletta, VCA says</title>
     <link>https://timesofmalta.com/article/pictures-tens-thousands-usher-new-year-valletta.1139326</link>
-    <description>The Valletta Cultural Agency estimated that some 70,000 people attended the national New Year's Eve celebrations, filling St George's Square, Republic Street and surrounding streets, with large crowds also gathering around the Grand Harbour.</description>
-    <content:encoded><![CDATA[<p>The Valletta Cultural Agency estimated that some 70,000 people attended the national New Year&#x27;s Eve celebrations, filling St George&#x27;s Square, Republic Street and surrounding streets, with large crowds also gathering around the Grand Harbour.</p><p><img src="/img/8ef6576d26964b7e32549d0e65076b911c9c9e79-1798791970-a5fcab35-1200x630.jpg" alt="Crowds in Valletta welcoming the new year" /></p><p><em>Sources: Times of Malta, Malta Today, Newsbook, Lovin Malta</em></p>]]></content:encoded>
+    <description>An estimated 70,000 people welcomed 2027 in Valletta and around the Grand Harbour, according to the Valletta Cultural Agency. Crowds filled St George's Square and Republic Street, with two international acrobats performing beneath helium balloons above the square before a fireworks display over the harbour. VCA chair Jason Micallef described the event as one of the agency's best shows, and noted that this year the stage was turned to face the Grandmaster's Palace to make better use of the space.</description>
+    <content:encoded><![CDATA[<p>An estimated 70,000 people welcomed 2027 in Valletta and around the Grand Harbour, according to the Valletta Cultural Agency. Crowds filled St George&#x27;s Square and Republic Street, with two international acrobats performing beneath helium balloons above the square before a fireworks display over the harbour. VCA chair Jason Micallef described the event as one of the agency&#x27;s best shows, and noted that this year the stage was turned to face the Grandmaster&#x27;s Palace to make better use of the space.</p><p><img src="/img/8ef6576d26964b7e32549d0e65076b911c9c9e79-1798791970-a5fcab35-1200x630.jpg" alt="New Year celebrations in Valletta" /></p><p><em>Sources: Times of Malta, MaltaToday, Lovin Malta, Newsbook Malta, Malta Independent</em></p>]]></content:encoded>
     <pubDate>Fri, 01 Jan 2027 09:15:00 +0100</pubDate>
-    <guid isPermaLink="false">ae78260fd4175699e9716bada311f1a3</guid>
+    <guid isPermaLink="false">f2b5ac821da2843af71535ac9c7a3251</guid>
     <category>General</category>
     <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2027-01-01</source>
     <media:content url="/img/8ef6576d26964b7e32549d0e65076b911c9c9e79-1798791970-a5fcab35-1200x630.jpg" medium="image" />
     <enclosure url="/img/8ef6576d26964b7e32549d0e65076b911c9c9e79-1798791970-a5fcab35-1200x630.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>Gozo tourism operators worried as eco-tax cap resets at every property</title>
+    <title>Gozo tourism operators worried as eco-tax cap resets at each property</title>
     <link>https://timesofmalta.com/article/gozo-tourism-operators-worried-ecotax-cap-resets-every-accommodation.1139284</link>
-    <description>From January 1 the tourist eco-contribution rises to €8 a night for hotels (capped at €64) and €10 a night for short lets (capped at €80), with the cap applying separately to each property, so tourists who change accommodation may pay more overall. The Gozo Tourism Association said operators were already reporting cancellations and warned the rule could push visitors to stay in Malta and visit Gozo as a day trip.</description>
-    <content:encoded><![CDATA[<p>From January 1 the tourist eco-contribution rises to €8 a night for hotels (capped at €64) and €10 a night for short lets (capped at €80), with the cap applying separately to each property, so tourists who change accommodation may pay more overall. The Gozo Tourism Association said operators were already reporting cancellations and warned the rule could push visitors to stay in Malta and visit Gozo as a day trip.</p><p><img src="/img/bd50ca679d6ba2184dc9f8953d42a6f76f5fcdcb-1798717984-cec5f42c-1200x630.jpg" alt="Tourist eco-contribution rules affecting Gozo accommodation" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <description>From 1 January, tourists who change accommodation during a holiday must pay the higher eco-contribution again, as the maximum charge applies separately to each property rather than across a whole stay. The Malta Tourism Authority confirmed in guidance to operators that a new property starts a new visit for cap purposes. The eco-contribution rose from €1.50 to €8 per night for hotels (capped at €64) and to €10 for short lets (capped at €80). The Gozo Tourism Association said the change is a concern as roughly half of foreign tourists split their stay between the two islands.</description>
+    <content:encoded><![CDATA[<p>From 1 January, tourists who change accommodation during a holiday must pay the higher eco-contribution again, as the maximum charge applies separately to each property rather than across a whole stay. The Malta Tourism Authority confirmed in guidance to operators that a new property starts a new visit for cap purposes. The eco-contribution rose from €1.50 to €8 per night for hotels (capped at €64) and to €10 for short lets (capped at €80). The Gozo Tourism Association said the change is a concern as roughly half of foreign tourists split their stay between the two islands.</p><p><img src="/img/bd50ca679d6ba2184dc9f8953d42a6f76f5fcdcb-1798717984-cec5f42c-1200x630.jpg" alt="Gozo accommodation" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
     <pubDate>Fri, 01 Jan 2027 06:30:00 +0100</pubDate>
-    <guid isPermaLink="false">da93fa57e889c177e61e8c31ad5cc899</guid>
+    <guid isPermaLink="false">86d780c24bc492dfc88e2c633a693063</guid>
     <category>Economy</category>
     <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2027-01-01</source>
     <media:content url="/img/bd50ca679d6ba2184dc9f8953d42a6f76f5fcdcb-1798717984-cec5f42c-1200x630.jpg" medium="image" />
