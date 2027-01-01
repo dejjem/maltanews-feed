@@ -9,8 +9,8 @@
   <link>https://maltanews.pages.dev/</link>
   <description>Daily Malta news digest, automated. Curated from local Maltese news sources.</description>
   <language>en-mt</language>
-  <lastBuildDate>Thu, 31 Dec 2026 16:31:17 +0100</lastBuildDate>
-  <pubDate>Thu, 31 Dec 2026 15:26:00 +0100</pubDate>
+  <lastBuildDate>Fri, 01 Jan 2027 06:30:33 +0100</lastBuildDate>
+  <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
   <generator>Hermes Malta News pipeline v3 + RSS</generator>
   <managingEditor>dejjem@gmail.com (Mark Micallef)</managingEditor>
   <atom:link href="https://maltanews.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
@@ -20,268 +20,88 @@
     <link>https://maltanews.pages.dev/</link>
   </image>
   <item>
-    <title>Warning issued on roasted peanuts over possible larvae</title>
-    <link>https://timesofmalta.com/article/consume-nuts.1139310</link>
-    <description>The Food Safety and Security Authority warned consumers not to eat 500g packets of Vita Natura roasted peanuts after samples were found possibly to contain larvae. The affected product originates from China and carries lot number 25062026 with a best-before date of 25 March 2027. Consumers are advised to dispose of the packets or return them to the shop where they were bought.</description>
-    <content:encoded><![CDATA[<p>The Food Safety and Security Authority warned consumers not to eat 500g packets of Vita Natura roasted peanuts after samples were found possibly to contain larvae. The affected product originates from China and carries lot number 25062026 with a best-before date of 25 March 2027. Consumers are advised to dispose of the packets or return them to the shop where they were bought.</p><p><img src="/img/d24efd75eff932ec30a43a9668de0f7394b42ada-1798727237-268d5ca4-1200x630.jpg" alt="Roasted peanuts" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Thu, 31 Dec 2026 15:26:00 +0100</pubDate>
-    <guid isPermaLink="false">ff252b9f45aaab82b8a2f1906212c6c8</guid>
-    <category>General</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-31</source>
-    <media:content url="/img/d24efd75eff932ec30a43a9668de0f7394b42ada-1798727237-268d5ca4-1200x630.jpg" medium="image" />
-    <enclosure url="/img/d24efd75eff932ec30a43a9668de0f7394b42ada-1798727237-268d5ca4-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>All cheese Twistees recalled as manufacturer suspends sales</title>
-    <link>https://timesofmalta.com/article/cheese-twistees-recalled-manufacturer-suspends-sales.1139302</link>
-    <description>Manufacturer Strand Palace Agencies announced a nationwide recall of all cheese-flavoured Twistees packets on sale, regardless of batch number, and temporarily suspended production and sales while investigations continue. Other flavours are unaffected. The company said it had fallen short of its own safety and quality standards and is coordinating with retailers to remove packets from shelves, with refunds available at its Santa Venera premises without a receipt. The recall follows a Food Safety and Security Authority warning on 4 December over traces of the unauthorised colouring Sunset Yellow and undeclared tartrazine.</description>
-    <content:encoded><![CDATA[<p>Manufacturer Strand Palace Agencies announced a nationwide recall of all cheese-flavoured Twistees packets on sale, regardless of batch number, and temporarily suspended production and sales while investigations continue. Other flavours are unaffected. The company said it had fallen short of its own safety and quality standards and is coordinating with retailers to remove packets from shelves, with refunds available at its Santa Venera premises without a receipt. The recall follows a Food Safety and Security Authority warning on 4 December over traces of the unauthorised colouring Sunset Yellow and undeclared tartrazine.</p><p><img src="/img/6266bec1e1b4c29cb6c65d8e7ef3e9d068781f3b-1798725963-682b526c-1200x630.png" alt="Cheese Twistees snack packets" /></p><p><em>Sources: Times of Malta, Lovin Malta, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Thu, 31 Dec 2026 14:50:00 +0100</pubDate>
-    <guid isPermaLink="false">e077bf12c7dc0043a70ec8c8cc64b316</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-31</source>
-    <media:content url="/img/6266bec1e1b4c29cb6c65d8e7ef3e9d068781f3b-1798725963-682b526c-1200x630.png" medium="image" />
-    <enclosure url="/img/6266bec1e1b4c29cb6c65d8e7ef3e9d068781f3b-1798725963-682b526c-1200x630.png" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Cyber security committee urges public to use official banking channels</title>
-    <link>https://timesofmalta.com/article/gain-access-banking-services-official-channels-committee-warns.1139287</link>
-    <description>The National Cyber Security Steering Committee said national coordination arrangements are in place and that authorities, affected banks and other stakeholders are sharing intelligence and deploying technical support, with enhanced monitoring and incident response assistance. Investigations into each incident are ongoing, and the public was urged to stay alert to fraudulent messages and to access banking services only through official channels.</description>
-    <content:encoded><![CDATA[<p>The National Cyber Security Steering Committee said national coordination arrangements are in place and that authorities, affected banks and other stakeholders are sharing intelligence and deploying technical support, with enhanced monitoring and incident response assistance. Investigations into each incident are ongoing, and the public was urged to stay alert to fraudulent messages and to access banking services only through official channels.</p><p><img src="/img/GABE-FB-COVER-2026-12-31T134026.587-1024x536.jpg" alt="Cybersecurity response in Malta" /></p><p><em>Sources: Times of Malta, Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Thu, 31 Dec 2026 14:00:00 +0100</pubDate>
-    <guid isPermaLink="false">f0c393f2a2a161303de5fbf44a07dfc8</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-31</source>
-    <media:content url="/img/GABE-FB-COVER-2026-12-31T134026.587-1024x536.jpg" medium="image" />
-    <enclosure url="/img/GABE-FB-COVER-2026-12-31T134026.587-1024x536.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>BOV gives no timeline for restoring internet and mobile banking after four-day outage</title>
-    <link>https://timesofmalta.com/article/no-timeline-restoration-bov-mobile-internet-banking.1139290</link>
-    <description>Bank of Valletta said on Thursday it cannot yet say when internet and mobile banking will be restored after the cyberattack that forced the bank to suspend the services on Sunday. CEO Kenneth Farrugia said the bank was still reviewing affected files and cannot yet contact clients directly, adding that PINs and passwords were not among the data involved and that no customer deposits were lost. Payments, ATMs and card payments are working, SWIFT international payments have been reopened, branches now open until 6pm, and late-payment penalties and branch transfer charges will be waived.</description>
-    <content:encoded><![CDATA[<p>Bank of Valletta said on Thursday it cannot yet say when internet and mobile banking will be restored after the cyberattack that forced the bank to suspend the services on Sunday. CEO Kenneth Farrugia said the bank was still reviewing affected files and cannot yet contact clients directly, adding that PINs and passwords were not among the data involved and that no customer deposits were lost. Payments, ATMs and card payments are working, SWIFT international payments have been reopened, branches now open until 6pm, and late-payment penalties and branch transfer charges will be waived.</p><p><img src="/img/8d5c27f7e9a54dfe9ebe847d1dc0981519754236-1798720520-6e22906d-1200x630.jpeg" alt="Bank of Valletta chief executive at the New Year&#x27;s Eve press conference" /></p><p><em>Sources: Times of Malta, Malta Today, Malta Independent, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Thu, 31 Dec 2026 13:35:00 +0100</pubDate>
-    <guid isPermaLink="false">2d823d15a328b05c9335604e0f2d5556</guid>
-    <category>Economy</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-31</source>
-    <media:content url="/img/8d5c27f7e9a54dfe9ebe847d1dc0981519754236-1798720520-6e22906d-1200x630.jpeg" medium="image" />
-    <enclosure url="/img/8d5c27f7e9a54dfe9ebe847d1dc0981519754236-1798720520-6e22906d-1200x630.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Free bus travel for TCNs and driving licence charge delayed past 1 January</title>
-    <link>https://timesofmalta.com/article/free-bus-travel-tcns-continue-january-plans-ironed.1139282</link>
-    <description>The restrictions on free bus travel for third-country nationals and the €33 monthly bus charge, along with the €83 administrative charge for non-EU driving licences announced in Budget 2027, will not come into effect on 1 January. Transport sources said the changes are complicated by distinguishing categories of residents, and the Transport Ministry said a statement with full details will follow. Gozo Channel fare changes do take effect on 1 January.</description>
-    <content:encoded><![CDATA[<p>The restrictions on free bus travel for third-country nationals and the €33 monthly bus charge, along with the €83 administrative charge for non-EU driving licences announced in Budget 2027, will not come into effect on 1 January. Transport sources said the changes are complicated by distinguishing categories of residents, and the Transport Ministry said a statement with full details will follow. Gozo Channel fare changes do take effect on 1 January.</p><p><img src="/img/17ebe65e405f883ae6d502abd631156f2e7a48db-1798718931-939dc6fe-1200x630.jpeg" alt="Malta public transport" /></p><p><em>Sources: Times of Malta, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Thu, 31 Dec 2026 13:33:00 +0100</pubDate>
-    <guid isPermaLink="false">1ef62a03a7ea76f751f2c46fc5df1916</guid>
-    <category>Economy</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-31</source>
-    <media:content url="/img/17ebe65e405f883ae6d502abd631156f2e7a48db-1798718931-939dc6fe-1200x630.jpeg" medium="image" />
-    <enclosure url="/img/17ebe65e405f883ae6d502abd631156f2e7a48db-1798718931-939dc6fe-1200x630.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Gozo theft rate falls to a 25-year low, minister says</title>
-    <link>https://timesofmalta.com/article/gozo-theft-rate-falls-25year-low-minister-says.1139280</link>
-    <description>Home Affairs Minister Glenn Bedingfield said reported thefts in Gozo stood at four per 1,000 residents, down 64% on 20 years ago, with residential thefts down 32% and thefts from beaches down 85% compared with 2025. The 2025 Annual Crime Review recorded 175 theft reports in Gozo against a 2006 peak of 331, although reports of domestic violence rose 30%.</description>
-    <content:encoded><![CDATA[<p>Home Affairs Minister Glenn Bedingfield said reported thefts in Gozo stood at four per 1,000 residents, down 64% on 20 years ago, with residential thefts down 32% and thefts from beaches down 85% compared with 2025. The 2025 Annual Crime Review recorded 175 theft reports in Gozo against a 2006 peak of 331, although reports of domestic violence rose 30%.</p><p><img src="/img/301cc8004d988c6fd0bd115b0f9567cdacabb07b-1798719244-246e098c-1200x630.jpeg" alt="Gozo street" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Thu, 31 Dec 2026 13:14:00 +0100</pubDate>
-    <guid isPermaLink="false">b9f1907a5415ea046ad4b662df50f8e8</guid>
+    <title>Abela pledges €400m energy subsidies and new Fort Campbell national park in New Year message</title>
+    <link>https://timesofmalta.com/article/our-country-best-years-still-ahead-us-says-abela.1139295</link>
+    <description>Prime Minister Robert Abela delivered his New Year message from the Grand Master's Palace in Valletta, promising another €400 million in 2027 to shield households and businesses from higher electricity and fuel prices. He said the government will cover the full cost of therapy for children with disabilities or neurodivergent conditions from July, replacing the €1,000 reimbursement scheme, and confirmed Fort Campbell in Mellieħa will be legally designated a national park in January. He also pledged to complete the Msida Creek project during 2027, with 60 per cent dedicated to public space.</description>
+    <content:encoded><![CDATA[<p>Prime Minister Robert Abela delivered his New Year message from the Grand Master&#x27;s Palace in Valletta, promising another €400 million in 2027 to shield households and businesses from higher electricity and fuel prices. He said the government will cover the full cost of therapy for children with disabilities or neurodivergent conditions from July, replacing the €1,000 reimbursement scheme, and confirmed Fort Campbell in Mellieħa will be legally designated a national park in January. He also pledged to complete the Msida Creek project during 2027, with 60 per cent dedicated to public space.</p><p><img src="/img/23_robert_abela.jpeg" alt="Prime Minister Robert Abela" /></p><p><em>Sources: Times of Malta, Malta Today, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">713f27c767efd65aacfd5ea49ebceac2</guid>
     <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-31</source>
-    <media:content url="/img/301cc8004d988c6fd0bd115b0f9567cdacabb07b-1798719244-246e098c-1200x630.jpeg" medium="image" />
-    <enclosure url="/img/301cc8004d988c6fd0bd115b0f9567cdacabb07b-1798719244-246e098c-1200x630.jpeg" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2027-01-01</source>
+    <media:content url="/img/23_robert_abela.jpeg" medium="image" />
+    <enclosure url="/img/23_robert_abela.jpeg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>'Malta needs a plan B', credit management association urges</title>
-    <link>https://timesofmalta.com/article/malta-needs-plan-b-credit-management-association-amid-cyber-attacks.1139279</link>
-    <description>The Malta Association of Credit Management warned that continued banking disruption could hit SME liquidity, citing an average payment collection period of 74.16 days. It proposed a three-month postponement of the new CBM cheque rules, the creation of a national payment continuity plan modelled on Finnish, Swedish and Dutch arrangements, and stricter regulatory oversight of banks' operational resilience under the EU Digital Operational Resilience Act.</description>
-    <content:encoded><![CDATA[<p>The Malta Association of Credit Management warned that continued banking disruption could hit SME liquidity, citing an average payment collection period of 74.16 days. It proposed a three-month postponement of the new CBM cheque rules, the creation of a national payment continuity plan modelled on Finnish, Swedish and Dutch arrangements, and stricter regulatory oversight of banks&#x27; operational resilience under the EU Digital Operational Resilience Act.</p><p><img src="/img/7439016ceb8442b10da39ba211983d9742c3c2c0-1798718781-ee3bf2b3-1200x630.jpg" alt="Banking sector and payment disruption" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Thu, 31 Dec 2026 13:05:00 +0100</pubDate>
-    <guid isPermaLink="false">f7773871cd4c03276115e38f922a2a8d</guid>
+    <title>Alex Borg calls for national unity and long-term planning for 2027</title>
+    <link>https://timesofmalta.com/article/let-us-put-national-interest-else-says-alex-borg.1139322</link>
+    <description>Opposition leader Alex Borg used his New Year message to urge greater political cooperation, saying a good idea should be supported regardless of who proposes it. He singled out the EU budget negotiations for 2028-2034 as an opportunity for government and opposition to present a common national position. Borg said decisions taken this year on the economy, housing, transport and the environment will have consequences for future generations.</description>
+    <content:encoded><![CDATA[<p>Opposition leader Alex Borg used his New Year message to urge greater political cooperation, saying a good idea should be supported regardless of who proposes it. He singled out the EU budget negotiations for 2028-2034 as an opportunity for government and opposition to present a common national position. Borg said decisions taken this year on the economy, housing, transport and the environment will have consequences for future generations.</p><p><img src="/img/7d3e8690bbe747d3626250c791cc350cad05896d-1798744463-ae730cf5-1200x630.jpeg" alt="Opposition leader Alex Borg" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">345d695fb4b5444616fa153d5eca887c</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2027-01-01</source>
+    <media:content url="/img/7d3e8690bbe747d3626250c791cc350cad05896d-1798744463-ae730cf5-1200x630.jpeg" medium="image" />
+    <enclosure url="/img/7d3e8690bbe747d3626250c791cc350cad05896d-1798744463-ae730cf5-1200x630.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>All Twistees Cheese packets recalled after undeclared colourings found</title>
+    <link>https://www.independent.com.mt/articles/2026-12-31/local-news/Food-authority-issues-recall-of-Twistees-cheese-snacks-over-unauthorised-food-colourings-6736295877</link>
+    <description>Strand Palace Agencies recalled all Twistees Cheese packets regardless of batch number and temporarily suspended sales after tests found further batches containing undeclared food colourings. The Food Safety and Security Authority had already warned that a specific batch contained Sunset Yellow and traces of tartrazine. Other Twistees flavours are unaffected, and production will resume once the issue is resolved.</description>
+    <content:encoded><![CDATA[<p>Strand Palace Agencies recalled all Twistees Cheese packets regardless of batch number and temporarily suspended sales after tests found further batches containing undeclared food colourings. The Food Safety and Security Authority had already warned that a specific batch contained Sunset Yellow and traces of tartrazine. Other Twistees flavours are unaffected, and production will resume once the issue is resolved.</p><p><img src="/img/twistees.jpg" alt="Twistees snack packets" /></p><p><em>Sources: Malta Independent, Malta Today, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">a8ae6f36187a0961e57f9fcf0a6e4e28</guid>
     <category>General</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-31</source>
-    <media:content url="/img/7439016ceb8442b10da39ba211983d9742c3c2c0-1798718781-ee3bf2b3-1200x630.jpg" medium="image" />
-    <enclosure url="/img/7439016ceb8442b10da39ba211983d9742c3c2c0-1798718781-ee3bf2b3-1200x630.jpg" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2027-01-01</source>
+    <media:content url="/img/twistees.jpg" medium="image" />
+    <enclosure url="/img/twistees.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>MFSA and Central Bank say banking client funds ‘adequately safeguarded’ as Izola Bank suspends online services</title>
-    <link>https://timesofmalta.com/article/banking-client-funds-adequately-safeguarded-mfsa-central-bank.1139257</link>
-    <description>The Malta Financial Services Authority and the Central Bank of Malta said in a joint statement that client funds held by banks operating in Malta remain adequately safeguarded, adding that cyber incidents across the financial sector have increased significantly over the last quarter. Izola Bank became the fourth local bank to suspend mobile and online banking as a precautionary security measure, stating that funds held with the bank are unaffected.</description>
-    <content:encoded><![CDATA[<p>The Malta Financial Services Authority and the Central Bank of Malta said in a joint statement that client funds held by banks operating in Malta remain adequately safeguarded, adding that cyber incidents across the financial sector have increased significantly over the last quarter. Izola Bank became the fourth local bank to suspend mobile and online banking as a precautionary security measure, stating that funds held with the bank are unaffected.</p><p><img src="/img/1c6d79405f802cd8d2ab1910763ab4a560f893f6-1798656474-18d0405d-1200x630.jpg" alt="MFSA and Central Bank statement on safeguarded banking client funds" /></p><p><em>Sources: Times of Malta, Newsbook, Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">cef564cb0a74031a3f618d2c4e988984</guid>
+    <title>Enemalta resumes Gżira and Sliema cable works on 4 January</title>
+    <link>https://newsbook.com.mt/l-enemalta-se-tkompli-x-xoghlijiet-fuq-in-network-tal-elettriku-tal-gzira-u-tas-sliema/</link>
+    <description>Enemalta will resume work on its electricity network serving Gżira and Sliema on 4 January, laying a further 2.5 km of new cable as part of a 7.2 km project expected to take around 12 weeks. The works were suspended over the festive period to reduce disruption. Temporary traffic arrangements will apply, including closure of the inner lane on The Strand between Manoel Dimech Street and Tower Road, with delivery times restricted on Bisazza Street.</description>
+    <content:encoded><![CDATA[<p>Enemalta will resume work on its electricity network serving Gżira and Sliema on 4 January, laying a further 2.5 km of new cable as part of a 7.2 km project expected to take around 12 weeks. The works were suspended over the festive period to reduce disruption. Temporary traffic arrangements will apply, including closure of the inner lane on The Strand between Manoel Dimech Street and Tower Road, with delivery times restricted on Bisazza Street.</p><p><img src="/img/Sliema_Gzira_Enemalta.jpg" alt="Enemalta electricity network works in Gżira and Sliema" /></p><p><em>Sources: Newsbook, Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">81faf63bbcd6cb45c84306cb3cc15506</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2027-01-01</source>
+    <media:content url="/img/Sliema_Gzira_Enemalta.jpg" medium="image" />
+    <enclosure url="/img/Sliema_Gzira_Enemalta.jpg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Lombard Bank blocks internet banking from outside Malta as fifth bank hit</title>
+    <link>https://www.maltatoday.com.mt/news/national/146600/lombard_bank_restricts_online_services_in_precautionary_move</link>
+    <description>Lombard Bank has stopped access to its internet banking from outside Malta and warned that online services may be suspended during certain periods of the day, becoming the fifth Maltese bank to restrict services amid a wave of cyberattacks. The bank said the measures are precautionary and subject to review, and that card use and branch access are unaffected. The move follows the Bank of Valletta cyberattack that forced it to switch off electronic systems.</description>
+    <content:encoded><![CDATA[<p>Lombard Bank has stopped access to its internet banking from outside Malta and warned that online services may be suspended during certain periods of the day, becoming the fifth Maltese bank to restrict services amid a wave of cyberattacks. The bank said the measures are precautionary and subject to review, and that card use and branch access are unaffected. The move follows the Bank of Valletta cyberattack that forced it to switch off electronic systems.</p><p><img src="/img/Cyber-Security-MEDIA-IMAGE1.jpg" alt="Cybersecurity and banking" /></p><p><em>Sources: Malta Today</em></p>]]></content:encoded>
+    <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">4b6eb9fd72fa4e58412f79d58e7b2931</guid>
     <category>Economy</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-31</source>
-    <media:content url="/img/1c6d79405f802cd8d2ab1910763ab4a560f893f6-1798656474-18d0405d-1200x630.jpg" medium="image" />
-    <enclosure url="/img/1c6d79405f802cd8d2ab1910763ab4a560f893f6-1798656474-18d0405d-1200x630.jpg" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2027-01-01</source>
+    <media:content url="/img/Cyber-Security-MEDIA-IMAGE1.jpg" medium="image" />
+    <enclosure url="/img/Cyber-Security-MEDIA-IMAGE1.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>Installation works on second Malta-Italy electricity interconnector to begin in coming days</title>
-    <link>https://newsbook.com.mt/vapur-jasal-malta-ghat-tqeghid-tal-cable-tal-interconnector/</link>
-    <description>Installation works on Malta’s second electricity interconnector with Italy are expected to begin in the coming days, following the arrival in Maltese waters of the vessel carrying the submarine cable. The roughly 100 kilometre cable will link Baħar iċ-Ċagħaq with Marina di Ragusa in Sicily, and the laying works are to start from Malta.</description>
-    <content:encoded><![CDATA[<p>Installation works on Malta’s second electricity interconnector with Italy are expected to begin in the coming days, following the arrival in Maltese waters of the vessel carrying the submarine cable. The roughly 100 kilometre cable will link Baħar iċ-Ċagħaq with Marina di Ragusa in Sicily, and the laying works are to start from Malta.</p><p><img src="/img/747c5fec1195.jpg" alt="Submarine cable vessel for the second Malta-Italy interconnector" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
-    <pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">f4610d9823b6d8aca8606efbd735be94</guid>
+    <title>Archbishop to celebrate first mass of 2027 at Domus Providentiae</title>
+    <link>https://newsbook.com.mt/l-arcisqof-se-jiccelebra-l-ewwel-quddiesa-tas-sena-fid-dar-tal-providenza/</link>
+    <description>Archbishop Charles Scicluna opens the 2027 liturgical programme with a mass for the Solemnity of the Immaculate Mother of God at 9.30am on 1 January in the chapel at Domus Providentiae in Siġġiewi. Daily masses at 9.30am will be broadcast throughout January on Newsbook, Knisja.mt, TVM+ and RTK 103.</description>
+    <content:encoded><![CDATA[<p>Archbishop Charles Scicluna opens the 2027 liturgical programme with a mass for the Solemnity of the Immaculate Mother of God at 9.30am on 1 January in the chapel at Domus Providentiae in Siġġiewi. Daily masses at 9.30am will be broadcast throughout January on Newsbook, Knisja.mt, TVM+ and RTK 103.</p><p><img src="/img/Arcisqof_Jannar.jpeg" alt="Archbishop Charles Scicluna" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
+    <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">d990cde722505777f8a09a357500a699</guid>
+    <category>Infrastructure &amp; Transport</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2027-01-01</source>
+    <media:content url="/img/Arcisqof_Jannar.jpeg" medium="image" />
+    <enclosure url="/img/Arcisqof_Jannar.jpeg" length="0" type="image/jpeg" />
+  </item>
+  <item>
+    <title>Civil Protection Department handled 7,774 incidents in 2026</title>
+    <link>https://lovinmalta.com/news/local/maltas-civil-protection-department-responded-to-a-staggering-7774-incidents-in-2026/</link>
+    <description>Malta's Civil Protection Department said it responded to 7,774 incidents during 2026, an average of more than 21 a day. Fires topped the list with 2,251 call-outs, followed by 1,833 hazardous material spillages and 1,590 public assistance cases. The department also handled 863 rescue operations, 123 hazardous material incidents, 39 marine incidents and 27 flood-related calls.</description>
+    <content:encoded><![CDATA[<p>Malta&#x27;s Civil Protection Department said it responded to 7,774 incidents during 2026, an average of more than 21 a day. Fires topped the list with 2,251 call-outs, followed by 1,833 hazardous material spillages and 1,590 public assistance cases. The department also handled 863 rescue operations, 123 hazardous material incidents, 39 marine incidents and 27 flood-related calls.</p><p><img src="/img/GABE-FB-COVER-2026-12-31T180657.684-1024x536.jpg" alt="Civil Protection Department operations in 2026" /></p><p><em>Sources: Lovin Malta</em></p>]]></content:encoded>
+    <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">78d3d91e5f4d6d0a70bd36c86057a5d8</guid>
     <category>Environment</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-31</source>
-    <media:content url="/img/747c5fec1195.jpg" medium="image" />
-    <enclosure url="/img/747c5fec1195.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Nearly 111,000 pension and social benefit payments credited a day early</title>
-    <link>https://timesofmalta.com/article/pensions-social-benefit-payments-deposited-one-day-ahead-schedule.1139254</link>
-    <description>All pension and social benefit payments scheduled for the week were deposited into beneficiaries’ bank accounts on Wednesday, a day ahead of schedule, the Department of Social Security said. About 111,000 payments were processed, including over 86,500 retirement pensions, invalidity pensions and social assistance payments, plus more than 24,300 in-work benefit and carer’s grant payments due for October to December, together worth more than €90 million.</description>
-    <content:encoded><![CDATA[<p>All pension and social benefit payments scheduled for the week were deposited into beneficiaries’ bank accounts on Wednesday, a day ahead of schedule, the Department of Social Security said. About 111,000 payments were processed, including over 86,500 retirement pensions, invalidity pensions and social assistance payments, plus more than 24,300 in-work benefit and carer’s grant payments due for October to December, together worth more than €90 million.</p><p><img src="/img/1461d9efc461ca7925e0e5b67758b6cc1a44c16b-1798649750-cbc67403-1200x630.jpeg" alt="Pension and social benefit payments credited to beneficiaries" /></p><p><em>Sources: Times of Malta, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">600593351b6adb5aba222d2825a5271c</guid>
-    <category>Economy</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-31</source>
-    <media:content url="/img/1461d9efc461ca7925e0e5b67758b6cc1a44c16b-1798649750-cbc67403-1200x630.jpeg" medium="image" />
-    <enclosure url="/img/1461d9efc461ca7925e0e5b67758b6cc1a44c16b-1798649750-cbc67403-1200x630.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Court of Appeal ruling on parking and building heights near heritage sites welcomed by NGOs</title>
-    <link>https://timesofmalta.com/article/ngos-hail-ruling-parking-building-heights-near-heritage-sites.1139252</link>
-    <description>Environmental NGOs welcomed a Court of Appeal decision that could have wider implications for parking provision and building heights near protected historic sites. The court upheld two grounds of appeal concerning a four-storey apartment block in Xagħra, Gozo, located metres from the Grade 1 scheduled Ta’ Kola Windmill and within the buffer zone of the Ġgantija temples, sending the case back to the Environment and Planning Review Tribunal.</description>
-    <content:encoded><![CDATA[<p>Environmental NGOs welcomed a Court of Appeal decision that could have wider implications for parking provision and building heights near protected historic sites. The court upheld two grounds of appeal concerning a four-storey apartment block in Xagħra, Gozo, located metres from the Grade 1 scheduled Ta’ Kola Windmill and within the buffer zone of the Ġgantija temples, sending the case back to the Environment and Planning Review Tribunal.</p><p><img src="/img/29889701b55cbcffe1623488a7a9dad6d9a3c598-1798648449-34ed3646-1200x630.png" alt="Court of Appeal ruling on Xagħra apartment block near heritage sites" /></p><p><em>Sources: Times of Malta, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">7e9bf52edc0858b4422def14d026216d</guid>
-    <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-31</source>
-    <media:content url="/img/29889701b55cbcffe1623488a7a9dad6d9a3c598-1798648449-34ed3646-1200x630.png" medium="image" />
-    <enclosure url="/img/29889701b55cbcffe1623488a7a9dad6d9a3c598-1798648449-34ed3646-1200x630.png" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Malta had the EU’s lowest share of renewable electricity in Q3 2026</title>
-    <link>https://timesofmalta.com/article/malta-lowest-share-electricity-produced-renewable-sources-eu.1139248</link>
-    <description>Malta had the lowest share of electricity produced from renewable sources in the EU in the third quarter of 2026, according to Eurostat data. The EU average was 50.7%, while Malta stood at 13.5%, followed by Slovakia at 16.8% and Czechia at 19.5%. Latvia, Denmark and Austria recorded the highest shares, and solar was the leading renewable source across the bloc.</description>
-    <content:encoded><![CDATA[<p>Malta had the lowest share of electricity produced from renewable sources in the EU in the third quarter of 2026, according to Eurostat data. The EU average was 50.7%, while Malta stood at 13.5%, followed by Slovakia at 16.8% and Czechia at 19.5%. Latvia, Denmark and Austria recorded the highest shares, and solar was the leading renewable source across the bloc.</p><p><img src="/img/4df65374131eb42ababcae1b9ad53d57b773f1e2-1798647945-19f7aa8f-1200x630.jpg" alt="Chart on share of renewable electricity in the EU" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Thu, 31 Dec 2026 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">ddab3f45dadd3b96b24a7dfe893accdc</guid>
-    <category>Environment</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-31</source>
-    <media:content url="/img/4df65374131eb42ababcae1b9ad53d57b773f1e2-1798647945-19f7aa8f-1200x630.jpg" medium="image" />
-    <enclosure url="/img/4df65374131eb42ababcae1b9ad53d57b773f1e2-1798647945-19f7aa8f-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Three Wise Men to make annual journey across Malta and Gozo</title>
-    <link>https://lovinmalta.com/news/local/three-wise-men-set-to-embark-on-annual-journey-across-malta-and-gozo/</link>
-    <description>The Three Wise Men will travel from Għarb through San Lawrenz and the Gozo Cathedral on Saturday and from Mġarr via Mellieħa on Sunday, before riding to Ċirkewwa and taking the 2.15pm ferry to Gozo for their entrance into Bethlehem f'Għajnsielem, which closes the 17th edition of the nativity village.</description>
-    <content:encoded><![CDATA[<p>The Three Wise Men will travel from Għarb through San Lawrenz and the Gozo Cathedral on Saturday and from Mġarr via Mellieħa on Sunday, before riding to Ċirkewwa and taking the 2.15pm ferry to Gozo for their entrance into Bethlehem f&#x27;Għajnsielem, which closes the 17th edition of the nativity village.</p><p><img src="/img/GABE-FB-COVER-2026-12-31T100255.375-1024x536.jpg" alt="Three Wise Men procession in Gozo" /></p><p><em>Sources: Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Thu, 31 Dec 2026 11:45:00 +0100</pubDate>
-    <guid isPermaLink="false">fc5cc013da6f67a96bb485b820295dd9</guid>
-    <category>Infrastructure &amp; Transport</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-31</source>
-    <media:content url="/img/GABE-FB-COVER-2026-12-31T100255.375-1024x536.jpg" medium="image" />
-    <enclosure url="/img/GABE-FB-COVER-2026-12-31T100255.375-1024x536.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Enemalta resumes Gżira and Sliema network works on 4 January</title>
-    <link>https://timesofmalta.com/article/enemalta-resume-work-gzira-sliema-electricity-network-monday.1139264</link>
-    <description>Enemalta said work to strengthen the Gżira and Sliema electricity network resumes on 4 January, with 2.5km of new cables to be laid over roughly 12 weeks as part of a wider 7.2km project. The inner lane along The Strand will be closed between Manoel Dimech Street and Tower Road, the bus stop opposite Marks &amp; Spencer moves to the taxi stand near St Anne Square, and delivery van access on Bisazza Street is rearranged. The utility said the works were paused over Black Friday and the Christmas shopping period.</description>
-    <content:encoded><![CDATA[<p>Enemalta said work to strengthen the Gżira and Sliema electricity network resumes on 4 January, with 2.5km of new cables to be laid over roughly 12 weeks as part of a wider 7.2km project. The inner lane along The Strand will be closed between Manoel Dimech Street and Tower Road, the bus stop opposite Marks &amp; Spencer moves to the taxi stand near St Anne Square, and delivery van access on Bisazza Street is rearranged. The utility said the works were paused over Black Friday and the Christmas shopping period.</p><p><img src="/img/446e5574d79b5eba36785a209507ae86e56240a2-1798713322-d8eeb3ce-1200x630.jpeg" alt="Street works in Sliema" /></p><p><em>Sources: Times of Malta, Malta Independent, Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Thu, 31 Dec 2026 11:30:00 +0100</pubDate>
-    <guid isPermaLink="false">c065902e9687f6706c9f9c5ca5cb762e</guid>
-    <category>Economy</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-31</source>
-    <media:content url="/img/446e5574d79b5eba36785a209507ae86e56240a2-1798713322-d8eeb3ce-1200x630.jpeg" medium="image" />
-    <enclosure url="/img/446e5574d79b5eba36785a209507ae86e56240a2-1798713322-d8eeb3ce-1200x630.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Transport Malta extends vehicle licence renewals to 10 January</title>
-    <link>https://timesofmalta.com/article/transport-watchdog-extends-renewal-window-vehicle-road-licenses.1139266</link>
-    <description>Transport Malta extended the renewal window for road licences expiring in December 2026 until 10 January 2027, because of the banking disruption caused by the cyberattacks. Vehicles must still carry valid insurance until the end of December 2027, and payments can be made online once the service is restored or through insurance agents, tied insurance intermediaries or brokers.</description>
-    <content:encoded><![CDATA[<p>Transport Malta extended the renewal window for road licences expiring in December 2026 until 10 January 2027, because of the banking disruption caused by the cyberattacks. Vehicles must still carry valid insurance until the end of December 2027, and payments can be made online once the service is restored or through insurance agents, tied insurance intermediaries or brokers.</p><p><img src="/img/c9995b5cdfdb6ed0370b3a718cd45a534f3e9e35-1798707529-8f10ae29-1200x630.jpeg" alt="Vehicle licence renewal paperwork" /></p><p><em>Sources: Times of Malta, Malta Today</em></p>]]></content:encoded>
-    <pubDate>Thu, 31 Dec 2026 09:50:00 +0100</pubDate>
-    <guid isPermaLink="false">535d86cfa4186a7c6704ce619af1c6ad</guid>
-    <category>Infrastructure &amp; Transport</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-31</source>
-    <media:content url="/img/c9995b5cdfdb6ed0370b3a718cd45a534f3e9e35-1798707529-8f10ae29-1200x630.jpeg" medium="image" />
-    <enclosure url="/img/c9995b5cdfdb6ed0370b3a718cd45a534f3e9e35-1798707529-8f10ae29-1200x630.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Bankers' association urges responsible public debate on banking disruptions</title>
-    <link>https://lovinmalta.com/news/local/malta-bankers-association-warns-against-speculation-amid-banking-disruptions/</link>
-    <description>The Malta Bankers' Association appealed to the media and public for balanced discussion, saying speculation and unverified information create unnecessary anxiety, and that temporary service suspensions should not be confused with the financial strength of an institution. It said essential payments continue to be processed and urged vigilance against scams.</description>
-    <content:encoded><![CDATA[<p>The Malta Bankers&#x27; Association appealed to the media and public for balanced discussion, saying speculation and unverified information create unnecessary anxiety, and that temporary service suspensions should not be confused with the financial strength of an institution. It said essential payments continue to be processed and urged vigilance against scams.</p><p><img src="/img/GABE-FB-COVER-2026-12-31T093148.383-1024x536.jpg" alt="Malta Bankers Association statement" /></p><p><em>Sources: Lovin Malta, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Thu, 31 Dec 2026 09:49:00 +0100</pubDate>
-    <guid isPermaLink="false">8e75726e6fe0f10e4f88cf28cf965e92</guid>
-    <category>Economy</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-31</source>
-    <media:content url="/img/GABE-FB-COVER-2026-12-31T093148.383-1024x536.jpg" medium="image" />
-    <enclosure url="/img/GABE-FB-COVER-2026-12-31T093148.383-1024x536.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Mild but windy New Year's Eve, dry weather expected at midnight</title>
-    <link>https://lovinmalta.com/news/streetmedia-rss/malta-set-for-mild-but-windy-new-years-eve-with-dry-weather-expected-at-midnight/</link>
-    <description>The Meteorological Office forecast partly to rather cloudy skies for New Year's Eve with a chance of isolated light showers in the afternoon, becoming generally dry in the evening. Temperatures will reach 17°C with a low of 13°C, staying above the seasonal average, though southwesterly winds will strengthen and remain blustery into the night.</description>
-    <content:encoded><![CDATA[<p>The Meteorological Office forecast partly to rather cloudy skies for New Year&#x27;s Eve with a chance of isolated light showers in the afternoon, becoming generally dry in the evening. Temperatures will reach 17°C with a low of 13°C, staying above the seasonal average, though southwesterly winds will strengthen and remain blustery into the night.</p><p><img src="/img/GABE-FB-COVER-2026-12-31T091940.482-1024x536.jpg" alt="Malta weather forecast for New Year&#x27;s Eve" /></p><p><em>Sources: Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Thu, 31 Dec 2026 09:45:00 +0100</pubDate>
-    <guid isPermaLink="false">4b6e577069976e20d10e0f10386b1222</guid>
-    <category>General</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-31</source>
-    <media:content url="/img/GABE-FB-COVER-2026-12-31T091940.482-1024x536.jpg" medium="image" />
-    <enclosure url="/img/GABE-FB-COVER-2026-12-31T091940.482-1024x536.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>BOV online banking down for a fourth day as banks say client funds are safe</title>
-    <link>https://timesofmalta.com/article/bov-online-banking-fourth-consecutive-day.1139265</link>
-    <description>Bank of Valletta's internet and mobile banking services remained down on Thursday, the fourth consecutive day, following the cyberattack that hit several local banks over the festive period. BOV says no unauthorised transactions or changes to customer balances occurred, although the confidentiality of some customer information was affected; salary and pension payments were processed, with international payment services reactivated. APS Bank, FIMBank and Izola Bank also suspended parts of their online services. The MFSA and the Central Bank of Malta said they are monitoring the situation alongside European counterparts and confirmed that client funds remain safeguarded, urging customers to watch for phishing attempts.</description>
-    <content:encoded><![CDATA[<p>Bank of Valletta&#x27;s internet and mobile banking services remained down on Thursday, the fourth consecutive day, following the cyberattack that hit several local banks over the festive period. BOV says no unauthorised transactions or changes to customer balances occurred, although the confidentiality of some customer information was affected; salary and pension payments were processed, with international payment services reactivated. APS Bank, FIMBank and Izola Bank also suspended parts of their online services. The MFSA and the Central Bank of Malta said they are monitoring the situation alongside European counterparts and confirmed that client funds remain safeguarded, urging customers to watch for phishing attempts.</p><p><img src="/img/475a2298c70b4f759620ff54580b91106ad10ab4-1798705285-1cc9c724-1200x630.jpg" alt="Bank of Valletta premises in Valletta" /></p><p><em>Sources: Times of Malta, Lovin Malta, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Thu, 31 Dec 2026 09:20:00 +0100</pubDate>
-    <guid isPermaLink="false">f3a30df76132b032a7041ba4a4ac5ce0</guid>
-    <category>Economy</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-31</source>
-    <media:content url="/img/475a2298c70b4f759620ff54580b91106ad10ab4-1798705285-1cc9c724-1200x630.jpg" medium="image" />
-    <enclosure url="/img/475a2298c70b4f759620ff54580b91106ad10ab4-1798705285-1cc9c724-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Xagħra council objects to 27-room hotel in village square</title>
-    <link>https://timesofmalta.com/article/xaghra-council-objects-27room-hotel-village-square.1139084</link>
-    <description>Xagħra Local Council unanimously objected to a proposal to demolish part of an existing building in Victory Square and build a three-star 27-room hotel with a pool. The council cited concerns over the historic character of the village core and the site's position within the Ġgantija buffer zone. Representations can be made until 4 January.</description>
-    <content:encoded><![CDATA[<p>Xagħra Local Council unanimously objected to a proposal to demolish part of an existing building in Victory Square and build a three-star 27-room hotel with a pool. The council cited concerns over the historic character of the village core and the site&#x27;s position within the Ġgantija buffer zone. Representations can be made until 4 January.</p><p><img src="/img/58f1b70b07c9ac772d60eb62a1574c196ca75d74-1798290246-08b62713-1200x630.jpg" alt="Victory Square in Xaghra, Gozo" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Thu, 31 Dec 2026 08:15:00 +0100</pubDate>
-    <guid isPermaLink="false">2bd3efff6dfc8153e889c77ad5fdf6b4</guid>
-    <category>General</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-31</source>
-    <media:content url="/img/58f1b70b07c9ac772d60eb62a1574c196ca75d74-1798290246-08b62713-1200x630.jpg" medium="image" />
-    <enclosure url="/img/58f1b70b07c9ac772d60eb62a1574c196ca75d74-1798290246-08b62713-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>National Audit Office to mark 30th anniversary</title>
-    <link>https://timesofmalta.com/article/national-audit-office-set-mark-30th-anniversary.1139236</link>
-    <description>Auditor General Charles Deguara said the National Audit Office will mark 30 years as a fully independent constitutional institution in 2027. The office issued 11 publications in 2026, including the annual Auditor General report on public accounts, and is running an EU-backed technical support project with the OECD.</description>
-    <content:encoded><![CDATA[<p>Auditor General Charles Deguara said the National Audit Office will mark 30 years as a fully independent constitutional institution in 2027. The office issued 11 publications in 2026, including the annual Auditor General report on public accounts, and is running an EU-backed technical support project with the OECD.</p><p><img src="/img/7ad6a17c11bd79a80526d09ef9c8e511a717dd4f-1798628237-564c72f8-1200x630.jpeg" alt="National Audit Office" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Thu, 31 Dec 2026 06:30:00 +0100</pubDate>
-    <guid isPermaLink="false">fc503a49209631dcc847846396c77fc6</guid>
-    <category>Infrastructure &amp; Transport</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-31</source>
-    <media:content url="/img/7ad6a17c11bd79a80526d09ef9c8e511a717dd4f-1798628237-564c72f8-1200x630.jpeg" medium="image" />
-    <enclosure url="/img/7ad6a17c11bd79a80526d09ef9c8e511a717dd4f-1798628237-564c72f8-1200x630.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Mild temperatures and windy conditions to usher in 2027</title>
-    <link>https://www.independent.com.mt/articles/2026-12-31/local-news/Mild-temperatures-and-windy-conditions-to-usher-in-2027-6736295859</link>
-    <description>Cloudy skies interrupted by sunny intervals and the possibility of isolated light showers are expected as Malta prepares to welcome the New Year, with overnight temperatures remaining above the seasonal average. The forecast also points to windy conditions through the holiday period.</description>
-    <content:encoded><![CDATA[<p>Cloudy skies interrupted by sunny intervals and the possibility of isolated light showers are expected as Malta prepares to welcome the New Year, with overnight temperatures remaining above the seasonal average. The forecast also points to windy conditions through the holiday period.</p><p><img src="/img/77fac8619cdf.jpg" alt="Mild and windy weather forecast for Malta" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
-    <pubDate>Thu, 31 Dec 2026 03:39:00 +0100</pubDate>
-    <guid isPermaLink="false">b2697c24c07c1a9b21cfc83cf42f7910</guid>
-    <category>General</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-31</source>
-    <media:content url="/img/77fac8619cdf.jpg" medium="image" />
-    <enclosure url="/img/77fac8619cdf.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>ADPD calls for greater reassurance and transparency after bank cyberattack</title>
-    <link>https://www.independent.com.mt/articles/2026-12-31/local-news/Banking-system-vulnerability-ADPD-calls-for-greater-reassurance-and-transparency-after-cyberattack-6736295858</link>
-    <description>The attack on the electronic systems of local banks has caused not only inconvenience but serious concern among customers, the ADPD-The Green Party said in a press release issued overnight. The party said customers are owed greater reassurance and transparency from the banks and from the authorities about the security of their funds and data.</description>
-    <content:encoded><![CDATA[<p>The attack on the electronic systems of local banks has caused not only inconvenience but serious concern among customers, the ADPD-The Green Party said in a press release issued overnight. The party said customers are owed greater reassurance and transparency from the banks and from the authorities about the security of their funds and data.</p><p><img src="/img/8fc420466cd2.jpg" alt="Data protection authority statement on banking cyberattack" /></p><p><em>Sources: Malta Independent</em></p>]]></content:encoded>
-    <pubDate>Thu, 31 Dec 2026 03:37:00 +0100</pubDate>
-    <guid isPermaLink="false">ec113bbe50be06d6cb5e65a887a001bc</guid>
-    <category>Economy</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2026-12-31</source>
-    <media:content url="/img/8fc420466cd2.jpg" medium="image" />
-    <enclosure url="/img/8fc420466cd2.jpg" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2027-01-01</source>
+    <media:content url="/img/GABE-FB-COVER-2026-12-31T180657.684-1024x536.jpg" medium="image" />
+    <enclosure url="/img/GABE-FB-COVER-2026-12-31T180657.684-1024x536.jpg" length="0" type="image/jpeg" />
   </item>
 </channel>
 </rss>
