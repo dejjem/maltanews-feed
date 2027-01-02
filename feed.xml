@@ -9,8 +9,8 @@
   <link>https://maltanews.pages.dev/</link>
   <description>Daily Malta news digest, automated. Curated from local Maltese news sources.</description>
   <language>en-mt</language>
-  <lastBuildDate>Fri, 01 Jan 2027 16:30:27 +0100</lastBuildDate>
-  <pubDate>Fri, 01 Jan 2027 13:41:00 +0100</pubDate>
+  <lastBuildDate>Sat, 02 Jan 2027 06:35:17 +0100</lastBuildDate>
+  <pubDate>Sat, 02 Jan 2027 12:00:00 +0100</pubDate>
   <generator>Hermes Malta News pipeline v3 + RSS</generator>
   <managingEditor>dejjem@gmail.com (Mark Micallef)</managingEditor>
   <atom:link href="https://maltanews.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
@@ -20,196 +20,52 @@
     <link>https://maltanews.pages.dev/</link>
   </image>
   <item>
-    <title>Archbishop Scicluna calls for respect for human dignity in New Year message</title>
-    <link>https://www.maltatoday.com.mt/news/national/146605/archbishop_calls_for_respect_for_human_dignity_in_new_years_message</link>
-    <description>Archbishop Charles Scicluna addressed the Solemnity of Mary, Mother of God during Mass at the House of Providence in Siġġiewi, saying people are respected and loved not because of their abilities but because they are human beings. He reflected on the Gospel accounts of the naming of Jesus, noting that the name given by God means "God who saves".</description>
-    <content:encoded><![CDATA[<p>Archbishop Charles Scicluna addressed the Solemnity of Mary, Mother of God during Mass at the House of Providence in Siġġiewi, saying people are respected and loved not because of their abilities but because they are human beings. He reflected on the Gospel accounts of the naming of Jesus, noting that the name given by God means &quot;God who saves&quot;.</p><p><img src="/img/whatsapp-image-2027-01-01-at-10.33.20.jpeg" alt="Archbishop Charles Scicluna" /></p><p><em>Sources: MaltaToday</em></p>]]></content:encoded>
-    <pubDate>Fri, 01 Jan 2027 13:41:00 +0100</pubDate>
-    <guid isPermaLink="false">6c835ff977ab6acb44a118e6924af7b2</guid>
-    <category>General</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2027-01-01</source>
-    <media:content url="/img/whatsapp-image-2027-01-01-at-10.33.20.jpeg" medium="image" />
-    <enclosure url="/img/whatsapp-image-2027-01-01-at-10.33.20.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>BOV reassures customers after card payment reversals as cyber outage enters fifth day</title>
-    <link>https://timesofmalta.com/article/bov-card-payments-reversed.1139340</link>
-    <description>Bank of Valletta confirmed that some card payments made by customers had been reversed, but said no action was required from affected clients and that the transactions were being handled by its systems. The bank's internet and mobile banking services remained unavailable for a fifth day, while all 94 ATMs across Malta and Gozo were reported to be operating normally. BOV also issued a fresh scam alert after fake SMS messages began circulating that impersonated the bank and urged customers to activate a supposed new security system, and confirmed that 15 branches will keep extended opening hours on Monday, with 18 branches open until 12:30pm on Saturday.</description>
-    <content:encoded><![CDATA[<p>Bank of Valletta confirmed that some card payments made by customers had been reversed, but said no action was required from affected clients and that the transactions were being handled by its systems. The bank&#x27;s internet and mobile banking services remained unavailable for a fifth day, while all 94 ATMs across Malta and Gozo were reported to be operating normally. BOV also issued a fresh scam alert after fake SMS messages began circulating that impersonated the bank and urged customers to activate a supposed new security system, and confirmed that 15 branches will keep extended opening hours on Monday, with 18 branches open until 12:30pm on Saturday.</p><p><img src="/img/6b99b15d3c3823178ef2903e223a4366b48e1af8-1798805633-8742012d-1200x630.jpeg" alt="Bank of Valletta" /></p><p><em>Sources: Times of Malta, Newsbook Malta, MaltaToday, Lovin Malta, Times of Malta (scam warning), Malta Independent</em></p>]]></content:encoded>
-    <pubDate>Fri, 01 Jan 2027 13:15:00 +0100</pubDate>
-    <guid isPermaLink="false">c7c5ac0bd50a8610baebcc8285ad9ece</guid>
-    <category>Economy</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2027-01-01</source>
-    <media:content url="/img/6b99b15d3c3823178ef2903e223a4366b48e1af8-1798805633-8742012d-1200x630.jpeg" medium="image" />
-    <enclosure url="/img/6b99b15d3c3823178ef2903e223a4366b48e1af8-1798805633-8742012d-1200x630.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Six babies born at Mater Dei Hospital on New Year's Day</title>
-    <link>https://timesofmalta.com/article/six-babies-born-new-year-day.1139339</link>
-    <description>Six babies — four boys and two girls — were born at Mater Dei Hospital in the first hours of 1 January. The hospital congratulated the parents and thanked its midwifery and obstetrics teams, paying tribute to staff who worked through the festive season caring for patients and their families.</description>
-    <content:encoded><![CDATA[<p>Six babies — four boys and two girls — were born at Mater Dei Hospital in the first hours of 1 January. The hospital congratulated the parents and thanked its midwifery and obstetrics teams, paying tribute to staff who worked through the festive season caring for patients and their families.</p><p><img src="/img/6891f5b4dd92fd52955df1032c6121f1afb964b9-1798804876-8bf28706-1200x630.png" alt="Mater Dei Hospital new year arrivals" /></p><p><em>Sources: Times of Malta, MaltaToday, Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Fri, 01 Jan 2027 13:10:00 +0100</pubDate>
-    <guid isPermaLink="false">c9a3d278b9ca596359338981e887a679</guid>
-    <category>Health &amp; Education</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2027-01-01</source>
-    <media:content url="/img/6891f5b4dd92fd52955df1032c6121f1afb964b9-1798804876-8bf28706-1200x630.png" medium="image" />
-    <enclosure url="/img/6891f5b4dd92fd52955df1032c6121f1afb964b9-1798804876-8bf28706-1200x630.png" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Abela pledges €400m energy subsidies and new Fort Campbell national park in New Year message</title>
-    <link>https://timesofmalta.com/article/our-country-best-years-still-ahead-us-says-abela.1139295</link>
-    <description>Prime Minister Robert Abela delivered his New Year message from the Grand Master's Palace in Valletta, promising another €400 million in 2027 to shield households and businesses from higher electricity and fuel prices. He said the government will cover the full cost of therapy for children with disabilities or neurodivergent conditions from July, replacing the €1,000 reimbursement scheme, and confirmed Fort Campbell in Mellieħa will be legally designated a national park in January. He also pledged to complete the Msida Creek project during 2027, with 60 per cent dedicated to public space.</description>
-    <content:encoded><![CDATA[<p>Prime Minister Robert Abela delivered his New Year message from the Grand Master&#x27;s Palace in Valletta, promising another €400 million in 2027 to shield households and businesses from higher electricity and fuel prices. He said the government will cover the full cost of therapy for children with disabilities or neurodivergent conditions from July, replacing the €1,000 reimbursement scheme, and confirmed Fort Campbell in Mellieħa will be legally designated a national park in January. He also pledged to complete the Msida Creek project during 2027, with 60 per cent dedicated to public space.</p><p><img src="/img/23_robert_abela.jpeg" alt="Prime Minister Robert Abela" /></p><p><em>Sources: Times of Malta, Malta Today, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">713f27c767efd65aacfd5ea49ebceac2</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2027-01-01</source>
-    <media:content url="/img/23_robert_abela.jpeg" medium="image" />
-    <enclosure url="/img/23_robert_abela.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Alex Borg calls for national unity and long-term planning for 2027</title>
-    <link>https://timesofmalta.com/article/let-us-put-national-interest-else-says-alex-borg.1139322</link>
-    <description>Opposition leader Alex Borg used his New Year message to urge greater political cooperation, saying a good idea should be supported regardless of who proposes it. He singled out the EU budget negotiations for 2028-2034 as an opportunity for government and opposition to present a common national position. Borg said decisions taken this year on the economy, housing, transport and the environment will have consequences for future generations.</description>
-    <content:encoded><![CDATA[<p>Opposition leader Alex Borg used his New Year message to urge greater political cooperation, saying a good idea should be supported regardless of who proposes it. He singled out the EU budget negotiations for 2028-2034 as an opportunity for government and opposition to present a common national position. Borg said decisions taken this year on the economy, housing, transport and the environment will have consequences for future generations.</p><p><img src="/img/7d3e8690bbe747d3626250c791cc350cad05896d-1798744463-ae730cf5-1200x630.jpeg" alt="Opposition leader Alex Borg" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">345d695fb4b5444616fa153d5eca887c</guid>
-    <category>Politics</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2027-01-01</source>
-    <media:content url="/img/7d3e8690bbe747d3626250c791cc350cad05896d-1798744463-ae730cf5-1200x630.jpeg" medium="image" />
-    <enclosure url="/img/7d3e8690bbe747d3626250c791cc350cad05896d-1798744463-ae730cf5-1200x630.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>All Twistees Cheese packets recalled after undeclared colourings found</title>
-    <link>https://www.independent.com.mt/articles/2026-12-31/local-news/Food-authority-issues-recall-of-Twistees-cheese-snacks-over-unauthorised-food-colourings-6736295877</link>
-    <description>Strand Palace Agencies recalled all Twistees Cheese packets regardless of batch number and temporarily suspended sales after tests found further batches containing undeclared food colourings. The Food Safety and Security Authority had already warned that a specific batch contained Sunset Yellow and traces of tartrazine. Other Twistees flavours are unaffected, and production will resume once the issue is resolved.</description>
-    <content:encoded><![CDATA[<p>Strand Palace Agencies recalled all Twistees Cheese packets regardless of batch number and temporarily suspended sales after tests found further batches containing undeclared food colourings. The Food Safety and Security Authority had already warned that a specific batch contained Sunset Yellow and traces of tartrazine. Other Twistees flavours are unaffected, and production will resume once the issue is resolved.</p><p><img src="/img/twistees.jpg" alt="Twistees snack packets" /></p><p><em>Sources: Malta Independent, Malta Today, Newsbook</em></p>]]></content:encoded>
-    <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">a8ae6f36187a0961e57f9fcf0a6e4e28</guid>
-    <category>General</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2027-01-01</source>
-    <media:content url="/img/twistees.jpg" medium="image" />
-    <enclosure url="/img/twistees.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Enemalta resumes Gżira and Sliema cable works on 4 January</title>
-    <link>https://newsbook.com.mt/l-enemalta-se-tkompli-x-xoghlijiet-fuq-in-network-tal-elettriku-tal-gzira-u-tas-sliema/</link>
-    <description>Enemalta will resume work on its electricity network serving Gżira and Sliema on 4 January, laying a further 2.5 km of new cable as part of a 7.2 km project expected to take around 12 weeks. The works were suspended over the festive period to reduce disruption. Temporary traffic arrangements will apply, including closure of the inner lane on The Strand between Manoel Dimech Street and Tower Road, with delivery times restricted on Bisazza Street.</description>
-    <content:encoded><![CDATA[<p>Enemalta will resume work on its electricity network serving Gżira and Sliema on 4 January, laying a further 2.5 km of new cable as part of a 7.2 km project expected to take around 12 weeks. The works were suspended over the festive period to reduce disruption. Temporary traffic arrangements will apply, including closure of the inner lane on The Strand between Manoel Dimech Street and Tower Road, with delivery times restricted on Bisazza Street.</p><p><img src="/img/Sliema_Gzira_Enemalta.jpg" alt="Enemalta electricity network works in Gżira and Sliema" /></p><p><em>Sources: Newsbook, Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">81faf63bbcd6cb45c84306cb3cc15506</guid>
-    <category>Infrastructure &amp; Transport</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2027-01-01</source>
-    <media:content url="/img/Sliema_Gzira_Enemalta.jpg" medium="image" />
-    <enclosure url="/img/Sliema_Gzira_Enemalta.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Lombard Bank blocks internet banking from outside Malta as fifth bank hit</title>
-    <link>https://www.maltatoday.com.mt/news/national/146600/lombard_bank_restricts_online_services_in_precautionary_move</link>
-    <description>Lombard Bank has stopped access to its internet banking from outside Malta and warned that online services may be suspended during certain periods of the day, becoming the fifth Maltese bank to restrict services amid a wave of cyberattacks. The bank said the measures are precautionary and subject to review, and that card use and branch access are unaffected. The move follows the Bank of Valletta cyberattack that forced it to switch off electronic systems.</description>
-    <content:encoded><![CDATA[<p>Lombard Bank has stopped access to its internet banking from outside Malta and warned that online services may be suspended during certain periods of the day, becoming the fifth Maltese bank to restrict services amid a wave of cyberattacks. The bank said the measures are precautionary and subject to review, and that card use and branch access are unaffected. The move follows the Bank of Valletta cyberattack that forced it to switch off electronic systems.</p><p><img src="/img/Cyber-Security-MEDIA-IMAGE1.jpg" alt="Cybersecurity and banking" /></p><p><em>Sources: Malta Today</em></p>]]></content:encoded>
-    <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">4b6eb9fd72fa4e58412f79d58e7b2931</guid>
-    <category>Economy</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2027-01-01</source>
-    <media:content url="/img/Cyber-Security-MEDIA-IMAGE1.jpg" medium="image" />
-    <enclosure url="/img/Cyber-Security-MEDIA-IMAGE1.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Archbishop to celebrate first mass of 2027 at Domus Providentiae</title>
-    <link>https://newsbook.com.mt/l-arcisqof-se-jiccelebra-l-ewwel-quddiesa-tas-sena-fid-dar-tal-providenza/</link>
-    <description>Archbishop Charles Scicluna opens the 2027 liturgical programme with a mass for the Solemnity of the Immaculate Mother of God at 9.30am on 1 January in the chapel at Domus Providentiae in Siġġiewi. Daily masses at 9.30am will be broadcast throughout January on Newsbook, Knisja.mt, TVM+ and RTK 103.</description>
-    <content:encoded><![CDATA[<p>Archbishop Charles Scicluna opens the 2027 liturgical programme with a mass for the Solemnity of the Immaculate Mother of God at 9.30am on 1 January in the chapel at Domus Providentiae in Siġġiewi. Daily masses at 9.30am will be broadcast throughout January on Newsbook, Knisja.mt, TVM+ and RTK 103.</p><p><img src="/img/Arcisqof_Jannar.jpeg" alt="Archbishop Charles Scicluna" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
-    <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">d990cde722505777f8a09a357500a699</guid>
-    <category>Infrastructure &amp; Transport</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2027-01-01</source>
-    <media:content url="/img/Arcisqof_Jannar.jpeg" medium="image" />
-    <enclosure url="/img/Arcisqof_Jannar.jpeg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Civil Protection Department handled 7,774 incidents in 2026</title>
-    <link>https://lovinmalta.com/news/local/maltas-civil-protection-department-responded-to-a-staggering-7774-incidents-in-2026/</link>
-    <description>Malta's Civil Protection Department said it responded to 7,774 incidents during 2026, an average of more than 21 a day. Fires topped the list with 2,251 call-outs, followed by 1,833 hazardous material spillages and 1,590 public assistance cases. The department also handled 863 rescue operations, 123 hazardous material incidents, 39 marine incidents and 27 flood-related calls.</description>
-    <content:encoded><![CDATA[<p>Malta&#x27;s Civil Protection Department said it responded to 7,774 incidents during 2026, an average of more than 21 a day. Fires topped the list with 2,251 call-outs, followed by 1,833 hazardous material spillages and 1,590 public assistance cases. The department also handled 863 rescue operations, 123 hazardous material incidents, 39 marine incidents and 27 flood-related calls.</p><p><img src="/img/GABE-FB-COVER-2026-12-31T180657.684-1024x536.jpg" alt="Civil Protection Department operations in 2026" /></p><p><em>Sources: Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">78d3d91e5f4d6d0a70bd36c86057a5d8</guid>
-    <category>Environment</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2027-01-01</source>
-    <media:content url="/img/GABE-FB-COVER-2026-12-31T180657.684-1024x536.jpg" medium="image" />
-    <enclosure url="/img/GABE-FB-COVER-2026-12-31T180657.684-1024x536.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>BOV warns customers against fraudulent links as online banking stays down for a fifth day</title>
-    <link>https://timesofmalta.com/article/click-fraudulent-links-steal-data-bov-warns.1139334</link>
-    <description>Bank of Valletta, whose online and mobile banking services have been offline since the start of the week as a precaution against cyberattacks, warned customers on Friday not to click links claiming to come from the bank. The bank says it never asks clients to click SMS links or provide passwords, PINs or security codes. BOV says no unauthorised transactions or balance changes occurred, but confirmed some customer information was affected and gave no timeline for restoring services. APS, FIMBank and Izola Bank have also suspended online banking.</description>
-    <content:encoded><![CDATA[<p>Bank of Valletta, whose online and mobile banking services have been offline since the start of the week as a precaution against cyberattacks, warned customers on Friday not to click links claiming to come from the bank. The bank says it never asks clients to click SMS links or provide passwords, PINs or security codes. BOV says no unauthorised transactions or balance changes occurred, but confirmed some customer information was affected and gave no timeline for restoring services. APS, FIMBank and Izola Bank have also suspended online banking.</p><p><img src="/img/d40cf071cbfb9203e3fa204b4713721664e26c8a-1798803439-0c86d238-1200x630.jpg" alt="Bank of Valletta warning against fraudulent links" /></p><p><em>Sources: Times of Malta, Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Fri, 01 Jan 2027 12:00:00 +0100</pubDate>
-    <guid isPermaLink="false">8bd853b1d2931d821ec81d15da24b305</guid>
+    <title>Police join BOV in warning over new SMS phishing scam targeting bank customers</title>
+    <link>https://newsbook.com.mt/il-pulizija-twissi-dwar-frodi-gdida-bl-sms-fisem-il-bov/</link>
+    <description>The Malta Police Force has joined Bank of Valletta in warning the public about a fresh SMS scam that impersonates the bank to exploit the ongoing disruption to online banking services. Fraudsters send fake messages asking recipients to activate an alleged new security system so their accounts stay active, typically creating false urgency to push victims into acting immediately. Police said the public should not press links in such messages and should never disclose personal or banking details, passwords or authentication codes. The warning comes amid a continuing cyber incident affecting BOV online services, which the bank has said has not compromised customer PINs or passwords.</description>
+    <content:encoded><![CDATA[<p>The Malta Police Force has joined Bank of Valletta in warning the public about a fresh SMS scam that impersonates the bank to exploit the ongoing disruption to online banking services. Fraudsters send fake messages asking recipients to activate an alleged new security system so their accounts stay active, typically creating false urgency to push victims into acting immediately. Police said the public should not press links in such messages and should never disclose personal or banking details, passwords or authentication codes. The warning comes amid a continuing cyber incident affecting BOV online services, which the bank has said has not compromised customer PINs or passwords.</p><p><img src="/img/sumup-ShB9pI4mpRg-unsplash-scaled.jpg" alt="Fraudulent SMS message warning issued in the name of Bank of Valletta" /></p><p><em>Sources: Newsbook, Times of Malta</em></p>]]></content:encoded>
+    <pubDate>Sat, 02 Jan 2027 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">4886cf4c5121bcf775ecbb1a00f271c7</guid>
     <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2027-01-01</source>
-    <media:content url="/img/d40cf071cbfb9203e3fa204b4713721664e26c8a-1798803439-0c86d238-1200x630.jpg" medium="image" />
-    <enclosure url="/img/d40cf071cbfb9203e3fa204b4713721664e26c8a-1798803439-0c86d238-1200x630.jpg" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2027-01-02</source>
+    <media:content url="/img/sumup-ShB9pI4mpRg-unsplash-scaled.jpg" medium="image" />
+    <enclosure url="/img/sumup-ShB9pI4mpRg-unsplash-scaled.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>668 vehicles stopped in New Year road checks; nine drivers tested positive or refused</title>
-    <link>https://timesofmalta.com/article/18-fines-four-charges-issued-motorists-police-new-year-eve.1139336</link>
-    <description>Police carried out 23 road checks on the night of 31 December and 1 January, stopping 668 vehicles and issuing 18 fines and four charges. Of 37 tests carried out, six drivers tested positive for alcohol or refused the test, and three tested positive for drugs or refused. No major traffic accidents were reported. In December overall, 288 checks led to 6,997 vehicles being stopped and 314 contraventions and 17 charges.</description>
-    <content:encoded><![CDATA[<p>Police carried out 23 road checks on the night of 31 December and 1 January, stopping 668 vehicles and issuing 18 fines and four charges. Of 37 tests carried out, six drivers tested positive for alcohol or refused the test, and three tested positive for drugs or refused. No major traffic accidents were reported. In December overall, 288 checks led to 6,997 vehicles being stopped and 314 contraventions and 17 charges.</p><p><img src="/img/15ec3255138f4595a46dac52357586b939539d87-1798802792-9622e758-1200x630.jpeg" alt="Police road checks" /></p><p><em>Sources: Times of Malta, MaltaToday, Newsbook Malta, Lovin Malta, Malta Independent</em></p>]]></content:encoded>
-    <pubDate>Fri, 01 Jan 2027 11:59:00 +0100</pubDate>
-    <guid isPermaLink="false">f8f2d2af10a9f89653df21e1f0c223cb</guid>
+    <title>Gozo man given suspended sentence over attempted burglary</title>
+    <link>https://newsbook.com.mt/jipprova-jisraq-minn-residenza-ssigillata-u-jispicca-midrub/</link>
+    <description>A 29-year-old man was sentenced to two years' imprisonment, suspended for four years, after admitting an attempted aggravated burglary of a residence in Rabat, Gozo that had been sealed by court order.</description>
+    <content:encoded><![CDATA[<p>A 29-year-old man was sentenced to two years&#x27; imprisonment, suspended for four years, after admitting an attempted aggravated burglary of a residence in Rabat, Gozo that had been sealed by court order.</p><p><img src="/img/qorti-ghawdex-court-gozo-1.jpg" alt="Gozo court" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
+    <pubDate>Sat, 02 Jan 2027 12:00:00 +0100</pubDate>
+    <guid isPermaLink="false">64482e63b2a50bd13d00a2f7c3c87f47</guid>
     <category>Courts &amp; Crime</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2027-01-01</source>
-    <media:content url="/img/15ec3255138f4595a46dac52357586b939539d87-1798802792-9622e758-1200x630.jpeg" medium="image" />
-    <enclosure url="/img/15ec3255138f4595a46dac52357586b939539d87-1798802792-9622e758-1200x630.jpeg" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2027-01-02</source>
+    <media:content url="/img/qorti-ghawdex-court-gozo-1.jpg" medium="image" />
+    <enclosure url="/img/qorti-ghawdex-court-gozo-1.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>Blood donation sessions scheduled for Sunday, 3 January</title>
-    <link>https://newsbook.com.mt/ara-fejn-tista-taghti-d-demm-il-hadd-3-ta-jannar/</link>
-    <description>Newsbook published a guide to the venues and hours where blood donations can be made on Sunday, 3 January, as part of the national drive to increase donor numbers.</description>
-    <content:encoded><![CDATA[<p>Newsbook published a guide to the venues and hours where blood donations can be made on Sunday, 3 January, as part of the national drive to increase donor numbers.</p><p><img src="/img/Demm-9.jpg" alt="Blood donation campaign" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
-    <pubDate>Fri, 01 Jan 2027 11:30:00 +0100</pubDate>
-    <guid isPermaLink="false">5ee27b96573918ee3ebe68f170b29b93</guid>
-    <category>General</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2027-01-01</source>
-    <media:content url="/img/Demm-9.jpg" medium="image" />
-    <enclosure url="/img/Demm-9.jpg" length="0" type="image/jpeg" />
+    <title>Record €1,647,773 raised for Id-Dar tal-Providenza in New Year telethon</title>
+    <link>https://www.independent.com.mt/articles/2027-01-02/local-news/Record-1-647-773-collected-for-Id-Dar-tal-Providenza-in-New-Year-telethon-6736295889</link>
+    <description>The Id-Dar tal-Providenza charity marathon closed at midnight on New Year's Day with a record €1,647,773 collected for the home's residents with disability. A separate art auction of donated paintings, sculptures and ceramics raised a further record €75,953, and Deputy Prime Minister and Health Minister Ian Borg contributed €25,000 from the Social Causes Fund on behalf of the government. Numerous parishes across Malta and Gozo organised special collections, and director Mgr Martin Micallef said the result showed the generosity of the Maltese public.</description>
+    <content:encoded><![CDATA[<p>The Id-Dar tal-Providenza charity marathon closed at midnight on New Year&#x27;s Day with a record €1,647,773 collected for the home&#x27;s residents with disability. A separate art auction of donated paintings, sculptures and ceramics raised a further record €75,953, and Deputy Prime Minister and Health Minister Ian Borg contributed €25,000 from the Social Causes Fund on behalf of the government. Numerous parishes across Malta and Gozo organised special collections, and director Mgr Martin Micallef said the result showed the generosity of the Maltese public.</p><p><img src="/img/83ef10d8151a.jpg" alt="Id-Dar tal-Providenza charity telethon fundraising" /></p><p><em>Sources: Malta Independent, Newsbook</em></p>]]></content:encoded>
+    <pubDate>Sat, 02 Jan 2027 05:58:00 +0100</pubDate>
+    <guid isPermaLink="false">a8d5926c24240b4abeba938bdf76a6b1</guid>
+    <category>Politics</category>
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2027-01-02</source>
+    <media:content url="/img/83ef10d8151a.jpg" medium="image" />
+    <enclosure url="/img/83ef10d8151a.jpg" length="0" type="image/jpeg" />
   </item>
   <item>
-    <title>Puttinu Cares starts 2027 with a €12,750 donation</title>
-    <link>https://lovinmalta.com/news/puttinu-cares-starts-2027-with-generous-e12750-donation/</link>
-    <description>The Maltese charity Puttinu Cares began the year with a €12,750 donation raised by hunters, trappers and friends from Mġarr, Rabat and Mellieħa, to be used in support of its mission.</description>
-    <content:encoded><![CDATA[<p>The Maltese charity Puttinu Cares began the year with a €12,750 donation raised by hunters, trappers and friends from Mġarr, Rabat and Mellieħa, to be used in support of its mission.</p><p><img src="/img/FB-COVER-CHAR-2-4-1024x536.jpg" alt="Puttinu Cares charity donation" /></p><p><em>Sources: Lovin Malta</em></p>]]></content:encoded>
-    <pubDate>Fri, 01 Jan 2027 10:11:00 +0100</pubDate>
-    <guid isPermaLink="false">4f216d6dd773b1ebb05d95d70593ca55</guid>
+    <title>Ryanair adds new Malta–Plovdiv route from March 2027</title>
+    <link>https://newsbook.com.mt/destinazzjoni-gdida-minn-u-lejn-malta-mis-sena-d-diehla/</link>
+    <description>Maltese passengers will get a new direct Ryanair service to Plovdiv, Bulgaria, starting on 29 March with a 10:45am departure and a 3:10pm return. The route will operate twice weekly, every Monday and Saturday. It forms part of 180 new routes the airline plans for 2027, taking its network to more than 2,500 routes across over 235 destinations serving more than 214 million customers.</description>
+    <content:encoded><![CDATA[<p>Maltese passengers will get a new direct Ryanair service to Plovdiv, Bulgaria, starting on 29 March with a 10:45am departure and a 3:10pm return. The route will operate twice weekly, every Monday and Saturday. It forms part of 180 new routes the airline plans for 2027, taking its network to more than 2,500 routes across over 235 destinations serving more than 214 million customers.</p><p><img src="/img/Plovdiv.jpg" alt="Plovdiv, Bulgaria, new Ryanair destination from Malta" /></p><p><em>Sources: Newsbook</em></p>]]></content:encoded>
+    <pubDate>Sat, 02 Jan 2027 01:00:00 +0100</pubDate>
+    <guid isPermaLink="false">77ef5c9e9c35c8aae84cdcc949e70ee6</guid>
     <category>Infrastructure &amp; Transport</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2027-01-01</source>
-    <media:content url="/img/FB-COVER-CHAR-2-4-1024x536.jpg" medium="image" />
-    <enclosure url="/img/FB-COVER-CHAR-2-4-1024x536.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>70,000 attend New Year festivities in Valletta, VCA says</title>
-    <link>https://timesofmalta.com/article/pictures-tens-thousands-usher-new-year-valletta.1139326</link>
-    <description>An estimated 70,000 people welcomed 2027 in Valletta and around the Grand Harbour, according to the Valletta Cultural Agency. Crowds filled St George's Square and Republic Street, with two international acrobats performing beneath helium balloons above the square before a fireworks display over the harbour. VCA chair Jason Micallef described the event as one of the agency's best shows, and noted that this year the stage was turned to face the Grandmaster's Palace to make better use of the space.</description>
-    <content:encoded><![CDATA[<p>An estimated 70,000 people welcomed 2027 in Valletta and around the Grand Harbour, according to the Valletta Cultural Agency. Crowds filled St George&#x27;s Square and Republic Street, with two international acrobats performing beneath helium balloons above the square before a fireworks display over the harbour. VCA chair Jason Micallef described the event as one of the agency&#x27;s best shows, and noted that this year the stage was turned to face the Grandmaster&#x27;s Palace to make better use of the space.</p><p><img src="/img/8ef6576d26964b7e32549d0e65076b911c9c9e79-1798791970-a5fcab35-1200x630.jpg" alt="New Year celebrations in Valletta" /></p><p><em>Sources: Times of Malta, MaltaToday, Lovin Malta, Newsbook Malta, Malta Independent</em></p>]]></content:encoded>
-    <pubDate>Fri, 01 Jan 2027 09:15:00 +0100</pubDate>
-    <guid isPermaLink="false">f2b5ac821da2843af71535ac9c7a3251</guid>
-    <category>General</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2027-01-01</source>
-    <media:content url="/img/8ef6576d26964b7e32549d0e65076b911c9c9e79-1798791970-a5fcab35-1200x630.jpg" medium="image" />
-    <enclosure url="/img/8ef6576d26964b7e32549d0e65076b911c9c9e79-1798791970-a5fcab35-1200x630.jpg" length="0" type="image/jpeg" />
-  </item>
-  <item>
-    <title>Gozo tourism operators worried as eco-tax cap resets at each property</title>
-    <link>https://timesofmalta.com/article/gozo-tourism-operators-worried-ecotax-cap-resets-every-accommodation.1139284</link>
-    <description>From 1 January, tourists who change accommodation during a holiday must pay the higher eco-contribution again, as the maximum charge applies separately to each property rather than across a whole stay. The Malta Tourism Authority confirmed in guidance to operators that a new property starts a new visit for cap purposes. The eco-contribution rose from €1.50 to €8 per night for hotels (capped at €64) and to €10 for short lets (capped at €80). The Gozo Tourism Association said the change is a concern as roughly half of foreign tourists split their stay between the two islands.</description>
-    <content:encoded><![CDATA[<p>From 1 January, tourists who change accommodation during a holiday must pay the higher eco-contribution again, as the maximum charge applies separately to each property rather than across a whole stay. The Malta Tourism Authority confirmed in guidance to operators that a new property starts a new visit for cap purposes. The eco-contribution rose from €1.50 to €8 per night for hotels (capped at €64) and to €10 for short lets (capped at €80). The Gozo Tourism Association said the change is a concern as roughly half of foreign tourists split their stay between the two islands.</p><p><img src="/img/bd50ca679d6ba2184dc9f8953d42a6f76f5fcdcb-1798717984-cec5f42c-1200x630.jpg" alt="Gozo accommodation" /></p><p><em>Sources: Times of Malta</em></p>]]></content:encoded>
-    <pubDate>Fri, 01 Jan 2027 06:30:00 +0100</pubDate>
-    <guid isPermaLink="false">86d780c24bc492dfc88e2c633a693063</guid>
-    <category>Economy</category>
-    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2027-01-01</source>
-    <media:content url="/img/bd50ca679d6ba2184dc9f8953d42a6f76f5fcdcb-1798717984-cec5f42c-1200x630.jpg" medium="image" />
-    <enclosure url="/img/bd50ca679d6ba2184dc9f8953d42a6f76f5fcdcb-1798717984-cec5f42c-1200x630.jpg" length="0" type="image/jpeg" />
+    <source url="https://maltanews.pages.dev/feed.xml">Malta News — 2027-01-02</source>
+    <media:content url="/img/Plovdiv.jpg" medium="image" />
+    <enclosure url="/img/Plovdiv.jpg" length="0" type="image/jpeg" />
   </item>
 </channel>
 </rss>
